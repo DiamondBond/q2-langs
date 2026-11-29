@@ -47,14 +47,13 @@ With Q2 Pod 1.9.7 or later, the font also shows Tamil and Hindi lyrics on Now Pl
 | Tiếng Việt | `lang/vi.tsv` |
 | Norsk bokmål | `lang/nb.tsv` |
 | Bahasa Indonesia | `lang/id.tsv` |
-| Orangutan | `lang/ook.tsv` |
 
 Arabic reads right to left with its letters joined, in the same layout as every other language: Q2 Pod's pages aren't mirrored. Not here yet:
 
 - **Hebrew:** the pack's font has no Hebrew letters.
 - **Kazakh:** the Q2's font lacks ә, ғ, қ, ң, ө, ұ, ү and һ.
 
-Romanian is written with ş and ţ (cedilla), as the Q2's font has no ș and ț. Orangutan is every word as "Ook".
+Romanian is written with ş and ţ (cedilla), as the Q2's font has no ș and ț.
 
 ## A table
 
