@@ -765,6 +765,7 @@ The download is not a usable app	The download is not a usable app	netupdate.c
 Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	netupdate.c
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	netupdate.c
 %s is ready in %s	%s is ready in %s	netupdate.c
+%s is ready	%s is ready	netupdate.c
 %s removed	%s removed	netupdate.c
 Spotify's login and cache erased	Spotify's login and cache erased	netupdate.c
 Stopped checking for updates	Stopped checking for updates	netupdate.c

@@ -766,6 +766,7 @@ The download is not a usable app	The download is not a usable app	Загруже
 Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox готов. Он на главном экране
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Темы Rockbox готовы в настройках тем Rockbox
 %s is ready in %s	%s is ready in %s	Готово: %s (%s)
+%s is ready	%s is ready	Готово: %s
 %s removed	%s removed	Удалено: %s
 Spotify's login and cache erased	Spotify's login and cache erased	Вход и кэш Spotify стёрты
 Stopped checking for updates	Stopped checking for updates	Проверка обновлений остановлена
