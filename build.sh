@@ -1,8 +1,8 @@
 #!/bin/sh
-# Languages for Q2 Pod: the card folder .langs (q2app, the marker q2-langs, lang/*.tsv and the Arabic font
+# Languages for Q2 Pod: the card folder .langs (q2app, the marker q2-langs, lang/*.tsv and the language font
 # tools/font.py makes, with its licence), zipped as a release ships it, dist/langs.zip, to unzip at the card's
 # root or for the App Store to install. The zip is the same bytes from build to build. Needs python3 with
-# fontTools (PYTHON names another).
+# fontTools (PYTHON names another) and the HarfBuzz hb-shape tool.
 set -eu
 cd "$(dirname "$0")"
 PYTHON=${PYTHON:-python3}
@@ -11,8 +11,9 @@ rm -rf dist
 mkdir -p "$R/lang"
 cp q2app q2-langs "$R/"
 cp lang/*.tsv "$R/lang/"
-"$PYTHON" tools/font.py fonts/NotoSansArabicUI-Regular.ttf "$R/lang/font.ttf"
+"$PYTHON" -B tools/font.py fonts/NotoSansArabicUI-Regular.ttf fonts/NotoSansTamil-Regular.ttf "$R/lang/font.ttf"
 cp fonts/NotoSansArabic-OFL.txt "$R/lang/font-OFL.txt"
+cp fonts/NotoSansTamil-OFL.txt "$R/lang/tamil-font-OFL.txt"
 cd dist
 "$PYTHON" -I - langs.zip <<'PY'
 import pathlib, sys, zipfile
