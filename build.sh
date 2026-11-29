@@ -11,9 +11,11 @@ rm -rf dist
 mkdir -p "$R/lang"
 cp q2app q2-langs "$R/"
 cp lang/*.tsv "$R/lang/"
-"$PYTHON" -B tools/font.py fonts/NotoSansArabicUI-Regular.ttf fonts/NotoSansTamil-Regular.ttf "$R/lang/font.ttf"
+"$PYTHON" -B tools/font.py fonts/NotoSansArabicUI-Regular.ttf fonts/NotoSansTamil-Regular.ttf \
+    fonts/NotoSansDevanagari-Regular.ttf "$R/lang/font.ttf"
 cp fonts/NotoSansArabic-OFL.txt "$R/lang/font-OFL.txt"
 cp fonts/NotoSansTamil-OFL.txt "$R/lang/tamil-font-OFL.txt"
+cp fonts/NotoSansDevanagari-OFL.txt "$R/lang/devanagari-font-OFL.txt"
 cd dist
 "$PYTHON" -I - langs.zip <<'PY'
 import pathlib, sys, zipfile

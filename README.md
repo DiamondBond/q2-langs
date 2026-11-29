@@ -8,7 +8,7 @@ It needs Q2 Pod 1.9.1 or later. Install it from Q2 Pod's App Store (Library → 
 
 It also carries an Arabic font, so Arabic, Persian and Urdu titles, artists, albums and lyrics show in any language, English too, right to left with their letters joined. Without it they are blank: no font on the Q2 has those letters.
 
-The font also supplies pre-shaped Tamil syllables for the built-in lyrics page on firmware with Tamil lyric support. Tamil lyrics work with English or any other interface language.
+The font also supplies pre-shaped Tamil and Devanagari syllables for the built-in Lyrics page on supporting firmware. Lyrics work with any interface language. The Devanagari map includes common Hindi conjuncts. Other conjuncts display with the halant visible.
 
 ## Languages
 
@@ -78,7 +78,7 @@ It names each line the Q2 would skip and each character the font lacks, then how
 
 ## Building
 
-`./build.sh` makes `dist/langs.zip`, the same bytes from build to build. It needs Python 3 with fontTools (`PYTHON=` names another Python), and the HarfBuzz `hb-shape` command. `tools/font.py` subsets Noto Sans Arabic UI and adds glyphs shaped at build time from Noto Sans Tamil. The combined `lang/font.ttf` uses the Q2's font metrics.
+`./build.sh` makes `dist/langs.zip`, the same bytes from build to build. It needs Python 3 with fontTools (`PYTHON=` names another Python), and the HarfBuzz `hb-shape` command. `tools/font.py` subsets Noto Sans Arabic UI and adds glyphs shaped at build time from Noto Sans Tamil and Noto Sans Devanagari. The combined `lang/font.ttf` uses the Q2's font metrics.
 
 ## Credits
 
@@ -86,4 +86,4 @@ The Simplified Chinese table started from gukey's, in Q2 Pod's pull request #452
 
 ## License
 
-GPL-3.0, as Q2 Pod. Noto Sans Arabic UI and [Noto Sans Tamil 2.004](https://github.com/notofonts/tamil/releases/tag/NotoSansTamil-v2.004) are under the SIL Open Font License 1.1. The zip carries both licenses.
+GPL-3.0, as Q2 Pod. Noto Sans Arabic UI, [Noto Sans Tamil 2.004](https://github.com/notofonts/tamil/releases/tag/NotoSansTamil-v2.004) and [Noto Sans Devanagari 2.007](https://github.com/notofonts/devanagari/releases/tag/NotoSansDevanagari-v2.007) are under the SIL Open Font License 1.1. The zip carries all three license files.

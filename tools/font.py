@@ -5,13 +5,15 @@ U+FEFF filler among them), and its line set to the stock face's, ascent 230 and 
 stb scales a face to a pixel height by them, so these letters come out as big as stock's.
 Tamil lyric glyphs, shaped from Noto Sans Tamil at build time, are added by tools/tamil.py.
 
-    python3 tools/font.py fonts/NotoSansArabicUI-Regular.ttf fonts/NotoSansTamil-Regular.ttf out.ttf"""
+    python3 tools/font.py fonts/NotoSansArabicUI-Regular.ttf fonts/NotoSansTamil-Regular.ttf \
+        fonts/NotoSansDevanagari-Regular.ttf out.ttf"""
 import sys
 
 from fontTools import subset
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
+from devanagari import add_devanagari
 from tamil import add_tamil
 
 RANGES = ((0x0590, 0x08ff), (0x200b, 0x200f), (0x2066, 0x2069), (0xfb1d, 0xfdff), (0xfe70, 0xfeff))
@@ -41,10 +43,11 @@ def cut(src):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 4:
+    if len(sys.argv) != 5:
         sys.exit(__doc__)
     font = cut(sys.argv[1])
     cmap = font.getBestCmap()
     assert all(u in cmap for u in range(0xfe80, 0xfefd)) and all(font['hmtx'][cmap[u]][0] == 0 for u in ZERO_WIDTH)
     add_tamil(font, sys.argv[2])
-    font.save(sys.argv[3], reorderTables=False)
+    add_devanagari(font, sys.argv[3])
+    font.save(sys.argv[4], reorderTables=False)
