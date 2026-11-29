@@ -3,7 +3,8 @@ characters Q2 Pod asks a language pack's font for (its tools/build.py GLYPH_FALL
 their presentation forms and the zero-width controls), each control an empty glyph with no advance (a lam-alef's
 U+FEFF filler among them), and its line set to the stock face's, ascent 230 and descent -69 of 256:
 stb scales a face to a pixel height by them, so these letters come out as big as stock's.
-Tamil lyric glyphs, shaped from Noto Sans Tamil at build time, are added by tools/tamil.py.
+Then tools/indic.py adds Tamil and Devanagari syllables shaped from Noto Sans Tamil and Noto Sans Devanagari, for
+Q2 Pod's lyrics.
 
     python3 tools/font.py fonts/NotoSansArabicUI-Regular.ttf fonts/NotoSansTamil-Regular.ttf \
         fonts/NotoSansDevanagari-Regular.ttf out.ttf"""
@@ -13,8 +14,7 @@ from fontTools import subset
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
-from devanagari import add_devanagari
-from tamil import add_tamil
+from indic import add_devanagari, add_tamil
 
 RANGES = ((0x0590, 0x08ff), (0x200b, 0x200f), (0x2066, 0x2069), (0xfb1d, 0xfdff), (0xfe70, 0xfeff))
 ZERO_WIDTH = (0x061c, *range(0x200b, 0x2010), *range(0x2066, 0x206a), 0xfeff)

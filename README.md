@@ -8,7 +8,7 @@ It needs Q2 Pod 1.9.1 or later. Install it from Q2 Pod's App Store (Library → 
 
 It also carries an Arabic font, so Arabic, Persian and Urdu titles, artists, albums and lyrics show in any language, English too, right to left with their letters joined. Without it they are blank: no font on the Q2 has those letters.
 
-The font also supplies pre-shaped Tamil and Devanagari syllables for the built-in Lyrics page on supporting firmware. Lyrics work with any interface language. The Devanagari map includes common Hindi conjuncts. Other conjuncts display with the halant visible.
+With Q2 Pod 1.9.7 or later, the font also shows Tamil and Hindi lyrics on Now Playing's lyrics page, in any language, their letters joined: it carries each syllable shaped beforehand as one glyph. For Devanagari that is every letter, each consonant with each vowel sign and nasal, and the conjuncts common in Hindi; a conjunct it doesn't list shows its halant. Titles, artists and albums in these scripts stay blank. The font is 0.8 MB, and is copied to the Q2 too.
 
 ## Languages
 
@@ -78,7 +78,7 @@ It names each line the Q2 would skip and each character the font lacks, then how
 
 ## Building
 
-`./build.sh` makes `dist/langs.zip`, the same bytes from build to build. It needs Python 3 with fontTools (`PYTHON=` names another Python), and the HarfBuzz `hb-shape` command. `tools/font.py` subsets Noto Sans Arabic UI and adds glyphs shaped at build time from Noto Sans Tamil and Noto Sans Devanagari. The combined `lang/font.ttf` uses the Q2's font metrics.
+`./build.sh` makes `dist/langs.zip`, the same bytes from build to build. It needs Python 3 with fontTools (`PYTHON=` names another Python) and HarfBuzz's `hb-shape`. `tools/font.py` makes `lang/font.ttf` from Noto Sans Arabic UI, cut to the characters Q2 Pod asks a pack's font for and sized to the Q2's own face, and `tools/indic.py` adds the Tamil and Devanagari syllables, shaped by `hb-shape` from Noto Sans Tamil and Noto Sans Devanagari.
 
 ## Credits
 
