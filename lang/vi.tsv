@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Thư viện → Trò chơi
 Library's Apps	Library's Apps	Thư viện → Ứng dụng
 Network settings	Network settings	Cài đặt mạng
+System settings	System settings	Cài đặt hệ thống
 Wait until the App Store finishes	Wait until the App Store finishes	Chờ App Store hoàn tất
 It isn't on the card	It isn't on the card	Không có trên thẻ
 It couldn't start	It couldn't start	Không khởi động được
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Không nhập được %s
 Playlists updated	Playlists updated	Đã cập nhật danh sách phát
 No memory card	No memory card	Không có thẻ nhớ
 Games	Games	Trò chơi
+No games	No games	Không có trò chơi
 %d update	%d update	%d bản cập nhật
 %d updates	%d updates	%d bản cập nhật
 INSTALL	INSTALL	CÀI ĐẶT
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Sắp xếp: Xếp hạng
 Sort: Year	Sort: Year	Sắp xếp: Năm
 %u song	%u song	%u bài hát
 %u songs	%u songs	%u bài hát
+Also Appears On…	Also Appears On…	Cũng xuất hiện trong…
 All albums	All albums	Tất cả album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Đang chuẩn bị ảnh bìa… %d/%d
 Update Library first	Update Library first	Hãy cập nhật thư viện trước
+File not found	File not found	Không tìm thấy tệp
+Missing	Missing	Thiếu
 %u Song	%u Song	%u bài hát
 %u Songs	%u Songs	%u bài hát
 %u Album	%u Album	%u album
@@ -551,6 +556,18 @@ Configuration	Configuration	Cấu hình
 Restart to apply?	Restart to apply?	Khởi động lại để áp dụng?
 Restart	Restart	Khởi động lại
 Couldn't copy the language	Couldn't copy the language	Không sao chép được ngôn ngữ
+Could not save to this card	Could not save to this card	Không thể lưu vào thẻ này
+This code is no longer valid	This code is no longer valid	Mã này đã hết hạn
+New code	New code	Mã mới
+Approve access on your phone first	Approve access on your phone first	Hãy phê duyệt trên điện thoại trước
+Last.fm link failed	Last.fm link failed	Liên kết Last.fm thất bại
+Scan and approve on your phone	Scan and approve on your phone	Quét và phê duyệt trên điện thoại
+Could not display the code	Could not display the code	Không thể hiển thị mã
+Checking approval	Checking approval	Đang kiểm tra phê duyệt
+Getting Last.fm code	Getting Last.fm code	Đang lấy mã Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Đang hoàn tất yêu cầu Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Kiểm tra khóa API và mã bí mật của Last.fm
+Link Last.fm	Link Last.fm	Liên kết Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Quá nhiều bài hát để xáo trộn
 Shuffle Songs	Shuffle Songs	Xáo trộn bài hát
 Shuffle Albums	Shuffle Albums	Xáo trộn album
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Bố cục: Tổng quan
 Background: Cover Colour	Background: Cover Colour	Nền: Màu từ bìa
 Background: Plain	Background: Plain	Nền: Trơn
 Background: Blurred Cover	Background: Blurred Cover	Nền: Ảnh bìa mờ
+Slider: Flat	Slider: Flat	Thanh trượt: Phẳng
+Slider: Classic	Slider: Classic	Thanh trượt: Classic
+Slider: Off	Slider: Off	Thanh trượt: Tắt
 Classic Slider	Classic Slider	Thanh trượt Classic
 Shine	Shine	Ánh lóe
 Return Unlocks	Return Unlocks	Nút Quay lại mở khóa
@@ -705,6 +725,7 @@ Controls	Controls	Điều khiển
 Theme	Theme	Giao diện
 Hide	Hide	Ẩn
 Shortcut	Shortcut	Phím tắt
+Boot to: %s	Boot to: %s	Khởi động vào: %s
 Boot to: Rockbox	Boot to: Rockbox	Khởi động vào: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Khởi động vào: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Không có Rockbox trên thẻ
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Hãy chờ tác vụ �
 Stop Streaming Services	Stop Streaming Services	Dừng các dịch vụ streaming
 No %s folder on the card	No %s folder on the card	Không có thư mục %s trên thẻ
 CFW. Version	CFW. Version	Phiên bản CFW
+Automatic Uploads	Automatic Uploads	Tự động gửi
 Update to %s	Update to %s	Cập nhật lên %s
 Latest firmware installed	Latest firmware installed	Đã là firmware mới nhất
 Can't reach GitHub	Can't reach GitHub	Không kết nối được GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Kết nối 
 Checked just now	Checked just now	Vừa kiểm tra xong
 Checked %u min ago	Checked %u min ago	Đã kiểm tra %u phút trước
 Checked %u h ago	Checked %u h ago	Đã kiểm tra %u giờ trước
+Waiting…	Waiting…	Đang chờ…
 Press again to remove	Press again to remove	Nhấn lại để gỡ
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Bắt đầu khi bật nguồn. Nhấn lại để cài đặt
 %d app can be updated	%d app can be updated	%d ứng dụng có thể cập nhật
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s đã sẵn sàng
 %s removed	%s removed	Đã gỡ %s
 Spotify's login and cache erased	Spotify's login and cache erased	Đã xóa đăng nhập và bộ nhớ đệm của Spotify
+Also installing %s, which %s needs	Also installing %s, which %s needs	Đang cài thêm %s vì %s cần đến
 Stopped checking for updates	Stopped checking for updates	Đã dừng kiểm tra cập nhật
 Install Rockbox first	Install Rockbox first	Hãy cài Rockbox trước
 Check for Updates	Check for Updates	Kiểm tra cập nhật
+Update All	Update All	Cập nhật tất cả
 %d of %d	%d of %d	%d trên %d
 Album lyrics	Album lyrics	Lời bài hát của album
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB không còn phản hồi
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Chọn danh sách phát…
 Import Playlists	Import Playlists	Nhập danh sách phát
 Export	Export	Xuất
 No other group	No other group	Không có nhóm khác
+Too many songs to add	Too many songs to add	Quá nhiều bài hát để thêm
 Folder not found	Folder not found	Không tìm thấy thư mục
 All Songs	All Songs	Tất cả bài hát
 Songs in Album	Songs in Album	Bài hát trong album
@@ -966,6 +992,7 @@ Rate	Rate	Xếp hạng
 Resume	Resume	Tiếp tục
 View Queue	View Queue	Xem hàng đợi
 Go to Folder	Go to Folder	Đến thư mục
+Rate Artist	Rate Artist	Xếp hạng nghệ sĩ
 Rate Album	Rate Album	Xếp hạng album
 Group by: Folder	Group by: Folder	Nhóm theo: Thư mục
 Group by: Album	Group by: Album	Nhóm theo: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Chưa xếp hạng
 1 Heart	1 Heart	1 trái tim
 %d Hearts	%d Hearts	%d trái tim
 %d of 5	%d of 5	%d trên 5
+Artist changed	Artist changed	Nghệ sĩ đã thay đổi
 Album changed	Album changed	Album đã thay đổi
 Favourite not saved	Favourite not saved	Chưa lưu mục yêu thích
 This app has no favourites	This app has no favourites	Ứng dụng này không có mục yêu thích
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Không thích
 No songs yet	No songs yet	Chưa có bài hát
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Giữ trái tim ở Đang phát để xếp hạng
 No rated albums yet	No rated albums yet	Chưa có album nào được xếp hạng
+No rated artists yet	No rated artists yet	Chưa có nghệ sĩ nào được xếp hạng
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 lần gửi thất bại: đã tắt tự động gửi
 Upload failed, %d sent	Upload failed, %d sent	Tải lên thất bại, đã gửi %d
 Scrobbles sent: %d	Scrobbles sent: %d	Đã gửi scrobble: %d
 Nothing to upload	Nothing to upload	Không có gì để tải lên
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Thiếu thông tin đăng nhập: thêm lại vào .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Thông tin đăng nhập đã lưu trong %s.\nXóa khỏi thẻ?
+Logins removed from the card	Logins removed from the card	Đã xóa thông tin đăng nhập khỏi thẻ
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Không thể thay đổi .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Đang tải scrobble lên
 Already uploading	Already uploading	Đang tải lên rồi
 Upload failed	Upload failed	Tải lên thất bại
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Album đã xếp hạng
 Podcasts	Podcasts	Podcast
 Audiobooks	Audiobooks	Sách nói
 None	None	Không
+Rated Artists	Rated Artists	Nghệ sĩ đã xếp hạng
 %s is not on the card	%s is not on the card	Không có %s trên thẻ
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox không khởi động được từ thẻ
 Groovebox is not on the card	Groovebox is not on the card	Không có Groovebox trên thẻ

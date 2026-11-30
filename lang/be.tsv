@@ -395,6 +395,7 @@ Streaming	Streaming	Стрымінг
 Library's Games	Library's Games	Медыятэка → Гульні
 Library's Apps	Library's Apps	Медыятэка → Праграмы
 Network settings	Network settings	Налады сеткі
+System settings	System settings	Налады сістэмы
 Wait until the App Store finishes	Wait until the App Store finishes	Дачакайцеся завяршэння App Store
 It isn't on the card	It isn't on the card	Яго няма на карце
 It couldn't start	It couldn't start	Не ўдалося запусціць
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Не ўдалося імпартаваць
 Playlists updated	Playlists updated	Плэйлісты абноўлены
 No memory card	No memory card	Няма карты памяці
 Games	Games	Гульні
+No games	No games	Няма гульняў
 %d update	%d update	%d абнаўленне
 %d updates	%d updates	Абнаўленняў: %d
 INSTALL	INSTALL	УСТАЛЯВАЦЬ
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Сартаванне: Рэйтынг
 Sort: Year	Sort: Year	Сартаванне: Год
 %u song	%u song	%u песня
 %u songs	%u songs	Песень: %u
+Also Appears On…	Also Appears On…	Таксама ўдзельнічае ў…
 All albums	All albums	Усе альбомы
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Падрыхтоўка вокладак… %d/%d
 Update Library first	Update Library first	Спачатку абнавіце медыятэку
+File not found	File not found	Файл не знойдзены
+Missing	Missing	Адсутны
 %u Song	%u Song	%u песня
 %u Songs	%u Songs	Песень: %u
 %u Album	%u Album	%u альбом
@@ -551,6 +556,18 @@ Configuration	Configuration	Канфігурацыя
 Restart to apply?	Restart to apply?	Перазапусціць, каб ужыць?
 Restart	Restart	Перазапусціць
 Couldn't copy the language	Couldn't copy the language	Не ўдалося скапіяваць мову
+Could not save to this card	Could not save to this card	Не ўдалося захаваць на карту
+This code is no longer valid	This code is no longer valid	Код больш не дзейнічае
+New code	New code	Новы код
+Approve access on your phone first	Approve access on your phone first	Спачатку пацвердзіце доступ на тэлефоне
+Last.fm link failed	Last.fm link failed	Не ўдалося прывязаць Last.fm
+Scan and approve on your phone	Scan and approve on your phone	Скануйце і пацвердзіце на тэлефоне
+Could not display the code	Could not display the code	Не ўдалося паказаць код
+Checking approval	Checking approval	Праверка пацвярджэння
+Getting Last.fm code	Getting Last.fm code	Атрыманне кода Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Завяршэнне запыту Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Праверце ключ API і сакрэт Last.fm
+Link Last.fm	Link Last.fm	Прывязаць Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Занадта шмат песень для перамешвання
 Shuffle Songs	Shuffle Songs	Перамяшаць песні
 Shuffle Albums	Shuffle Albums	Перамяшаць альбомы
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Макет: Агляд
 Background: Cover Colour	Background: Cover Colour	Фон: Тон вокладкі
 Background: Plain	Background: Plain	Фон: Просты
 Background: Blurred Cover	Background: Blurred Cover	Фон: Размыты
+Slider: Flat	Slider: Flat	Паўзунок: Плоскі
+Slider: Classic	Slider: Classic	Паўзунок: Класічны
+Slider: Off	Slider: Off	Паўзунок: Выкл.
 Classic Slider	Classic Slider	Класічны паўзунок
 Shine	Shine	Блік
 Return Unlocks	Return Unlocks	«Назад» разблакуе
@@ -705,6 +725,7 @@ Controls	Controls	Кіраванне
 Theme	Theme	Тэма
 Hide	Hide	Схаваць
 Shortcut	Shortcut	Ярлык
+Boot to: %s	Boot to: %s	Загрузка: %s
 Boot to: Rockbox	Boot to: Rockbox	Загрузка: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Загрузка: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox няма на карце
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Дачакайцеся
 Stop Streaming Services	Stop Streaming Services	Спыніць стрымінгавыя сэрвісы
 No %s folder on the card	No %s folder on the card	На карце няма папкі %s
 CFW. Version	CFW. Version	Версія CFW
+Automatic Uploads	Automatic Uploads	Аўтаадпраўка
 Update to %s	Update to %s	Абнавіць да %s
 Latest firmware installed	Latest firmware installed	Усталявана апошняя прашыўка
 Can't reach GitHub	Can't reach GitHub	GitHub недаступны
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Падклю
 Checked just now	Checked just now	Праверана толькі што
 Checked %u min ago	Checked %u min ago	Праверана %u хв таму
 Checked %u h ago	Checked %u h ago	Праверана %u гадз таму
+Waiting…	Waiting…	Чаканне…
 Press again to remove	Press again to remove	Націсніце яшчэ раз, каб выдаліць
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Запускаецца пры ўключэнні. Яшчэ раз — усталяваць
 %d app can be updated	%d app can be updated	Можна абнавіць %d праграму
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	Гатова: %s
 %s removed	%s removed	Выдалена: %s
 Spotify's login and cache erased	Spotify's login and cache erased	Уваход і кэш Spotify сцёртыя
+Also installing %s, which %s needs	Also installing %s, which %s needs	Таксама ўсталёўваецца %s — гэта патрэбна для %s
 Stopped checking for updates	Stopped checking for updates	Праверку абнаўленняў спынена
 Install Rockbox first	Install Rockbox first	Спачатку ўсталюйце Rockbox
 Check for Updates	Check for Updates	Праверыць абнаўленні
+Update All	Update All	Абнавіць усе
 %d of %d	%d of %d	%d з %d
 Album lyrics	Album lyrics	Тэксты альбома
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB перастаў адказваць
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Выбраць плэйлісты…
 Import Playlists	Import Playlists	Імпарт плэйлістоў
 Export	Export	Экспарт
 No other group	No other group	Іншай групы няма
+Too many songs to add	Too many songs to add	Занадта шмат песень для дадання
 Folder not found	Folder not found	Папка не знойдзена
 All Songs	All Songs	Усе песні
 Songs in Album	Songs in Album	Песні альбома
@@ -966,6 +992,7 @@ Rate	Rate	Ацаніць
 Resume	Resume	Працягнуць
 View Queue	View Queue	Паказаць чаргу
 Go to Folder	Go to Folder	Да папкі
+Rate Artist	Rate Artist	Ацаніць выканаўцу
 Rate Album	Rate Album	Ацаніць альбом
 Group by: Folder	Group by: Folder	Групаванне: Папка
 Group by: Album	Group by: Album	Групаванне: Альбом
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Без ацэнкі
 1 Heart	1 Heart	1 сэрца
 %d Hearts	%d Hearts	Сэрцаў: %d
 %d of 5	%d of 5	%d з 5
+Artist changed	Artist changed	Выканаўца змяніўся
 Album changed	Album changed	Альбом змяніўся
 Favourite not saved	Favourite not saved	Абранае не захавана
 This app has no favourites	This app has no favourites	У праграме няма абранага
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Не падабаюцца
 No songs yet	No songs yet	Песень пакуль няма
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Утрымлівайце сэрца на экране «Зараз іграе», каб ацаніць
 No rated albums yet	No rated albums yet	Ацэненых альбомаў пакуль няма
+No rated artists yet	No rated artists yet	Ацэненых выканаўцаў пакуль няма
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 збоі адпраўкі: аўтаадпраўка выключана
 Upload failed, %d sent	Upload failed, %d sent	Збой адпраўкі, адпраўлена: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Скроблаў адпраўлена: %d
 Nothing to upload	Nothing to upload	Няма чаго адпраўляць
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Няма даных для ўваходу: вярніце іх у .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Даныя для ўваходу захаваны ў %s.\nВыдаліць іх з карты?
+Logins removed from the card	Logins removed from the card	Даныя для ўваходу выдалены з карты
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Не ўдалося змяніць .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Адпраўка скроблаў
 Already uploading	Already uploading	Ужо адпраўляецца
 Upload failed	Upload failed	Не ўдалося адправіць
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Альбомы з рэйтынгам
 Podcasts	Podcasts	Падкасты
 Audiobooks	Audiobooks	Аўдыякнігі
 None	None	Няма
+Rated Artists	Rated Artists	Выканаўцы з ацэнкай
 %s is not on the card	%s is not on the card	%s няма на карце
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не запускаецца з карты
 Groovebox is not on the card	Groovebox is not on the card	Groovebox няма на карце

@@ -394,6 +394,7 @@ Streaming	Streaming	addon.c
 Library's Games	Library's Games	addon.c
 Library's Apps	Library's Apps	addon.c
 Network settings	Network settings	addon.c
+System settings	System settings	addon.c
 Wait until the App Store finishes	Wait until the App Store finishes	addon.c
 It isn't on the card	It isn't on the card	addon.c
 It couldn't start	It couldn't start	addon.c
@@ -428,6 +429,7 @@ Couldn't import %s	Couldn't import %s	addon_library.c
 Playlists updated	Playlists updated	addon_library.c
 No memory card	No memory card	addon_library.c
 Games	Games	games.c
+No games	No games	games.c
 %d update	%d update	app_store.c
 %d updates	%d updates	app_store.c
 INSTALL	INSTALL	app_store.c
@@ -487,9 +489,12 @@ Sort: Rating	Sort: Rating	coverflow.c
 Sort: Year	Sort: Year	coverflow.c
 %u song	%u song	coverflow.c
 %u songs	%u songs	coverflow.c
+Also Appears On…	Also Appears On…	coverflow.c
 All albums	All albums	coverflow.c
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	coverflow.c
 Update Library first	Update Library first	coverflow.c
+File not found	File not found	coverflow.c
+Missing	Missing	coverflow.c
 %u Song	%u Song	coverflow.c
 %u Songs	%u Songs	coverflow.c
 %u Album	%u Album	coverflow.c
@@ -535,7 +540,7 @@ Play/Pause: new game	Play/Pause: new game	games.c
 Score	Score	games.c
 Best	Best	games.c
 Level	Level	games.c
-Centre	Centre	games.c
+Centre	Centre	peq_ui.c
 You win!	You win!	games.c
 Shuffle	Shuffle	home.c
 Era	Era	home.c
@@ -550,6 +555,18 @@ Configuration	Configuration	home.c
 Restart to apply?	Restart to apply?	navigation.c
 Restart	Restart	navigation.c
 Couldn't copy the language	Couldn't copy the language	language.c
+Could not save to this card	Could not save to this card	lastfm_link.c
+This code is no longer valid	This code is no longer valid	lastfm_link.c
+New code	New code	lastfm_link.c
+Approve access on your phone first	Approve access on your phone first	lastfm_link.c
+Last.fm link failed	Last.fm link failed	lastfm_link.c
+Scan and approve on your phone	Scan and approve on your phone	lastfm_link.c
+Could not display the code	Could not display the code	lastfm_link.c
+Checking approval	Checking approval	lastfm_link.c
+Getting Last.fm code	Getting Last.fm code	lastfm_link.c
+Finishing Last.fm request	Finishing Last.fm request	lastfm_link.c
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	lastfm_link.c
+Link Last.fm	Link Last.fm	lastfm_link.c
 Too many songs to shuffle	Too many songs to shuffle	library_lists.c
 Shuffle Songs	Shuffle Songs	library_lists.c
 Shuffle Albums	Shuffle Albums	library_lists.c
@@ -655,6 +672,9 @@ Layout: At a Glance	Layout: At a Glance	navigation.c
 Background: Cover Colour	Background: Cover Colour	navigation.c
 Background: Plain	Background: Plain	navigation.c
 Background: Blurred Cover	Background: Blurred Cover	navigation.c
+Slider: Flat	Slider: Flat	navigation.c
+Slider: Classic	Slider: Classic	navigation.c
+Slider: Off	Slider: Off	navigation.c
 Classic Slider	Classic Slider	navigation.c
 Shine	Shine	navigation.c
 Return Unlocks	Return Unlocks	navigation.c
@@ -704,6 +724,7 @@ Controls	Controls	navigation.c
 Theme	Theme	navigation.c
 Hide	Hide	navigation.c
 Shortcut	Shortcut	navigation.c
+Boot to: %s	Boot to: %s	navigation.c
 Boot to: Rockbox	Boot to: Rockbox	navigation.c
 Boot to: Q2 Pod	Boot to: Q2 Pod	navigation.c
 Rockbox is not on the card	Rockbox is not on the card	navigation.c
@@ -729,6 +750,7 @@ Wait for the one in progress	Wait for the one in progress	navigation.c
 Stop Streaming Services	Stop Streaming Services	navigation.c
 No %s folder on the card	No %s folder on the card	navigation.c
 CFW. Version	CFW. Version	navigation.c
+Automatic Uploads	Automatic Uploads	netservice.c
 Update to %s	Update to %s	netupdate.c
 Latest firmware installed	Latest firmware installed	netupdate.c
 Can't reach GitHub	Can't reach GitHub	netupdate.c
@@ -756,6 +778,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	netupdate.c
 Checked just now	Checked just now	netupdate.c
 Checked %u min ago	Checked %u min ago	netupdate.c
 Checked %u h ago	Checked %u h ago	netupdate.c
+Waiting…	Waiting…	netupdate.c
 Press again to remove	Press again to remove	netupdate.c
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	netupdate.c
 %d app can be updated	%d app can be updated	netupdate.c
@@ -768,9 +791,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	netupdate.c
 %s removed	%s removed	netupdate.c
 Spotify's login and cache erased	Spotify's login and cache erased	netupdate.c
+Also installing %s, which %s needs	Also installing %s, which %s needs	netupdate.c
 Stopped checking for updates	Stopped checking for updates	netupdate.c
 Install Rockbox first	Install Rockbox first	netupdate.c
 Check for Updates	Check for Updates	netupdate.c
+Update All	Update All	netupdate.c
 %d of %d	%d of %d	np_bar.c
 Album lyrics	Album lyrics	onlinematch.c
 LRCLIB stopped answering	LRCLIB stopped answering	onlinematch.c
@@ -934,6 +959,7 @@ Select Playlists…	Select Playlists…	playlists.c
 Import Playlists	Import Playlists	playlists.c
 Export	Export	playlists.c
 No other group	No other group	queue_menu.c
+Too many songs to add	Too many songs to add	queue_menu.c
 Folder not found	Folder not found	queue_menu.c
 All Songs	All Songs	queue_menu.c
 Songs in Album	Songs in Album	queue_menu.c
@@ -965,6 +991,7 @@ Rate	Rate	queue_menu.c
 Resume	Resume	queue_menu.c
 View Queue	View Queue	queue_menu.c
 Go to Folder	Go to Folder	queue_menu.c
+Rate Artist	Rate Artist	queue_menu.c
 Rate Album	Rate Album	queue_menu.c
 Group by: Folder	Group by: Folder	queue_menu.c
 Group by: Album	Group by: Album	queue_menu.c
@@ -999,6 +1026,7 @@ Unrated	Unrated	ratings.c
 1 Heart	1 Heart	ratings.c
 %d Hearts	%d Hearts	ratings.c
 %d of 5	%d of 5	ratings.c
+Artist changed	Artist changed	ratings.c
 Album changed	Album changed	ratings.c
 Favourite not saved	Favourite not saved	ratings.c
 This app has no favourites	This app has no favourites	ratings.c
@@ -1006,12 +1034,18 @@ Top Rated	Top Rated	ratings.c
 Loved	Loved	ratings.c
 All Rated	All Rated	ratings.c
 Disliked	Disliked	ratings.c
-No songs yet	No songs yet	ratings.c
+No songs yet	No songs yet	queue_menu.c
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	ratings.c
 No rated albums yet	No rated albums yet	ratings.c
+No rated artists yet	No rated artists yet	ratings.c
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	scrobble_ui.c
 Upload failed, %d sent	Upload failed, %d sent	scrobble_ui.c
 Scrobbles sent: %d	Scrobbles sent: %d	scrobble_ui.c
 Nothing to upload	Nothing to upload	scrobble_ui.c
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	scrobble_ui.c
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	scrobble_ui.c
+Logins removed from the card	Logins removed from the card	scrobble_ui.c
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	scrobble_ui.c
 Uploading scrobbles	Uploading scrobbles	scrobble_ui.c
 Already uploading	Already uploading	scrobble_ui.c
 Upload failed	Upload failed	scrobble_ui.c
@@ -1097,6 +1131,7 @@ Rated Albums	Rated Albums	theme_engine.c
 Podcasts	Podcasts	theme_engine.c
 Audiobooks	Audiobooks	theme_engine.c
 None	None	theme_engine.c
+Rated Artists	Rated Artists	theme_engine.c
 %s is not on the card	%s is not on the card	theme_engine.c
 Groovebox can't start from the card	Groovebox can't start from the card	theme_engine.c
 Groovebox is not on the card	Groovebox is not on the card	theme_engine.c

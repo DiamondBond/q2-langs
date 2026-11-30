@@ -395,6 +395,7 @@ Streaming	Streaming	스트리밍
 Library's Games	Library's Games	라이브러리의 게임
 Library's Apps	Library's Apps	라이브러리의 앱
 Network settings	Network settings	네트워크 설정
+System settings	System settings	시스템 설정
 Wait until the App Store finishes	Wait until the App Store finishes	앱 스토어가 끝날 때까지 기다리세요
 It isn't on the card	It isn't on the card	카드에 없습니다
 It couldn't start	It couldn't start	시작하지 못했습니다
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	가져오지 못함: %s
 Playlists updated	Playlists updated	재생목록이 업데이트됨
 No memory card	No memory card	메모리 카드 없음
 Games	Games	게임
+No games	No games	게임 없음
 %d update	%d update	업데이트 %d개
 %d updates	%d updates	업데이트 %d개
 INSTALL	INSTALL	설치
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	정렬: 평점
 Sort: Year	Sort: Year	정렬: 연도
 %u song	%u song	%u곡
 %u songs	%u songs	%u곡
+Also Appears On…	Also Appears On…	다른 참여 앨범…
 All albums	All albums	모든 앨범
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	아트워크 준비 중… %d/%d
 Update Library first	Update Library first	먼저 라이브러리를 업데이트하세요
+File not found	File not found	파일을 찾을 수 없음
+Missing	Missing	누락
 %u Song	%u Song	%u곡
 %u Songs	%u Songs	%u곡
 %u Album	%u Album	앨범 %u개
@@ -551,6 +556,18 @@ Configuration	Configuration	구성
 Restart to apply?	Restart to apply?	다시 시작해서 적용할까요?
 Restart	Restart	다시 시작
 Couldn't copy the language	Couldn't copy the language	언어를 복사하지 못했습니다
+Could not save to this card	Could not save to this card	이 카드에 저장할 수 없음
+This code is no longer valid	This code is no longer valid	이 코드는 만료됨
+New code	New code	새 코드
+Approve access on your phone first	Approve access on your phone first	먼저 휴대폰에서 접근을 승인하세요
+Last.fm link failed	Last.fm link failed	Last.fm 연결 실패
+Scan and approve on your phone	Scan and approve on your phone	휴대폰에서 스캔하고 승인하세요
+Could not display the code	Could not display the code	코드를 표시할 수 없음
+Checking approval	Checking approval	승인 확인 중
+Getting Last.fm code	Getting Last.fm code	Last.fm 코드 가져오는 중
+Finishing Last.fm request	Finishing Last.fm request	Last.fm 요청 마무리 중
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Last.fm API 키와 시크릿을 확인하세요
+Link Last.fm	Link Last.fm	Last.fm 연결
 Too many songs to shuffle	Too many songs to shuffle	셔플하기엔 노래가 너무 많습니다
 Shuffle Songs	Shuffle Songs	노래 셔플
 Shuffle Albums	Shuffle Albums	앨범 셔플
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	레이아웃: 한눈에 보기
 Background: Cover Colour	Background: Cover Colour	배경: 커버 색상
 Background: Plain	Background: Plain	배경: 민무늬
 Background: Blurred Cover	Background: Blurred Cover	배경: 흐린 커버
+Slider: Flat	Slider: Flat	슬라이더: 플랫
+Slider: Classic	Slider: Classic	슬라이더: 클래식
+Slider: Off	Slider: Off	슬라이더: 끔
 Classic Slider	Classic Slider	클래식 슬라이더
 Shine	Shine	반짝임
 Return Unlocks	Return Unlocks	뒤로 버튼으로 잠금 해제
@@ -705,6 +725,7 @@ Controls	Controls	컨트롤
 Theme	Theme	테마
 Hide	Hide	숨기기
 Shortcut	Shortcut	바로가기
+Boot to: %s	Boot to: %s	부팅: %s
 Boot to: Rockbox	Boot to: Rockbox	부팅: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	부팅: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	카드에 Rockbox가 없습니다
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	진행 중인 작업�
 Stop Streaming Services	Stop Streaming Services	스트리밍 서비스 중지
 No %s folder on the card	No %s folder on the card	카드에 %s 폴더가 없습니다
 CFW. Version	CFW. Version	CFW 버전
+Automatic Uploads	Automatic Uploads	자동 업로드
 Update to %s	Update to %s	업데이트: %s
 Latest firmware installed	Latest firmware installed	최신 펌웨어입니다
 Can't reach GitHub	Can't reach GitHub	GitHub에 연결할 수 없음
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	목록을 �
 Checked just now	Checked just now	방금 확인함
 Checked %u min ago	Checked %u min ago	%u분 전 확인
 Checked %u h ago	Checked %u h ago	%u시간 전 확인
+Waiting…	Waiting…	대기 중…
 Press again to remove	Press again to remove	다시 누르면 제거
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	전원을 켤 때 시작됩니다. 다시 누르면 설치
 %d app can be updated	%d app can be updated	앱 %d개 업데이트 가능
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s 준비됨
 %s removed	%s removed	%s 제거됨
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify 로그인과 캐시가 삭제됨
+Also installing %s, which %s needs	Also installing %s, which %s needs	%s도 함께 설치 중 (%s에 필요)
 Stopped checking for updates	Stopped checking for updates	업데이트 확인 중지됨
 Install Rockbox first	Install Rockbox first	먼저 Rockbox를 설치하세요
 Check for Updates	Check for Updates	업데이트 확인
+Update All	Update All	모두 업데이트
 %d of %d	%d of %d	%d / %d
 Album lyrics	Album lyrics	앨범 가사
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB 응답 중단
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	재생목록 선택…
 Import Playlists	Import Playlists	재생목록 가져오기
 Export	Export	내보내기
 No other group	No other group	다른 그룹 없음
+Too many songs to add	Too many songs to add	추가할 노래가 너무 많음
 Folder not found	Folder not found	폴더를 찾을 수 없음
 All Songs	All Songs	모든 노래
 Songs in Album	Songs in Album	앨범의 노래
@@ -966,6 +992,7 @@ Rate	Rate	평가
 Resume	Resume	재개
 View Queue	View Queue	대기열 보기
 Go to Folder	Go to Folder	폴더로 이동
+Rate Artist	Rate Artist	아티스트 평가
 Rate Album	Rate Album	앨범 평가
 Group by: Folder	Group by: Folder	그룹 기준: 폴더
 Group by: Album	Group by: Album	그룹 기준: 앨범
@@ -1000,6 +1027,7 @@ Unrated	Unrated	평점 없음
 1 Heart	1 Heart	하트 1개
 %d Hearts	%d Hearts	하트 %d개
 %d of 5	%d of 5	%d / 5
+Artist changed	Artist changed	아티스트가 바뀜
 Album changed	Album changed	앨범이 바뀜
 Favourite not saved	Favourite not saved	즐겨찾기를 저장하지 못했습니다
 This app has no favourites	This app has no favourites	이 앱에는 즐겨찾기가 없습니다
@@ -1010,9 +1038,15 @@ Disliked	Disliked	싫어함
 No songs yet	No songs yet	아직 노래 없음
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	재생 화면에서 하트를 길게 눌러 평가하세요
 No rated albums yet	No rated albums yet	평가한 앨범 없음
+No rated artists yet	No rated artists yet	평가한 아티스트 없음
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	업로드 3회 실패: 자동 업로드 꺼짐
 Upload failed, %d sent	Upload failed, %d sent	업로드 실패, %d개 전송됨
 Scrobbles sent: %d	Scrobbles sent: %d	스크로블 전송: %d개
 Nothing to upload	Nothing to upload	업로드할 항목 없음
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	로그인 정보 없음: .scrobble.ini에 다시 추가하세요
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	로그인 정보가 %s에 저장됨.\n카드에서 제거할까요?
+Logins removed from the card	Logins removed from the card	카드에서 로그인 정보 제거됨
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	.scrobble.ini 변경 실패
 Uploading scrobbles	Uploading scrobbles	스크로블 업로드 중
 Already uploading	Already uploading	이미 업로드 중
 Upload failed	Upload failed	업로드 실패
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	평가한 앨범
 Podcasts	Podcasts	팟캐스트
 Audiobooks	Audiobooks	오디오북
 None	None	없음
+Rated Artists	Rated Artists	평가한 아티스트
 %s is not on the card	%s is not on the card	%s - 카드에 없음
 Groovebox can't start from the card	Groovebox can't start from the card	카드에서 Groovebox를 시작할 수 없습니다
 Groovebox is not on the card	Groovebox is not on the card	카드에 Groovebox가 없습니다

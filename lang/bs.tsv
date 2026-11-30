@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Igre u biblioteci
 Library's Apps	Library's Apps	Aplikacije u biblioteci
 Network settings	Network settings	Postavke mreže
+System settings	System settings	Postavke sistema
 Wait until the App Store finishes	Wait until the App Store finishes	Sačekajte da App Store završi
 It isn't on the card	It isn't on the card	Nema je na kartici
 It couldn't start	It couldn't start	Nije se mogla pokrenuti
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Uvoz nije uspio: %s
 Playlists updated	Playlists updated	Plejliste ažurirane
 No memory card	No memory card	Nema memorijske kartice
 Games	Games	Igre
+No games	No games	Nema igara
 %d update	%d update	%d ažuriranje
 %d updates	%d updates	Ažuriranja: %d
 INSTALL	INSTALL	INSTALIRAJ
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Sortiranje: Ocjena
 Sort: Year	Sort: Year	Sortiranje: Godina
 %u song	%u song	%u pjesma
 %u songs	%u songs	Pjesme: %u
+Also Appears On…	Also Appears On…	Pojavljuje se i na…
 All albums	All albums	Svi albumi
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Priprema omota… %d/%d
 Update Library first	Update Library first	Prvo ažurirajte biblioteku
+File not found	File not found	Datoteka nije pronađena
+Missing	Missing	Nedostaje
 %u Song	%u Song	%u pjesma
 %u Songs	%u Songs	Pjesme: %u
 %u Album	%u Album	%u album
@@ -551,6 +556,18 @@ Configuration	Configuration	Konfiguracija
 Restart to apply?	Restart to apply?	Ponovo pokrenuti da se primijeni?
 Restart	Restart	Ponovo pokreni
 Couldn't copy the language	Couldn't copy the language	Jezik se nije mogao kopirati
+Could not save to this card	Could not save to this card	Nije moguće spremiti na ovu karticu
+This code is no longer valid	This code is no longer valid	Ovaj kod više nije važeći
+New code	New code	Novi kod
+Approve access on your phone first	Approve access on your phone first	Prvo odobrite pristup na telefonu
+Last.fm link failed	Last.fm link failed	Povezivanje s Last.fm nije uspjelo
+Scan and approve on your phone	Scan and approve on your phone	Skenirajte i odobrite na telefonu
+Could not display the code	Could not display the code	Nije moguće prikazati kod
+Checking approval	Checking approval	Provjera odobrenja
+Getting Last.fm code	Getting Last.fm code	Dohvaćanje koda Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Završavanje zahtjeva Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Provjerite API ključ i tajni ključ za Last.fm
+Link Last.fm	Link Last.fm	Poveži s Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Previše pjesama za miješanje
 Shuffle Songs	Shuffle Songs	Pomiješaj pjesme
 Shuffle Albums	Shuffle Albums	Pomiješaj albume
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Raspored: Pregled
 Background: Cover Colour	Background: Cover Colour	Pozadina: Boja omota
 Background: Plain	Background: Plain	Pozadina: Jednostavna
 Background: Blurred Cover	Background: Blurred Cover	Pozadina: Zamućena
+Slider: Flat	Slider: Flat	Klizač: Ravni
+Slider: Classic	Slider: Classic	Klizač: Klasični
+Slider: Off	Slider: Off	Klizač: Isklj.
 Classic Slider	Classic Slider	Klasični klizač
 Shine	Shine	Sjaj
 Return Unlocks	Return Unlocks	Nazad otključava
@@ -705,6 +725,7 @@ Controls	Controls	Kontrole
 Theme	Theme	Tema
 Hide	Hide	Sakrij
 Shortcut	Shortcut	Prečica
+Boot to: %s	Boot to: %s	Pokretanje: %s
 Boot to: Rockbox	Boot to: Rockbox	Pokretanje: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Pokretanje: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox nije na kartici
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Sačekajte onu koja je
 Stop Streaming Services	Stop Streaming Services	Zaustavi streaming servise
 No %s folder on the card	No %s folder on the card	Na kartici nema foldera %s
 CFW. Version	CFW. Version	CFW verzija
+Automatic Uploads	Automatic Uploads	Automatsko slanje
 Update to %s	Update to %s	Ažuriraj na %s
 Latest firmware installed	Latest firmware installed	Najnoviji firmver je instaliran
 Can't reach GitHub	Can't reach GitHub	GitHub nije dostupan
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Povežite se
 Checked just now	Checked just now	Upravo provjereno
 Checked %u min ago	Checked %u min ago	Provjereno prije %u min
 Checked %u h ago	Checked %u h ago	Provjereno prije %u h
+Waiting…	Waiting…	Čekanje…
 Press again to remove	Press again to remove	Pritisnite ponovo da uklonite
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Pokreće se s uključivanjem. Pritisnite ponovo da instalirate
 %d app can be updated	%d app can be updated	%d aplikacija se može ažurirati
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s je spreman
 %s removed	%s removed	%s uklonjeno
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify prijava i keš obrisani
+Also installing %s, which %s needs	Also installing %s, which %s needs	Instalira se i aplikacija %s, koja je potrebna aplikaciji %s
 Stopped checking for updates	Stopped checking for updates	Provjera ažuriranja zaustavljena
 Install Rockbox first	Install Rockbox first	Prvo instalirajte Rockbox
 Check for Updates	Check for Updates	Provjeri ažuriranja
+Update All	Update All	Ažuriraj sve
 %d of %d	%d of %d	%d od %d
 Album lyrics	Album lyrics	Tekstovi albuma
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB je prestao odgovarati
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Odaberi plejliste…
 Import Playlists	Import Playlists	Uvezi plejliste
 Export	Export	Izvezi
 No other group	No other group	Nema druge grupe
+Too many songs to add	Too many songs to add	Previše pjesama za dodavanje
 Folder not found	Folder not found	Folder nije pronađen
 All Songs	All Songs	Sve pjesme
 Songs in Album	Songs in Album	Pjesme u albumu
@@ -966,6 +992,7 @@ Rate	Rate	Ocijeni
 Resume	Resume	Nastavi
 View Queue	View Queue	Prikaži red čekanja
 Go to Folder	Go to Folder	Idi na folder
+Rate Artist	Rate Artist	Ocijeni izvođača
 Rate Album	Rate Album	Ocijeni album
 Group by: Folder	Group by: Folder	Grupiši po: Folder
 Group by: Album	Group by: Album	Grupiši po: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Bez ocjene
 1 Heart	1 Heart	1 srce
 %d Hearts	%d Hearts	Srca: %d
 %d of 5	%d of 5	%d od 5
+Artist changed	Artist changed	Izvođač promijenjen
 Album changed	Album changed	Album promijenjen
 Favourite not saved	Favourite not saved	Omiljeno nije spremljeno
 This app has no favourites	This app has no favourites	Ova aplikacija nema omiljenih
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Nesviđeno
 No songs yet	No songs yet	Još nema pjesama
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Držite srce na ekranu Trenutno svira da ocijenite
 No rated albums yet	No rated albums yet	Još nema ocijenjenih albuma
+No rated artists yet	No rated artists yet	Još nema ocijenjenih izvođača
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 slanja nisu uspjela: automatsko slanje isključeno
 Upload failed, %d sent	Upload failed, %d sent	Slanje nije uspjelo, poslano: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Poslano scrobbleova: %d
 Nothing to upload	Nothing to upload	Nema šta poslati
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Nedostaju podaci za prijavu: vratite ih u .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Podaci za prijavu su spremljeni u aplikaciji %s.\nUkloniti ih s kartice?
+Logins removed from the card	Logins removed from the card	Podaci za prijavu uklonjeni s kartice
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nije moguće promijeniti .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Slanje scrobbleova
 Already uploading	Already uploading	Slanje već traje
 Upload failed	Upload failed	Slanje nije uspjelo
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Ocijenjeni albumi
 Podcasts	Podcasts	Podcasti
 Audiobooks	Audiobooks	Audioknjige
 None	None	Nijedna
+Rated Artists	Rated Artists	Ocijenjeni izvođači
 %s is not on the card	%s is not on the card	%s nije na kartici
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox se ne može pokrenuti s kartice
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nije na kartici

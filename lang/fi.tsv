@@ -395,6 +395,7 @@ Streaming	Streaming	Suoratoisto
 Library's Games	Library's Games	Kirjasto → Pelit
 Library's Apps	Library's Apps	Kirjasto → Sovellukset
 Network settings	Network settings	Verkkoasetukset
+System settings	System settings	Järjestelmäasetukset
 Wait until the App Store finishes	Wait until the App Store finishes	Odota, kunnes App Store on valmis
 It isn't on the card	It isn't on the card	Ei ole kortilla
 It couldn't start	It couldn't start	Käynnistys ei onnistunut
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Tuonti epäonnistui: %s
 Playlists updated	Playlists updated	Soittolistat päivitetty
 No memory card	No memory card	Ei muistikorttia
 Games	Games	Pelit
+No games	No games	Ei pelejä
 %d update	%d update	%d päivitys
 %d updates	%d updates	%d päivitystä
 INSTALL	INSTALL	ASENNA
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Lajittelu: Arvosana
 Sort: Year	Sort: Year	Lajittelu: Vuosi
 %u song	%u song	%u kappale
 %u songs	%u songs	%u kappaletta
+Also Appears On…	Also Appears On…	Esiintyy myös…
 All albums	All albums	Kaikki albumit
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Valmistellaan kansikuvia… %d/%d
 Update Library first	Update Library first	Päivitä kirjasto ensin
+File not found	File not found	Tiedostoa ei löydy
+Missing	Missing	Puuttuu
 %u Song	%u Song	%u kappale
 %u Songs	%u Songs	%u kappaletta
 %u Album	%u Album	%u albumi
@@ -551,6 +556,18 @@ Configuration	Configuration	Määritykset
 Restart to apply?	Restart to apply?	Käynnistetäänkö uudelleen?
 Restart	Restart	Käynnistä uudelleen
 Couldn't copy the language	Couldn't copy the language	Kielen kopiointi epäonnistui
+Could not save to this card	Could not save to this card	Tälle kortille ei voitu tallentaa
+This code is no longer valid	This code is no longer valid	Koodi ei ole enää voimassa
+New code	New code	Uusi koodi
+Approve access on your phone first	Approve access on your phone first	Hyväksy ensin pääsy puhelimessasi
+Last.fm link failed	Last.fm link failed	Last.fm-yhteyden luonti epäonnistui
+Scan and approve on your phone	Scan and approve on your phone	Skannaa ja hyväksy puhelimessasi
+Could not display the code	Could not display the code	Koodia ei voitu näyttää
+Checking approval	Checking approval	Tarkistetaan hyväksyntää
+Getting Last.fm code	Getting Last.fm code	Haetaan Last.fm-koodia
+Finishing Last.fm request	Finishing Last.fm request	Viimeistellään Last.fm-pyyntöä
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Tarkista Last.fm-API-avain ja salainen avain
+Link Last.fm	Link Last.fm	Yhdistä Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Liian monta kappaletta sekoitettavaksi
 Shuffle Songs	Shuffle Songs	Sekoita kappaleet
 Shuffle Albums	Shuffle Albums	Sekoita albumit
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
 Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
 Background: Plain	Background: Plain	Tausta: Tasainen
 Background: Blurred Cover	Background: Blurred Cover	Tausta: Sumea kansi
+Slider: Flat	Slider: Flat	Liukusäädin: Litteä
+Slider: Classic	Slider: Classic	Liukusäädin: Klassinen
+Slider: Off	Slider: Off	Liukusäädin: Pois
 Classic Slider	Classic Slider	Klassinen liukusäädin
 Shine	Shine	Kiilto
 Return Unlocks	Return Unlocks	Paluu avaa lukituksen
@@ -705,6 +725,7 @@ Controls	Controls	Ohjaus
 Theme	Theme	Teema
 Hide	Hide	Piilota
 Shortcut	Shortcut	Pikavalinta
+Boot to: %s	Boot to: %s	Käynnistys: %s
 Boot to: Rockbox	Boot to: Rockbox	Käynnistys: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Käynnistys: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox puuttuu kortilta
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Odota käynnissä olev
 Stop Streaming Services	Stop Streaming Services	Pysäytä suoratoistopalvelut
 No %s folder on the card	No %s folder on the card	Ei %s-kansiota kortilla
 CFW. Version	CFW. Version	CFW-versio
+Automatic Uploads	Automatic Uploads	Automaattinen lähetys
 Update to %s	Update to %s	Päivitä versioon %s
 Latest firmware installed	Latest firmware installed	Uusin laiteohjelmisto asennettu
 Can't reach GitHub	Can't reach GitHub	GitHub-palveluun ei saada yhteyttä
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Lataa luette
 Checked just now	Checked just now	Tarkistettu juuri nyt
 Checked %u min ago	Checked %u min ago	Tarkistettu %u min sitten
 Checked %u h ago	Checked %u h ago	Tarkistettu %u h sitten
+Waiting…	Waiting…	Odotetaan…
 Press again to remove	Press again to remove	Poista painamalla uudelleen
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Alkaa virran kytkeytyessä. Asenna painamalla uudelleen
 %d app can be updated	%d app can be updated	%d sovellus voidaan päivittää
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s on valmis
 %s removed	%s removed	Poistettu: %s
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify-kirjautuminen ja välimuisti poistettu
+Also installing %s, which %s needs	Also installing %s, which %s needs	Asennetaan myös %s, jota %s tarvitsee
 Stopped checking for updates	Stopped checking for updates	Päivitysten haku lopetettu
 Install Rockbox first	Install Rockbox first	Asenna Rockbox ensin
 Check for Updates	Check for Updates	Hae päivityksiä
+Update All	Update All	Päivitä kaikki
 %d of %d	%d of %d	%d / %d
 Album lyrics	Album lyrics	Albumin sanoitukset
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB lakkasi vastaamasta
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Valitse soittolistoja…
 Import Playlists	Import Playlists	Tuo soittolistoja
 Export	Export	Vie
 No other group	No other group	Ei toista ryhmää
+Too many songs to add	Too many songs to add	Liian monta kappaletta lisättäväksi
 Folder not found	Folder not found	Kansiota ei löydy
 All Songs	All Songs	Kaikki kappaleet
 Songs in Album	Songs in Album	Albumin kappaleet
@@ -966,6 +992,7 @@ Rate	Rate	Anna arvosana
 Resume	Resume	Jatka
 View Queue	View Queue	Näytä jono
 Go to Folder	Go to Folder	Siirry kansioon
+Rate Artist	Rate Artist	Arvostele esittäjä
 Rate Album	Rate Album	Arvostele albumi
 Group by: Folder	Group by: Folder	Ryhmittely: Kansio
 Group by: Album	Group by: Album	Ryhmittely: Albumi
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Ei arvosanaa
 1 Heart	1 Heart	1 sydän
 %d Hearts	%d Hearts	%d sydäntä
 %d of 5	%d of 5	%d / 5
+Artist changed	Artist changed	Esittäjä muuttui
 Album changed	Album changed	Albumi muuttui
 Favourite not saved	Favourite not saved	Suosikkia ei tallennettu
 This app has no favourites	This app has no favourites	Tällä sovelluksella ei ole suosikkeja
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Ei-tykätyt
 No songs yet	No songs yet	Ei vielä kappaleita
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Arvostele pitämällä sydäntä painettuna Nyt soi -näkymässä
 No rated albums yet	No rated albums yet	Ei vielä arvosteltuja albumeita
+No rated artists yet	No rated artists yet	Ei vielä arvosteltuja esittäjiä
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 lähetystä epäonnistui: automaattinen lähetys pois
 Upload failed, %d sent	Upload failed, %d sent	Lähetys epäonnistui, %d lähetetty
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobblet lähetetty: %d
 Nothing to upload	Nothing to upload	Ei lähetettävää
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Kirjautumistiedot puuttuvat: lisää ne takaisin tiedostoon .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Kirjautumistiedot tallennettu sovellukseen %s.\nPoistetaanko ne kortilta?
+Logins removed from the card	Logins removed from the card	Kirjautumistiedot poistettu kortilta
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Tiedostoa .scrobble.ini ei voitu muuttaa
 Uploading scrobbles	Uploading scrobbles	Lähetetään scrobblet
 Already uploading	Already uploading	Lähetys on jo käynnissä
 Upload failed	Upload failed	Lähetys epäonnistui
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Arvostellut albumit
 Podcasts	Podcasts	Podcastit
 Audiobooks	Audiobooks	Äänikirjat
 None	None	Ei mitään
+Rated Artists	Rated Artists	Arvostellut esittäjät
 %s is not on the card	%s is not on the card	%s ei ole kortilla
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ei voi käynnistyä kortilta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox ei ole kortilla

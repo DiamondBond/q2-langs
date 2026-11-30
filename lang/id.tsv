@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Pustaka → Game
 Library's Apps	Library's Apps	Pustaka → Aplikasi
 Network settings	Network settings	Pengaturan jaringan
+System settings	System settings	Pengaturan sistem
 Wait until the App Store finishes	Wait until the App Store finishes	Tunggu hingga App Store selesai
 It isn't on the card	It isn't on the card	Tidak ada di kartu
 It couldn't start	It couldn't start	Tidak dapat dimulai
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Tidak dapat mengimpor %s
 Playlists updated	Playlists updated	Playlist diperbarui
 No memory card	No memory card	Tidak ada kartu memori
 Games	Games	Game
+No games	No games	Tidak ada game
 %d update	%d update	%d pembaruan
 %d updates	%d updates	%d pembaruan
 INSTALL	INSTALL	PASANG
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Urut: Peringkat
 Sort: Year	Sort: Year	Urut: Tahun
 %u song	%u song	%u lagu
 %u songs	%u songs	%u lagu
+Also Appears On…	Also Appears On…	Juga muncul di…
 All albums	All albums	Semua album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Menyiapkan sampul… %d/%d
 Update Library first	Update Library first	Perbarui pustaka dulu
+File not found	File not found	File tidak ditemukan
+Missing	Missing	Hilang
 %u Song	%u Song	%u Lagu
 %u Songs	%u Songs	%u Lagu
 %u Album	%u Album	%u Album
@@ -551,6 +556,18 @@ Configuration	Configuration	Konfigurasi
 Restart to apply?	Restart to apply?	Mulai ulang untuk menerapkan?
 Restart	Restart	Mulai ulang
 Couldn't copy the language	Couldn't copy the language	Tidak dapat menyalin bahasa
+Could not save to this card	Could not save to this card	Tidak dapat menyimpan ke kartu ini
+This code is no longer valid	This code is no longer valid	Kode ini sudah tidak berlaku
+New code	New code	Kode baru
+Approve access on your phone first	Approve access on your phone first	Setujui akses di ponsel dulu
+Last.fm link failed	Last.fm link failed	Gagal menautkan Last.fm
+Scan and approve on your phone	Scan and approve on your phone	Pindai dan setujui di ponsel
+Could not display the code	Could not display the code	Tidak dapat menampilkan kode
+Checking approval	Checking approval	Memeriksa persetujuan
+Getting Last.fm code	Getting Last.fm code	Mengambil kode Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Menyelesaikan permintaan Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Periksa kunci API dan rahasia Last.fm
+Link Last.fm	Link Last.fm	Tautkan Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Terlalu banyak lagu untuk diacak
 Shuffle Songs	Shuffle Songs	Acak lagu
 Shuffle Albums	Shuffle Albums	Acak album
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Tata letak: Sekilas
 Background: Cover Colour	Background: Cover Colour	Latar: Warna sampul
 Background: Plain	Background: Plain	Latar: Polos
 Background: Blurred Cover	Background: Blurred Cover	Latar: Sampul buram
+Slider: Flat	Slider: Flat	Penggeser: Datar
+Slider: Classic	Slider: Classic	Penggeser: Classic
+Slider: Off	Slider: Off	Penggeser: Mati
 Classic Slider	Classic Slider	Penggeser Classic
 Shine	Shine	Kilau
 Return Unlocks	Return Unlocks	Tombol Kembali buka kunci
@@ -705,6 +725,7 @@ Controls	Controls	Kontrol
 Theme	Theme	Tema
 Hide	Hide	Sembunyikan
 Shortcut	Shortcut	Pintasan
+Boot to: %s	Boot to: %s	Boot ke: %s
 Boot to: Rockbox	Boot to: Rockbox	Boot ke: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Boot ke: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox tidak ada di kartu
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Tunggu yang sedang ber
 Stop Streaming Services	Stop Streaming Services	Hentikan layanan streaming
 No %s folder on the card	No %s folder on the card	Tidak ada folder %s di kartu
 CFW. Version	CFW. Version	Versi CFW
+Automatic Uploads	Automatic Uploads	Unggah otomatis
 Update to %s	Update to %s	Perbarui ke %s
 Latest firmware installed	Latest firmware installed	Firmware terbaru terpasang
 Can't reach GitHub	Can't reach GitHub	GitHub tidak dapat dijangkau
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Sambungkan k
 Checked just now	Checked just now	Baru saja diperiksa
 Checked %u min ago	Checked %u min ago	Diperiksa %u mnt lalu
 Checked %u h ago	Checked %u h ago	Diperiksa %u jam lalu
+Waiting…	Waiting…	Menunggu…
 Press again to remove	Press again to remove	Tekan lagi untuk menghapus
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Mulai saat perangkat dinyalakan. Tekan lagi untuk memasang
 %d app can be updated	%d app can be updated	%d aplikasi dapat diperbarui
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s siap
 %s removed	%s removed	%s dihapus
 Spotify's login and cache erased	Spotify's login and cache erased	Login dan cache Spotify dihapus
+Also installing %s, which %s needs	Also installing %s, which %s needs	Juga memasang %s, yang dibutuhkan %s
 Stopped checking for updates	Stopped checking for updates	Pemeriksaan pembaruan dihentikan
 Install Rockbox first	Install Rockbox first	Pasang Rockbox dulu
 Check for Updates	Check for Updates	Periksa pembaruan
+Update All	Update All	Perbarui semua
 %d of %d	%d of %d	%d dari %d
 Album lyrics	Album lyrics	Lirik album
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB berhenti menjawab
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Pilih playlist…
 Import Playlists	Import Playlists	Impor playlist
 Export	Export	Ekspor
 No other group	No other group	Tidak ada grup lain
+Too many songs to add	Too many songs to add	Terlalu banyak lagu untuk ditambahkan
 Folder not found	Folder not found	Folder tidak ditemukan
 All Songs	All Songs	Semua lagu
 Songs in Album	Songs in Album	Lagu di album
@@ -966,6 +992,7 @@ Rate	Rate	Beri peringkat
 Resume	Resume	Lanjutkan
 View Queue	View Queue	Lihat antrean
 Go to Folder	Go to Folder	Ke folder
+Rate Artist	Rate Artist	Beri peringkat artis
 Rate Album	Rate Album	Beri peringkat album
 Group by: Folder	Group by: Folder	Kelompokkan menurut: Folder
 Group by: Album	Group by: Album	Kelompokkan menurut: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Belum diberi peringkat
 1 Heart	1 Heart	1 hati
 %d Hearts	%d Hearts	%d hati
 %d of 5	%d of 5	%d dari 5
+Artist changed	Artist changed	Artis berubah
 Album changed	Album changed	Album berubah
 Favourite not saved	Favourite not saved	Favorit tidak disimpan
 This app has no favourites	This app has no favourites	Aplikasi ini tidak punya favorit
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Tidak disukai
 No songs yet	No songs yet	Belum ada lagu
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Tahan hati di Sedang diputar untuk memberi peringkat
 No rated albums yet	No rated albums yet	Belum ada album berperingkat
+No rated artists yet	No rated artists yet	Belum ada artis berperingkat
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 unggahan gagal: unggah otomatis mati
 Upload failed, %d sent	Upload failed, %d sent	Unggahan gagal, %d terkirim
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobble terkirim: %d
 Nothing to upload	Nothing to upload	Tidak ada yang diunggah
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Data login hilang: tambahkan kembali ke .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Data login tersimpan di %s.\nHapus dari kartu?
+Logins removed from the card	Logins removed from the card	Data login dihapus dari kartu
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Tidak dapat mengubah .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Mengunggah scrobble
 Already uploading	Already uploading	Sedang mengunggah
 Upload failed	Upload failed	Unggahan gagal
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Album berperingkat
 Podcasts	Podcasts	Podcast
 Audiobooks	Audiobooks	Buku audio
 None	None	Tidak ada
+Rated Artists	Rated Artists	Artis berperingkat
 %s is not on the card	%s is not on the card	%s tidak ada di kartu
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox tidak dapat dimulai dari kartu
 Groovebox is not on the card	Groovebox is not on the card	Groovebox tidak ada di kartu

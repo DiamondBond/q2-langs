@@ -395,6 +395,7 @@ Streaming	Streaming	流媒体
 Library's Games	Library's Games	曲库的游戏
 Library's Apps	Library's Apps	曲库的应用
 Network settings	Network settings	网络设置
+System settings	System settings	系统设置
 Wait until the App Store finishes	Wait until the App Store finishes	请等应用商店完成
 It isn't on the card	It isn't on the card	存储卡里没有
 It couldn't start	It couldn't start	无法启动
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	无法导入 %s
 Playlists updated	Playlists updated	歌单已更新
 No memory card	No memory card	没有存储卡
 Games	Games	游戏
+No games	No games	没有游戏
 %d update	%d update	%d 个更新
 %d updates	%d updates	%d 个更新
 INSTALL	INSTALL	安装
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	排序: 评分
 Sort: Year	Sort: Year	排序: 年份
 %u song	%u song	%u 首歌曲
 %u songs	%u songs	%u 首歌曲
+Also Appears On…	Also Appears On…	其他参与专辑…
 All albums	All albums	全部专辑
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	正在准备封面… %d/%d
 Update Library first	Update Library first	请先更新曲库
+File not found	File not found	没找到文件
+Missing	Missing	丢失
 %u Song	%u Song	%u 首歌曲
 %u Songs	%u Songs	%u 首歌曲
 %u Album	%u Album	%u 张专辑
@@ -551,6 +556,18 @@ Configuration	Configuration	流媒体设置
 Restart to apply?	Restart to apply?	重启后生效？
 Restart	Restart	重启
 Couldn't copy the language	Couldn't copy the language	无法复制语言
+Could not save to this card	Could not save to this card	无法保存到这张存储卡
+This code is no longer valid	This code is no longer valid	此二维码已失效
+New code	New code	刷新二维码
+Approve access on your phone first	Approve access on your phone first	请先在手机上授权
+Last.fm link failed	Last.fm link failed	Last.fm 绑定失败
+Scan and approve on your phone	Scan and approve on your phone	在手机上扫描并授权
+Could not display the code	Could not display the code	无法显示二维码
+Checking approval	Checking approval	正在检查授权
+Getting Last.fm code	Getting Last.fm code	正在获取 Last.fm 二维码
+Finishing Last.fm request	Finishing Last.fm request	正在完成 Last.fm 请求
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	请检查 Last.fm 的 API Key 和 Secret
+Link Last.fm	Link Last.fm	绑定 Last.fm
 Too many songs to shuffle	Too many songs to shuffle	歌曲太多，无法随机播放
 Shuffle Songs	Shuffle Songs	随机歌曲
 Shuffle Albums	Shuffle Albums	随机专辑
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	布局: 概览
 Background: Cover Colour	Background: Cover Colour	背景: 封面颜色
 Background: Plain	Background: Plain	背景: 普通
 Background: Blurred Cover	Background: Blurred Cover	背景: 模糊封面
+Slider: Flat	Slider: Flat	滑块: 扁平
+Slider: Classic	Slider: Classic	滑块: 经典
+Slider: Off	Slider: Off	滑块: 关
 Classic Slider	Classic Slider	经典滑块
 Shine	Shine	流光
 Return Unlocks	Return Unlocks	返回键解锁
@@ -705,6 +725,7 @@ Controls	Controls	控制
 Theme	Theme	主题
 Hide	Hide	隐藏
 Shortcut	Shortcut	快捷键
+Boot to: %s	Boot to: %s	默认启动: %s
 Boot to: Rockbox	Boot to: Rockbox	默认启动: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	默认启动: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	存储卡里没有 Rockbox
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	请等待正在进行�
 Stop Streaming Services	Stop Streaming Services	停止流媒体服务
 No %s folder on the card	No %s folder on the card	存储卡里没有 %s 文件夹
 CFW. Version	CFW. Version	自制固件版本
+Automatic Uploads	Automatic Uploads	自动上传
 Update to %s	Update to %s	更新到 %s
 Latest firmware installed	Latest firmware installed	已是最新固件
 Can't reach GitHub	Can't reach GitHub	无法连接 GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	连接 Wi-Fi
 Checked just now	Checked just now	刚刚检查过
 Checked %u min ago	Checked %u min ago	%u 分钟前检查
 Checked %u h ago	Checked %u h ago	%u 小时前检查
+Waiting…	Waiting…	等待中…
 Press again to remove	Press again to remove	再按一次移除
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	开机时开始。再按一次安装
 %d app can be updated	%d app can be updated	%d 个应用可更新
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s 已就绪
 %s removed	%s removed	已移除 %s
 Spotify's login and cache erased	Spotify's login and cache erased	已清除 Spotify 的登录和缓存
+Also installing %s, which %s needs	Also installing %s, which %s needs	同时安装 %s，因为 %s 需要它
 Stopped checking for updates	Stopped checking for updates	已停止检查更新
 Install Rockbox first	Install Rockbox first	请先安装 Rockbox
 Check for Updates	Check for Updates	检查更新
+Update All	Update All	全部更新
 %d of %d	%d of %d	%d / %d
 Album lyrics	Album lyrics	专辑歌词
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB 停止响应
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	选择歌单…
 Import Playlists	Import Playlists	导入歌单
 Export	Export	导出
 No other group	No other group	没有其他分组
+Too many songs to add	Too many songs to add	要添加的歌曲太多
 Folder not found	Folder not found	没找到文件夹
 All Songs	All Songs	全部歌曲
 Songs in Album	Songs in Album	专辑内歌曲
@@ -966,6 +992,7 @@ Rate	Rate	评分
 Resume	Resume	继续播放
 View Queue	View Queue	查看队列
 Go to Folder	Go to Folder	转到文件夹
+Rate Artist	Rate Artist	歌手评分
 Rate Album	Rate Album	专辑评分
 Group by: Folder	Group by: Folder	分组方式: 文件夹
 Group by: Album	Group by: Album	分组方式: 专辑
@@ -1000,6 +1027,7 @@ Unrated	Unrated	未评分
 1 Heart	1 Heart	1 颗心
 %d Hearts	%d Hearts	%d 颗心
 %d of 5	%d of 5	%d / 5
+Artist changed	Artist changed	歌手已更改
 Album changed	Album changed	专辑已更改
 Favourite not saved	Favourite not saved	无法保存收藏
 This app has no favourites	This app has no favourites	这个应用没有收藏
@@ -1010,9 +1038,15 @@ Disliked	Disliked	不喜欢
 No songs yet	No songs yet	还没有歌曲
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	在正在播放页长按心形图标评分
 No rated albums yet	No rated albums yet	还没有评分的专辑
+No rated artists yet	No rated artists yet	还没有评分的歌手
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 次上传失败: 已关闭自动上传
 Upload failed, %d sent	Upload failed, %d sent	上传失败，已发送 %d 条
 Scrobbles sent: %d	Scrobbles sent: %d	已发送听歌记录: %d 条
 Nothing to upload	Nothing to upload	没有可上传的内容
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	登录信息丢失: 请重新添加到 .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	登录信息已保存在 %s 中。\n要从存储卡中移除吗？
+Logins removed from the card	Logins removed from the card	已从存储卡中移除登录信息
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	无法更改 .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	正在上传听歌记录
 Already uploading	Already uploading	正在上传
 Upload failed	Upload failed	上传失败
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	已评分专辑
 Podcasts	Podcasts	播客
 Audiobooks	Audiobooks	有声书
 None	None	无
+Rated Artists	Rated Artists	已评分歌手
 %s is not on the card	%s is not on the card	存储卡里没有 %s
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox 无法从存储卡启动
 Groovebox is not on the card	Groovebox is not on the card	存储卡里没有 Groovebox

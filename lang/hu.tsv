@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Könyvtár → Játékok
 Library's Apps	Library's Apps	Könyvtár → Alkalmazások
 Network settings	Network settings	Hálózati beállítások
+System settings	System settings	Rendszerbeállítások
 Wait until the App Store finishes	Wait until the App Store finishes	Várja meg, amíg az App Store végez
 It isn't on the card	It isn't on the card	Nincs a kártyán
 It couldn't start	It couldn't start	Nem indult el
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	%s importálása sikertelen
 Playlists updated	Playlists updated	Lejátszási listák frissítve
 No memory card	No memory card	Nincs memóriakártya
 Games	Games	Játékok
+No games	No games	Nincs játék
 %d update	%d update	%d frissítés
 %d updates	%d updates	%d frissítés
 INSTALL	INSTALL	TELEPÍTÉS
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Rendezés: Értékelés
 Sort: Year	Sort: Year	Rendezés: Év
 %u song	%u song	%u dal
 %u songs	%u songs	%u dal
+Also Appears On…	Also Appears On…	Más albumokon is szerepel…
 All albums	All albums	Összes album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Borítók előkészítése… %d/%d
 Update Library first	Update Library first	Előbb frissítse a könyvtárat
+File not found	File not found	A fájl nem található
+Missing	Missing	Hiányzik
 %u Song	%u Song	%u dal
 %u Songs	%u Songs	%u dal
 %u Album	%u Album	%u album
@@ -551,6 +556,18 @@ Configuration	Configuration	Konfiguráció
 Restart to apply?	Restart to apply?	Újraindítja a módosításhoz?
 Restart	Restart	Újraindítás
 Couldn't copy the language	Couldn't copy the language	A nyelv másolása sikertelen
+Could not save to this card	Could not save to this card	Nem sikerült menteni erre a kártyára
+This code is no longer valid	This code is no longer valid	A kód már nem érvényes
+New code	New code	Új kód
+Approve access on your phone first	Approve access on your phone first	Előbb engedélyezze a hozzáférést a telefonján
+Last.fm link failed	Last.fm link failed	A Last.fm-társítás sikertelen
+Scan and approve on your phone	Scan and approve on your phone	Olvassa be, és hagyja jóvá a telefonján
+Could not display the code	Could not display the code	A kód nem jeleníthető meg
+Checking approval	Checking approval	Jóváhagyás ellenőrzése
+Getting Last.fm code	Getting Last.fm code	Last.fm-kód lekérése
+Finishing Last.fm request	Finishing Last.fm request	Last.fm-kérés befejezése
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Ellenőrizze a Last.fm API-kulcsot és titkos kulcsot
+Link Last.fm	Link Last.fm	Last.fm társítása
 Too many songs to shuffle	Too many songs to shuffle	Túl sok dal a keveréshez
 Shuffle Songs	Shuffle Songs	Dalok keverése
 Shuffle Albums	Shuffle Albums	Albumok keverése
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
 Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
 Background: Plain	Background: Plain	Háttér: Egyszerű
 Background: Blurred Cover	Background: Blurred Cover	Háttér: Elmosódott
+Slider: Flat	Slider: Flat	Csúszka: Lapos
+Slider: Classic	Slider: Classic	Csúszka: Klasszikus
+Slider: Off	Slider: Off	Csúszka: Ki
 Classic Slider	Classic Slider	Klasszikus csúszka
 Shine	Shine	Csillogás
 Return Unlocks	Return Unlocks	Vissza feloldja a zárat
@@ -705,6 +725,7 @@ Controls	Controls	Vezérlés
 Theme	Theme	Téma
 Hide	Hide	Elrejtés
 Shortcut	Shortcut	Gyorsgomb
+Boot to: %s	Boot to: %s	Indítás: %s
 Boot to: Rockbox	Boot to: Rockbox	Indítás: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Indítás: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	A Rockbox nincs a kártyán
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Várja meg a folyamatb
 Stop Streaming Services	Stop Streaming Services	Streaming-szolgáltatások leállítása
 No %s folder on the card	No %s folder on the card	Nincs %s mappa a kártyán
 CFW. Version	CFW. Version	CFW-verzió
+Automatic Uploads	Automatic Uploads	Automatikus feltöltés
 Update to %s	Update to %s	Frissítés: %s
 Latest firmware installed	Latest firmware installed	A legújabb firmware telepítve
 Can't reach GitHub	Can't reach GitHub	A GitHub nem érhető el
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	A lista bet�
 Checked just now	Checked just now	Épp most ellenőrizve
 Checked %u min ago	Checked %u min ago	Ellenőrizve %u perce
 Checked %u h ago	Checked %u h ago	Ellenőrizve %u órája
+Waiting…	Waiting…	Várakozás…
 Press again to remove	Press again to remove	Nyomja meg újra az eltávolításhoz
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Bekapcsoláskor indul. Nyomja meg újra a telepítéshez
 %d app can be updated	%d app can be updated	%d alkalmazás frissíthető
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s kész
 %s removed	%s removed	%s eltávolítva
 Spotify's login and cache erased	Spotify's login and cache erased	A Spotify-bejelentkezés és -gyorsítótár törölve
+Also installing %s, which %s needs	Also installing %s, which %s needs	%s is települ, mert %s igényli
 Stopped checking for updates	Stopped checking for updates	A frissítések keresése leállt
 Install Rockbox first	Install Rockbox first	Előbb telepítse a Rockboxot
 Check for Updates	Check for Updates	Frissítések keresése
+Update All	Update All	Összes frissítése
 %d of %d	%d of %d	%d / %d
 Album lyrics	Album lyrics	Albumdalszövegek
 LRCLIB stopped answering	LRCLIB stopped answering	A LRCLIB nem válaszol tovább
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Lejátszási listák kijelölése…
 Import Playlists	Import Playlists	Lejátszási listák importálása
 Export	Export	Exportálás
 No other group	No other group	Nincs másik csoport
+Too many songs to add	Too many songs to add	Túl sok dal a hozzáadáshoz
 Folder not found	Folder not found	A mappa nem található
 All Songs	All Songs	Összes dal
 Songs in Album	Songs in Album	Az album dalai
@@ -966,6 +992,7 @@ Rate	Rate	Értékelés
 Resume	Resume	Folytatás
 View Queue	View Queue	Várólista megtekintése
 Go to Folder	Go to Folder	Ugrás a mappához
+Rate Artist	Rate Artist	Előadó értékelése
 Rate Album	Rate Album	Album értékelése
 Group by: Folder	Group by: Folder	Csoportosítás: Mappa
 Group by: Album	Group by: Album	Csoportosítás: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Nincs értékelve
 1 Heart	1 Heart	1 szív
 %d Hearts	%d Hearts	%d szív
 %d of 5	%d of 5	%d / 5
+Artist changed	Artist changed	Az előadó megváltozott
 Album changed	Album changed	Az album megváltozott
 Favourite not saved	Favourite not saved	A kedvenc nincs mentve
 This app has no favourites	This app has no favourites	Ennek az alkalmazásnak nincsenek kedvencei
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Nem kedvelt
 No songs yet	No songs yet	Még nincs dal
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Értékeléshez tartsa nyomva a szívet a Most játszott képernyőn
 No rated albums yet	No rated albums yet	Még nincs értékelt album
+No rated artists yet	No rated artists yet	Még nincs értékelt előadó
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 feltöltés sikertelen: az automatikus feltöltés kikapcsolva
 Upload failed, %d sent	Upload failed, %d sent	A feltöltés sikertelen, %d elküldve
 Scrobbles sent: %d	Scrobbles sent: %d	Elküldött scrobble-ök: %d
 Nothing to upload	Nothing to upload	Nincs mit feltölteni
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Hiányzó bejelentkezési adatok: pótolja őket a .scrobble.ini fájlban
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	%s mostantól tárolja a bejelentkezési adatokat.\nEltávolítja őket a kártyáról?
+Logins removed from the card	Logins removed from the card	Bejelentkezési adatok eltávolítva a kártyáról
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nem sikerült módosítani a .scrobble.ini fájlt
 Uploading scrobbles	Uploading scrobbles	Scrobble-ök feltöltése
 Already uploading	Already uploading	Már folyamatban van a feltöltés
 Upload failed	Upload failed	A feltöltés sikertelen
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Értékelt albumok
 Podcasts	Podcasts	Podcastok
 Audiobooks	Audiobooks	Hangoskönyvek
 None	None	Nincs
+Rated Artists	Rated Artists	Értékelt előadók
 %s is not on the card	%s is not on the card	A(z) %s nincs a kártyán
 Groovebox can't start from the card	Groovebox can't start from the card	A Groovebox nem indítható a kártyáról
 Groovebox is not on the card	Groovebox is not on the card	A Groovebox nincs a kártyán

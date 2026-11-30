@@ -395,6 +395,7 @@ Streaming	Streaming	สตรีมมิง
 Library's Games	Library's Games	เกมในคลังเพลง
 Library's Apps	Library's Apps	แอปในคลังเพลง
 Network settings	Network settings	การตั้งค่าเครือข่าย
+System settings	System settings	การตั้งค่าระบบ
 Wait until the App Store finishes	Wait until the App Store finishes	รอให้ App Store ทำงานเสร็จ
 It isn't on the card	It isn't on the card	ไม่มีในการ์ด
 It couldn't start	It couldn't start	เริ่มไม่ได้
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	นำเข้า %s ไม่ได้
 Playlists updated	Playlists updated	อัปเดตเพลย์ลิสต์แล้ว
 No memory card	No memory card	ไม่มีการ์ดหน่วยความจำ
 Games	Games	เกม
+No games	No games	ไม่มีเกม
 %d update	%d update	อัปเดต %d รายการ
 %d updates	%d updates	อัปเดต %d รายการ
 INSTALL	INSTALL	ติดตั้ง
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	เรียง: คะแนน
 Sort: Year	Sort: Year	เรียง: ปี
 %u song	%u song	%u เพลง
 %u songs	%u songs	%u เพลง
+Also Appears On…	Also Appears On…	ปรากฏในอัลบั้มอื่น…
 All albums	All albums	อัลบั้มทั้งหมด
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	กำลังเตรียมภาพปก… %d/%d
 Update Library first	Update Library first	อัปเดตคลังเพลงก่อน
+File not found	File not found	ไม่พบไฟล์
+Missing	Missing	ไม่พบ
 %u Song	%u Song	%u เพลง
 %u Songs	%u Songs	%u เพลง
 %u Album	%u Album	%u อัลบั้ม
@@ -551,6 +556,18 @@ Configuration	Configuration	การกำหนดค่า
 Restart to apply?	Restart to apply?	รีสตาร์ตเพื่อใช้งานหรือไม่
 Restart	Restart	รีสตาร์ต
 Couldn't copy the language	Couldn't copy the language	คัดลอกภาษาไม่ได้
+Could not save to this card	Could not save to this card	บันทึกลงการ์ดนี้ไม่ได้
+This code is no longer valid	This code is no longer valid	รหัสนี้หมดอายุแล้ว
+New code	New code	รหัสใหม่
+Approve access on your phone first	Approve access on your phone first	อนุมัติการเข้าถึงบนโทรศัพท์ของคุณก่อน
+Last.fm link failed	Last.fm link failed	เชื่อมต่อ Last.fm ไม่สำเร็จ
+Scan and approve on your phone	Scan and approve on your phone	สแกนและอนุมัติบนโทรศัพท์ของคุณ
+Could not display the code	Could not display the code	แสดงรหัสไม่ได้
+Checking approval	Checking approval	กำลังตรวจสอบการอนุมัติ
+Getting Last.fm code	Getting Last.fm code	กำลังรับรหัส Last.fm
+Finishing Last.fm request	Finishing Last.fm request	กำลังทำคำขอ Last.fm ให้เสร็จ
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	ตรวจสอบคีย์ API และรหัสลับของ Last.fm
+Link Last.fm	Link Last.fm	เชื่อมต่อ Last.fm
 Too many songs to shuffle	Too many songs to shuffle	เพลงมากเกินกว่าจะสุ่มได้
 Shuffle Songs	Shuffle Songs	สุ่มเพลง
 Shuffle Albums	Shuffle Albums	สุ่มอัลบั้ม
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพ�
 Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
 Background: Plain	Background: Plain	พื้นหลัง: ธรรมดา
 Background: Blurred Cover	Background: Blurred Cover	พื้นหลัง: ปกเบลอ
+Slider: Flat	Slider: Flat	ตัวเลื่อน: เรียบ
+Slider: Classic	Slider: Classic	ตัวเลื่อน: คลาสสิก
+Slider: Off	Slider: Off	ตัวเลื่อน: ปิด
 Classic Slider	Classic Slider	ตัวเลื่อนคลาสสิก
 Shine	Shine	ประกายแสง
 Return Unlocks	Return Unlocks	ปุ่มกลับปลดล็อก
@@ -705,6 +725,7 @@ Controls	Controls	การควบคุม
 Theme	Theme	ธีม
 Hide	Hide	ซ่อน
 Shortcut	Shortcut	ทางลัด
+Boot to: %s	Boot to: %s	เปิดเครื่องไปที่: %s
 Boot to: Rockbox	Boot to: Rockbox	เปิดเครื่องไปที่: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	เปิดเครื่องไปที่: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	ไม่มี Rockbox ในการ์ด
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	รอรายกา�
 Stop Streaming Services	Stop Streaming Services	หยุดบริการสตรีมมิง
 No %s folder on the card	No %s folder on the card	ไม่มีโฟลเดอร์ %s ในการ์ด
 CFW. Version	CFW. Version	เวอร์ชัน CFW
+Automatic Uploads	Automatic Uploads	อัปโหลดอัตโนมัติ
 Update to %s	Update to %s	อัปเดตเป็น %s
 Latest firmware installed	Latest firmware installed	ติดตั้งเฟิร์มแวร์ล่าสุดแล้ว
 Can't reach GitHub	Can't reach GitHub	เชื่อมต่อ GitHub ไม่ได้
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	เชื่
 Checked just now	Checked just now	ตรวจสอบเมื่อสักครู่
 Checked %u min ago	Checked %u min ago	ตรวจสอบเมื่อ %u นาทีที่แล้ว
 Checked %u h ago	Checked %u h ago	ตรวจสอบเมื่อ %u ชม. ที่แล้ว
+Waiting…	Waiting…	กำลังรอ…
 Press again to remove	Press again to remove	กดอีกครั้งเพื่อลบ
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	เริ่มเมื่อเปิดเครื่อง กดอีกครั้งเพื่อติดตั้ง
 %d app can be updated	%d app can be updated	อัปเดตแอปได้ %d รายการ
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s พร้อมใช้งาน
 %s removed	%s removed	ลบ %s แล้ว
 Spotify's login and cache erased	Spotify's login and cache erased	ลบการเข้าสู่ระบบและแคชของ Spotify แล้ว
+Also installing %s, which %s needs	Also installing %s, which %s needs	กำลังติดตั้ง %s ด้วย เพราะ %s ต้องใช้
 Stopped checking for updates	Stopped checking for updates	หยุดตรวจสอบอัปเดตแล้ว
 Install Rockbox first	Install Rockbox first	ติดตั้ง Rockbox ก่อน
 Check for Updates	Check for Updates	ตรวจสอบอัปเดต
+Update All	Update All	อัปเดตทั้งหมด
 %d of %d	%d of %d	%d จาก %d
 Album lyrics	Album lyrics	เนื้อเพลงอัลบั้ม
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB ไม่ตอบสนอง
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	เลือกเพลย์ลิส�
 Import Playlists	Import Playlists	นำเข้าเพลย์ลิสต์
 Export	Export	ส่งออก
 No other group	No other group	ไม่มีกลุ่มอื่น
+Too many songs to add	Too many songs to add	มีเพลงมากเกินกว่าจะเพิ่มได้
 Folder not found	Folder not found	ไม่พบโฟลเดอร์
 All Songs	All Songs	เพลงทั้งหมด
 Songs in Album	Songs in Album	เพลงในอัลบั้ม
@@ -966,6 +992,7 @@ Rate	Rate	ให้คะแนน
 Resume	Resume	เล่นต่อ
 View Queue	View Queue	ดูคิว
 Go to Folder	Go to Folder	ไปที่โฟลเดอร์
+Rate Artist	Rate Artist	ให้คะแนนศิลปิน
 Rate Album	Rate Album	ให้คะแนนอัลบั้ม
 Group by: Folder	Group by: Folder	จัดกลุ่มตาม: โฟลเดอร์
 Group by: Album	Group by: Album	จัดกลุ่มตาม: อัลบั้ม
@@ -1000,6 +1027,7 @@ Unrated	Unrated	ยังไม่ให้คะแนน
 1 Heart	1 Heart	1 หัวใจ
 %d Hearts	%d Hearts	%d หัวใจ
 %d of 5	%d of 5	%d จาก 5
+Artist changed	Artist changed	ศิลปินเปลี่ยนแล้ว
 Album changed	Album changed	อัลบั้มเปลี่ยนแล้ว
 Favourite not saved	Favourite not saved	บันทึกรายการโปรดไม่ได้
 This app has no favourites	This app has no favourites	แอปนี้ไม่มีรายการโปรด
@@ -1010,9 +1038,15 @@ Disliked	Disliked	ไม่ถูกใจ
 No songs yet	No songs yet	ยังไม่มีเพลง
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	กดหัวใจค้างในหน้ากำลังเล่นเพื่อให้คะแนน
 No rated albums yet	No rated albums yet	ยังไม่มีอัลบั้มที่ให้คะแนน
+No rated artists yet	No rated artists yet	ยังไม่มีศิลปินที่ให้คะแนน
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	อัปโหลดล้มเหลว 3 ครั้ง: ปิดอัปโหลดอัตโนมัติแล้ว
 Upload failed, %d sent	Upload failed, %d sent	อัปโหลดไม่สำเร็จ ส่งแล้ว %d
 Scrobbles sent: %d	Scrobbles sent: %d	ส่ง Scrobble แล้ว: %d
 Nothing to upload	Nothing to upload	ไม่มีรายการที่ต้องอัปโหลด
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	ไม่พบข้อมูลเข้าสู่ระบบ: เพิ่มกลับใน .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	ข้อมูลเข้าสู่ระบบบันทึกใน %s แล้ว\nลบออกจากการ์ดหรือไม่?
+Logins removed from the card	Logins removed from the card	ลบข้อมูลเข้าสู่ระบบออกจากการ์ดแล้ว
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	แก้ไข .scrobble.ini ไม่ได้
 Uploading scrobbles	Uploading scrobbles	กำลังอัปโหลด Scrobble
 Already uploading	Already uploading	กำลังอัปโหลดอยู่แล้ว
 Upload failed	Upload failed	อัปโหลดไม่สำเร็จ
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	อัลบั้มที่ให้คะแนน
 Podcasts	Podcasts	พอดแคสต์
 Audiobooks	Audiobooks	หนังสือเสียง
 None	None	ไม่มี
+Rated Artists	Rated Artists	ศิลปินที่ให้คะแนน
 %s is not on the card	%s is not on the card	ไม่มี %s ในการ์ด
 Groovebox can't start from the card	Groovebox can't start from the card	เริ่ม Groovebox จากการ์ดไม่ได้
 Groovebox is not on the card	Groovebox is not on the card	ไม่มี Groovebox ในการ์ด

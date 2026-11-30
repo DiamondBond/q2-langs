@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Jocs de la biblioteca
 Library's Apps	Library's Apps	Aplicacions de la biblioteca
 Network settings	Network settings	Ajustos de xarxa
+System settings	System settings	Ajustos del sistema
 Wait until the App Store finishes	Wait until the App Store finishes	Espera que l'App Store acabi
 It isn't on the card	It isn't on the card	No és a la targeta
 It couldn't start	It couldn't start	No s'ha pogut iniciar
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	No s'ha pogut importar %s
 Playlists updated	Playlists updated	Llistes actualitzades
 No memory card	No memory card	No hi ha targeta de memòria
 Games	Games	Jocs
+No games	No games	No hi ha jocs
 %d update	%d update	%d actualització
 %d updates	%d updates	%d actualitzacions
 INSTALL	INSTALL	INSTAL·LA
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Ordre: Valoració
 Sort: Year	Sort: Year	Ordre: Any
 %u song	%u song	%u cançó
 %u songs	%u songs	%u cançons
+Also Appears On…	Also Appears On…	També apareix a…
 All albums	All albums	Tots els àlbums
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Preparant les cobertes… %d/%d
 Update Library first	Update Library first	Primer actualitza la biblioteca
+File not found	File not found	Fitxer no trobat
+Missing	Missing	Manca
 %u Song	%u Song	%u cançó
 %u Songs	%u Songs	%u cançons
 %u Album	%u Album	%u àlbum
@@ -551,6 +556,18 @@ Configuration	Configuration	Configuració
 Restart to apply?	Restart to apply?	Vols reiniciar per aplicar-ho?
 Restart	Restart	Reinicia
 Couldn't copy the language	Couldn't copy the language	No s'ha pogut copiar l'idioma
+Could not save to this card	Could not save to this card	No s'ha pogut desar a aquesta targeta
+This code is no longer valid	This code is no longer valid	Aquest codi ja no és vàlid
+New code	New code	Codi nou
+Approve access on your phone first	Approve access on your phone first	Primer autoritza l'accés al telèfon
+Last.fm link failed	Last.fm link failed	Error en vincular amb Last.fm
+Scan and approve on your phone	Scan and approve on your phone	Escaneja i autoritza al telèfon
+Could not display the code	Could not display the code	No s'ha pogut mostrar el codi
+Checking approval	Checking approval	Comprovant l'autorització
+Getting Last.fm code	Getting Last.fm code	Obtenint el codi de Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Finalitzant la sol·licitud de Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Comprova la clau d'API i el secret de Last.fm
+Link Last.fm	Link Last.fm	Vincula Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Massa cançons per barrejar
 Shuffle Songs	Shuffle Songs	Barreja les cançons
 Shuffle Albums	Shuffle Albums	Barreja els àlbums
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Disposició: D'un cop d'ull
 Background: Cover Colour	Background: Cover Colour	Fons: Color de coberta
 Background: Plain	Background: Plain	Fons: Pla
 Background: Blurred Cover	Background: Blurred Cover	Fons: Desenfocat
+Slider: Flat	Slider: Flat	Lliscador: Pla
+Slider: Classic	Slider: Classic	Lliscador: Clàssic
+Slider: Off	Slider: Off	Lliscador: Desactivat
 Classic Slider	Classic Slider	Lliscador clàssic
 Shine	Shine	Reflex
 Return Unlocks	Return Unlocks	Enrere desbloqueja
@@ -705,6 +725,7 @@ Controls	Controls	Controls
 Theme	Theme	Tema
 Hide	Hide	Amaga
 Shortcut	Shortcut	Drecera
+Boot to: %s	Boot to: %s	Arrenca a: %s
 Boot to: Rockbox	Boot to: Rockbox	Arrenca a: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Arrenca a: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox no és a la targeta
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Espera que acabi el qu
 Stop Streaming Services	Stop Streaming Services	Atura els serveis de streaming
 No %s folder on the card	No %s folder on the card	No hi ha cap carpeta %s a la targeta
 CFW. Version	CFW. Version	Versió CFW
+Automatic Uploads	Automatic Uploads	Enviaments automàtics
 Update to %s	Update to %s	Actualitza a %s
 Latest firmware installed	Latest firmware installed	Microprogramari actualitzat
 Can't reach GitHub	Can't reach GitHub	No es pot connectar amb GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Connecta't a
 Checked just now	Checked just now	Comprovat ara mateix
 Checked %u min ago	Checked %u min ago	Comprovat fa %u min
 Checked %u h ago	Checked %u h ago	Comprovat fa %u h
+Waiting…	Waiting…	Esperant…
 Press again to remove	Press again to remove	Prem una altra vegada per treure
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	S'inicia en encendre. Prem una altra vegada per instal·lar
 %d app can be updated	%d app can be updated	Es pot actualitzar %d aplicació
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s és a punt
 %s removed	%s removed	%s tret
 Spotify's login and cache erased	Spotify's login and cache erased	Accés i memòria cau de Spotify esborrats
+Also installing %s, which %s needs	Also installing %s, which %s needs	També s'instal·la %s, que %s necessita
 Stopped checking for updates	Stopped checking for updates	Comprovació d'actualitzacions aturada
 Install Rockbox first	Install Rockbox first	Instal·la primer Rockbox
 Check for Updates	Check for Updates	Cerca actualitzacions
+Update All	Update All	Actualitza-ho tot
 %d of %d	%d of %d	%d de %d
 Album lyrics	Album lyrics	Lletres de l'àlbum
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB ha deixat de respondre
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Selecciona llistes…
 Import Playlists	Import Playlists	Importa llistes
 Export	Export	Exporta
 No other group	No other group	No hi ha cap altre grup
+Too many songs to add	Too many songs to add	Massa cançons per afegir
 Folder not found	Folder not found	Carpeta no trobada
 All Songs	All Songs	Totes les cançons
 Songs in Album	Songs in Album	Cançons de l'àlbum
@@ -966,6 +992,7 @@ Rate	Rate	Valora
 Resume	Resume	Reprèn
 View Queue	View Queue	Mostra la cua
 Go to Folder	Go to Folder	Ves a la carpeta
+Rate Artist	Rate Artist	Valora l'artista
 Rate Album	Rate Album	Valora l'àlbum
 Group by: Folder	Group by: Folder	Agrupa per: Carpeta
 Group by: Album	Group by: Album	Agrupa per: Àlbum
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Sense valorar
 1 Heart	1 Heart	1 cor
 %d Hearts	%d Hearts	%d cors
 %d of 5	%d of 5	%d de 5
+Artist changed	Artist changed	Artista canviat
 Album changed	Album changed	Àlbum canviat
 Favourite not saved	Favourite not saved	No s'ha desat el preferit
 This app has no favourites	This app has no favourites	Aquesta aplicació no té preferits
@@ -1010,9 +1038,15 @@ Disliked	Disliked	No m'agraden
 No songs yet	No songs yet	Encara no hi ha cançons
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Mantén premut el cor a Ara sona per valorar
 No rated albums yet	No rated albums yet	Encara no hi ha àlbums valorats
+No rated artists yet	No rated artists yet	Encara no hi ha artistes valorats
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 enviaments fallits: enviaments automàtics desactivats
 Upload failed, %d sent	Upload failed, %d sent	Error en enviar, %d enviats
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles enviats: %d
 Nothing to upload	Nothing to upload	Res per enviar
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Falten les dades d'accés: torna a afegir-les a .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Dades d'accés desades a %s.\nVols treure-les de la targeta?
+Logins removed from the card	Logins removed from the card	Dades d'accés tretes de la targeta
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	No s'ha pogut modificar .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Enviant scrobbles
 Already uploading	Already uploading	Ja s'està enviant
 Upload failed	Upload failed	Error en enviar
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Àlbums valorats
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Audiollibres
 None	None	Cap
+Rated Artists	Rated Artists	Artistes valorats
 %s is not on the card	%s is not on the card	%s no és a la targeta
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox no es pot iniciar des de la targeta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox no és a la targeta

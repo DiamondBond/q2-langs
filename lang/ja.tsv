@@ -395,6 +395,7 @@ Streaming	Streaming	ストリーミング
 Library's Games	Library's Games	ライブラリのゲーム
 Library's Apps	Library's Apps	ライブラリのアプリ
 Network settings	Network settings	ネットワーク設定
+System settings	System settings	システム設定
 Wait until the App Store finishes	Wait until the App Store finishes	App Storeの処理が終わるまでお待ちください
 It isn't on the card	It isn't on the card	カードにありません
 It couldn't start	It couldn't start	起動できませんでした
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	%sをインポートできませんでし�
 Playlists updated	Playlists updated	プレイリストを更新しました
 No memory card	No memory card	メモリーカードがありません
 Games	Games	ゲーム
+No games	No games	ゲームはありません
 %d update	%d update	%d件のアップデート
 %d updates	%d updates	%d件のアップデート
 INSTALL	INSTALL	インストール
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	並べ替え: 評価
 Sort: Year	Sort: Year	並べ替え: 年
 %u song	%u song	%u曲
 %u songs	%u songs	%u曲
+Also Appears On…	Also Appears On…	参加アルバム…
 All albums	All albums	すべてのアルバム
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	アートワークを準備中… %d/%d
 Update Library first	Update Library first	先にライブラリを更新してください
+File not found	File not found	ファイルが見つかりません
+Missing	Missing	欠落
 %u Song	%u Song	%u曲
 %u Songs	%u Songs	%u曲
 %u Album	%u Album	%uアルバム
@@ -551,6 +556,18 @@ Configuration	Configuration	ストリーミング設定
 Restart to apply?	Restart to apply?	再起動して適用しますか？
 Restart	Restart	再起動
 Couldn't copy the language	Couldn't copy the language	言語をコピーできませんでした
+Could not save to this card	Could not save to this card	このカードに保存できませんでした
+This code is no longer valid	This code is no longer valid	このコードは期限切れです
+New code	New code	新しいコード
+Approve access on your phone first	Approve access on your phone first	先にスマートフォンで承認してください
+Last.fm link failed	Last.fm link failed	Last.fmとの連携に失敗しました
+Scan and approve on your phone	Scan and approve on your phone	スマートフォンでスキャンして承認
+Could not display the code	Could not display the code	コードを表示できませんでした
+Checking approval	Checking approval	承認を確認中
+Getting Last.fm code	Getting Last.fm code	Last.fmのコードを取得中
+Finishing Last.fm request	Finishing Last.fm request	Last.fmのリクエストを完了中
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Last.fmのAPIキーとシークレットを確認してください
+Link Last.fm	Link Last.fm	Last.fmと連携
 Too many songs to shuffle	Too many songs to shuffle	曲が多すぎてシャッフルできません
 Shuffle Songs	Shuffle Songs	曲をシャッフル
 Shuffle Albums	Shuffle Albums	アルバムをシャッフル
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
 Background: Cover Colour	Background: Cover Colour	背景: カバーの色
 Background: Plain	Background: Plain	背景: 無地
 Background: Blurred Cover	Background: Blurred Cover	背景: ぼかしカバー
+Slider: Flat	Slider: Flat	スライダー: フラット
+Slider: Classic	Slider: Classic	スライダー: クラシック
+Slider: Off	Slider: Off	スライダー: オフ
 Classic Slider	Classic Slider	クラシックスライダー
 Shine	Shine	輝き
 Return Unlocks	Return Unlocks	戻るボタンでロック解除
@@ -705,6 +725,7 @@ Controls	Controls	操作
 Theme	Theme	テーマ
 Hide	Hide	非表示
 Shortcut	Shortcut	ショートカット
+Boot to: %s	Boot to: %s	起動先: %s
 Boot to: Rockbox	Boot to: Rockbox	起動先: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	起動先: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockboxがカードにありません
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	実行中の処理を�
 Stop Streaming Services	Stop Streaming Services	ストリーミングサービスを停止
 No %s folder on the card	No %s folder on the card	カードに%sフォルダがありません
 CFW. Version	CFW. Version	CFWバージョン
+Automatic Uploads	Automatic Uploads	自動送信
 Update to %s	Update to %s	%sにアップデート
 Latest firmware installed	Latest firmware installed	最新のファームウェアです
 Can't reach GitHub	Can't reach GitHub	GitHubに接続できません
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	一覧を読
 Checked just now	Checked just now	たった今確認しました
 Checked %u min ago	Checked %u min ago	%u分前に確認
 Checked %u h ago	Checked %u h ago	%u時間前に確認
+Waiting…	Waiting…	待機中…
 Press again to remove	Press again to remove	もう一度押すと削除
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	電源オン時に起動。もう一度押してインストール
 %d app can be updated	%d app can be updated	アプリ%d件を更新できます
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%sの準備ができました
 %s removed	%s removed	%sを削除しました
 Spotify's login and cache erased	Spotify's login and cache erased	Spotifyのログインとキャッシュを消去しました
+Also installing %s, which %s needs	Also installing %s, which %s needs	%sは%sに必要なため、一緒にインストールします
 Stopped checking for updates	Stopped checking for updates	アップデートの確認を中止しました
 Install Rockbox first	Install Rockbox first	先にRockboxをインストールしてください
 Check for Updates	Check for Updates	アップデートを確認
+Update All	Update All	すべてアップデート
 %d of %d	%d of %d	%d / %d
 Album lyrics	Album lyrics	アルバムの歌詞
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIBから応答がなくなりました
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	プレイリストを選択…
 Import Playlists	Import Playlists	プレイリストをインポート
 Export	Export	エクスポート
 No other group	No other group	ほかのグループはありません
+Too many songs to add	Too many songs to add	曲が多すぎて追加できません
 Folder not found	Folder not found	フォルダが見つかりません
 All Songs	All Songs	すべての曲
 Songs in Album	Songs in Album	アルバム内の曲
@@ -966,6 +992,7 @@ Rate	Rate	評価
 Resume	Resume	再開
 View Queue	View Queue	キューを表示
 Go to Folder	Go to Folder	フォルダへ移動
+Rate Artist	Rate Artist	アーティストを評価
 Rate Album	Rate Album	アルバムを評価
 Group by: Folder	Group by: Folder	グループ化: フォルダ
 Group by: Album	Group by: Album	グループ化: アルバム
@@ -1000,6 +1027,7 @@ Unrated	Unrated	未評価
 1 Heart	1 Heart	ハート1つ
 %d Hearts	%d Hearts	ハート%d個
 %d of 5	%d of 5	%d / 5
+Artist changed	Artist changed	アーティストが変わりました
 Album changed	Album changed	アルバムが変わりました
 Favourite not saved	Favourite not saved	お気に入りを保存できませんでした
 This app has no favourites	This app has no favourites	このアプリにはお気に入りがありません
@@ -1010,9 +1038,15 @@ Disliked	Disliked	苦手
 No songs yet	No songs yet	曲はまだありません
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	再生中のハートを長押しして評価
 No rated albums yet	No rated albums yet	評価済みのアルバムはまだありません
+No rated artists yet	No rated artists yet	評価済みのアーティストはまだいません
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	送信に3回失敗: 自動送信をオフにしました
 Upload failed, %d sent	Upload failed, %d sent	送信失敗(%d件送信済み)
 Scrobbles sent: %d	Scrobbles sent: %d	スクロブル送信: %d
 Nothing to upload	Nothing to upload	送信するものがありません
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	ログイン情報がありません: .scrobble.iniに追加してください
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	ログイン情報は%sに保存されています。\nカードから削除しますか？
+Logins removed from the card	Logins removed from the card	ログイン情報をカードから削除しました
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	.scrobble.iniを変更できませんでした
 Uploading scrobbles	Uploading scrobbles	スクロブルを送信中
 Already uploading	Already uploading	すでに送信中です
 Upload failed	Upload failed	送信できませんでした
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	評価済みアルバム
 Podcasts	Podcasts	ポッドキャスト
 Audiobooks	Audiobooks	オーディオブック
 None	None	なし
+Rated Artists	Rated Artists	評価済みアーティスト
 %s is not on the card	%s is not on the card	%sがカードにありません
 Groovebox can't start from the card	Groovebox can't start from the card	Grooveboxをカードから起動できません
 Groovebox is not on the card	Groovebox is not on the card	Grooveboxがカードにありません

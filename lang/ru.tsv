@@ -395,6 +395,7 @@ Streaming	Streaming	Стриминг
 Library's Games	Library's Games	Библиотека → Игры
 Library's Apps	Library's Apps	Библиотека → Приложения
 Network settings	Network settings	Настройки сети
+System settings	System settings	Настройки системы
 Wait until the App Store finishes	Wait until the App Store finishes	Дождитесь окончания работы App Store
 It isn't on the card	It isn't on the card	Его нет на карте
 It couldn't start	It couldn't start	Не удалось запустить
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Не удалось импортирова
 Playlists updated	Playlists updated	Плейлисты обновлены
 No memory card	No memory card	Нет карты памяти
 Games	Games	Игры
+No games	No games	Нет игр
 %d update	%d update	%d обновление
 %d updates	%d updates	Обновлений: %d
 INSTALL	INSTALL	УСТАНОВИТЬ
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Сортировка: Рейтинг
 Sort: Year	Sort: Year	Сортировка: Год
 %u song	%u song	%u песня
 %u songs	%u songs	Песен: %u
+Also Appears On…	Also Appears On…	Также участвует в…
 All albums	All albums	Все альбомы
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Подготовка обложек… %d/%d
 Update Library first	Update Library first	Сначала обновите библиотеку
+File not found	File not found	Файл не найден
+Missing	Missing	Нет файла
 %u Song	%u Song	%u песня
 %u Songs	%u Songs	Песен: %u
 %u Album	%u Album	%u альбом
@@ -551,6 +556,18 @@ Configuration	Configuration	Настройка
 Restart to apply?	Restart to apply?	Перезапустить для применения?
 Restart	Restart	Перезапустить
 Couldn't copy the language	Couldn't copy the language	Не удалось скопировать язык
+Could not save to this card	Could not save to this card	Не удалось сохранить на карту
+This code is no longer valid	This code is no longer valid	Код больше не действителен
+New code	New code	Новый код
+Approve access on your phone first	Approve access on your phone first	Сначала подтвердите доступ на телефоне
+Last.fm link failed	Last.fm link failed	Не удалось привязать Last.fm
+Scan and approve on your phone	Scan and approve on your phone	Отсканируйте и подтвердите на телефоне
+Could not display the code	Could not display the code	Не удалось показать код
+Checking approval	Checking approval	Проверка подтверждения
+Getting Last.fm code	Getting Last.fm code	Получение кода Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Завершение запроса Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Проверьте ключ API и секрет Last.fm
+Link Last.fm	Link Last.fm	Привязать Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Слишком много песен для перемешивания
 Shuffle Songs	Shuffle Songs	Перемешать песни
 Shuffle Albums	Shuffle Albums	Перемешать альбомы
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Макет: Обзор
 Background: Cover Colour	Background: Cover Colour	Фон: Тон обложки
 Background: Plain	Background: Plain	Фон: Простой
 Background: Blurred Cover	Background: Blurred Cover	Фон: Размытый
+Slider: Flat	Slider: Flat	Ползунок: Плоский
+Slider: Classic	Slider: Classic	Ползунок: Классика
+Slider: Off	Slider: Off	Ползунок: Выкл.
 Classic Slider	Classic Slider	Классический ползунок
 Shine	Shine	Блик
 Return Unlocks	Return Unlocks	«Назад» разблокирует
@@ -705,6 +725,7 @@ Controls	Controls	Управление
 Theme	Theme	Тема
 Hide	Hide	Скрыть
 Shortcut	Shortcut	Ярлык
+Boot to: %s	Boot to: %s	Загрузка: %s
 Boot to: Rockbox	Boot to: Rockbox	Загрузка: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Загрузка: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox нет на карте
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Дождитесь т�
 Stop Streaming Services	Stop Streaming Services	Остановить стриминг-сервисы
 No %s folder on the card	No %s folder on the card	На карте нет папки %s
 CFW. Version	CFW. Version	Версия CFW
+Automatic Uploads	Automatic Uploads	Автоотправка
 Update to %s	Update to %s	Обновить до %s
 Latest firmware installed	Latest firmware installed	Установлена последняя прошивка
 Can't reach GitHub	Can't reach GitHub	GitHub недоступен
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Подклю
 Checked just now	Checked just now	Проверено только что
 Checked %u min ago	Checked %u min ago	Проверено %u мин назад
 Checked %u h ago	Checked %u h ago	Проверено %u ч назад
+Waiting…	Waiting…	Ожидание…
 Press again to remove	Press again to remove	Нажмите ещё раз, чтобы удалить
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Запуск при включении. Ещё раз — установить
 %d app can be updated	%d app can be updated	Можно обновить %d приложение
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	Готово: %s
 %s removed	%s removed	Удалено: %s
 Spotify's login and cache erased	Spotify's login and cache erased	Вход и кэш Spotify стёрты
+Also installing %s, which %s needs	Also installing %s, which %s needs	Также устанавливается %s — это нужно для %s
 Stopped checking for updates	Stopped checking for updates	Проверка обновлений остановлена
 Install Rockbox first	Install Rockbox first	Сначала установите Rockbox
 Check for Updates	Check for Updates	Проверить обновления
+Update All	Update All	Обновить все
 %d of %d	%d of %d	%d из %d
 Album lyrics	Album lyrics	Тексты альбома
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB перестал отвечать
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Выбрать плейлисты…
 Import Playlists	Import Playlists	Импорт плейлистов
 Export	Export	Экспорт
 No other group	No other group	Другой группы нет
+Too many songs to add	Too many songs to add	Слишком много песен для добавления
 Folder not found	Folder not found	Папка не найдена
 All Songs	All Songs	Все песни
 Songs in Album	Songs in Album	Песни альбома
@@ -966,6 +992,7 @@ Rate	Rate	Оценить
 Resume	Resume	Продолжить
 View Queue	View Queue	Показать очередь
 Go to Folder	Go to Folder	К папке
+Rate Artist	Rate Artist	Оценить исполнителя
 Rate Album	Rate Album	Оценить альбом
 Group by: Folder	Group by: Folder	Группировка: Папка
 Group by: Album	Group by: Album	Группировка: Альбом
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Без оценки
 1 Heart	1 Heart	1 сердце
 %d Hearts	%d Hearts	Сердец: %d
 %d of 5	%d of 5	%d из 5
+Artist changed	Artist changed	Исполнитель изменился
 Album changed	Album changed	Альбом изменился
 Favourite not saved	Favourite not saved	Избранное не сохранено
 This app has no favourites	This app has no favourites	В приложении нет избранного
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Не нравятся
 No songs yet	No songs yet	Песен пока нет
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Удерживайте сердце на экране «Сейчас играет», чтобы оценить
 No rated albums yet	No rated albums yet	Оценённых альбомов пока нет
+No rated artists yet	No rated artists yet	Оценённых исполнителей пока нет
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 сбоя отправки: автоотправка выключена
 Upload failed, %d sent	Upload failed, %d sent	Сбой отправки, отправлено: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Скробблов отправлено: %d
 Nothing to upload	Nothing to upload	Нечего отправлять
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Данные входа пропали: верните их в .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Данные входа сохранены в %s.\nУдалить их с карты?
+Logins removed from the card	Logins removed from the card	Данные входа удалены с карты
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Не удалось изменить .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Отправка скробблов
 Already uploading	Already uploading	Уже отправляется
 Upload failed	Upload failed	Не удалось отправить
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Альбомы с рейтингом
 Podcasts	Podcasts	Подкасты
 Audiobooks	Audiobooks	Аудиокниги
 None	None	Нет
+Rated Artists	Rated Artists	Оценки исполнителей
 %s is not on the card	%s is not on the card	%s нет на карте
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не запускается с карты
 Groovebox is not on the card	Groovebox is not on the card	Groovebox нет на карте

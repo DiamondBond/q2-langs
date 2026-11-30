@@ -395,6 +395,7 @@ Streaming	Streaming	Strømming
 Library's Games	Library's Games	Bibliotek → Spill
 Library's Apps	Library's Apps	Bibliotek → Apper
 Network settings	Network settings	Nettverksinnstillinger
+System settings	System settings	Systeminnstillinger
 Wait until the App Store finishes	Wait until the App Store finishes	Vent til App Store er ferdig
 It isn't on the card	It isn't on the card	Finnes ikke på kortet
 It couldn't start	It couldn't start	Kunne ikke starte
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Kunne ikke importere %s
 Playlists updated	Playlists updated	Spillelister oppdatert
 No memory card	No memory card	Ikke noe minnekort
 Games	Games	Spill
+No games	No games	Ingen spill
 %d update	%d update	%d oppdatering
 %d updates	%d updates	%d oppdateringer
 INSTALL	INSTALL	INSTALLER
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Sortering: Vurdering
 Sort: Year	Sort: Year	Sortering: År
 %u song	%u song	%u sang
 %u songs	%u songs	%u sanger
+Also Appears On…	Also Appears On…	Medvirker også på…
 All albums	All albums	Alle album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Forbereder omslag… %d/%d
 Update Library first	Update Library first	Oppdater biblioteket først
+File not found	File not found	Fant ikke filen
+Missing	Missing	Mangler
 %u Song	%u Song	%u sang
 %u Songs	%u Songs	%u sanger
 %u Album	%u Album	%u album
@@ -551,6 +556,18 @@ Configuration	Configuration	Konfigurasjon
 Restart to apply?	Restart to apply?	Starte på nytt for å bruke?
 Restart	Restart	Start på nytt
 Couldn't copy the language	Couldn't copy the language	Kunne ikke kopiere språket
+Could not save to this card	Could not save to this card	Kunne ikke lagre på dette kortet
+This code is no longer valid	This code is no longer valid	Koden er ikke lenger gyldig
+New code	New code	Ny kode
+Approve access on your phone first	Approve access on your phone first	Godkjenn tilgang på telefonen først
+Last.fm link failed	Last.fm link failed	Kobling til Last.fm mislyktes
+Scan and approve on your phone	Scan and approve on your phone	Skann og godkjenn på telefonen
+Could not display the code	Could not display the code	Kunne ikke vise koden
+Checking approval	Checking approval	Kontrollerer godkjenning
+Getting Last.fm code	Getting Last.fm code	Henter Last.fm-kode
+Finishing Last.fm request	Finishing Last.fm request	Fullfører Last.fm-forespørsel
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Kontroller Last.fm API-nøkkel og secret
+Link Last.fm	Link Last.fm	Koble til Last.fm
 Too many songs to shuffle	Too many songs to shuffle	For mange sanger å blande
 Shuffle Songs	Shuffle Songs	Bland sanger
 Shuffle Albums	Shuffle Albums	Bland album
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Oppsett: Oversikt
 Background: Cover Colour	Background: Cover Colour	Bakgrunn: Omslagsfarge
 Background: Plain	Background: Plain	Bakgrunn: Enkel
 Background: Blurred Cover	Background: Blurred Cover	Bakgrunn: Sløret omslag
+Slider: Flat	Slider: Flat	Skyveknapp: Flat
+Slider: Classic	Slider: Classic	Skyveknapp: Klassisk
+Slider: Off	Slider: Off	Skyveknapp: Av
 Classic Slider	Classic Slider	Klassisk skyveknapp
 Shine	Shine	Glans
 Return Unlocks	Return Unlocks	Tilbake låser opp
@@ -705,6 +725,7 @@ Controls	Controls	Kontroller
 Theme	Theme	Tema
 Hide	Hide	Skjul
 Shortcut	Shortcut	Snarvei
+Boot to: %s	Boot to: %s	Start i: %s
 Boot to: Rockbox	Boot to: Rockbox	Start i: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Start i: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox finnes ikke på kortet
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Vent på den som påg�
 Stop Streaming Services	Stop Streaming Services	Stopp strømmetjenester
 No %s folder on the card	No %s folder on the card	Ingen %s-mappe på kortet
 CFW. Version	CFW. Version	CFW-versjon
+Automatic Uploads	Automatic Uploads	Last opp automatisk
 Update to %s	Update to %s	Oppdater til %s
 Latest firmware installed	Latest firmware installed	Nyeste fastvare er installert
 Can't reach GitHub	Can't reach GitHub	Får ikke kontakt med GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Koble til Wi
 Checked just now	Checked just now	Kontrollert akkurat nå
 Checked %u min ago	Checked %u min ago	Kontrollert for %u min siden
 Checked %u h ago	Checked %u h ago	Kontrollert for %u t siden
+Waiting…	Waiting…	Venter…
 Press again to remove	Press again to remove	Trykk igjen for å fjerne
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Starter ved oppstart. Trykk igjen for å installere
 %d app can be updated	%d app can be updated	%d app kan oppdateres
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s er klar
 %s removed	%s removed	%s fjernet
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify-pålogging og -buffer er slettet
+Also installing %s, which %s needs	Also installing %s, which %s needs	Installerer også %s, som %s trenger
 Stopped checking for updates	Stopped checking for updates	Sluttet å se etter oppdateringer
 Install Rockbox first	Install Rockbox first	Installer Rockbox først
 Check for Updates	Check for Updates	Se etter oppdateringer
+Update All	Update All	Oppdater alle
 %d of %d	%d of %d	%d av %d
 Album lyrics	Album lyrics	Albumtekster
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB sluttet å svare
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Velg spillelister…
 Import Playlists	Import Playlists	Importer spillelister
 Export	Export	Eksporter
 No other group	No other group	Ingen annen gruppe
+Too many songs to add	Too many songs to add	For mange sanger å legge til
 Folder not found	Folder not found	Fant ikke mappen
 All Songs	All Songs	Alle sanger
 Songs in Album	Songs in Album	Sanger i album
@@ -966,6 +992,7 @@ Rate	Rate	Vurder
 Resume	Resume	Gjenoppta
 View Queue	View Queue	Vis kø
 Go to Folder	Go to Folder	Gå til mappe
+Rate Artist	Rate Artist	Vurder artist
 Rate Album	Rate Album	Vurder album
 Group by: Folder	Group by: Folder	Grupper etter: Mappe
 Group by: Album	Group by: Album	Grupper etter: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Uvurdert
 1 Heart	1 Heart	1 hjerte
 %d Hearts	%d Hearts	%d hjerter
 %d of 5	%d of 5	%d av 5
+Artist changed	Artist changed	Artist endret
 Album changed	Album changed	Album endret
 Favourite not saved	Favourite not saved	Favoritten ble ikke lagret
 This app has no favourites	This app has no favourites	Denne appen har ingen favoritter
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Mislikt
 No songs yet	No songs yet	Ingen sanger ennå
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Hold inne hjertet i Spilles nå for å vurdere
 No rated albums yet	No rated albums yet	Ingen vurderte album ennå
+No rated artists yet	No rated artists yet	Ingen vurderte artister ennå
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 opplastinger mislyktes: automatisk opplasting slått av
 Upload failed, %d sent	Upload failed, %d sent	Opplasting mislyktes, %d sendt
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles sendt: %d
 Nothing to upload	Nothing to upload	Ingenting å laste opp
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Påloggingsinfo mangler: legg den til igjen i .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Påloggingsinfo lagret i %s.\nFjerne den fra kortet?
+Logins removed from the card	Logins removed from the card	Påloggingsinfo fjernet fra kortet
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Kunne ikke endre .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Laster opp scrobbles
 Already uploading	Already uploading	Laster allerede opp
 Upload failed	Upload failed	Opplasting mislyktes
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Vurderte album
 Podcasts	Podcasts	Podkaster
 Audiobooks	Audiobooks	Lydbøker
 None	None	Ingen
+Rated Artists	Rated Artists	Vurderte artister
 %s is not on the card	%s is not on the card	%s finnes ikke på kortet
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan ikke starte fra kortet
 Groovebox is not on the card	Groovebox is not on the card	Groovebox finnes ikke på kortet

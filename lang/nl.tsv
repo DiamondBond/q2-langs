@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Bibliotheek → Games
 Library's Apps	Library's Apps	Bibliotheek → Apps
 Network settings	Network settings	Netwerkinstellingen
+System settings	System settings	Systeeminstellingen
 Wait until the App Store finishes	Wait until the App Store finishes	Wacht tot de App Store klaar is
 It isn't on the card	It isn't on the card	Staat niet op de kaart
 It couldn't start	It couldn't start	Kon niet starten
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	%s importeren mislukt
 Playlists updated	Playlists updated	Afspeellijsten bijgewerkt
 No memory card	No memory card	Geen geheugenkaart
 Games	Games	Games
+No games	No games	Geen games
 %d update	%d update	%d update
 %d updates	%d updates	%d updates
 INSTALL	INSTALL	INSTALLEREN
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Sortering: Beoordeling
 Sort: Year	Sort: Year	Sortering: Jaar
 %u song	%u song	%u nummer
 %u songs	%u songs	%u nummers
+Also Appears On…	Also Appears On…	Verschijnt ook op…
 All albums	All albums	Alle albums
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Hoezen voorbereiden… %d/%d
 Update Library first	Update Library first	Werk eerst de bibliotheek bij
+File not found	File not found	Bestand niet gevonden
+Missing	Missing	Ontbreekt
 %u Song	%u Song	%u nummer
 %u Songs	%u Songs	%u nummers
 %u Album	%u Album	%u album
@@ -551,6 +556,18 @@ Configuration	Configuration	Configuratie
 Restart to apply?	Restart to apply?	Herstarten om toe te passen?
 Restart	Restart	Herstarten
 Couldn't copy the language	Couldn't copy the language	Taal kopiëren mislukt
+Could not save to this card	Could not save to this card	Opslaan op deze kaart mislukt
+This code is no longer valid	This code is no longer valid	Deze code is niet meer geldig
+New code	New code	Nieuwe code
+Approve access on your phone first	Approve access on your phone first	Sta eerst toegang toe op je telefoon
+Last.fm link failed	Last.fm link failed	Koppelen met Last.fm mislukt
+Scan and approve on your phone	Scan and approve on your phone	Scan en geef toestemming op je telefoon
+Could not display the code	Could not display the code	Code kan niet worden weergegeven
+Checking approval	Checking approval	Toestemming controleren
+Getting Last.fm code	Getting Last.fm code	Last.fm-code ophalen
+Finishing Last.fm request	Finishing Last.fm request	Last.fm-verzoek afronden
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Controleer de Last.fm API-key en secret
+Link Last.fm	Link Last.fm	Last.fm koppelen
 Too many songs to shuffle	Too many songs to shuffle	Te veel nummers om willekeurig af te spelen
 Shuffle Songs	Shuffle Songs	Nummers willekeurig
 Shuffle Albums	Shuffle Albums	Albums willekeurig
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Indeling: Overzicht
 Background: Cover Colour	Background: Cover Colour	Achtergrond: Hoeskleur
 Background: Plain	Background: Plain	Achtergrond: Effen
 Background: Blurred Cover	Background: Blurred Cover	Achtergrond: Vervaagd
+Slider: Flat	Slider: Flat	Schuifregelaar: Vlak
+Slider: Classic	Slider: Classic	Schuifregelaar: Classic
+Slider: Off	Slider: Off	Schuifregelaar: Uit
 Classic Slider	Classic Slider	Classic-schuifregelaar
 Shine	Shine	Glans
 Return Unlocks	Return Unlocks	Terug ontgrendelt
@@ -705,6 +725,7 @@ Controls	Controls	Bediening
 Theme	Theme	Thema
 Hide	Hide	Verbergen
 Shortcut	Shortcut	Snelkoppeling
+Boot to: %s	Boot to: %s	Opstarten naar: %s
 Boot to: Rockbox	Boot to: Rockbox	Opstarten naar: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Opstarten naar: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox staat niet op de kaart
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Wacht op het lopende p
 Stop Streaming Services	Stop Streaming Services	Streamingdiensten stoppen
 No %s folder on the card	No %s folder on the card	Geen map %s op de kaart
 CFW. Version	CFW. Version	CFW-versie
+Automatic Uploads	Automatic Uploads	Automatisch uploaden
 Update to %s	Update to %s	Bijwerken naar %s
 Latest firmware installed	Latest firmware installed	Nieuwste firmware geïnstalleerd
 Can't reach GitHub	Can't reach GitHub	GitHub niet bereikbaar
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Verbind met 
 Checked just now	Checked just now	Zojuist gecontroleerd
 Checked %u min ago	Checked %u min ago	%u min geleden gecontroleerd
 Checked %u h ago	Checked %u h ago	%u u geleden gecontroleerd
+Waiting…	Waiting…	Wachten…
 Press again to remove	Press again to remove	Druk nogmaals om te verwijderen
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Start bij het opstarten. Druk nogmaals om te installeren
 %d app can be updated	%d app can be updated	%d app kan worden bijgewerkt
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s staat klaar
 %s removed	%s removed	%s verwijderd
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify-login en -cache gewist
+Also installing %s, which %s needs	Also installing %s, which %s needs	%s wordt ook geïnstalleerd, want %s heeft het nodig
 Stopped checking for updates	Stopped checking for updates	Zoeken naar updates gestopt
 Install Rockbox first	Install Rockbox first	Installeer eerst Rockbox
 Check for Updates	Check for Updates	Controleren op updates
+Update All	Update All	Alles bijwerken
 %d of %d	%d of %d	%d van %d
 Album lyrics	Album lyrics	Albumsongteksten
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB reageert niet meer
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Afspeellijsten selecteren…
 Import Playlists	Import Playlists	Afspeellijsten importeren
 Export	Export	Exporteren
 No other group	No other group	Geen andere groep
+Too many songs to add	Too many songs to add	Te veel nummers om toe te voegen
 Folder not found	Folder not found	Map niet gevonden
 All Songs	All Songs	Alle nummers
 Songs in Album	Songs in Album	Nummers in album
@@ -966,6 +992,7 @@ Rate	Rate	Beoordelen
 Resume	Resume	Hervatten
 View Queue	View Queue	Wachtrij bekijken
 Go to Folder	Go to Folder	Naar map
+Rate Artist	Rate Artist	Artiest beoordelen
 Rate Album	Rate Album	Album beoordelen
 Group by: Folder	Group by: Folder	Groeperen op: Map
 Group by: Album	Group by: Album	Groeperen op: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Niet beoordeeld
 1 Heart	1 Heart	1 hart
 %d Hearts	%d Hearts	%d harten
 %d of 5	%d of 5	%d van 5
+Artist changed	Artist changed	Artiest gewijzigd
 Album changed	Album changed	Album gewijzigd
 Favourite not saved	Favourite not saved	Favoriet niet opgeslagen
 This app has no favourites	This app has no favourites	Deze app heeft geen favorieten
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Niet leuk
 No songs yet	No songs yet	Nog geen nummers
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Houd het hart op Huidig nummer ingedrukt om te beoordelen
 No rated albums yet	No rated albums yet	Nog geen beoordeelde albums
+No rated artists yet	No rated artists yet	Nog geen beoordeelde artiesten
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 keer uploaden mislukt: automatisch uploaden uit
 Upload failed, %d sent	Upload failed, %d sent	Uploaden mislukt, %d verzonden
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles verzonden: %d
 Nothing to upload	Nothing to upload	Niets om te uploaden
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Logins ontbreken: voeg ze weer toe aan .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Logins opgeslagen in %s.\nVan de kaart verwijderen?
+Logins removed from the card	Logins removed from the card	Logins van de kaart verwijderd
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Kan .scrobble.ini niet wijzigen
 Uploading scrobbles	Uploading scrobbles	Scrobbles uploaden
 Already uploading	Already uploading	Uploaden bezig
 Upload failed	Upload failed	Uploaden mislukt
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Beoordeelde albums
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Luisterboeken
 None	None	Geen
+Rated Artists	Rated Artists	Beoordeelde artiesten
 %s is not on the card	%s is not on the card	%s staat niet op de kaart
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan niet vanaf de kaart starten
 Groovebox is not on the card	Groovebox is not on the card	Groovebox staat niet op de kaart

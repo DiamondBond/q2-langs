@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Juegos de la biblioteca
 Library's Apps	Library's Apps	Apps de la biblioteca
 Network settings	Network settings	Ajustes de red
+System settings	System settings	Ajustes del sistema
 Wait until the App Store finishes	Wait until the App Store finishes	Espera a que termine la App Store
 It isn't on the card	It isn't on the card	No está en la tarjeta
 It couldn't start	It couldn't start	No se pudo iniciar
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	No se pudo importar %s
 Playlists updated	Playlists updated	Listas actualizadas
 No memory card	No memory card	No hay tarjeta de memoria
 Games	Games	Juegos
+No games	No games	No hay juegos
 %d update	%d update	%d actualización
 %d updates	%d updates	%d actualizaciones
 INSTALL	INSTALL	INSTALAR
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Orden: Valoración
 Sort: Year	Sort: Year	Orden: Año
 %u song	%u song	%u canción
 %u songs	%u songs	%u canciones
+Also Appears On…	Also Appears On…	También aparece en…
 All albums	All albums	Todos los álbumes
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Preparando portadas… %d/%d
 Update Library first	Update Library first	Primero actualiza la biblioteca
+File not found	File not found	Archivo no encontrado
+Missing	Missing	Falta
 %u Song	%u Song	%u canción
 %u Songs	%u Songs	%u canciones
 %u Album	%u Album	%u álbum
@@ -551,6 +556,18 @@ Configuration	Configuration	Configuración
 Restart to apply?	Restart to apply?	¿Reiniciar para aplicar?
 Restart	Restart	Reiniciar
 Couldn't copy the language	Couldn't copy the language	No se pudo copiar el idioma
+Could not save to this card	Could not save to this card	No se pudo guardar en esta tarjeta
+This code is no longer valid	This code is no longer valid	Este código ya no es válido
+New code	New code	Código nuevo
+Approve access on your phone first	Approve access on your phone first	Primero autoriza el acceso en tu teléfono
+Last.fm link failed	Last.fm link failed	Error al vincular con Last.fm
+Scan and approve on your phone	Scan and approve on your phone	Escanea y autoriza en tu teléfono
+Could not display the code	Could not display the code	No se pudo mostrar el código
+Checking approval	Checking approval	Comprobando la autorización
+Getting Last.fm code	Getting Last.fm code	Obteniendo el código de Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Finalizando la solicitud de Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Comprueba la clave de API y el secreto de Last.fm
+Link Last.fm	Link Last.fm	Vincular Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Demasiadas canciones para mezclar
 Shuffle Songs	Shuffle Songs	Mezclar canciones
 Shuffle Albums	Shuffle Albums	Mezclar álbumes
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Disposición: Vista general
 Background: Cover Colour	Background: Cover Colour	Fondo: Color de portada
 Background: Plain	Background: Plain	Fondo: Liso
 Background: Blurred Cover	Background: Blurred Cover	Fondo: Desenfocado
+Slider: Flat	Slider: Flat	Deslizador: Plano
+Slider: Classic	Slider: Classic	Deslizador: Clásico
+Slider: Off	Slider: Off	Deslizador: Desactivado
 Classic Slider	Classic Slider	Control deslizante clásico
 Shine	Shine	Destello
 Return Unlocks	Return Unlocks	Desbloquear con Atrás
@@ -705,6 +725,7 @@ Controls	Controls	Controles
 Theme	Theme	Tema
 Hide	Hide	Ocultar
 Shortcut	Shortcut	Atajo
+Boot to: %s	Boot to: %s	Arrancar en: %s
 Boot to: Rockbox	Boot to: Rockbox	Arrancar en: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Arrancar en: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox no está en la tarjeta
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Espera a que termine e
 Stop Streaming Services	Stop Streaming Services	Detener servicios de streaming
 No %s folder on the card	No %s folder on the card	No hay carpeta %s en la tarjeta
 CFW. Version	CFW. Version	Versión CFW
+Automatic Uploads	Automatic Uploads	Envíos automáticos
 Update to %s	Update to %s	Actualizar a %s
 Latest firmware installed	Latest firmware installed	Ya tienes el último firmware
 Can't reach GitHub	Can't reach GitHub	No se puede conectar con GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Conéctate a
 Checked just now	Checked just now	Comprobado ahora mismo
 Checked %u min ago	Checked %u min ago	Comprobado hace %u min
 Checked %u h ago	Checked %u h ago	Comprobado hace %u h
+Waiting…	Waiting…	Esperando…
 Press again to remove	Press again to remove	Pulsa otra vez para quitar
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Se inicia al encender. Pulsa otra vez para instalar
 %d app can be updated	%d app can be updated	Se puede actualizar %d app
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s está listo
 %s removed	%s removed	%s quitado
 Spotify's login and cache erased	Spotify's login and cache erased	Acceso y caché de Spotify borrados
+Also installing %s, which %s needs	Also installing %s, which %s needs	También se instala %s, que %s necesita
 Stopped checking for updates	Stopped checking for updates	Comprobación de actualizaciones detenida
 Install Rockbox first	Install Rockbox first	Instala primero Rockbox
 Check for Updates	Check for Updates	Buscar actualizaciones
+Update All	Update All	Actualizar todo
 %d of %d	%d of %d	%d de %d
 Album lyrics	Album lyrics	Letras del álbum
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB dejó de responder
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Seleccionar listas…
 Import Playlists	Import Playlists	Importar listas
 Export	Export	Exportar
 No other group	No other group	No hay otro grupo
+Too many songs to add	Too many songs to add	Demasiadas canciones para añadir
 Folder not found	Folder not found	Carpeta no encontrada
 All Songs	All Songs	Todas las canciones
 Songs in Album	Songs in Album	Canciones del álbum
@@ -966,6 +992,7 @@ Rate	Rate	Valorar
 Resume	Resume	Reanudar
 View Queue	View Queue	Ver cola
 Go to Folder	Go to Folder	Ir a la carpeta
+Rate Artist	Rate Artist	Valorar artista
 Rate Album	Rate Album	Valorar álbum
 Group by: Folder	Group by: Folder	Agrupar por: Carpeta
 Group by: Album	Group by: Album	Agrupar por: Álbum
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Sin valorar
 1 Heart	1 Heart	1 corazón
 %d Hearts	%d Hearts	%d corazones
 %d of 5	%d of 5	%d de 5
+Artist changed	Artist changed	Artista cambiado
 Album changed	Album changed	Álbum cambiado
 Favourite not saved	Favourite not saved	No se guardó el favorito
 This app has no favourites	This app has no favourites	Esta app no tiene favoritos
@@ -1010,9 +1038,15 @@ Disliked	Disliked	No me gustan
 No songs yet	No songs yet	Aún no hay canciones
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Mantén pulsado el corazón en Reproduciendo para valorar
 No rated albums yet	No rated albums yet	Aún no hay álbumes valorados
+No rated artists yet	No rated artists yet	Aún no hay artistas valorados
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 envíos fallidos: envíos automáticos desactivados
 Upload failed, %d sent	Upload failed, %d sent	Error al enviar, %d enviados
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles enviados: %d
 Nothing to upload	Nothing to upload	Nada que enviar
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Faltan los datos de acceso: vuelve a añadirlos en .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Datos de acceso guardados en %s.\n¿Quitarlos de la tarjeta?
+Logins removed from the card	Logins removed from the card	Datos de acceso quitados de la tarjeta
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	No se pudo modificar .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Enviando scrobbles
 Already uploading	Already uploading	Ya se está enviando
 Upload failed	Upload failed	Error al enviar
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Álbumes valorados
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Audiolibros
 None	None	Ninguno
+Rated Artists	Rated Artists	Artistas valorados
 %s is not on the card	%s is not on the card	%s no está en la tarjeta
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox no puede iniciarse desde la tarjeta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox no está en la tarjeta

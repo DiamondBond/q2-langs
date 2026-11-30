@@ -395,6 +395,7 @@ Streaming	Streaming	Akış
 Library's Games	Library's Games	Kitaplık → Oyunlar
 Library's Apps	Library's Apps	Kitaplık → Uygulamalar
 Network settings	Network settings	Ağ ayarları
+System settings	System settings	Sistem ayarları
 Wait until the App Store finishes	Wait until the App Store finishes	App Store bitene kadar bekleyin
 It isn't on the card	It isn't on the card	Kartta yok
 It couldn't start	It couldn't start	Başlatılamadı
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	%s içe aktarılamadı
 Playlists updated	Playlists updated	Çalma listeleri güncellendi
 No memory card	No memory card	Hafıza kartı yok
 Games	Games	Oyunlar
+No games	No games	Oyun yok
 %d update	%d update	%d güncelleme
 %d updates	%d updates	%d güncelleme
 INSTALL	INSTALL	YÜKLE
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Sıralama: Puan
 Sort: Year	Sort: Year	Sıralama: Yıl
 %u song	%u song	%u şarkı
 %u songs	%u songs	%u şarkı
+Also Appears On…	Also Appears On…	Yer aldığı diğer albümler…
 All albums	All albums	Tüm albümler
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Kapaklar hazırlanıyor… %d/%d
 Update Library first	Update Library first	Önce kitaplığı güncelleyin
+File not found	File not found	Dosya bulunamadı
+Missing	Missing	Eksik
 %u Song	%u Song	%u şarkı
 %u Songs	%u Songs	%u şarkı
 %u Album	%u Album	%u albüm
@@ -551,6 +556,18 @@ Configuration	Configuration	Yapılandırma
 Restart to apply?	Restart to apply?	Yeniden başlatılsın mı?
 Restart	Restart	Yeniden başlat
 Couldn't copy the language	Couldn't copy the language	Dil kopyalanamadı
+Could not save to this card	Could not save to this card	Bu karta kaydedilemedi
+This code is no longer valid	This code is no longer valid	Bu kod artık geçerli değil
+New code	New code	Yeni kod
+Approve access on your phone first	Approve access on your phone first	Önce telefonunuzda erişime izin verin
+Last.fm link failed	Last.fm link failed	Last.fm bağlantısı kurulamadı
+Scan and approve on your phone	Scan and approve on your phone	Telefonunuzda tarayıp onaylayın
+Could not display the code	Could not display the code	Kod gösterilemedi
+Checking approval	Checking approval	Onay denetleniyor
+Getting Last.fm code	Getting Last.fm code	Last.fm kodu alınıyor
+Finishing Last.fm request	Finishing Last.fm request	Last.fm isteği tamamlanıyor
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Last.fm API anahtarını ve gizli anahtarı denetleyin
+Link Last.fm	Link Last.fm	Last.fm'i bağla
 Too many songs to shuffle	Too many songs to shuffle	Karıştırmak için çok fazla şarkı var
 Shuffle Songs	Shuffle Songs	Şarkıları karıştır
 Shuffle Albums	Shuffle Albums	Albümleri karıştır
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Düzen: Genel bakış
 Background: Cover Colour	Background: Cover Colour	Arka plan: Kapak rengi
 Background: Plain	Background: Plain	Arka plan: Düz
 Background: Blurred Cover	Background: Blurred Cover	Arka plan: Bulanık kapak
+Slider: Flat	Slider: Flat	Kaydırıcı: Düz
+Slider: Classic	Slider: Classic	Kaydırıcı: Klasik
+Slider: Off	Slider: Off	Kaydırıcı: Kapalı
 Classic Slider	Classic Slider	Klasik kaydırıcı
 Shine	Shine	Parıltı
 Return Unlocks	Return Unlocks	Geri tuşu kilidi açar
@@ -705,6 +725,7 @@ Controls	Controls	Denetimler
 Theme	Theme	Tema
 Hide	Hide	Gizle
 Shortcut	Shortcut	Kısayol
+Boot to: %s	Boot to: %s	Açılış: %s
 Boot to: Rockbox	Boot to: Rockbox	Açılış: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Açılış: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox kartta yok
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Devam edeni bekleyin
 Stop Streaming Services	Stop Streaming Services	Akış hizmetlerini durdur
 No %s folder on the card	No %s folder on the card	Kartta %s klasörü yok
 CFW. Version	CFW. Version	CFW sürümü
+Automatic Uploads	Automatic Uploads	Otomatik gönderim
 Update to %s	Update to %s	Güncelle: %s
 Latest firmware installed	Latest firmware installed	En son bellenim yüklü
 Can't reach GitHub	Can't reach GitHub	GitHub'a ulaşılamıyor
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Listeyi yük
 Checked just now	Checked just now	Az önce denetlendi
 Checked %u min ago	Checked %u min ago	%u dk önce denetlendi
 Checked %u h ago	Checked %u h ago	%u sa önce denetlendi
+Waiting…	Waiting…	Bekliyor…
 Press again to remove	Press again to remove	Kaldırmak için yeniden basın
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Açılışta başlar. Yüklemek için yeniden basın
 %d app can be updated	%d app can be updated	%d uygulama güncellenebilir
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s hazır
 %s removed	%s removed	%s kaldırıldı
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify girişi ve önbelleği silindi
+Also installing %s, which %s needs	Also installing %s, which %s needs	Ayrıca %s yükleniyor, çünkü %s buna ihtiyaç duyuyor
 Stopped checking for updates	Stopped checking for updates	Güncelleme denetimi durduruldu
 Install Rockbox first	Install Rockbox first	Önce Rockbox'ı yükleyin
 Check for Updates	Check for Updates	Güncellemeleri denetle
+Update All	Update All	Tümünü güncelle
 %d of %d	%d of %d	%d / %d
 Album lyrics	Album lyrics	Albüm sözleri
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB yanıt vermeyi bıraktı
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Çalma listesi seç…
 Import Playlists	Import Playlists	Çalma listelerini içe aktar
 Export	Export	Dışa aktar
 No other group	No other group	Başka grup yok
+Too many songs to add	Too many songs to add	Eklemek için çok fazla şarkı var
 Folder not found	Folder not found	Klasör bulunamadı
 All Songs	All Songs	Tüm şarkılar
 Songs in Album	Songs in Album	Albümdeki şarkılar
@@ -966,6 +992,7 @@ Rate	Rate	Puanla
 Resume	Resume	Devam et
 View Queue	View Queue	Sırayı göster
 Go to Folder	Go to Folder	Klasöre git
+Rate Artist	Rate Artist	Sanatçıyı puanla
 Rate Album	Rate Album	Albümü puanla
 Group by: Folder	Group by: Folder	Grupla: Klasör
 Group by: Album	Group by: Album	Grupla: Albüm
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Puansız
 1 Heart	1 Heart	1 kalp
 %d Hearts	%d Hearts	%d kalp
 %d of 5	%d of 5	%d / 5
+Artist changed	Artist changed	Sanatçı değişti
 Album changed	Album changed	Albüm değişti
 Favourite not saved	Favourite not saved	Favori kaydedilmedi
 This app has no favourites	This app has no favourites	Bu uygulamada favori yok
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Beğenilmeyenler
 No songs yet	No songs yet	Henüz şarkı yok
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Puanlamak için Şimdi çalıyor ekranında kalbi basılı tutun
 No rated albums yet	No rated albums yet	Henüz puanlanmış albüm yok
+No rated artists yet	No rated artists yet	Henüz puanlanmış sanatçı yok
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 gönderim başarısız: otomatik gönderim kapalı
 Upload failed, %d sent	Upload failed, %d sent	Gönderilemedi, %d gönderildi
 Scrobbles sent: %d	Scrobbles sent: %d	Gönderilen scrobble: %d
 Nothing to upload	Nothing to upload	Gönderilecek bir şey yok
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Giriş bilgileri eksik: .scrobble.ini dosyasına yeniden ekleyin
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Giriş bilgileri %s uygulamasına kaydedildi.\nKarttan kaldırılsın mı?
+Logins removed from the card	Logins removed from the card	Giriş bilgileri karttan kaldırıldı
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	.scrobble.ini değiştirilemedi
 Uploading scrobbles	Uploading scrobbles	Scrobble'lar gönderiliyor
 Already uploading	Already uploading	Zaten gönderiliyor
 Upload failed	Upload failed	Gönderilemedi
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Puanlanan albümler
 Podcasts	Podcasts	Podcast'ler
 Audiobooks	Audiobooks	Sesli kitaplar
 None	None	Yok
+Rated Artists	Rated Artists	Puanlanan sanatçılar
 %s is not on the card	%s is not on the card	%s kartta yok
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox karttan başlatılamıyor
 Groovebox is not on the card	Groovebox is not on the card	Groovebox kartta yok

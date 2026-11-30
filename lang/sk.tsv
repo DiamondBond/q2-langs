@@ -395,6 +395,7 @@ Streaming	Streaming	Streamovanie
 Library's Games	Library's Games	Hry v knižnici
 Library's Apps	Library's Apps	Aplikácie v knižnici
 Network settings	Network settings	Nastavenia siete
+System settings	System settings	Nastavenia systému
 Wait until the App Store finishes	Wait until the App Store finishes	Počkajte, kým App Store skončí
 It isn't on the card	It isn't on the card	Nie je na karte
 It couldn't start	It couldn't start	Nepodarilo sa spustiť
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Nepodarilo sa importovať: %s
 Playlists updated	Playlists updated	Playlisty boli aktualizované
 No memory card	No memory card	Žiadna pamäťová karta
 Games	Games	Hry
+No games	No games	Žiadne hry
 %d update	%d update	%d aktualizácia
 %d updates	%d updates	Aktualizácie: %d
 INSTALL	INSTALL	NAINŠTALOVAŤ
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Zoradiť: Hodnotenie
 Sort: Year	Sort: Year	Zoradiť: Rok
 %u song	%u song	%u skladba
 %u songs	%u songs	Skladby: %u
+Also Appears On…	Also Appears On…	Objavuje sa aj na…
 All albums	All albums	Všetky albumy
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Pripravujú sa obaly… %d/%d
 Update Library first	Update Library first	Najprv aktualizujte knižnicu
+File not found	File not found	Súbor sa nenašiel
+Missing	Missing	Chýba
 %u Song	%u Song	%u skladba
 %u Songs	%u Songs	Skladby: %u
 %u Album	%u Album	%u album
@@ -551,6 +556,18 @@ Configuration	Configuration	Konfigurácia
 Restart to apply?	Restart to apply?	Reštartovať a použiť?
 Restart	Restart	Reštartovať
 Couldn't copy the language	Couldn't copy the language	Jazyk sa nepodarilo skopírovať
+Could not save to this card	Could not save to this card	Na túto kartu sa nedá uložiť
+This code is no longer valid	This code is no longer valid	Tento kód už nie je platný
+New code	New code	Nový kód
+Approve access on your phone first	Approve access on your phone first	Najprv v telefóne potvrďte prístup
+Last.fm link failed	Last.fm link failed	Prepojenie s Last.fm zlyhalo
+Scan and approve on your phone	Scan and approve on your phone	Naskenujte kód a potvrďte v telefóne
+Could not display the code	Could not display the code	Kód sa nedá zobraziť
+Checking approval	Checking approval	Kontrola potvrdenia
+Getting Last.fm code	Getting Last.fm code	Získavanie kódu Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Dokončovanie požiadavky Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Skontrolujte kľúč API a tajný kľúč Last.fm
+Link Last.fm	Link Last.fm	Prepojiť s Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Príliš veľa skladieb na premiešanie
 Shuffle Songs	Shuffle Songs	Premiešať skladby
 Shuffle Albums	Shuffle Albums	Premiešať albumy
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Rozloženie: Prehľad
 Background: Cover Colour	Background: Cover Colour	Pozadie: Farba obalu
 Background: Plain	Background: Plain	Pozadie: Jednoduché
 Background: Blurred Cover	Background: Blurred Cover	Pozadie: Rozmazané
+Slider: Flat	Slider: Flat	Posúvač: Plochý
+Slider: Classic	Slider: Classic	Posúvač: Klasický
+Slider: Off	Slider: Off	Posúvač: Vyp.
 Classic Slider	Classic Slider	Klasický posúvač
 Shine	Shine	Lesk
 Return Unlocks	Return Unlocks	Späť odomyká
@@ -705,6 +725,7 @@ Controls	Controls	Ovládanie
 Theme	Theme	Téma
 Hide	Hide	Skryť
 Shortcut	Shortcut	Skratka
+Boot to: %s	Boot to: %s	Spustiť: %s
 Boot to: Rockbox	Boot to: Rockbox	Spustiť: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Spustiť: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox nie je na karte
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Počkajte na prebiehaj
 Stop Streaming Services	Stop Streaming Services	Zastaviť služby streamovania
 No %s folder on the card	No %s folder on the card	Na karte nie je priečinok %s
 CFW. Version	CFW. Version	Verzia CFW
+Automatic Uploads	Automatic Uploads	Odosielať automaticky
 Update to %s	Update to %s	Aktualizovať na %s
 Latest firmware installed	Latest firmware installed	Máte najnovší firmvér
 Can't reach GitHub	Can't reach GitHub	GitHub je nedostupný
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Zoznam nač�
 Checked just now	Checked just now	Práve skontrolované
 Checked %u min ago	Checked %u min ago	Skontrolované pred %u min
 Checked %u h ago	Checked %u h ago	Skontrolované pred %u h
+Waiting…	Waiting…	Čaká sa…
 Press again to remove	Press again to remove	Odstránite opätovným stlačením
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Spúšťa sa so zapnutím. Nainštalujete opätovným stlačením
 %d app can be updated	%d app can be updated	%d aplikácia na aktualizáciu
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s je pripravené
 %s removed	%s removed	%s odstránené
 Spotify's login and cache erased	Spotify's login and cache erased	Prihlásenie a vyrovnávacia pamäť Spotify boli odstránené
+Also installing %s, which %s needs	Also installing %s, which %s needs	Inštaluje sa aj aplikácia %s, ktorú potrebuje %s
 Stopped checking for updates	Stopped checking for updates	Kontrola aktualizácií zastavená
 Install Rockbox first	Install Rockbox first	Najprv nainštalujte Rockbox
 Check for Updates	Check for Updates	Skontrolovať aktualizácie
+Update All	Update All	Aktualizovať všetko
 %d of %d	%d of %d	%d z %d
 Album lyrics	Album lyrics	Texty albumu
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB prestal odpovedať
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Vybrať playlisty…
 Import Playlists	Import Playlists	Importovať playlisty
 Export	Export	Exportovať
 No other group	No other group	Žiadna iná skupina
+Too many songs to add	Too many songs to add	Príliš veľa skladieb na pridanie
 Folder not found	Folder not found	Priečinok sa nenašiel
 All Songs	All Songs	Všetky skladby
 Songs in Album	Songs in Album	Skladby v albume
@@ -966,6 +992,7 @@ Rate	Rate	Ohodnotiť
 Resume	Resume	Pokračovať
 View Queue	View Queue	Zobraziť poradie
 Go to Folder	Go to Folder	Prejsť na priečinok
+Rate Artist	Rate Artist	Ohodnotiť interpreta
 Rate Album	Rate Album	Ohodnotiť album
 Group by: Folder	Group by: Folder	Zoskupiť podľa: Priečinok
 Group by: Album	Group by: Album	Zoskupiť podľa: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Bez hodnotenia
 1 Heart	1 Heart	1 srdce
 %d Hearts	%d Hearts	Srdcia: %d
 %d of 5	%d of 5	%d z 5
+Artist changed	Artist changed	Interpret sa zmenil
 Album changed	Album changed	Album sa zmenil
 Favourite not saved	Favourite not saved	Obľúbená položka sa neuložila
 This app has no favourites	This app has no favourites	Táto aplikácia nemá obľúbené
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Neobľúbené
 No songs yet	No songs yet	Zatiaľ žiadne skladby
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Hodnotiť môžete podržaním srdca v Práve hrá
 No rated albums yet	No rated albums yet	Zatiaľ žiadne hodnotené albumy
+No rated artists yet	No rated artists yet	Zatiaľ žiadni hodnotení interpreti
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 odoslania zlyhali: automatické odosielanie vypnuté
 Upload failed, %d sent	Upload failed, %d sent	Odoslanie zlyhalo, odoslané: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Odoslané scrobbly: %d
 Nothing to upload	Nothing to upload	Nič na odoslanie
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Chýbajú prihlasovacie údaje: vráťte ich do .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Prihlasovacie údaje sú uložené v aplikácii %s.\nOdstrániť ich z karty?
+Logins removed from the card	Logins removed from the card	Prihlasovacie údaje odstránené z karty
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nepodarilo sa zmeniť .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Odosielajú sa scrobbly
 Already uploading	Already uploading	Odosielanie už prebieha
 Upload failed	Upload failed	Odoslanie zlyhalo
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Hodnotené albumy
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audioknihy
 None	None	Žiadna
+Rated Artists	Rated Artists	Hodnotení interpreti
 %s is not on the card	%s is not on the card	%s nie je na karte
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox sa nedá spustiť z karty
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nie je na karte

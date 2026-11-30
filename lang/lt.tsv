@@ -395,6 +395,7 @@ Streaming	Streaming	Srautinis perdavimas
 Library's Games	Library's Games	Bibliotekos žaidimai
 Library's Apps	Library's Apps	Bibliotekos programos
 Network settings	Network settings	Tinklo nustatymai
+System settings	System settings	Sistemos nustatymai
 Wait until the App Store finishes	Wait until the App Store finishes	Palaukite, kol App Store baigs darbą
 It isn't on the card	It isn't on the card	Jos nėra kortelėje
 It couldn't start	It couldn't start	Nepavyko paleisti
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	Nepavyko importuoti: %s
 Playlists updated	Playlists updated	Grojaraščiai atnaujinti
 No memory card	No memory card	Nėra atminties kortelės
 Games	Games	Žaidimai
+No games	No games	Žaidimų nėra
 %d update	%d update	%d naujinimas
 %d updates	%d updates	Naujinimų: %d
 INSTALL	INSTALL	ĮDIEGTI
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Rikiuoti: įvertinimas
 Sort: Year	Sort: Year	Rikiuoti: metai
 %u song	%u song	%u daina
 %u songs	%u songs	Dainų: %u
+Also Appears On…	Also Appears On…	Taip pat dalyvauja…
 All albums	All albums	Visi albumai
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Ruošiami viršeliai… %d/%d
 Update Library first	Update Library first	Pirmiausia atnaujinkite biblioteką
+File not found	File not found	Failas nerastas
+Missing	Missing	Trūksta
 %u Song	%u Song	%u daina
 %u Songs	%u Songs	Dainų: %u
 %u Album	%u Album	%u albumas
@@ -551,6 +556,18 @@ Configuration	Configuration	Konfigūracija
 Restart to apply?	Restart to apply?	Paleisti iš naujo ir pritaikyti?
 Restart	Restart	Paleisti iš naujo
 Couldn't copy the language	Couldn't copy the language	Nepavyko nukopijuoti kalbos
+Could not save to this card	Could not save to this card	Nepavyko įrašyti į šią kortelę
+This code is no longer valid	This code is no longer valid	Šis kodas nebegalioja
+New code	New code	Naujas kodas
+Approve access on your phone first	Approve access on your phone first	Pirmiausia telefone patvirtinkite prieigą
+Last.fm link failed	Last.fm link failed	Nepavyko susieti su Last.fm
+Scan and approve on your phone	Scan and approve on your phone	Nuskaitykite ir patvirtinkite telefone
+Could not display the code	Could not display the code	Nepavyko parodyti kodo
+Checking approval	Checking approval	Tikrinamas patvirtinimas
+Getting Last.fm code	Getting Last.fm code	Gaunamas Last.fm kodas
+Finishing Last.fm request	Finishing Last.fm request	Užbaigiama Last.fm užklausa
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Patikrinkite Last.fm API raktą ir paslaptį
+Link Last.fm	Link Last.fm	Susieti su Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Per daug dainų maišymui
 Shuffle Songs	Shuffle Songs	Maišyti dainas
 Shuffle Albums	Shuffle Albums	Maišyti albumus
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Išdėstymas: apžvalga
 Background: Cover Colour	Background: Cover Colour	Fonas: viršelio spalva
 Background: Plain	Background: Plain	Fonas: paprastas
 Background: Blurred Cover	Background: Blurred Cover	Fonas: neryškus
+Slider: Flat	Slider: Flat	Slankiklis: plokščias
+Slider: Classic	Slider: Classic	Slankiklis: klasikinis
+Slider: Off	Slider: Off	Slankiklis: išjungtas
 Classic Slider	Classic Slider	Klasikinis slankiklis
 Shine	Shine	Blizgesys
 Return Unlocks	Return Unlocks	„Atgal“ atrakina
@@ -705,6 +725,7 @@ Controls	Controls	Valdymas
 Theme	Theme	Tema
 Hide	Hide	Slėpti
 Shortcut	Shortcut	Nuoroda
+Boot to: %s	Boot to: %s	Paleisti: %s
 Boot to: Rockbox	Boot to: Rockbox	Paleisti: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Paleisti: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox nėra kortelėje
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Palaukite, kol baigsis
 Stop Streaming Services	Stop Streaming Services	Sustabdyti srautinio perdavimo paslaugas
 No %s folder on the card	No %s folder on the card	Kortelėje nėra aplanko %s
 CFW. Version	CFW. Version	CFW versija
+Automatic Uploads	Automatic Uploads	Automatinis siuntimas
 Update to %s	Update to %s	Atnaujinti iki %s
 Latest firmware installed	Latest firmware installed	Įdiegta naujausia programinė įranga
 Can't reach GitHub	Can't reach GitHub	Nepavyksta pasiekti GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Prisijunkite
 Checked just now	Checked just now	Patikrinta ką tik
 Checked %u min ago	Checked %u min ago	Patikrinta prieš %u min.
 Checked %u h ago	Checked %u h ago	Patikrinta prieš %u val.
+Waiting…	Waiting…	Laukiama…
 Press again to remove	Press again to remove	Spauskite dar kartą, kad pašalintumėte
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Paleidžiama įjungus. Spauskite dar kartą, kad įdiegtumėte
 %d app can be updated	%d app can be updated	Galima atnaujinti %d programą
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s paruošta
 %s removed	%s removed	%s pašalinta
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify prisijungimas ir talpykla ištrinti
+Also installing %s, which %s needs	Also installing %s, which %s needs	Taip pat diegiama programa %s, reikalinga programai %s
 Stopped checking for updates	Stopped checking for updates	Naujinimų tikrinimas sustabdytas
 Install Rockbox first	Install Rockbox first	Pirmiausia įdiekite Rockbox
 Check for Updates	Check for Updates	Tikrinti naujinimus
+Update All	Update All	Naujinti viską
 %d of %d	%d of %d	%d iš %d
 Album lyrics	Album lyrics	Albumo žodžiai
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB nustojo atsakyti
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Pasirinkti grojaraščius…
 Import Playlists	Import Playlists	Importuoti grojaraščius
 Export	Export	Eksportuoti
 No other group	No other group	Kitos grupės nėra
+Too many songs to add	Too many songs to add	Per daug dainų pridėti
 Folder not found	Folder not found	Aplankas nerastas
 All Songs	All Songs	Visos dainos
 Songs in Album	Songs in Album	Albumo dainos
@@ -966,6 +992,7 @@ Rate	Rate	Įvertinti
 Resume	Resume	Tęsti
 View Queue	View Queue	Rodyti eilę
 Go to Folder	Go to Folder	Eiti į aplanką
+Rate Artist	Rate Artist	Įvertinti atlikėją
 Rate Album	Rate Album	Įvertinti albumą
 Group by: Folder	Group by: Folder	Grupuoti pagal: aplankas
 Group by: Album	Group by: Album	Grupuoti pagal: albumas
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Neįvertinta
 1 Heart	1 Heart	1 širdis
 %d Hearts	%d Hearts	Širdžių: %d
 %d of 5	%d of 5	%d iš 5
+Artist changed	Artist changed	Atlikėjas pasikeitė
 Album changed	Album changed	Albumas pasikeitė
 Favourite not saved	Favourite not saved	Mėgstamiausias neišsaugotas
 This app has no favourites	This app has no favourites	Ši programa neturi mėgstamiausių
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Nepatikę
 No songs yet	No songs yet	Dainų dar nėra
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Norėdami įvertinti, palaikykite širdelę ekrane „Groja dabar“
 No rated albums yet	No rated albums yet	Įvertintų albumų dar nėra
+No rated artists yet	No rated artists yet	Įvertintų atlikėjų dar nėra
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	Nepavyko išsiųsti 3 kartus: automatinis siuntimas išjungtas
 Upload failed, %d sent	Upload failed, %d sent	Nepavyko išsiųsti, išsiųsta: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Išsiųsta scrobblų: %d
 Nothing to upload	Nothing to upload	Nėra ko siųsti
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Trūksta prisijungimo duomenų: grąžinkite juos į .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Prisijungimo duomenys išsaugoti programoje %s.\nPašalinti juos iš kortelės?
+Logins removed from the card	Logins removed from the card	Prisijungimo duomenys pašalinti iš kortelės
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nepavyko pakeisti .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Siunčiami scrobblai
 Already uploading	Already uploading	Jau siunčiama
 Upload failed	Upload failed	Nepavyko išsiųsti
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Įvertinti albumai
 Podcasts	Podcasts	Tinklalaidės
 Audiobooks	Audiobooks	Audioknygos
 None	None	Nėra
+Rated Artists	Rated Artists	Įvertinti atlikėjai
 %s is not on the card	%s is not on the card	%s nėra kortelėje
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox negali pasileisti iš kortelės
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nėra kortelėje

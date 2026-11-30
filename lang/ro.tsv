@@ -395,6 +395,7 @@ Streaming	Streaming	Streaming
 Library's Games	Library's Games	Jocuri din bibliotecă
 Library's Apps	Library's Apps	Aplicaţii din bibliotecă
 Network settings	Network settings	Setări de reţea
+System settings	System settings	Setări de sistem
 Wait until the App Store finishes	Wait until the App Store finishes	Aşteptaţi să se termine App Store
 It isn't on the card	It isn't on the card	Nu este pe card
 It couldn't start	It couldn't start	Nu a putut porni
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	%s nu a putut fi importat
 Playlists updated	Playlists updated	Playlisturi actualizate
 No memory card	No memory card	Niciun card de memorie
 Games	Games	Jocuri
+No games	No games	Niciun joc
 %d update	%d update	%d actualizare
 %d updates	%d updates	Actualizări: %d
 INSTALL	INSTALL	INSTALEAZĂ
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	Sortare: Evaluare
 Sort: Year	Sort: Year	Sortare: An
 %u song	%u song	%u melodie
 %u songs	%u songs	Melodii: %u
+Also Appears On…	Also Appears On…	Apare şi pe…
 All albums	All albums	Toate albumele
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Se pregătesc copertele… %d/%d
 Update Library first	Update Library first	Actualizaţi mai întâi biblioteca
+File not found	File not found	Fişier negăsit
+Missing	Missing	Lipsă
 %u Song	%u Song	%u Melodie
 %u Songs	%u Songs	Melodii: %u
 %u Album	%u Album	%u Album
@@ -551,6 +556,18 @@ Configuration	Configuration	Configurare
 Restart to apply?	Restart to apply?	Reporniţi pentru a aplica?
 Restart	Restart	Reporneşte
 Couldn't copy the language	Couldn't copy the language	Limba nu a putut fi copiată
+Could not save to this card	Could not save to this card	Nu s-a putut salva pe acest card
+This code is no longer valid	This code is no longer valid	Acest cod nu mai este valid
+New code	New code	Cod nou
+Approve access on your phone first	Approve access on your phone first	Mai întâi aprobaţi accesul pe telefon
+Last.fm link failed	Last.fm link failed	Conectarea la Last.fm a eşuat
+Scan and approve on your phone	Scan and approve on your phone	Scanaţi şi aprobaţi pe telefon
+Could not display the code	Could not display the code	Codul nu a putut fi afişat
+Checking approval	Checking approval	Se verifică aprobarea
+Getting Last.fm code	Getting Last.fm code	Se obţine codul Last.fm
+Finishing Last.fm request	Finishing Last.fm request	Se finalizează cererea Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	Verificaţi cheia API şi secretul Last.fm
+Link Last.fm	Link Last.fm	Conectează Last.fm
 Too many songs to shuffle	Too many songs to shuffle	Prea multe melodii de amestecat
 Shuffle Songs	Shuffle Songs	Amestecă melodiile
 Shuffle Albums	Shuffle Albums	Amestecă albumele
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	Aspect: Panoramă
 Background: Cover Colour	Background: Cover Colour	Fundal: Culoare copertă
 Background: Plain	Background: Plain	Fundal: Simplu
 Background: Blurred Cover	Background: Blurred Cover	Fundal: Estompat
+Slider: Flat	Slider: Flat	Glisor: Plat
+Slider: Classic	Slider: Classic	Glisor: Clasic
+Slider: Off	Slider: Off	Glisor: Oprit
 Classic Slider	Classic Slider	Glisor clasic
 Shine	Shine	Strălucire
 Return Unlocks	Return Unlocks	Deblochează cu Înapoi
@@ -705,6 +725,7 @@ Controls	Controls	Comenzi
 Theme	Theme	Temă
 Hide	Hide	Ascunde
 Shortcut	Shortcut	Comandă rapidă
+Boot to: %s	Boot to: %s	Pornire în: %s
 Boot to: Rockbox	Boot to: Rockbox	Pornire în: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Pornire în: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox nu este pe card
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	Aşteptaţi-l pe cel �
 Stop Streaming Services	Stop Streaming Services	Opreşte serviciile de streaming
 No %s folder on the card	No %s folder on the card	Niciun dosar %s pe card
 CFW. Version	CFW. Version	Versiune CFW
+Automatic Uploads	Automatic Uploads	Trimiteri automate
 Update to %s	Update to %s	Actualizare la %s
 Latest firmware installed	Latest firmware installed	Firmware la zi
 Can't reach GitHub	Can't reach GitHub	GitHub nu poate fi contactat
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Conectaţi-v
 Checked just now	Checked just now	Verificat chiar acum
 Checked %u min ago	Checked %u min ago	Verificat acum %u min
 Checked %u h ago	Checked %u h ago	Verificat acum %u h
+Waiting…	Waiting…	Se aşteaptă…
 Press again to remove	Press again to remove	Apăsaţi din nou pentru a elimina
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	Porneşte la pornirea dispozitivului. Apăsaţi din nou pentru a instala
 %d app can be updated	%d app can be updated	%d aplicaţie poate fi actualizată
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s este gata
 %s removed	%s removed	%s eliminat
 Spotify's login and cache erased	Spotify's login and cache erased	Autentificarea şi cache-ul Spotify au fost şterse
+Also installing %s, which %s needs	Also installing %s, which %s needs	Se instalează şi %s, de care are nevoie %s
 Stopped checking for updates	Stopped checking for updates	Verificarea actualizărilor s-a oprit
 Install Rockbox first	Install Rockbox first	Instalaţi mai întâi Rockbox
 Check for Updates	Check for Updates	Caută actualizări
+Update All	Update All	Actualizează tot
 %d of %d	%d of %d	%d din %d
 Album lyrics	Album lyrics	Versuri album
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB nu mai răspunde
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	Alege playlisturi…
 Import Playlists	Import Playlists	Importă playlisturi
 Export	Export	Exportă
 No other group	No other group	Niciun alt grup
+Too many songs to add	Too many songs to add	Prea multe melodii de adăugat
 Folder not found	Folder not found	Dosar negăsit
 All Songs	All Songs	Toate melodiile
 Songs in Album	Songs in Album	Melodii din album
@@ -966,6 +992,7 @@ Rate	Rate	Evaluează
 Resume	Resume	Reia
 View Queue	View Queue	Vezi coada
 Go to Folder	Go to Folder	Mergi la dosar
+Rate Artist	Rate Artist	Evaluează artistul
 Rate Album	Rate Album	Evaluează albumul
 Group by: Folder	Group by: Folder	Grupează după: Dosar
 Group by: Album	Group by: Album	Grupează după: Album
@@ -1000,6 +1027,7 @@ Unrated	Unrated	Neevaluat
 1 Heart	1 Heart	1 inimă
 %d Hearts	%d Hearts	Inimi: %d
 %d of 5	%d of 5	%d din 5
+Artist changed	Artist changed	Artist schimbat
 Album changed	Album changed	Album schimbat
 Favourite not saved	Favourite not saved	Favoritul nu a fost salvat
 This app has no favourites	This app has no favourites	Această aplicaţie nu are favorite
@@ -1010,9 +1038,15 @@ Disliked	Disliked	Neapreciate
 No songs yet	No songs yet	Nicio melodie încă
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Ţineţi apăsată inima din Se redă acum pentru a evalua
 No rated albums yet	No rated albums yet	Niciun album evaluat încă
+No rated artists yet	No rated artists yet	Niciun artist evaluat încă
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 trimiteri eşuate: trimiteri automate oprite
 Upload failed, %d sent	Upload failed, %d sent	Trimitere eşuată, %d trimise
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobble-uri trimise: %d
 Nothing to upload	Nothing to upload	Nimic de trimis
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	Lipsesc datele de autentificare: adăugaţi-le din nou în .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	Datele de autentificare sunt salvate în %s.\nLe eliminaţi de pe card?
+Logins removed from the card	Logins removed from the card	Datele de autentificare au fost eliminate de pe card
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nu s-a putut modifica .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	Se trimit scrobble-urile
 Already uploading	Already uploading	Se trimite deja
 Upload failed	Upload failed	Trimitere eşuată
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	Albume evaluate
 Podcasts	Podcasts	Podcasturi
 Audiobooks	Audiobooks	Cărţi audio
 None	None	Niciuna
+Rated Artists	Rated Artists	Artişti evaluaţi
 %s is not on the card	%s is not on the card	%s nu este pe card
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nu poate porni de pe card
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nu este pe card

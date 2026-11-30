@@ -395,6 +395,7 @@ Streaming	Streaming	البث
 Library's Games	Library's Games	ألعاب المكتبة
 Library's Apps	Library's Apps	تطبيقات المكتبة
 Network settings	Network settings	إعدادات الشبكة
+System settings	System settings	إعدادات النظام
 Wait until the App Store finishes	Wait until the App Store finishes	انتظر حتى ينتهي App Store
 It isn't on the card	It isn't on the card	غير موجود على البطاقة
 It couldn't start	It couldn't start	تعذر التشغيل
@@ -429,6 +430,7 @@ Couldn't import %s	Couldn't import %s	تعذر استيراد %s
 Playlists updated	Playlists updated	تم تحديث قوائم التشغيل
 No memory card	No memory card	لا توجد بطاقة ذاكرة
 Games	Games	الألعاب
+No games	No games	لا توجد ألعاب
 %d update	%d update	%d تحديث
 %d updates	%d updates	التحديثات: %d
 INSTALL	INSTALL	تثبيت
@@ -488,9 +490,12 @@ Sort: Rating	Sort: Rating	الترتيب: التقييم
 Sort: Year	Sort: Year	الترتيب: السنة
 %u song	%u song	%u أغنية
 %u songs	%u songs	الأغاني: %u
+Also Appears On…	Also Appears On…	يظهر أيضا في…
 All albums	All albums	كل الألبومات
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	جار تجهيز الأغلفة… %d/%d
 Update Library first	Update Library first	حدث المكتبة أولا
+File not found	File not found	الملف غير موجود
+Missing	Missing	مفقود
 %u Song	%u Song	%u أغنية
 %u Songs	%u Songs	الأغاني: %u
 %u Album	%u Album	%u ألبوم
@@ -551,6 +556,18 @@ Configuration	Configuration	التهيئة
 Restart to apply?	Restart to apply?	إعادة التشغيل للتطبيق؟
 Restart	Restart	إعادة التشغيل
 Couldn't copy the language	Couldn't copy the language	تعذر نسخ اللغة
+Could not save to this card	Could not save to this card	تعذر الحفظ على هذه البطاقة
+This code is no longer valid	This code is no longer valid	انتهت صلاحية هذا الرمز
+New code	New code	رمز جديد
+Approve access on your phone first	Approve access on your phone first	وافق على الوصول من هاتفك أولا
+Last.fm link failed	Last.fm link failed	فشل ربط Last.fm
+Scan and approve on your phone	Scan and approve on your phone	امسح الرمز ضوئيا ووافق من هاتفك
+Could not display the code	Could not display the code	تعذر عرض الرمز
+Checking approval	Checking approval	جار التحقق من الموافقة
+Getting Last.fm code	Getting Last.fm code	جار الحصول على رمز Last.fm
+Finishing Last.fm request	Finishing Last.fm request	جار إنهاء طلب Last.fm
+Check the Last.fm API key and secret	Check the Last.fm API key and secret	تحقق من مفتاح API وسر Last.fm
+Link Last.fm	Link Last.fm	ربط Last.fm
 Too many songs to shuffle	Too many songs to shuffle	عدد الأغاني أكبر من أن يخلط
 Shuffle Songs	Shuffle Songs	خلط الأغاني
 Shuffle Albums	Shuffle Albums	خلط الألبومات
@@ -656,6 +673,9 @@ Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
 Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
 Background: Plain	Background: Plain	الخلفية: سادة
 Background: Blurred Cover	Background: Blurred Cover	الخلفية: غلاف مموه
+Slider: Flat	Slider: Flat	المنزلق: مسطح
+Slider: Classic	Slider: Classic	المنزلق: كلاسيكي
+Slider: Off	Slider: Off	المنزلق: إيقاف
 Classic Slider	Classic Slider	المنزلق الكلاسيكي
 Shine	Shine	لمعان
 Return Unlocks	Return Unlocks	فتح القفل بزر الرجوع
@@ -705,6 +725,7 @@ Controls	Controls	عناصر التحكم
 Theme	Theme	السمة
 Hide	Hide	إخفاء
 Shortcut	Shortcut	الاختصار
+Boot to: %s	Boot to: %s	التشغيل على: %s
 Boot to: Rockbox	Boot to: Rockbox	التشغيل على: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	التشغيل على: Q2 Pod
 Rockbox is not on the card	Rockbox is not on the card	Rockbox غير موجود على البطاقة
@@ -730,6 +751,7 @@ Wait for the one in progress	Wait for the one in progress	انتظر انتها�
 Stop Streaming Services	Stop Streaming Services	إيقاف خدمات البث
 No %s folder on the card	No %s folder on the card	لا يوجد مجلد %s على البطاقة
 CFW. Version	CFW. Version	إصدار CFW
+Automatic Uploads	Automatic Uploads	رفع تلقائي
 Update to %s	Update to %s	التحديث إلى %s
 Latest firmware installed	Latest firmware installed	البرنامج الثابت محدث
 Can't reach GitHub	Can't reach GitHub	تعذر الوصول إلى GitHub
@@ -757,6 +779,7 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	صل بشب�
 Checked just now	Checked just now	تم الفحص للتو
 Checked %u min ago	Checked %u min ago	آخر فحص قبل %u د
 Checked %u h ago	Checked %u h ago	آخر فحص قبل %u س
+Waiting…	Waiting…	في الانتظار…
 Press again to remove	Press again to remove	اضغط مرة أخرى للإزالة
 Starts at power-on. Press again to install	Starts at power-on. Press again to install	يبدأ عند التشغيل. اضغط مرة أخرى للتثبيت
 %d app can be updated	%d app can be updated	يمكن تحديث %d تطبيق
@@ -769,9 +792,11 @@ Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in
 %s is ready	%s is ready	%s جاهز
 %s removed	%s removed	تمت إزالة %s
 Spotify's login and cache erased	Spotify's login and cache erased	تم مسح بيانات دخول Spotify وذاكرته المؤقتة
+Also installing %s, which %s needs	Also installing %s, which %s needs	جار تثبيت %s أيضا لأن %s يحتاج إليه
 Stopped checking for updates	Stopped checking for updates	توقف البحث عن التحديثات
 Install Rockbox first	Install Rockbox first	ثبت Rockbox أولا
 Check for Updates	Check for Updates	البحث عن تحديثات
+Update All	Update All	تحديث الكل
 %d of %d	%d of %d	%d من %d
 Album lyrics	Album lyrics	كلمات الألبوم
 LRCLIB stopped answering	LRCLIB stopped answering	توقف LRCLIB عن الاستجابة
@@ -935,6 +960,7 @@ Select Playlists…	Select Playlists…	تحديد قوائم التشغيل…
 Import Playlists	Import Playlists	استيراد قوائم التشغيل
 Export	Export	تصدير
 No other group	No other group	لا توجد مجموعة أخرى
+Too many songs to add	Too many songs to add	عدد الأغاني كبير جدا للإضافة
 Folder not found	Folder not found	المجلد غير موجود
 All Songs	All Songs	كل الأغاني
 Songs in Album	Songs in Album	أغاني الألبوم
@@ -966,6 +992,7 @@ Rate	Rate	تقييم
 Resume	Resume	استئناف
 View Queue	View Queue	عرض قائمة الانتظار
 Go to Folder	Go to Folder	الانتقال إلى المجلد
+Rate Artist	Rate Artist	تقييم الفنان
 Rate Album	Rate Album	تقييم الألبوم
 Group by: Folder	Group by: Folder	التجميع حسب: المجلد
 Group by: Album	Group by: Album	التجميع حسب: الألبوم
@@ -1000,6 +1027,7 @@ Unrated	Unrated	بلا تقييم
 1 Heart	1 Heart	قلب واحد
 %d Hearts	%d Hearts	القلوب: %d
 %d of 5	%d of 5	%d من 5
+Artist changed	Artist changed	تغير الفنان
 Album changed	Album changed	تغير الألبوم
 Favourite not saved	Favourite not saved	لم تحفظ المفضلة
 This app has no favourites	This app has no favourites	هذا التطبيق ليس له مفضلة
@@ -1010,9 +1038,15 @@ Disliked	Disliked	غير المحبوبة
 No songs yet	No songs yet	لا توجد أغان بعد
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	اضغط مطولا على القلب في قيد التشغيل للتقييم
 No rated albums yet	No rated albums yet	لا توجد ألبومات مقيمة بعد
+No rated artists yet	No rated artists yet	لا يوجد فنانون مقيمون بعد
+3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	فشلت 3 عمليات رفع: تم إيقاف الرفع التلقائي
 Upload failed, %d sent	Upload failed, %d sent	فشل الرفع، المرسل: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles المرسلة: %d
 Nothing to upload	Nothing to upload	لا شيء للرفع
+Logins missing: add them back to .scrobble.ini	Logins missing: add them back to .scrobble.ini	بيانات تسجيل الدخول مفقودة: أعد إضافتها إلى .scrobble.ini
+Logins saved in %s.\nRemove them from the card?	Logins saved in %s.\nRemove them from the card?	بيانات تسجيل الدخول محفوظة في %s.\nهل تريد إزالتها من البطاقة؟
+Logins removed from the card	Logins removed from the card	تمت إزالة بيانات تسجيل الدخول من البطاقة
+Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	تعذر تعديل .scrobble.ini
 Uploading scrobbles	Uploading scrobbles	جار رفع Scrobbles
 Already uploading	Already uploading	الرفع جار بالفعل
 Upload failed	Upload failed	فشل الرفع
@@ -1098,6 +1132,7 @@ Rated Albums	Rated Albums	الألبومات المقيمة
 Podcasts	Podcasts	البودكاست
 Audiobooks	Audiobooks	الكتب الصوتية
 None	None	بلا
+Rated Artists	Rated Artists	الفنانون المقيمون
 %s is not on the card	%s is not on the card	%s غير موجود على البطاقة
 Groovebox can't start from the card	Groovebox can't start from the card	لا يمكن تشغيل Groovebox من البطاقة
 Groovebox is not on the card	Groovebox is not on the card	Groovebox غير موجود على البطاقة
