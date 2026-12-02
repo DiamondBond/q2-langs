@@ -328,7 +328,7 @@ system_keytone	Key Tone	Âm phím
 system_language	Language	Ngôn ngữ
 system_navshow	Show Navigation Bar	Hiện thanh điều hướng
 system_netservice	Network	Mạng
-system_powermanager	Power	Nguồn
+system_powermanager	Power	Chế độ nguồn
 system_prove	Certification	Chứng nhận
 system_reset	Reset Settings	Đặt lại cài đặt
 system_sys	System	Hệ thống
@@ -429,7 +429,7 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Không nhập được %s
 Playlists updated	Playlists updated	Đã cập nhật danh sách phát
 No memory card	No memory card	Không có thẻ nhớ
-Games	Games	Trò chơi
+Games	Games	Games
 No games	No games	Không có trò chơi
 %d update	%d update	%d bản cập nhật
 %d updates	%d updates	%d bản cập nhật
@@ -634,8 +634,8 @@ Artist Album Order: Year	Artist Album Order: Year	Thứ tự album của nghệ 
 Artist Album Order: A–Z	Artist Album Order: A–Z	Thứ tự album của nghệ sĩ: A–Z
 Volume Guard: Off	Volume Guard: Off	Bảo vệ âm lượng: Tắt
 Volume Guard: On	Volume Guard: On	Bảo vệ âm lượng: Bật
-Hold Return: Recent	Hold Return: Recent	Giữ Quay lại: Gần đây
-Hold Return: Home	Hold Return: Home	Giữ Quay lại: Màn hình chính
+Hold Return: Recent	Hold Return: Recent	Giữ nút Quay lại: Gần đây
+Hold Return: Home	Hold Return: Home	Giữ nút Quay lại: Màn hình chính
 Standby Limit: Off	Standby Limit: Off	Giới hạn chờ: Tắt
 Standby Limit: %u h	Standby Limit: %u h	Giới hạn chờ: %u giờ
 Refresh Cover Flow	Refresh Cover Flow	Làm mới Cover Flow
@@ -713,9 +713,9 @@ Shortcut: None	Shortcut: None	Phím tắt: Không
 Shortcut: %s	Shortcut: %s	Phím tắt: %s
 Rounded Corners	Rounded Corners	Bo tròn góc
 Smart Awake	Smart Awake	Giữ sáng thông minh
-Centred Now Playing	Centred Now Playing	Đang phát căn giữa
-Click With Headphones	Click With Headphones	Tiếng nhấn khi có tai nghe
-Single Press Scrub	Single Press Scrub	Tua bằng một lần nhấn
+Centred Now Playing	Centred Now Playing	Căn giữa ảnh bìa đang phát
+Click With Headphones	Click With Headphones	Âm phím khi có tai nghe
+Single Press Scrub	Single Press Scrub	Nhấn giữa để tua
 Time in Title	Time in Title	Giờ trên tiêu đề
 Set by the card theme	Set by the card theme	Do giao diện thẻ đặt
 Location	Location	Vị trí
