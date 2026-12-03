@@ -676,6 +676,7 @@ Crossfeed: High	Crossfeed: High	navigation.c
 Split Artists	Split Artists	navigation.c
 Split Genres	Split Genres	navigation.c
 Album Skip	Album Skip	navigation.c
+Disc Headings	Disc Headings	settings.c
 Layout: Default	Layout: Default	navigation.c
 Layout: At a Glance	Layout: At a Glance	navigation.c
 Background: Cover Colour	Background: Cover Colour	navigation.c
