@@ -258,7 +258,7 @@ playset_eq	EQ	EQ
 playset_filter	Digital Filters	Bộ lọc kỹ thuật số
 playset_foldercover	Folder Album Cover	Ảnh bìa thư mục
 playset_folderjump	Folder Skip	Chuyển thư mục
-playset_gain	Gain	Độ lợi
+playset_gain	Gain	Mức khuếch đại
 playset_gapless	Gapless	Phát liền mạch
 playset_maxvol	Max Volume	Âm lượng tối đa
 playset_memplay	Memory Playback	Ghi nhớ phát
@@ -267,8 +267,8 @@ playset_playmode	Play Mode	Chế độ phát
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Đầu ra âm thanh USB
 playset_volcover	Volume and Album Display	Âm lượng và ảnh bìa
-powerm_deep_off	Standby	Chờ
-powerm_sleep	Sleep Timer	Hẹn giờ ngủ
+powerm_deep_off	Standby	Chế độ chờ
+powerm_sleep	Sleep Timer	Hẹn giờ tắt nhạc
 recentadd	Recently Added	Mới thêm
 recentplay	Recent	Gần đây
 rename	Rename	Đổi tên
@@ -315,7 +315,7 @@ standbyoff_10min	10min	10 phút
 standbyoff_1min	1min	1 phút
 standbyoff_3min	3min	3 phút
 standbyoff_5min	5min	5 phút
-standbyoff_deep	Auto-standby	Tự động chờ
+standbyoff_deep	Auto-standby	Tự động vào chế độ chờ
 standbyoff_deepinfo	After 5 minute of idle,device will go into standby mode.	Sau 5 phút không dùng, máy sẽ chuyển sang chế độ chờ.
 standbyoff_saver	Auto-shutdown	Tự động tắt máy
 synclink_off	Off	Tắt
@@ -328,7 +328,7 @@ system_keytone	Key Tone	Âm phím
 system_language	Language	Ngôn ngữ
 system_navshow	Show Navigation Bar	Hiện thanh điều hướng
 system_netservice	Network	Mạng
-system_powermanager	Power	Nguồn
+system_powermanager	Power	Chế độ nguồn
 system_prove	Certification	Chứng nhận
 system_reset	Reset Settings	Đặt lại cài đặt
 system_sys	System	Hệ thống
@@ -429,7 +429,7 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Không nhập được %s
 Playlists updated	Playlists updated	Đã cập nhật danh sách phát
 No memory card	No memory card	Không có thẻ nhớ
-Games	Games	Trò chơi
+Games	Games	Games
 No games	No games	Không có trò chơi
 %d update	%d update	%d bản cập nhật
 %d updates	%d updates	%d bản cập nhật
@@ -507,8 +507,8 @@ Missing	Missing	Thiếu
 %u.%u GB Free	%u.%u GB Free	Trống %u.%u GB
 Library	Library	Thư viện
 Settings	Settings	Cài đặt
-Crossfade: %d s	Crossfade: %d s	Crossfade: %d giây
-Crossfade: Off	Crossfade: Off	Crossfade: Tắt
+Crossfade: %d s	Crossfade: %d s	Chuyển bài mượt: %d giây
+Crossfade: Off	Crossfade: Off	Chuyển bài mượt: Tắt
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Độ nhạy vòng xoay: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Phát tiếp bài hát: %d phút
 Resume Songs: Off	Resume Songs: Off	Phát tiếp bài hát: Tắt
@@ -517,13 +517,12 @@ Night Shift: Auto	Night Shift: Auto	Night Shift: Tự động
 Night Shift: Off	Night Shift: Off	Night Shift: Tắt
 Mono Audio	Mono Audio	Âm thanh mono
 Swap L/R	Swap L/R	Đổi trái/phải
-Crossfade needs Gapless	Crossfade needs Gapless	Crossfade cần Phát liền mạch
+Crossfade needs Gapless	Crossfade needs Gapless	Chuyển bài mượt cần Phát liền mạch
 Auto	Auto	Tự động
 Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Phát tiếp bài hát
 Wheel Sensitivity	Wheel Sensitivity	Độ nhạy vòng xoay
-Crossfade	Crossfade	Crossfade
-Disc %d	Disc %d	Đĩa %d
+Crossfade	Crossfade	Chuyển bài mượt
 Measuring song lengths…	Measuring song lengths…	Đang đo thời lượng bài hát…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -569,11 +568,11 @@ Getting Last.fm code	Getting Last.fm code	Đang lấy mã Last.fm
 Finishing Last.fm request	Finishing Last.fm request	Đang hoàn tất yêu cầu Last.fm
 Check the Last.fm API key and secret	Check the Last.fm API key and secret	Kiểm tra khóa API và mã bí mật của Last.fm
 Link Last.fm	Link Last.fm	Liên kết Last.fm
-Too many songs to shuffle	Too many songs to shuffle	Quá nhiều bài hát để xáo trộn
-Shuffle Songs	Shuffle Songs	Xáo trộn bài hát
-Shuffle Albums	Shuffle Albums	Xáo trộn album
-Shuffle Folders	Shuffle Folders	Xáo trộn thư mục
-Albums and folders take a moment to shuffle	Albums and folders take a moment to shuffle	Xáo trộn album và thư mục cần một lúc
+Too many songs to shuffle	Too many songs to shuffle	Quá nhiều bài hát để phát ngẫu nhiên
+Shuffle Songs	Shuffle Songs	Phát ngẫu nhiên
+Shuffle Albums	Shuffle Albums	Phát album ngẫu nhiên
+Shuffle Folders	Shuffle Folders	Phát thư mục ngẫu nhiên
+Albums and folders take a moment to shuffle	Albums and folders take a moment to shuffle	Cần chút thời gian để phát ngẫu nhiên album và thư mục
 No plays yet	No plays yet	Chưa phát lần nào
 %u play	%u play	%u lần phát
 %u plays	%u plays	%u lần phát
@@ -592,14 +591,13 @@ Album not found	Album not found	Không tìm thấy album
 %u album	%u album	%u album
 %u albums	%u albums	%u album
 Play All	Play All	Phát tất cả
-Every song, shuffled	Every song, shuffled	Mọi bài hát, xáo trộn
+Every song, shuffled	Every song, shuffled	Tất cả bài hát, phát ngẫu nhiên
 Decades	Decades	Thập niên
 Years	Years	Năm
 No dated albums yet	No dated albums yet	Chưa có album nào có năm
 No songs over 10 minutes	No songs over 10 minutes	Không có bài hát nào dài hơn 10 phút
 Measuring songs… %d/%d	Measuring songs… %d/%d	Đang đo bài hát… %d/%d
 Measuring songs…	Measuring songs…	Đang đo bài hát…
-Full scan	Full scan	Quét toàn bộ
 Sunday	Sunday	Chủ Nhật
 Monday	Monday	Thứ Hai
 Tuesday	Tuesday	Thứ Ba
@@ -613,7 +611,7 @@ slide to unlock	slide to unlock	Trượt để mở khóa
 Release to search	Release to search	Thả để tìm kiếm
 Pull to search	Pull to search	Kéo để tìm kiếm
 Shut Down	Shut Down	Tắt máy
-Sleep Timer	Sleep Timer	Hẹn giờ ngủ
+Sleep Timer	Sleep Timer	Hẹn giờ tắt nhạc
 Lock Screen	Lock Screen	Khóa màn hình
 Accent	Accent	Màu nhấn
 Everything	Everything	Tất cả
@@ -636,8 +634,8 @@ Artist Album Order: Year	Artist Album Order: Year	Thứ tự album của nghệ 
 Artist Album Order: A–Z	Artist Album Order: A–Z	Thứ tự album của nghệ sĩ: A–Z
 Volume Guard: Off	Volume Guard: Off	Bảo vệ âm lượng: Tắt
 Volume Guard: On	Volume Guard: On	Bảo vệ âm lượng: Bật
-Hold Return: Recent	Hold Return: Recent	Giữ Quay lại: Gần đây
-Hold Return: Home	Hold Return: Home	Giữ Quay lại: Màn hình chính
+Hold Return: Recent	Hold Return: Recent	Giữ nút Quay lại: Gần đây
+Hold Return: Home	Hold Return: Home	Giữ nút Quay lại: Màn hình chính
 Standby Limit: Off	Standby Limit: Off	Giới hạn chờ: Tắt
 Standby Limit: %u h	Standby Limit: %u h	Giới hạn chờ: %u giờ
 Refresh Cover Flow	Refresh Cover Flow	Làm mới Cover Flow
@@ -664,20 +662,12 @@ Hide Folder	Hide Folder	Ẩn Thư mục
 Hide Apps	Hide Apps	Ẩn Ứng dụng
 Hide Games	Hide Games	Ẩn Trò chơi
 Hide App Store	Hide App Store	Ẩn App Store
-Hide Hi-Res	Hide Hi-Res	Ẩn Hi-Res
+Hide Hi-Res	Hide Hi-Res	Ẩn biểu tượng Hi-Res
 Receive Audio	Receive Audio	Nhận âm thanh
 Log Failed Artwork	Log Failed Artwork	Ghi nhật ký ảnh bìa lỗi
 Hide Duplicate Albums	Hide Duplicate Albums	Ẩn album trùng
 Hide Duplicate Songs	Hide Duplicate Songs	Ẩn bài hát trùng
 Show Sample Rate	Show Sample Rate	Hiện tần số lấy mẫu
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Tắt
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Thấp
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Trung bình
-Crossfeed: High	Crossfeed: High	Crossfeed: Cao
-Split Artists	Split Artists	Tách nghệ sĩ
-Split Genres	Split Genres	Tách thể loại
-Album Skip	Album Skip	Chuyển album
-Disc Headings	Disc Headings	Tiêu đề đĩa
 Layout: Default	Layout: Default	Bố cục: Tiêu chuẩn
 Layout: At a Glance	Layout: At a Glance	Bố cục: Tổng quan
 Background: Cover Colour	Background: Cover Colour	Nền: Màu từ bìa
@@ -719,13 +709,13 @@ Battery: Card Theme	Battery: Card Theme	Pin: Giao diện thẻ
 Light Mode: Card Theme	Light Mode: Card Theme	Chế độ sáng: Giao diện thẻ
 Accent: %s	Accent: %s	Màu nhấn: %s
 Theme: %s	Theme: %s	Giao diện: %s
-Shortcut: None	Shortcut: None	Phím tắt: Không
-Shortcut: %s	Shortcut: %s	Phím tắt: %s
+Shortcut: None	Shortcut: None	Lối tắt: Không
+Shortcut: %s	Shortcut: %s	Lối tắt: %s
 Rounded Corners	Rounded Corners	Bo tròn góc
 Smart Awake	Smart Awake	Giữ sáng thông minh
-Centred Now Playing	Centred Now Playing	Đang phát căn giữa
-Click With Headphones	Click With Headphones	Tiếng nhấn khi có tai nghe
-Single Press Scrub	Single Press Scrub	Tua bằng một lần nhấn
+Centred Now Playing	Centred Now Playing	Căn giữa ảnh bìa đang phát
+Click With Headphones	Click With Headphones	Âm phím khi có tai nghe
+Single Press Scrub	Single Press Scrub	Nhấn giữa để tua
 Time in Title	Time in Title	Giờ trên tiêu đề
 Set by the card theme	Set by the card theme	Do giao diện thẻ đặt
 Location	Location	Vị trí
@@ -734,7 +724,7 @@ Appearance	Appearance	Giao diện
 Controls	Controls	Điều khiển
 Theme	Theme	Giao diện
 Hide	Hide	Ẩn
-Shortcut	Shortcut	Phím tắt
+Shortcut	Shortcut	Lối tắt
 Boot to: %s	Boot to: %s	Khởi động vào: %s
 Boot to: Rockbox	Boot to: Rockbox	Khởi động vào: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Khởi động vào: Q2 Pod
@@ -834,7 +824,7 @@ expected Filter [number]:	expected Filter [number]:	cần Filter [số]:
 expected ON or OFF	expected ON or OFF	cần ON hoặc OFF
 unsupported filter type	unsupported filter type	loại bộ lọc không được hỗ trợ
 expected Fc <Hz> Hz Gain <dB> dB	expected Fc <Hz> Hz Gain <dB> dB	cần Fc <Hz> Hz Gain <dB> dB
-invalid frequency or gain number	invalid frequency or gain number	tần số hoặc độ lợi không hợp lệ
+invalid frequency or gain number	invalid frequency or gain number	tần số hoặc mức khuếch đại không hợp lệ
 expected Q <number>	expected Q <number>	cần Q <số>
 peaking filter requires Q	peaking filter requires Q	bộ lọc peaking cần Q
 range: 20..20000 Hz, -24..24 dB, Q 0.1..10	range: 20..20000 Hz, -24..24 dB, Q 0.1..10	phạm vi: 20..20000 Hz, -24..24 dB, Q 0.1..10
@@ -894,7 +884,7 @@ Left	Left	Trái
 Right	Right	Phải
 Type	Type	Loại
 Frequency	Frequency	Tần số
-Gain	Gain	Độ lợi
+Gain	Gain	Mức khuếch đại
 Band %d Q	Band %d Q	Q băng tần %d
 Band %d Frequency (Hz)	Band %d Frequency (Hz)	Tần số băng tần %d (Hz)
 Raise	Raise	Tăng
@@ -915,7 +905,7 @@ Import all	Import all	Nhập tất cả
 Previous page	Previous page	Trang trước
 Next page	Next page	Trang sau
 Band %d	Band %d	Băng tần %d
-Band %d Gain	Band %d Gain	Độ lợi băng tần %d
+Band %d Gain	Band %d Gain	Mức khuếch đại băng tần %d
 Presets %d/%d	Presets %d/%d	Cài đặt sẵn %d/%d
 Save failed; EQ unchanged	Save failed; EQ unchanged	Lưu thất bại; EQ không đổi
 Advanced	Advanced	Nâng cao
@@ -934,11 +924,6 @@ Could not save folder speed	Could not save folder speed	Không lưu được t�
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Quá dài để phát trên Q2: hãy chia thành nhiều phần
 Press again to restart	Press again to restart	Nhấn lại để khởi động lại
 Could not save playlist	Could not save playlist	Không lưu được danh sách phát
-No missing songs	No missing songs	Không thiếu bài hát nào
-%u song repaired	%u song repaired	Đã sửa %u bài hát
-%u songs repaired	%u songs repaired	Đã sửa %u bài hát
-%u song still missing	%u song still missing	Còn thiếu %u bài hát
-%u songs still missing	%u songs still missing	Còn thiếu %u bài hát
 Already in playlist	Already in playlist	Đã có trong danh sách phát
 Added to Playlist	Added to Playlist	Đã thêm vào danh sách phát
 Search songs	Search songs	Tìm bài hát
@@ -1007,7 +992,6 @@ Rate	Rate	Xếp hạng
 Resume	Resume	Tiếp tục
 View Queue	View Queue	Xem hàng đợi
 Go to Folder	Go to Folder	Đến thư mục
-Repair Playlist	Repair Playlist	Sửa danh sách phát
 Rate Artist	Rate Artist	Xếp hạng nghệ sĩ
 Rate Album	Rate Album	Xếp hạng album
 Group by: Folder	Group by: Folder	Nhóm theo: Thư mục
@@ -1066,8 +1050,8 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Không thể thay đ
 Uploading scrobbles	Uploading scrobbles	Đang tải scrobble lên
 Already uploading	Already uploading	Đang tải lên rồi
 Upload failed	Upload failed	Tải lên thất bại
-Sleep Timer: %d min	Sleep Timer: %d min	Hẹn giờ ngủ: %d phút
-Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Hẹn giờ ngủ: %d:%02d
+Sleep Timer: %d min	Sleep Timer: %d min	Hẹn giờ tắt nhạc: %d phút
+Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Hẹn giờ tắt nhạc: %d:%02d
 Connect to Wi-Fi first	Connect to Wi-Fi first	Hãy kết nối Wi-Fi trước
 Waiting for Spotify	Waiting for Spotify	Đang chờ Spotify
 Spotify isn't on the card	Spotify isn't on the card	Không có Spotify trên thẻ
@@ -1130,7 +1114,7 @@ Selection full. Remove these first	Selection full. Remove these first	Đã chọ
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Giới hạn sạc không có hiệu lực khi Q2 đang tắt.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Kích hoạt Tự động tắt máy?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Chế độ chờ có thể khiến Q2 không phản hồi.
-Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Nên dùng Tự động tắt máy hơn. Vẫn kích hoạt Chờ?
+Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Nên dùng Tự động tắt máy hơn. Vẫn bật Chế độ chờ?
 Accept	Accept	Chấp nhận
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo khởi động phải là JPEG 320x375
 Could not save boot logo	Could not save boot logo	Không lưu được logo khởi động
@@ -1143,7 +1127,6 @@ Accent: Tangerine	Accent: Tangerine	Màu nhấn: Cam quýt
 Accent: Plum	Accent: Plum	Màu nhấn: Mận
 Accent: Ivory	Accent: Ivory	Màu nhấn: Ngà
 Accent: Green	Accent: Green	Màu nhấn: Xanh lá
-Accent: Pink	Accent: Pink	Màu nhấn: Hồng
 Favorites	Favorites	Yêu thích
 Rated Albums	Rated Albums	Album đã xếp hạng
 Podcasts	Podcasts	Podcast
@@ -1188,7 +1171,7 @@ Scan Folders	Scan Folders	Quét thư mục
 OK	OK	OK
 Bluetooth	Bluetooth	Bluetooth
 Key Lock	Key Lock	Khóa nút
-Low Gain	Low Gain	Độ lợi thấp
+Low Gain	Low Gain	Khuếch đại thấp
 USB Storage	USB Storage	Bộ nhớ USB
 Playback	Playback	Phát nhạc
 Custom	Custom	Tùy chỉnh
