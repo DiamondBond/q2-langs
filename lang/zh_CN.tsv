@@ -523,6 +523,7 @@ Night Shift	Night Shift	夜览
 Resume Songs	Resume Songs	续播歌曲
 Wheel Sensitivity	Wheel Sensitivity	转盘灵敏度
 Crossfade	Crossfade	淡入淡出
+Disc %d	Disc %d	光盘 %d
 Measuring song lengths…	Measuring song lengths…	正在测量歌曲时长…
 Sudoku	Sudoku	数独
 Solitaire	Solitaire	纸牌
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	还没有带年份的专辑
 No songs over 10 minutes	No songs over 10 minutes	没有超过 10 分钟的歌曲
 Measuring songs… %d/%d	Measuring songs… %d/%d	正在测量歌曲… %d/%d
 Measuring songs…	Measuring songs…	正在测量歌曲…
+Full scan	Full scan	完整扫描
 Sunday	Sunday	星期日
 Monday	Monday	星期一
 Tuesday	Tuesday	星期二
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	记录生成失败的封面
 Hide Duplicate Albums	Hide Duplicate Albums	隐藏重复专辑
 Hide Duplicate Songs	Hide Duplicate Songs	隐藏重复歌曲
 Show Sample Rate	Show Sample Rate	显示采样率
+Crossfeed: Off	Crossfeed: Off	交叉馈送: 关
+Crossfeed: Low	Crossfeed: Low	交叉馈送: 低
+Crossfeed: Medium	Crossfeed: Medium	交叉馈送: 中
+Crossfeed: High	Crossfeed: High	交叉馈送: 高
+Split Artists	Split Artists	拆分歌手
+Split Genres	Split Genres	拆分流派
+Album Skip	Album Skip	自动跳下一张专辑
 Layout: Default	Layout: Default	布局: 标准
 Layout: At a Glance	Layout: At a Glance	布局: 概览
 Background: Cover Colour	Background: Cover Colour	背景: 封面颜色
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	无法保存文件夹速
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	太长，Q2 无法播放：请拆分成几部分
 Press again to restart	Press again to restart	再按一次重启
 Could not save playlist	Could not save playlist	无法保存歌单
+No missing songs	No missing songs	没有丢失的歌曲
+%u song repaired	%u song repaired	已修复 %u 首歌曲
+%u songs repaired	%u songs repaired	已修复 %u 首歌曲
+%u song still missing	%u song still missing	仍有 %u 首歌曲丢失
+%u songs still missing	%u songs still missing	仍有 %u 首歌曲丢失
 Already in playlist	Already in playlist	已在歌单中
 Added to Playlist	Added to Playlist	已加入歌单
 Search songs	Search songs	搜索歌曲
@@ -992,6 +1006,7 @@ Rate	Rate	评分
 Resume	Resume	继续播放
 View Queue	View Queue	查看队列
 Go to Folder	Go to Folder	转到文件夹
+Repair Playlist	Repair Playlist	修复歌单
 Rate Artist	Rate Artist	歌手评分
 Rate Album	Rate Album	专辑评分
 Group by: Folder	Group by: Folder	分组方式: 文件夹
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	强调色: 橘橙
 Accent: Plum	Accent: Plum	强调色: 梅紫
 Accent: Ivory	Accent: Ivory	强调色: 象牙白
 Accent: Green	Accent: Green	强调色: 绿色
+Accent: Pink	Accent: Pink	强调色: 粉色
 Favorites	Favorites	我的最爱
 Rated Albums	Rated Albums	已评分专辑
 Podcasts	Podcasts	播客

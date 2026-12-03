@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Pokračování skladeb
 Wheel Sensitivity	Wheel Sensitivity	Citlivost kolečka
 Crossfade	Crossfade	Prolínání
+Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Měření délky skladeb…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Zatím žádná alba s datem
 No songs over 10 minutes	No songs over 10 minutes	Žádné skladby delší než 10 minut
 Measuring songs… %d/%d	Measuring songs… %d/%d	Měření skladeb… %d/%d
 Measuring songs…	Measuring songs…	Měření skladeb…
+Full scan	Full scan	Úplné prohledání
 Sunday	Sunday	neděle
 Monday	Monday	pondělí
 Tuesday	Tuesday	úterý
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Protokolovat chyby obalů
 Hide Duplicate Albums	Hide Duplicate Albums	Skrýt duplicitní alba
 Hide Duplicate Songs	Hide Duplicate Songs	Skrýt duplicitní skladby
 Show Sample Rate	Show Sample Rate	Vzorkovací frekvence
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Vyp.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Nízký
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Střední
+Crossfeed: High	Crossfeed: High	Crossfeed: Vysoký
+Split Artists	Split Artists	Rozdělit interprety
+Split Genres	Split Genres	Rozdělit žánry
+Album Skip	Album Skip	Přejít na další album
 Layout: Default	Layout: Default	Rozvržení: Standardní
 Layout: At a Glance	Layout: At a Glance	Rozvržení: Přehled
 Background: Cover Colour	Background: Cover Colour	Pozadí: Barva obalu
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Rychlost složky se nepo
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Příliš dlouhé pro přehrání na Q2: rozdělte na části
 Press again to restart	Press again to restart	Dalším stiskem restartujete
 Could not save playlist	Could not save playlist	Playlist se nepodařilo uložit
+No missing songs	No missing songs	Žádné chybějící skladby
+%u song repaired	%u song repaired	Opravena %u skladba
+%u songs repaired	%u songs repaired	Opravené skladby (%u)
+%u song still missing	%u song still missing	Stále chybí %u skladba
+%u songs still missing	%u songs still missing	Stále chybí skladby (%u)
 Already in playlist	Already in playlist	Již v playlistu
 Added to Playlist	Added to Playlist	Přidáno do playlistu
 Search songs	Search songs	Hledat skladby
@@ -992,6 +1006,7 @@ Rate	Rate	Ohodnotit
 Resume	Resume	Pokračovat
 View Queue	View Queue	Zobrazit frontu
 Go to Folder	Go to Folder	Přejít do složky
+Repair Playlist	Repair Playlist	Opravit playlist
 Rate Artist	Rate Artist	Ohodnotit interpreta
 Rate Album	Rate Album	Ohodnotit album
 Group by: Folder	Group by: Folder	Seskupit podle: Složka
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Zvýraznění: Mandarinka
 Accent: Plum	Accent: Plum	Zvýraznění: Švestka
 Accent: Ivory	Accent: Ivory	Zvýraznění: Slonovina
 Accent: Green	Accent: Green	Zvýraznění: Zelená
+Accent: Pink	Accent: Pink	Zvýraznění: Růžová
 Favorites	Favorites	Oblíbené
 Rated Albums	Rated Albums	Hodnocená alba
 Podcasts	Podcasts	Podcasty

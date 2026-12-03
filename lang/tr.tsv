@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Şarkılara devam et
 Wheel Sensitivity	Wheel Sensitivity	Tekerlek duyarlılığı
 Crossfade	Crossfade	Çapraz geçiş
+Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Şarkı süreleri ölçülüyor…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Henüz tarihli albüm yok
 No songs over 10 minutes	No songs over 10 minutes	10 dakikadan uzun şarkı yok
 Measuring songs… %d/%d	Measuring songs… %d/%d	Şarkılar ölçülüyor… %d/%d
 Measuring songs…	Measuring songs…	Şarkılar ölçülüyor…
+Full scan	Full scan	Tam tarama
 Sunday	Sunday	Pazar
 Monday	Monday	Pazartesi
 Tuesday	Tuesday	Salı
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Başarısız kapakları kaydet
 Hide Duplicate Albums	Hide Duplicate Albums	Yinelenen albümleri gizle
 Hide Duplicate Songs	Hide Duplicate Songs	Yinelenen şarkıları gizle
 Show Sample Rate	Show Sample Rate	Örnekleme hızı
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Kapalı
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Düşük
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Orta
+Crossfeed: High	Crossfeed: High	Crossfeed: Yüksek
+Split Artists	Split Artists	Sanatçıları ayır
+Split Genres	Split Genres	Türleri ayır
+Album Skip	Album Skip	Albüm atlama
 Layout: Default	Layout: Default	Düzen: Varsayılan
 Layout: At a Glance	Layout: At a Glance	Düzen: Genel bakış
 Background: Cover Colour	Background: Cover Colour	Arka plan: Kapak rengi
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Klasör hızı kaydedile
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Q2'de çalmak için çok uzun: parçalara bölün
 Press again to restart	Press again to restart	Baştan başlamak için yeniden basın
 Could not save playlist	Could not save playlist	Çalma listesi kaydedilemedi
+No missing songs	No missing songs	Eksik şarkı yok
+%u song repaired	%u song repaired	%u şarkı onarıldı
+%u songs repaired	%u songs repaired	%u şarkı onarıldı
+%u song still missing	%u song still missing	%u şarkı hâlâ eksik
+%u songs still missing	%u songs still missing	%u şarkı hâlâ eksik
 Already in playlist	Already in playlist	Zaten çalma listesinde
 Added to Playlist	Added to Playlist	Çalma listesine eklendi
 Search songs	Search songs	Şarkı ara
@@ -992,6 +1006,7 @@ Rate	Rate	Puanla
 Resume	Resume	Devam et
 View Queue	View Queue	Sırayı göster
 Go to Folder	Go to Folder	Klasöre git
+Repair Playlist	Repair Playlist	Çalma listesini onar
 Rate Artist	Rate Artist	Sanatçıyı puanla
 Rate Album	Rate Album	Albümü puanla
 Group by: Folder	Group by: Folder	Grupla: Klasör
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Vurgu: Mandalina
 Accent: Plum	Accent: Plum	Vurgu: Erik
 Accent: Ivory	Accent: Ivory	Vurgu: Fildişi
 Accent: Green	Accent: Green	Vurgu: Yeşil
+Accent: Pink	Accent: Pink	Vurgu: Pembe
 Favorites	Favorites	Favoriler
 Rated Albums	Rated Albums	Puanlanan albümler
 Podcasts	Podcasts	Podcast'ler

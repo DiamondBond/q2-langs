@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Reluare melodii
 Wheel Sensitivity	Wheel Sensitivity	Sensibilitate rotiţă
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Disc %d
 Measuring song lengths…	Measuring song lengths…	Se măsoară durata melodiilor…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Niciun album cu dată încă
 No songs over 10 minutes	No songs over 10 minutes	Nicio melodie de peste 10 minute
 Measuring songs… %d/%d	Measuring songs… %d/%d	Se măsoară melodiile… %d/%d
 Measuring songs…	Measuring songs…	Se măsoară melodiile…
+Full scan	Full scan	Scanare completă
 Sunday	Sunday	duminică
 Monday	Monday	luni
 Tuesday	Tuesday	marţi
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Jurnal copertelor eşuate
 Hide Duplicate Albums	Hide Duplicate Albums	Ascunde albumele duplicate
 Hide Duplicate Songs	Hide Duplicate Songs	Ascunde melodiile duplicate
 Show Sample Rate	Show Sample Rate	Rată de eşantionare
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Oprit
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Mic
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mediu
+Crossfeed: High	Crossfeed: High	Crossfeed: Mare
+Split Artists	Split Artists	Separă artiştii
+Split Genres	Split Genres	Separă genurile
+Album Skip	Album Skip	Salt între albume
 Layout: Default	Layout: Default	Aspect: Standard
 Layout: At a Glance	Layout: At a Glance	Aspect: Panoramă
 Background: Cover Colour	Background: Cover Colour	Fundal: Culoare copertă
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Viteza dosarului nu a pu
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Prea lung pentru Q2: împărţiţi-l în părţi
 Press again to restart	Press again to restart	Apăsaţi din nou pentru a reporni
 Could not save playlist	Could not save playlist	Playlistul nu a putut fi salvat
+No missing songs	No missing songs	Nicio melodie lipsă
+%u song repaired	%u song repaired	%u melodie reparată
+%u songs repaired	%u songs repaired	Melodii reparate (%u)
+%u song still missing	%u song still missing	%u melodie încă lipsă
+%u songs still missing	%u songs still missing	Melodii încă lipsă (%u)
 Already in playlist	Already in playlist	Deja în playlist
 Added to Playlist	Added to Playlist	Adăugat la playlist
 Search songs	Search songs	Caută melodii
@@ -992,6 +1006,7 @@ Rate	Rate	Evaluează
 Resume	Resume	Reia
 View Queue	View Queue	Vezi coada
 Go to Folder	Go to Folder	Mergi la dosar
+Repair Playlist	Repair Playlist	Repară playlistul
 Rate Artist	Rate Artist	Evaluează artistul
 Rate Album	Rate Album	Evaluează albumul
 Group by: Folder	Group by: Folder	Grupează după: Dosar
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Accent: Mandarină
 Accent: Plum	Accent: Plum	Accent: Prună
 Accent: Ivory	Accent: Ivory	Accent: Fildeş
 Accent: Green	Accent: Green	Accent: Verde
+Accent: Pink	Accent: Pink	Accent: Roz
 Favorites	Favorites	Favorite
 Rated Albums	Rated Albums	Albume evaluate
 Podcasts	Podcasts	Podcasturi

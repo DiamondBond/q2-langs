@@ -523,6 +523,7 @@ Night Shift	Night Shift	야간 모드
 Resume Songs	Resume Songs	이어 재생
 Wheel Sensitivity	Wheel Sensitivity	휠 감도
 Crossfade	Crossfade	크로스페이드
+Disc %d	Disc %d	디스크 %d
 Measuring song lengths…	Measuring song lengths…	노래 길이 측정 중…
 Sudoku	Sudoku	스도쿠
 Solitaire	Solitaire	솔리테어
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	연도 정보가 있는 앨범 없음
 No songs over 10 minutes	No songs over 10 minutes	10분이 넘는 노래 없음
 Measuring songs… %d/%d	Measuring songs… %d/%d	노래 측정 중… %d/%d
 Measuring songs…	Measuring songs…	노래 측정 중…
+Full scan	Full scan	전체 스캔
 Sunday	Sunday	일요일
 Monday	Monday	월요일
 Tuesday	Tuesday	화요일
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	실패한 아트워크 기록
 Hide Duplicate Albums	Hide Duplicate Albums	중복 앨범 숨기기
 Hide Duplicate Songs	Hide Duplicate Songs	중복 노래 숨기기
 Show Sample Rate	Show Sample Rate	샘플 레이트 표시
+Crossfeed: Off	Crossfeed: Off	크로스피드: 끔
+Crossfeed: Low	Crossfeed: Low	크로스피드: 낮음
+Crossfeed: Medium	Crossfeed: Medium	크로스피드: 중간
+Crossfeed: High	Crossfeed: High	크로스피드: 높음
+Split Artists	Split Artists	아티스트 분리
+Split Genres	Split Genres	장르 분리
+Album Skip	Album Skip	다음 앨범 자동 재생
 Layout: Default	Layout: Default	레이아웃: 표준
 Layout: At a Glance	Layout: At a Glance	레이아웃: 한눈에 보기
 Background: Cover Colour	Background: Cover Colour	배경: 커버 색상
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	폴더 속도를 저장�
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Q2에서 재생하기엔 너무 깁니다. 여러 부분으로 나누세요
 Press again to restart	Press again to restart	다시 누르면 다시 시작
 Could not save playlist	Could not save playlist	재생목록을 저장하지 못했습니다
+No missing songs	No missing songs	누락된 노래 없음
+%u song repaired	%u song repaired	%u곡 복구됨
+%u songs repaired	%u songs repaired	%u곡 복구됨
+%u song still missing	%u song still missing	%u곡 아직 누락됨
+%u songs still missing	%u songs still missing	%u곡 아직 누락됨
 Already in playlist	Already in playlist	이미 재생목록에 있음
 Added to Playlist	Added to Playlist	재생목록에 추가됨
 Search songs	Search songs	노래 검색
@@ -992,6 +1006,7 @@ Rate	Rate	평가
 Resume	Resume	재개
 View Queue	View Queue	대기열 보기
 Go to Folder	Go to Folder	폴더로 이동
+Repair Playlist	Repair Playlist	재생목록 복구
 Rate Artist	Rate Artist	아티스트 평가
 Rate Album	Rate Album	앨범 평가
 Group by: Folder	Group by: Folder	그룹 기준: 폴더
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	강조색: 탠저린
 Accent: Plum	Accent: Plum	강조색: 플럼
 Accent: Ivory	Accent: Ivory	강조색: 아이보리
 Accent: Green	Accent: Green	강조색: 그린
+Accent: Pink	Accent: Pink	강조색: 핑크
 Favorites	Favorites	즐겨찾기
 Rated Albums	Rated Albums	평가한 앨범
 Podcasts	Podcasts	팟캐스트

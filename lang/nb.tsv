@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Gjenoppta sanger
 Wheel Sensitivity	Wheel Sensitivity	Hjulfølsomhet
 Crossfade	Crossfade	Kryssfade
+Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Måler sanglengder…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Kabal
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Ingen daterte album ennå
 No songs over 10 minutes	No songs over 10 minutes	Ingen sanger over 10 minutter
 Measuring songs… %d/%d	Measuring songs… %d/%d	Måler sanger… %d/%d
 Measuring songs…	Measuring songs…	Måler sanger…
+Full scan	Full scan	Full skanning
 Sunday	Sunday	søndag
 Monday	Monday	mandag
 Tuesday	Tuesday	tirsdag
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Logg mislykkede omslag
 Hide Duplicate Albums	Hide Duplicate Albums	Skjul dupliserte album
 Hide Duplicate Songs	Hide Duplicate Songs	Skjul dupliserte sanger
 Show Sample Rate	Show Sample Rate	Vis samplingsfrekvens
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Av
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Lav
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Middels
+Crossfeed: High	Crossfeed: High	Crossfeed: Høy
+Split Artists	Split Artists	Del opp artister
+Split Genres	Split Genres	Del opp sjangre
+Album Skip	Album Skip	Hopp over album
 Layout: Default	Layout: Default	Oppsett: Standard
 Layout: At a Glance	Layout: At a Glance	Oppsett: Oversikt
 Background: Cover Colour	Background: Cover Colour	Bakgrunn: Omslagsfarge
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Kunne ikke lagre mappeha
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	For lang til å spilles på Q2: del den i deler
 Press again to restart	Press again to restart	Trykk igjen for å starte på nytt
 Could not save playlist	Could not save playlist	Kunne ikke lagre spillelisten
+No missing songs	No missing songs	Ingen manglende sanger
+%u song repaired	%u song repaired	%u sang reparert
+%u songs repaired	%u songs repaired	%u sanger reparert
+%u song still missing	%u song still missing	%u sang mangler fortsatt
+%u songs still missing	%u songs still missing	%u sanger mangler fortsatt
 Already in playlist	Already in playlist	Allerede i spillelisten
 Added to Playlist	Added to Playlist	Lagt til i spilleliste
 Search songs	Search songs	Søk etter sanger
@@ -992,6 +1006,7 @@ Rate	Rate	Vurder
 Resume	Resume	Gjenoppta
 View Queue	View Queue	Vis kø
 Go to Folder	Go to Folder	Gå til mappe
+Repair Playlist	Repair Playlist	Reparer spilleliste
 Rate Artist	Rate Artist	Vurder artist
 Rate Album	Rate Album	Vurder album
 Group by: Folder	Group by: Folder	Grupper etter: Mappe
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Aksent: Mandarin
 Accent: Plum	Accent: Plum	Aksent: Plomme
 Accent: Ivory	Accent: Ivory	Aksent: Elfenben
 Accent: Green	Accent: Green	Aksent: Grønn
+Accent: Pink	Accent: Pink	Aksent: Rosa
 Favorites	Favorites	Favoritter
 Rated Albums	Rated Albums	Vurderte album
 Podcasts	Podcasts	Podkaster

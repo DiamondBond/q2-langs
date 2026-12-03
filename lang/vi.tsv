@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Phát tiếp bài hát
 Wheel Sensitivity	Wheel Sensitivity	Độ nhạy vòng xoay
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Đĩa %d
 Measuring song lengths…	Measuring song lengths…	Đang đo thời lượng bài hát…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Chưa có album nào có năm
 No songs over 10 minutes	No songs over 10 minutes	Không có bài hát nào dài hơn 10 phút
 Measuring songs… %d/%d	Measuring songs… %d/%d	Đang đo bài hát… %d/%d
 Measuring songs…	Measuring songs…	Đang đo bài hát…
+Full scan	Full scan	Quét toàn bộ
 Sunday	Sunday	Chủ Nhật
 Monday	Monday	Thứ Hai
 Tuesday	Tuesday	Thứ Ba
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Ghi nhật ký ảnh bìa lỗi
 Hide Duplicate Albums	Hide Duplicate Albums	Ẩn album trùng
 Hide Duplicate Songs	Hide Duplicate Songs	Ẩn bài hát trùng
 Show Sample Rate	Show Sample Rate	Hiện tần số lấy mẫu
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Tắt
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Thấp
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Trung bình
+Crossfeed: High	Crossfeed: High	Crossfeed: Cao
+Split Artists	Split Artists	Tách nghệ sĩ
+Split Genres	Split Genres	Tách thể loại
+Album Skip	Album Skip	Chuyển album
 Layout: Default	Layout: Default	Bố cục: Tiêu chuẩn
 Layout: At a Glance	Layout: At a Glance	Bố cục: Tổng quan
 Background: Cover Colour	Background: Cover Colour	Nền: Màu từ bìa
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Không lưu được t�
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Quá dài để phát trên Q2: hãy chia thành nhiều phần
 Press again to restart	Press again to restart	Nhấn lại để khởi động lại
 Could not save playlist	Could not save playlist	Không lưu được danh sách phát
+No missing songs	No missing songs	Không thiếu bài hát nào
+%u song repaired	%u song repaired	Đã sửa %u bài hát
+%u songs repaired	%u songs repaired	Đã sửa %u bài hát
+%u song still missing	%u song still missing	Còn thiếu %u bài hát
+%u songs still missing	%u songs still missing	Còn thiếu %u bài hát
 Already in playlist	Already in playlist	Đã có trong danh sách phát
 Added to Playlist	Added to Playlist	Đã thêm vào danh sách phát
 Search songs	Search songs	Tìm bài hát
@@ -992,6 +1006,7 @@ Rate	Rate	Xếp hạng
 Resume	Resume	Tiếp tục
 View Queue	View Queue	Xem hàng đợi
 Go to Folder	Go to Folder	Đến thư mục
+Repair Playlist	Repair Playlist	Sửa danh sách phát
 Rate Artist	Rate Artist	Xếp hạng nghệ sĩ
 Rate Album	Rate Album	Xếp hạng album
 Group by: Folder	Group by: Folder	Nhóm theo: Thư mục
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Màu nhấn: Cam quýt
 Accent: Plum	Accent: Plum	Màu nhấn: Mận
 Accent: Ivory	Accent: Ivory	Màu nhấn: Ngà
 Accent: Green	Accent: Green	Màu nhấn: Xanh lá
+Accent: Pink	Accent: Pink	Màu nhấn: Hồng
 Favorites	Favorites	Yêu thích
 Rated Albums	Rated Albums	Album đã xếp hạng
 Podcasts	Podcasts	Podcast

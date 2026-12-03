@@ -523,6 +523,7 @@ Night Shift	Night Shift	ไนต์ชิฟต์
 Resume Songs	Resume Songs	เล่นเพลงต่อ
 Wheel Sensitivity	Wheel Sensitivity	ความไววงล้อ
 Crossfade	Crossfade	ครอสเฟด
+Disc %d	Disc %d	แผ่นที่ %d
 Measuring song lengths…	Measuring song lengths…	กำลังวัดความยาวเพลง…
 Sudoku	Sudoku	ซูโดกุ
 Solitaire	Solitaire	ไพ่คนเดียว
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	ยังไม่มีอัลบั�
 No songs over 10 minutes	No songs over 10 minutes	ไม่มีเพลงที่ยาวเกิน 10 นาที
 Measuring songs… %d/%d	Measuring songs… %d/%d	กำลังวัดเพลง… %d/%d
 Measuring songs…	Measuring songs…	กำลังวัดเพลง…
+Full scan	Full scan	สแกนทั้งหมด
 Sunday	Sunday	วันอาทิตย์
 Monday	Monday	วันจันทร์
 Tuesday	Tuesday	วันอังคาร
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	เก็บบันทึกภาพป
 Hide Duplicate Albums	Hide Duplicate Albums	ซ่อนอัลบั้มที่ซ้ำ
 Hide Duplicate Songs	Hide Duplicate Songs	ซ่อนเพลงที่ซ้ำ
 Show Sample Rate	Show Sample Rate	แสดงแซมเปิลเรต
+Crossfeed: Off	Crossfeed: Off	Crossfeed: ปิด
+Crossfeed: Low	Crossfeed: Low	Crossfeed: ต่ำ
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: ปานกลาง
+Crossfeed: High	Crossfeed: High	Crossfeed: สูง
+Split Artists	Split Artists	แยกศิลปิน
+Split Genres	Split Genres	แยกแนวเพลง
+Album Skip	Album Skip	ข้ามอัลบั้ม
 Layout: Default	Layout: Default	การจัดวาง: มาตรฐาน
 Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพรวม
 Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	บันทึกคว
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	ยาวเกินกว่า Q2 จะเล่นได้: แบ่งเป็นหลายส่วน
 Press again to restart	Press again to restart	กดอีกครั้งเพื่อรีสตาร์ต
 Could not save playlist	Could not save playlist	บันทึกเพลย์ลิสต์ไม่ได้
+No missing songs	No missing songs	ไม่มีเพลงที่หายไป
+%u song repaired	%u song repaired	ซ่อมแซมแล้ว %u เพลง
+%u songs repaired	%u songs repaired	ซ่อมแซมแล้ว %u เพลง
+%u song still missing	%u song still missing	ยังไม่พบ %u เพลง
+%u songs still missing	%u songs still missing	ยังไม่พบ %u เพลง
 Already in playlist	Already in playlist	อยู่ในเพลย์ลิสต์แล้ว
 Added to Playlist	Added to Playlist	เพิ่มในเพลย์ลิสต์แล้ว
 Search songs	Search songs	ค้นหาเพลง
@@ -992,6 +1006,7 @@ Rate	Rate	ให้คะแนน
 Resume	Resume	เล่นต่อ
 View Queue	View Queue	ดูคิว
 Go to Folder	Go to Folder	ไปที่โฟลเดอร์
+Repair Playlist	Repair Playlist	ซ่อมแซมเพลย์ลิสต์
 Rate Artist	Rate Artist	ให้คะแนนศิลปิน
 Rate Album	Rate Album	ให้คะแนนอัลบั้ม
 Group by: Folder	Group by: Folder	จัดกลุ่มตาม: โฟลเดอร์
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	สีเน้น: ส้มแมนดา
 Accent: Plum	Accent: Plum	สีเน้น: ม่วงพลัม
 Accent: Ivory	Accent: Ivory	สีเน้น: งาช้าง
 Accent: Green	Accent: Green	สีเน้น: เขียว
+Accent: Pink	Accent: Pink	สีเน้น: ชมพู
 Favorites	Favorites	รายการโปรด
 Rated Albums	Rated Albums	อัลบั้มที่ให้คะแนน
 Podcasts	Podcasts	พอดแคสต์

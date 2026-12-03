@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Nastavak pjesama
 Wheel Sensitivity	Wheel Sensitivity	Osjetljivost točkića
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Mjerenje trajanja pjesama…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Pasijans
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Još nema datiranih albuma
 No songs over 10 minutes	No songs over 10 minutes	Nema pjesama dužih od 10 minuta
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mjerenje pjesama… %d/%d
 Measuring songs…	Measuring songs…	Mjerenje pjesama…
+Full scan	Full scan	Potpuno skeniranje
 Sunday	Sunday	nedjelja
 Monday	Monday	ponedjeljak
 Tuesday	Tuesday	utorak
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Zapisuj neuspjele omote
 Hide Duplicate Albums	Hide Duplicate Albums	Sakrij duplirane albume
 Hide Duplicate Songs	Hide Duplicate Songs	Sakrij duplirane pjesme
 Show Sample Rate	Show Sample Rate	Frekvencija uzorkovanja
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Isklj.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Nisko
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Srednje
+Crossfeed: High	Crossfeed: High	Crossfeed: Visoko
+Split Artists	Split Artists	Razdvoji izvođače
+Split Genres	Split Genres	Razdvoji žanrove
+Album Skip	Album Skip	Pređi na sljedeći album
 Layout: Default	Layout: Default	Raspored: Standardni
 Layout: At a Glance	Layout: At a Glance	Raspored: Pregled
 Background: Cover Colour	Background: Cover Colour	Pozadina: Boja omota
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Brzina foldera nije spre
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Predugo za reprodukciju na Q2: podijelite na dijelove
 Press again to restart	Press again to restart	Pritisnite ponovo za ponovno pokretanje
 Could not save playlist	Could not save playlist	Plejlista nije spremljena
+No missing songs	No missing songs	Nema nedostajućih pjesama
+%u song repaired	%u song repaired	Popravljena %u pjesma
+%u songs repaired	%u songs repaired	Popravljene pjesme (%u)
+%u song still missing	%u song still missing	Još nedostaje %u pjesma
+%u songs still missing	%u songs still missing	Još nedostaju pjesme (%u)
 Already in playlist	Already in playlist	Već je na plejlisti
 Added to Playlist	Added to Playlist	Dodano na plejlistu
 Search songs	Search songs	Traži pjesme
@@ -992,6 +1006,7 @@ Rate	Rate	Ocijeni
 Resume	Resume	Nastavi
 View Queue	View Queue	Prikaži red čekanja
 Go to Folder	Go to Folder	Idi na folder
+Repair Playlist	Repair Playlist	Popravi plejlistu
 Rate Artist	Rate Artist	Ocijeni izvođača
 Rate Album	Rate Album	Ocijeni album
 Group by: Folder	Group by: Folder	Grupiši po: Folder
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Akcent: Mandarina
 Accent: Plum	Accent: Plum	Akcent: Šljiva
 Accent: Ivory	Accent: Ivory	Akcent: Slonovača
 Accent: Green	Accent: Green	Akcent: Zelena
+Accent: Pink	Accent: Pink	Akcent: Ružičasta
 Favorites	Favorites	Omiljeno
 Rated Albums	Rated Albums	Ocijenjeni albumi
 Podcasts	Podcasts	Podcasti

@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Wznawianie utworów
 Wheel Sensitivity	Wheel Sensitivity	Czułość pokrętła
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Płyta %d
 Measuring song lengths…	Measuring song lengths…	Mierzenie długości utworów…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Pasjans
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Brak albumów z datą
 No songs over 10 minutes	No songs over 10 minutes	Brak utworów dłuższych niż 10 minut
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mierzenie utworów… %d/%d
 Measuring songs…	Measuring songs…	Mierzenie utworów…
+Full scan	Full scan	Pełne skanowanie
 Sunday	Sunday	niedziela
 Monday	Monday	poniedziałek
 Tuesday	Tuesday	wtorek
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Rejestruj błędy okładek
 Hide Duplicate Albums	Hide Duplicate Albums	Ukryj zduplikowane albumy
 Hide Duplicate Songs	Hide Duplicate Songs	Ukryj zduplikowane utwory
 Show Sample Rate	Show Sample Rate	Częstotliwość próbkowania
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Wył.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Niski
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Średni
+Crossfeed: High	Crossfeed: High	Crossfeed: Wysoki
+Split Artists	Split Artists	Rozdziel wykonawców
+Split Genres	Split Genres	Rozdziel gatunki
+Album Skip	Album Skip	Albumy po kolei
 Layout: Default	Layout: Default	Układ: Standardowy
 Layout: At a Glance	Layout: At a Glance	Układ: Przegląd
 Background: Cover Colour	Background: Cover Colour	Tło: Kolor okładki
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Nie udało się zapisać
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Za długie do odtworzenia na Q2: podziel na części
 Press again to restart	Press again to restart	Naciśnij ponownie, aby uruchomić ponownie
 Could not save playlist	Could not save playlist	Nie udało się zapisać playlisty
+No missing songs	No missing songs	Nie brakuje utworów
+%u song repaired	%u song repaired	Naprawiono %u utwór
+%u songs repaired	%u songs repaired	Naprawiono utwory (%u)
+%u song still missing	%u song still missing	Nadal brakuje %u utworu
+%u songs still missing	%u songs still missing	Nadal brakuje %u utworów
 Already in playlist	Already in playlist	Już na playliście
 Added to Playlist	Added to Playlist	Dodano do playlisty
 Search songs	Search songs	Szukaj utworów
@@ -992,6 +1006,7 @@ Rate	Rate	Oceń
 Resume	Resume	Wznów
 View Queue	View Queue	Zobacz kolejkę
 Go to Folder	Go to Folder	Przejdź do folderu
+Repair Playlist	Repair Playlist	Napraw playlistę
 Rate Artist	Rate Artist	Oceń wykonawcę
 Rate Album	Rate Album	Oceń album
 Group by: Folder	Group by: Folder	Grupuj wg: Folder
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Akcent: Mandarynka
 Accent: Plum	Accent: Plum	Akcent: Śliwka
 Accent: Ivory	Accent: Ivory	Akcent: Kość słoniowa
 Accent: Green	Accent: Green	Akcent: Zielony
+Accent: Pink	Accent: Pink	Akcent: Różowy
 Favorites	Favorites	Ulubione
 Rated Albums	Rated Albums	Ocenione albumy
 Podcasts	Podcasts	Podcasty

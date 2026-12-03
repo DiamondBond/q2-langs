@@ -523,6 +523,7 @@ Night Shift	Night Shift	夜覽
 Resume Songs	Resume Songs	續播歌曲
 Wheel Sensitivity	Wheel Sensitivity	轉盤靈敏度
 Crossfade	Crossfade	淡入淡出
+Disc %d	Disc %d	光碟 %d
 Measuring song lengths…	Measuring song lengths…	正在測量歌曲長度…
 Sudoku	Sudoku	數獨
 Solitaire	Solitaire	紙牌接龍
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	尚無標有年份的專輯
 No songs over 10 minutes	No songs over 10 minutes	沒有超過 10 分鐘的歌曲
 Measuring songs… %d/%d	Measuring songs… %d/%d	正在測量歌曲… %d/%d
 Measuring songs…	Measuring songs…	正在測量歌曲…
+Full scan	Full scan	完整掃描
 Sunday	Sunday	星期日
 Monday	Monday	星期一
 Tuesday	Tuesday	星期二
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	記錄生成失敗的封面
 Hide Duplicate Albums	Hide Duplicate Albums	隱藏重複專輯
 Hide Duplicate Songs	Hide Duplicate Songs	隱藏重複歌曲
 Show Sample Rate	Show Sample Rate	顯示採樣率
+Crossfeed: Off	Crossfeed: Off	交叉饋送: 關閉
+Crossfeed: Low	Crossfeed: Low	交叉饋送: 低
+Crossfeed: Medium	Crossfeed: Medium	交叉饋送: 中
+Crossfeed: High	Crossfeed: High	交叉饋送: 高
+Split Artists	Split Artists	拆分歌手
+Split Genres	Split Genres	拆分風格
+Album Skip	Album Skip	自動跳下一張專輯
 Layout: Default	Layout: Default	佈局: 標準
 Layout: At a Glance	Layout: At a Glance	佈局: 概覽
 Background: Cover Colour	Background: Cover Colour	背景: 封面顏色
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	無法儲存文件夾速
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	太長，無法在 Q2 上播放: 請分割成多個部分
 Press again to restart	Press again to restart	再按一次以重新開始
 Could not save playlist	Could not save playlist	無法儲存歌單
+No missing songs	No missing songs	沒有遺失的歌曲
+%u song repaired	%u song repaired	已修復 %u 首歌曲
+%u songs repaired	%u songs repaired	已修復 %u 首歌曲
+%u song still missing	%u song still missing	仍有 %u 首歌曲遺失
+%u songs still missing	%u songs still missing	仍有 %u 首歌曲遺失
 Already in playlist	Already in playlist	已在歌單中
 Added to Playlist	Added to Playlist	已添加到歌單
 Search songs	Search songs	搜索歌曲
@@ -992,6 +1006,7 @@ Rate	Rate	評分
 Resume	Resume	繼續播放
 View Queue	View Queue	查看播放列表
 Go to Folder	Go to Folder	前往文件夾
+Repair Playlist	Repair Playlist	修復歌單
 Rate Artist	Rate Artist	歌手評分
 Rate Album	Rate Album	專輯評分
 Group by: Folder	Group by: Folder	分組方式: 文件夾
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	強調色: 橘橙
 Accent: Plum	Accent: Plum	強調色: 李紫
 Accent: Ivory	Accent: Ivory	強調色: 象牙白
 Accent: Green	Accent: Green	強調色: 綠色
+Accent: Pink	Accent: Pink	強調色: 粉紅色
 Favorites	Favorites	我的最愛
 Rated Albums	Rated Albums	已評分專輯
 Podcasts	Podcasts	播客

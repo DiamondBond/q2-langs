@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	استئناف الأغاني
 Wheel Sensitivity	Wheel Sensitivity	حساسية العجلة
 Crossfade	Crossfade	المزج التدريجي
+Disc %d	Disc %d	قرص %d
 Measuring song lengths…	Measuring song lengths…	جار قياس مدد الأغاني…
 Sudoku	Sudoku	سودوكو
 Solitaire	Solitaire	سوليتير
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	لا توجد ألبومات مؤرخة 
 No songs over 10 minutes	No songs over 10 minutes	لا توجد أغان تتجاوز 10 دقائق
 Measuring songs… %d/%d	Measuring songs… %d/%d	جار قياس الأغاني… %d/%d
 Measuring songs…	Measuring songs…	جار قياس الأغاني…
+Full scan	Full scan	فحص كامل
 Sunday	Sunday	الأحد
 Monday	Monday	الاثنين
 Tuesday	Tuesday	الثلاثاء
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	تسجيل الأغلفة الفاشلة
 Hide Duplicate Albums	Hide Duplicate Albums	إخفاء الألبومات المكررة
 Hide Duplicate Songs	Hide Duplicate Songs	إخفاء الأغاني المكررة
 Show Sample Rate	Show Sample Rate	إظهار معدل العينة
+Crossfeed: Off	Crossfeed: Off	Crossfeed: إيقاف
+Crossfeed: Low	Crossfeed: Low	Crossfeed: منخفض
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: متوسط
+Crossfeed: High	Crossfeed: High	Crossfeed: مرتفع
+Split Artists	Split Artists	فصل الفنانين
+Split Genres	Split Genres	فصل الأنواع
+Album Skip	Album Skip	تخطي الألبوم
 Layout: Default	Layout: Default	التخطيط: عادي
 Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
 Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	تعذر حفظ سرعة
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	طويل جدا للتشغيل على Q2: قسمه إلى أجزاء
 Press again to restart	Press again to restart	اضغط مرة أخرى لإعادة التشغيل
 Could not save playlist	Could not save playlist	تعذر حفظ قائمة التشغيل
+No missing songs	No missing songs	لا توجد أغنية مفقودة
+%u song repaired	%u song repaired	تم إصلاح %u أغنية
+%u songs repaired	%u songs repaired	تم إصلاح %u من الأغاني
+%u song still missing	%u song still missing	%u أغنية لا تزال مفقودة
+%u songs still missing	%u songs still missing	%u من الأغاني لا تزال مفقودة
 Already in playlist	Already in playlist	موجودة بالفعل في قائمة التشغيل
 Added to Playlist	Added to Playlist	أضيف إلى قائمة التشغيل
 Search songs	Search songs	بحث عن أغان
@@ -992,6 +1006,7 @@ Rate	Rate	تقييم
 Resume	Resume	استئناف
 View Queue	View Queue	عرض قائمة الانتظار
 Go to Folder	Go to Folder	الانتقال إلى المجلد
+Repair Playlist	Repair Playlist	إصلاح القائمة
 Rate Artist	Rate Artist	تقييم الفنان
 Rate Album	Rate Album	تقييم الألبوم
 Group by: Folder	Group by: Folder	التجميع حسب: المجلد
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	اللون المميز: يوسفي
 Accent: Plum	Accent: Plum	اللون المميز: برقوقي
 Accent: Ivory	Accent: Ivory	اللون المميز: عاجي
 Accent: Green	Accent: Green	اللون المميز: أخضر
+Accent: Pink	Accent: Pink	اللون المميز: وردي
 Favorites	Favorites	المفضلة
 Rated Albums	Rated Albums	الألبومات المقيمة
 Podcasts	Podcasts	البودكاست

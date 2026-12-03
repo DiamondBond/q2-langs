@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Dalok folytatása
 Wheel Sensitivity	Wheel Sensitivity	Tárcsa érzékenysége
 Crossfade	Crossfade	Átúsztatás
+Disc %d	Disc %d	%d. lemez
 Measuring song lengths…	Measuring song lengths…	Dalok hosszának mérése…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Pasziánsz
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Még nincs keltezett album
 No songs over 10 minutes	No songs over 10 minutes	Nincs 10 percnél hosszabb dal
 Measuring songs… %d/%d	Measuring songs… %d/%d	Dalok mérése… %d/%d
 Measuring songs…	Measuring songs…	Dalok mérése…
+Full scan	Full scan	Teljes beolvasás
 Sunday	Sunday	vasárnap
 Monday	Monday	hétfő
 Tuesday	Tuesday	kedd
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Borítóhibák naplózása
 Hide Duplicate Albums	Hide Duplicate Albums	Ismétlődő albumok elrejtése
 Hide Duplicate Songs	Hide Duplicate Songs	Ismétlődő dalok elrejtése
 Show Sample Rate	Show Sample Rate	Mintavételi frekvencia
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Ki
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Alacsony
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Közepes
+Crossfeed: High	Crossfeed: High	Crossfeed: Magas
+Split Artists	Split Artists	Előadók szétbontása
+Split Genres	Split Genres	Műfajok szétbontása
+Album Skip	Album Skip	Albumok átugrása
 Layout: Default	Layout: Default	Elrendezés: Alap
 Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
 Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	A mappa sebessége nem m
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Túl hosszú a Q2-n való lejátszáshoz: bontsa részekre
 Press again to restart	Press again to restart	Nyomja meg újra az újraindításhoz
 Could not save playlist	Could not save playlist	A lejátszási lista nem menthető
+No missing songs	No missing songs	Nincs hiányzó dal
+%u song repaired	%u song repaired	%u dal javítva
+%u songs repaired	%u songs repaired	%u dal javítva
+%u song still missing	%u song still missing	%u dal még mindig hiányzik
+%u songs still missing	%u songs still missing	%u dal még mindig hiányzik
 Already in playlist	Already in playlist	Már a lejátszási listán van
 Added to Playlist	Added to Playlist	Hozzáadva a lejátszási listához
 Search songs	Search songs	Dalok keresése
@@ -992,6 +1006,7 @@ Rate	Rate	Értékelés
 Resume	Resume	Folytatás
 View Queue	View Queue	Várólista megtekintése
 Go to Folder	Go to Folder	Ugrás a mappához
+Repair Playlist	Repair Playlist	Lejátszási lista javítása
 Rate Artist	Rate Artist	Előadó értékelése
 Rate Album	Rate Album	Album értékelése
 Group by: Folder	Group by: Folder	Csoportosítás: Mappa
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Kiemelőszín: Mandarin
 Accent: Plum	Accent: Plum	Kiemelőszín: Szilva
 Accent: Ivory	Accent: Ivory	Kiemelőszín: Elefántcsont
 Accent: Green	Accent: Green	Kiemelőszín: Zöld
+Accent: Pink	Accent: Pink	Kiemelőszín: Rózsaszín
 Favorites	Favorites	Kedvencek
 Rated Albums	Rated Albums	Értékelt albumok
 Podcasts	Podcasts	Podcastok

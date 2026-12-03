@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Kappaleiden jatko
 Wheel Sensitivity	Wheel Sensitivity	Kiekon herkkyys
 Crossfade	Crossfade	Ristiinhäivytys
+Disc %d	Disc %d	Levy %d
 Measuring song lengths…	Measuring song lengths…	Mitataan kappaleiden kestoa…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Pasianssi
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Ei vielä vuosiluvullisia albumeita
 No songs over 10 minutes	No songs over 10 minutes	Ei yli 10 minuutin kappaleita
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mitataan kappaleita… %d/%d
 Measuring songs…	Measuring songs…	Mitataan kappaleita…
+Full scan	Full scan	Täydellinen skannaus
 Sunday	Sunday	sunnuntai
 Monday	Monday	maanantai
 Tuesday	Tuesday	tiistai
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Kirjaa kansikuvavirheet
 Hide Duplicate Albums	Hide Duplicate Albums	Piilota päällekkäiset albumit
 Hide Duplicate Songs	Hide Duplicate Songs	Piilota päällekkäiset kappaleet
 Show Sample Rate	Show Sample Rate	Näytteenottotaajuus
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Pois
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Pieni
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Keskitaso
+Crossfeed: High	Crossfeed: High	Crossfeed: Suuri
+Split Artists	Split Artists	Erottele esittäjät
+Split Genres	Split Genres	Erottele tyylilajit
+Album Skip	Album Skip	Albumin ohitus
 Layout: Default	Layout: Default	Asettelu: Oletus
 Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
 Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Kansion nopeuden tallenn
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Liian pitkä toistettavaksi Q2:lla: jaa osiin
 Press again to restart	Press again to restart	Käynnistä uudelleen painamalla vielä kerran
 Could not save playlist	Could not save playlist	Soittolistan tallennus epäonnistui
+No missing songs	No missing songs	Ei puuttuvia kappaleita
+%u song repaired	%u song repaired	%u kappale korjattu
+%u songs repaired	%u songs repaired	%u kappaletta korjattu
+%u song still missing	%u song still missing	%u kappale puuttuu edelleen
+%u songs still missing	%u songs still missing	%u kappaletta puuttuu edelleen
 Already in playlist	Already in playlist	On jo soittolistalla
 Added to Playlist	Added to Playlist	Lisätty soittolistaan
 Search songs	Search songs	Hae kappaleita
@@ -992,6 +1006,7 @@ Rate	Rate	Anna arvosana
 Resume	Resume	Jatka
 View Queue	View Queue	Näytä jono
 Go to Folder	Go to Folder	Siirry kansioon
+Repair Playlist	Repair Playlist	Korjaa soittolista
 Rate Artist	Rate Artist	Arvostele esittäjä
 Rate Album	Rate Album	Arvostele albumi
 Group by: Folder	Group by: Folder	Ryhmittely: Kansio
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Korostusväri: Mandariini
 Accent: Plum	Accent: Plum	Korostusväri: Luumu
 Accent: Ivory	Accent: Ivory	Korostusväri: Norsunluu
 Accent: Green	Accent: Green	Korostusväri: Vihreä
+Accent: Pink	Accent: Pink	Korostusväri: Pinkki
 Favorites	Favorites	Suosikit
 Rated Albums	Rated Albums	Arvostellut albumit
 Podcasts	Podcasts	Podcastit

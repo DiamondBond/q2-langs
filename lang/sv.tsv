@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Återuppta låtar
 Wheel Sensitivity	Wheel Sensitivity	Hjulkänslighet
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Skiva %d
 Measuring song lengths…	Measuring song lengths…	Mäter låtlängder…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Patiens
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Inga daterade album än
 No songs over 10 minutes	No songs over 10 minutes	Inga låtar över 10 minuter
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mäter låtar… %d/%d
 Measuring songs…	Measuring songs…	Mäter låtar…
+Full scan	Full scan	Fullständig genomsökning
 Sunday	Sunday	söndag
 Monday	Monday	måndag
 Tuesday	Tuesday	tisdag
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Logga misslyckade omslag
 Hide Duplicate Albums	Hide Duplicate Albums	Dölj dubbletter av album
 Hide Duplicate Songs	Hide Duplicate Songs	Dölj dubbletter av låtar
 Show Sample Rate	Show Sample Rate	Samplingsfrekvens
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Av
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Låg
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Medel
+Crossfeed: High	Crossfeed: High	Crossfeed: Hög
+Split Artists	Split Artists	Dela upp artister
+Split Genres	Split Genres	Dela upp genrer
+Album Skip	Album Skip	Hoppa över album
 Layout: Default	Layout: Default	Upplägg: Standard
 Layout: At a Glance	Layout: At a Glance	Upplägg: Översikt
 Background: Cover Colour	Background: Cover Colour	Bakgrund: Omslagsfärg
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Det gick inte att spara 
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	För långt för att spelas på Q2: dela upp det i delar
 Press again to restart	Press again to restart	Tryck igen för att starta om
 Could not save playlist	Could not save playlist	Det gick inte att spara spellistan
+No missing songs	No missing songs	Inga saknade låtar
+%u song repaired	%u song repaired	%u låt reparerad
+%u songs repaired	%u songs repaired	%u låtar reparerade
+%u song still missing	%u song still missing	%u låt saknas fortfarande
+%u songs still missing	%u songs still missing	%u låtar saknas fortfarande
 Already in playlist	Already in playlist	Finns redan i spellistan
 Added to Playlist	Added to Playlist	Tillagd i spellistan
 Search songs	Search songs	Sök låtar
@@ -992,6 +1006,7 @@ Rate	Rate	Betygsätt
 Resume	Resume	Återuppta
 View Queue	View Queue	Visa kön
 Go to Folder	Go to Folder	Gå till mapp
+Repair Playlist	Repair Playlist	Reparera spellista
 Rate Artist	Rate Artist	Betygsätt artist
 Rate Album	Rate Album	Betygsätt album
 Group by: Folder	Group by: Folder	Gruppera efter: Mapp
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Accent: Mandarin
 Accent: Plum	Accent: Plum	Accent: Plommon
 Accent: Ivory	Accent: Ivory	Accent: Elfenben
 Accent: Green	Accent: Green	Accent: Grön
+Accent: Pink	Accent: Pink	Accent: Rosa
 Favorites	Favorites	Favoriter
 Rated Albums	Rated Albums	Betygsatta album
 Podcasts	Podcasts	Poddar

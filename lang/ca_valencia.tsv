@@ -523,6 +523,7 @@ Night Shift	Night Shift	Llum nocturna
 Resume Songs	Resume Songs	Reprén cançons
 Wheel Sensitivity	Wheel Sensitivity	Sensibilitat de la roda
 Crossfade	Crossfade	Fosa creuada
+Disc %d	Disc %d	Disc %d
 Measuring song lengths…	Measuring song lengths…	Mesurant la durada de les cançons…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitari
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Encara no hi ha àlbums amb any
 No songs over 10 minutes	No songs over 10 minutes	No hi ha cançons de més de 10 minuts
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mesurant cançons… %d/%d
 Measuring songs…	Measuring songs…	Mesurant cançons…
+Full scan	Full scan	Escaneig complet
 Sunday	Sunday	diumenge
 Monday	Monday	dilluns
 Tuesday	Tuesday	dimarts
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Registra les portades fallides
 Hide Duplicate Albums	Hide Duplicate Albums	Amaga els àlbums duplicats
 Hide Duplicate Songs	Hide Duplicate Songs	Amaga les cançons duplicades
 Show Sample Rate	Show Sample Rate	Taxa de mostreig
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Desactivat
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Baix
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mitjà
+Crossfeed: High	Crossfeed: High	Crossfeed: Alt
+Split Artists	Split Artists	Separa els artistes
+Split Genres	Split Genres	Separa els gèneres
+Album Skip	Album Skip	Salt d'àlbum
 Layout: Default	Layout: Default	Disposició: Estàndard
 Layout: At a Glance	Layout: At a Glance	Disposició: D'un cop d'ull
 Background: Cover Colour	Background: Cover Colour	Fons: Color de portada
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	No s'ha pogut guardar la
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Massa llarg per a reproduir-lo en la Q2: divideix-lo en parts
 Press again to restart	Press again to restart	Prem una altra vegada per a reiniciar
 Could not save playlist	Could not save playlist	No s'ha pogut guardar la llista
+No missing songs	No missing songs	No falta cap cançó
+%u song repaired	%u song repaired	%u cançó reparada
+%u songs repaired	%u songs repaired	%u cançons reparades
+%u song still missing	%u song still missing	Encara falta %u cançó
+%u songs still missing	%u songs still missing	Encara falten %u cançons
 Already in playlist	Already in playlist	Ja està en la llista
 Added to Playlist	Added to Playlist	Afegit a la llista
 Search songs	Search songs	Busca cançons
@@ -992,6 +1006,7 @@ Rate	Rate	Valora
 Resume	Resume	Reprén
 View Queue	View Queue	Mostra la cua
 Go to Folder	Go to Folder	Ves a la carpeta
+Repair Playlist	Repair Playlist	Repara la llista
 Rate Artist	Rate Artist	Valora l'artista
 Rate Album	Rate Album	Valora l'àlbum
 Group by: Folder	Group by: Folder	Agrupa per: Carpeta
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Accent: Mandarina
 Accent: Plum	Accent: Plum	Accent: Pruna
 Accent: Ivory	Accent: Ivory	Accent: Ivori
 Accent: Green	Accent: Green	Accent: Verd
+Accent: Pink	Accent: Pink	Accent: Rosa
 Favorites	Favorites	Favorits
 Rated Albums	Rated Albums	Àlbums valorats
 Podcasts	Podcasts	Podcasts

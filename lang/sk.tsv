@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Pokračovanie skladieb
 Wheel Sensitivity	Wheel Sensitivity	Citlivosť kolieska
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Meria sa dĺžka skladieb…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitér
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Zatiaľ žiadne albumy s dátumom
 No songs over 10 minutes	No songs over 10 minutes	Žiadne skladby dlhšie ako 10 minút
 Measuring songs… %d/%d	Measuring songs… %d/%d	Meria sa… %d/%d
 Measuring songs…	Measuring songs…	Meria sa…
+Full scan	Full scan	Úplné skenovanie
 Sunday	Sunday	nedeľa
 Monday	Monday	pondelok
 Tuesday	Tuesday	utorok
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Zaznamenávať chyby obalov
 Hide Duplicate Albums	Hide Duplicate Albums	Skryť duplicitné albumy
 Hide Duplicate Songs	Hide Duplicate Songs	Skryť duplicitné skladby
 Show Sample Rate	Show Sample Rate	Vzorkovacia frekvencia
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Vyp.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Nízky
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Stredný
+Crossfeed: High	Crossfeed: High	Crossfeed: Vysoký
+Split Artists	Split Artists	Rozdeliť interpretov
+Split Genres	Split Genres	Rozdeliť žánre
+Album Skip	Album Skip	Prejsť na ďalší album
 Layout: Default	Layout: Default	Rozloženie: Štandardné
 Layout: At a Glance	Layout: At a Glance	Rozloženie: Prehľad
 Background: Cover Colour	Background: Cover Colour	Pozadie: Farba obalu
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Rýchlosť priečinka sa
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Príliš dlhé na prehratie v Q2: rozdeľte na časti
 Press again to restart	Press again to restart	Stlačte znova pre reštart
 Could not save playlist	Could not save playlist	Playlist sa nepodarilo uložiť
+No missing songs	No missing songs	Žiadne chýbajúce skladby
+%u song repaired	%u song repaired	Opravená %u skladba
+%u songs repaired	%u songs repaired	Opravené skladby (%u)
+%u song still missing	%u song still missing	Stále chýba %u skladba
+%u songs still missing	%u songs still missing	Stále chýbajú skladby (%u)
 Already in playlist	Already in playlist	Už v playliste
 Added to Playlist	Added to Playlist	Pridané do playlistu
 Search songs	Search songs	Hľadať skladby
@@ -992,6 +1006,7 @@ Rate	Rate	Ohodnotiť
 Resume	Resume	Pokračovať
 View Queue	View Queue	Zobraziť poradie
 Go to Folder	Go to Folder	Prejsť na priečinok
+Repair Playlist	Repair Playlist	Opraviť playlist
 Rate Artist	Rate Artist	Ohodnotiť interpreta
 Rate Album	Rate Album	Ohodnotiť album
 Group by: Folder	Group by: Folder	Zoskupiť podľa: Priečinok
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Akcent: Mandarínka
 Accent: Plum	Accent: Plum	Akcent: Slivka
 Accent: Ivory	Accent: Ivory	Akcent: Slonovina
 Accent: Green	Accent: Green	Akcent: Zelená
+Accent: Pink	Accent: Pink	Akcent: Ružová
 Favorites	Favorites	Obľúbené
 Rated Albums	Rated Albums	Hodnotené albumy
 Podcasts	Podcasts	Podcasty

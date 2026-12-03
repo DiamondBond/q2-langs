@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Dainų tęsimas
 Wheel Sensitivity	Wheel Sensitivity	Ratuko jautrumas
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Diskas %d
 Measuring song lengths…	Measuring song lengths…	Matuojamas dainų ilgis…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Pasjansas
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Albumų su data dar nėra
 No songs over 10 minutes	No songs over 10 minutes	Dainų, ilgesnių nei 10 minučių, nėra
 Measuring songs… %d/%d	Measuring songs… %d/%d	Matuojamos dainos… %d/%d
 Measuring songs…	Measuring songs…	Matuojamos dainos…
+Full scan	Full scan	Pilnas nuskaitymas
 Sunday	Sunday	sekmadienis
 Monday	Monday	pirmadienis
 Tuesday	Tuesday	antradienis
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Registruoti viršelių klaidas
 Hide Duplicate Albums	Hide Duplicate Albums	Slėpti pasikartojančius albumus
 Hide Duplicate Songs	Hide Duplicate Songs	Slėpti pasikartojančias dainas
 Show Sample Rate	Show Sample Rate	Diskretizavimo dažnis
+Crossfeed: Off	Crossfeed: Off	Crossfeed: išjungta
+Crossfeed: Low	Crossfeed: Low	Crossfeed: mažas
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: vidutinis
+Crossfeed: High	Crossfeed: High	Crossfeed: didelis
+Split Artists	Split Artists	Skaidyti atlikėjus
+Split Genres	Split Genres	Skaidyti žanrus
+Album Skip	Album Skip	Albumų praleidimas
 Layout: Default	Layout: Default	Išdėstymas: numatytasis
 Layout: At a Glance	Layout: At a Glance	Išdėstymas: apžvalga
 Background: Cover Colour	Background: Cover Colour	Fonas: viršelio spalva
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Nepavyko išsaugoti apla
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Per ilga groti Q2: padalykite į dalis
 Press again to restart	Press again to restart	Spauskite dar kartą, kad paleistumėte
 Could not save playlist	Could not save playlist	Nepavyko išsaugoti grojaraščio
+No missing songs	No missing songs	Trūkstamų dainų nėra
+%u song repaired	%u song repaired	%u daina pataisyta
+%u songs repaired	%u songs repaired	Pataisyta dainų – %u
+%u song still missing	%u song still missing	Dar trūksta %u dainos
+%u songs still missing	%u songs still missing	Dar trūksta dainų – %u
 Already in playlist	Already in playlist	Jau grojaraštyje
 Added to Playlist	Added to Playlist	Pridėta prie grojaraščio
 Search songs	Search songs	Ieškoti dainų
@@ -992,6 +1006,7 @@ Rate	Rate	Įvertinti
 Resume	Resume	Tęsti
 View Queue	View Queue	Rodyti eilę
 Go to Folder	Go to Folder	Eiti į aplanką
+Repair Playlist	Repair Playlist	Pataisyti grojaraštį
 Rate Artist	Rate Artist	Įvertinti atlikėją
 Rate Album	Rate Album	Įvertinti albumą
 Group by: Folder	Group by: Folder	Grupuoti pagal: aplankas
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Akcentas: mandarinas
 Accent: Plum	Accent: Plum	Akcentas: slyva
 Accent: Ivory	Accent: Ivory	Akcentas: dramblio kaulas
 Accent: Green	Accent: Green	Akcentas: žalia
+Accent: Pink	Accent: Pink	Akcentas: rožinė
 Favorites	Favorites	Mėgstamiausi
 Rated Albums	Rated Albums	Įvertinti albumai
 Podcasts	Podcasts	Tinklalaidės

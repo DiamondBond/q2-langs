@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Продолжение песен
 Wheel Sensitivity	Wheel Sensitivity	Чувствительность колеса
 Crossfade	Crossfade	Кроссфейд
+Disc %d	Disc %d	Диск %d
 Measuring song lengths…	Measuring song lengths…	Измерение длительности песен…
 Sudoku	Sudoku	Судоку
 Solitaire	Solitaire	Пасьянс
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Альбомов с датой пока 
 No songs over 10 minutes	No songs over 10 minutes	Нет песен длиннее 10 минут
 Measuring songs… %d/%d	Measuring songs… %d/%d	Измерение песен… %d/%d
 Measuring songs…	Measuring songs…	Измерение песен…
+Full scan	Full scan	Полное сканирование
 Sunday	Sunday	воскресенье
 Monday	Monday	понедельник
 Tuesday	Tuesday	вторник
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Журнал сбоев обложек
 Hide Duplicate Albums	Hide Duplicate Albums	Скрыть дубликаты альбомов
 Hide Duplicate Songs	Hide Duplicate Songs	Скрыть дубликаты песен
 Show Sample Rate	Show Sample Rate	Частота дискретизации
+Crossfeed: Off	Crossfeed: Off	Кроссфид: Выкл.
+Crossfeed: Low	Crossfeed: Low	Кроссфид: Низкий
+Crossfeed: Medium	Crossfeed: Medium	Кроссфид: Средний
+Crossfeed: High	Crossfeed: High	Кроссфид: Высокий
+Split Artists	Split Artists	Разделять артистов
+Split Genres	Split Genres	Разделять жанры
+Album Skip	Album Skip	Альбомы подряд
 Layout: Default	Layout: Default	Макет: Обычный
 Layout: At a Glance	Layout: At a Glance	Макет: Обзор
 Background: Cover Colour	Background: Cover Colour	Фон: Тон обложки
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Не удалось со
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Слишком длинный для Q2: разделите на части
 Press again to restart	Press again to restart	Нажмите ещё раз для перезапуска
 Could not save playlist	Could not save playlist	Не удалось сохранить плейлист
+No missing songs	No missing songs	Пропавших песен нет
+%u song repaired	%u song repaired	Исправлена %u песня
+%u songs repaired	%u songs repaired	Исправлено песен (%u)
+%u song still missing	%u song still missing	Всё ещё не найдена %u песня
+%u songs still missing	%u songs still missing	Всё ещё не найдено песен (%u)
 Already in playlist	Already in playlist	Уже в плейлисте
 Added to Playlist	Added to Playlist	Добавлено в плейлист
 Search songs	Search songs	Поиск песен
@@ -992,6 +1006,7 @@ Rate	Rate	Оценить
 Resume	Resume	Продолжить
 View Queue	View Queue	Показать очередь
 Go to Folder	Go to Folder	К папке
+Repair Playlist	Repair Playlist	Исправить плейлист
 Rate Artist	Rate Artist	Оценить исполнителя
 Rate Album	Rate Album	Оценить альбом
 Group by: Folder	Group by: Folder	Группировка: Папка
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Акцент: Мандарин
 Accent: Plum	Accent: Plum	Акцент: Слива
 Accent: Ivory	Accent: Ivory	Акцент: Слоновая кость
 Accent: Green	Accent: Green	Акцент: Зелёный
+Accent: Pink	Accent: Pink	Акцент: Розовый
 Favorites	Favorites	Избранное
 Rated Albums	Rated Albums	Альбомы с рейтингом
 Podcasts	Podcasts	Подкасты

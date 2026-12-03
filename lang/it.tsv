@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Riprendi brani
 Wheel Sensitivity	Wheel Sensitivity	Sensibilità ghiera
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Disco %d
 Measuring song lengths…	Measuring song lengths…	Misurazione durata brani…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitario
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Nessun album con data
 No songs over 10 minutes	No songs over 10 minutes	Nessun brano oltre 10 minuti
 Measuring songs… %d/%d	Measuring songs… %d/%d	Misurazione brani… %d/%d
 Measuring songs…	Measuring songs…	Misurazione brani…
+Full scan	Full scan	Scansione completa
 Sunday	Sunday	domenica
 Monday	Monday	lunedì
 Tuesday	Tuesday	martedì
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Registra errori copertine
 Hide Duplicate Albums	Hide Duplicate Albums	Nascondi album duplicati
 Hide Duplicate Songs	Hide Duplicate Songs	Nascondi brani duplicati
 Show Sample Rate	Show Sample Rate	Campionamento
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Off
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Basso
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Medio
+Crossfeed: High	Crossfeed: High	Crossfeed: Alto
+Split Artists	Split Artists	Separa artisti
+Split Genres	Split Genres	Separa generi
+Album Skip	Album Skip	Salto album
 Layout: Default	Layout: Default	Disposizione: Standard
 Layout: At a Glance	Layout: At a Glance	Disposizione: Panoramica
 Background: Cover Colour	Background: Cover Colour	Sfondo: Colore copertina
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Impossibile salvare la v
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Troppo lungo da riprodurre sul Q2: dividilo in parti
 Press again to restart	Press again to restart	Premi di nuovo per riavviare
 Could not save playlist	Could not save playlist	Impossibile salvare la playlist
+No missing songs	No missing songs	Nessun brano mancante
+%u song repaired	%u song repaired	%u brano riparato
+%u songs repaired	%u songs repaired	%u brani riparati
+%u song still missing	%u song still missing	%u brano ancora mancante
+%u songs still missing	%u songs still missing	%u brani ancora mancanti
 Already in playlist	Already in playlist	Già nella playlist
 Added to Playlist	Added to Playlist	Aggiunto alla playlist
 Search songs	Search songs	Cerca brani
@@ -992,6 +1006,7 @@ Rate	Rate	Valuta
 Resume	Resume	Riprendi
 View Queue	View Queue	Mostra coda
 Go to Folder	Go to Folder	Vai alla cartella
+Repair Playlist	Repair Playlist	Ripara playlist
 Rate Artist	Rate Artist	Valuta artista
 Rate Album	Rate Album	Valuta album
 Group by: Folder	Group by: Folder	Raggruppa per: Cartella
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Accento: Mandarino
 Accent: Plum	Accent: Plum	Accento: Prugna
 Accent: Ivory	Accent: Ivory	Accento: Avorio
 Accent: Green	Accent: Green	Accento: Verde
+Accent: Pink	Accent: Pink	Accento: Rosa
 Favorites	Favorites	Preferiti
 Rated Albums	Rated Albums	Album valutati
 Podcasts	Podcasts	Podcast

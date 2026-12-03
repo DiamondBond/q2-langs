@@ -495,17 +495,17 @@ Preparing artwork… %d/%d	Preparing artwork… %d/%d	coverflow.c
 Update Library first	Update Library first	coverflow.c
 File not found	File not found	coverflow.c
 Missing	Missing	coverflow.c
-%u Song	%u Song	coverflow.c
-%u Songs	%u Songs	coverflow.c
-%u Album	%u Album	coverflow.c
-%u Albums	%u Albums	coverflow.c
-%u Game	%u Game	coverflow.c
-%u Games	%u Games	coverflow.c
-%u Service	%u Service	coverflow.c
-%u Services	%u Services	coverflow.c
-%u.%u GB Free	%u.%u GB Free	coverflow.c
-Library	Library	coverflow.c
-Settings	Settings	coverflow.c
+%u Song	%u Song	coverflow_home.c
+%u Songs	%u Songs	coverflow_home.c
+%u Album	%u Album	coverflow_home.c
+%u Albums	%u Albums	coverflow_home.c
+%u Game	%u Game	coverflow_home.c
+%u Games	%u Games	coverflow_home.c
+%u Service	%u Service	coverflow_home.c
+%u Services	%u Services	coverflow_home.c
+%u.%u GB Free	%u.%u GB Free	coverflow_home.c
+Library	Library	coverflow_home.c
+Settings	Settings	coverflow_home.c
 Crossfade: %d s	Crossfade: %d s	crossfade.c
 Crossfade: Off	Crossfade: Off	crossfade.c
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	crossfade.c
@@ -522,6 +522,7 @@ Night Shift	Night Shift	crossfade.c
 Resume Songs	Resume Songs	crossfade.c
 Wheel Sensitivity	Wheel Sensitivity	crossfade.c
 Crossfade	Crossfade	crossfade.c
+Disc %d	Disc %d	discs.c
 Measuring song lengths…	Measuring song lengths…	durations.c
 Sudoku	Sudoku	games.c
 Solitaire	Solitaire	games.c
@@ -597,6 +598,7 @@ No dated albums yet	No dated albums yet	library_lists.c
 No songs over 10 minutes	No songs over 10 minutes	library_lists.c
 Measuring songs… %d/%d	Measuring songs… %d/%d	library_lists.c
 Measuring songs…	Measuring songs…	library_lists.c
+Full scan	Full scan	library_scan.c
 Sunday	Sunday	lock_glance.c
 Monday	Monday	lock_glance.c
 Tuesday	Tuesday	lock_glance.c
@@ -667,6 +669,13 @@ Log Failed Artwork	Log Failed Artwork	navigation.c
 Hide Duplicate Albums	Hide Duplicate Albums	navigation.c
 Hide Duplicate Songs	Hide Duplicate Songs	navigation.c
 Show Sample Rate	Show Sample Rate	navigation.c
+Crossfeed: Off	Crossfeed: Off	navigation.c
+Crossfeed: Low	Crossfeed: Low	navigation.c
+Crossfeed: Medium	Crossfeed: Medium	navigation.c
+Crossfeed: High	Crossfeed: High	navigation.c
+Split Artists	Split Artists	navigation.c
+Split Genres	Split Genres	navigation.c
+Album Skip	Album Skip	navigation.c
 Layout: Default	Layout: Default	navigation.c
 Layout: At a Glance	Layout: At a Glance	navigation.c
 Background: Cover Colour	Background: Cover Colour	navigation.c
@@ -684,9 +693,9 @@ Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	navigation
 Folder Root: %s	Folder Root: %s	navigation.c
 Folder Root: Card	Folder Root: Card	navigation.c
 Library & Folders	Library & Folders	navigation.c
-Press Centre to Change Mode	Press Centre to Change Mode	navigation.c
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	navigation.c
-Press Centre When Finished	Press Centre When Finished	navigation.c
+Press Centre to Change Mode	Press Centre to Change Mode	setting_edit.c
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	setting_edit.c
+Press Centre When Finished	Press Centre When Finished	setting_edit.c
 OK to Disconnect	OK to Disconnect	navigation.c
 Now Playing	Now Playing	navigation.c
 Cover Flow	Cover Flow	navigation.c
@@ -922,7 +931,12 @@ Can't open this photo	Can't open this photo	photos.c
 Could not save folder speed	Could not save folder speed	playback.c
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	playback.c
 Press again to restart	Press again to restart	playback.c
-Could not save playlist	Could not save playlist	playlists.c
+Could not save playlist	Could not save playlist	playlist_repair.c
+No missing songs	No missing songs	playlist_repair.c
+%u song repaired	%u song repaired	playlist_repair.c
+%u songs repaired	%u songs repaired	playlist_repair.c
+%u song still missing	%u song still missing	playlist_repair.c
+%u songs still missing	%u songs still missing	playlist_repair.c
 Already in playlist	Already in playlist	playlists.c
 Added to Playlist	Added to Playlist	playlists.c
 Search songs	Search songs	playlists.c
@@ -991,6 +1005,7 @@ Rate	Rate	queue_menu.c
 Resume	Resume	queue_menu.c
 View Queue	View Queue	queue_menu.c
 Go to Folder	Go to Folder	queue_menu.c
+Repair Playlist	Repair Playlist	queue_menu.c
 Rate Artist	Rate Artist	queue_menu.c
 Rate Album	Rate Album	queue_menu.c
 Group by: Folder	Group by: Folder	queue_menu.c
@@ -1126,6 +1141,7 @@ Accent: Tangerine	Accent: Tangerine	theme_engine.c
 Accent: Plum	Accent: Plum	theme_engine.c
 Accent: Ivory	Accent: Ivory	theme_engine.c
 Accent: Green	Accent: Green	theme_engine.c
+Accent: Pink	Accent: Pink	theme_engine.c
 Favorites	Favorites	theme_engine.c
 Rated Albums	Rated Albums	theme_engine.c
 Podcasts	Podcasts	theme_engine.c

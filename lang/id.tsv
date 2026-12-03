@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Lanjutkan lagu
 Wheel Sensitivity	Wheel Sensitivity	Sensitivitas roda
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Mengukur durasi lagu…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Belum ada album bertanggal
 No songs over 10 minutes	No songs over 10 minutes	Tidak ada lagu di atas 10 menit
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mengukur lagu… %d/%d
 Measuring songs…	Measuring songs…	Mengukur lagu…
+Full scan	Full scan	Pindai penuh
 Sunday	Sunday	Minggu
 Monday	Monday	Senin
 Tuesday	Tuesday	Selasa
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Catat sampul gagal
 Hide Duplicate Albums	Hide Duplicate Albums	Sembunyikan album duplikat
 Hide Duplicate Songs	Hide Duplicate Songs	Sembunyikan lagu duplikat
 Show Sample Rate	Show Sample Rate	Tampilkan sample rate
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Mati
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Rendah
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Sedang
+Crossfeed: High	Crossfeed: High	Crossfeed: Tinggi
+Split Artists	Split Artists	Pisahkan artis
+Split Genres	Split Genres	Pisahkan genre
+Album Skip	Album Skip	Lompat album
 Layout: Default	Layout: Default	Tata letak: Standar
 Layout: At a Glance	Layout: At a Glance	Tata letak: Sekilas
 Background: Cover Colour	Background: Cover Colour	Latar: Warna sampul
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Tidak dapat menyimpan ke
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Terlalu panjang untuk diputar di Q2: bagi menjadi beberapa bagian
 Press again to restart	Press again to restart	Tekan lagi untuk memulai ulang
 Could not save playlist	Could not save playlist	Tidak dapat menyimpan playlist
+No missing songs	No missing songs	Tidak ada lagu yang hilang
+%u song repaired	%u song repaired	%u lagu diperbaiki
+%u songs repaired	%u songs repaired	%u lagu diperbaiki
+%u song still missing	%u song still missing	%u lagu masih hilang
+%u songs still missing	%u songs still missing	%u lagu masih hilang
 Already in playlist	Already in playlist	Sudah ada di playlist
 Added to Playlist	Added to Playlist	Ditambahkan ke playlist
 Search songs	Search songs	Cari lagu
@@ -992,6 +1006,7 @@ Rate	Rate	Beri peringkat
 Resume	Resume	Lanjutkan
 View Queue	View Queue	Lihat antrean
 Go to Folder	Go to Folder	Ke folder
+Repair Playlist	Repair Playlist	Perbaiki playlist
 Rate Artist	Rate Artist	Beri peringkat artis
 Rate Album	Rate Album	Beri peringkat album
 Group by: Folder	Group by: Folder	Kelompokkan menurut: Folder
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Aksen: Jingga
 Accent: Plum	Accent: Plum	Aksen: Ungu plum
 Accent: Ivory	Accent: Ivory	Aksen: Gading
 Accent: Green	Accent: Green	Aksen: Hijau
+Accent: Pink	Accent: Pink	Aksen: Merah muda
 Favorites	Favorites	Favorit
 Rated Albums	Rated Albums	Album berperingkat
 Podcasts	Podcasts	Podcast

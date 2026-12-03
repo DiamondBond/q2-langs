@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Працяг песень
 Wheel Sensitivity	Wheel Sensitivity	Адчувальнасць колца
 Crossfade	Crossfade	Кросфейд
+Disc %d	Disc %d	Дыск %d
 Measuring song lengths…	Measuring song lengths…	Вымярэнне працягласці песень…
 Sudoku	Sudoku	Судоку
 Solitaire	Solitaire	Пасьянс
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Альбомаў з датай паку�
 No songs over 10 minutes	No songs over 10 minutes	Няма песень даўжэй за 10 хвілін
 Measuring songs… %d/%d	Measuring songs… %d/%d	Вымярэнне песень… %d/%d
 Measuring songs…	Measuring songs…	Вымярэнне песень…
+Full scan	Full scan	Поўнае сканаванне
 Sunday	Sunday	нядзеля
 Monday	Monday	панядзелак
 Tuesday	Tuesday	аўторак
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Журнал збояў вокладак
 Hide Duplicate Albums	Hide Duplicate Albums	Схаваць дублікаты альбомаў
 Hide Duplicate Songs	Hide Duplicate Songs	Схаваць дублікаты песень
 Show Sample Rate	Show Sample Rate	Частата дыскрэтызацыі
+Crossfeed: Off	Crossfeed: Off	Кросфід: Выкл.
+Crossfeed: Low	Crossfeed: Low	Кросфід: Нізкі
+Crossfeed: Medium	Crossfeed: Medium	Кросфід: Сярэдні
+Crossfeed: High	Crossfeed: High	Кросфід: Высокі
+Split Artists	Split Artists	Асобныя выканаўцы
+Split Genres	Split Genres	Асобныя жанры
+Album Skip	Album Skip	Альбомы запар
 Layout: Default	Layout: Default	Макет: Звычайны
 Layout: At a Glance	Layout: At a Glance	Макет: Агляд
 Background: Cover Colour	Background: Cover Colour	Фон: Тон вокладкі
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Не ўдалося за
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Занадта доўгі для Q2: падзяліце на часткі
 Press again to restart	Press again to restart	Націсніце яшчэ раз для перазапуску
 Could not save playlist	Could not save playlist	Не ўдалося захаваць плэйліст
+No missing songs	No missing songs	Адсутных песень няма
+%u song repaired	%u song repaired	Выпраўлена %u песня
+%u songs repaired	%u songs repaired	Выпраўлена песень (%u)
+%u song still missing	%u song still missing	Яшчэ не знойдзена %u песня
+%u songs still missing	%u songs still missing	Яшчэ не знойдзена песень (%u)
 Already in playlist	Already in playlist	Ужо ў плэйлісце
 Added to Playlist	Added to Playlist	Дададзена ў плэйліст
 Search songs	Search songs	Пошук песень
@@ -992,6 +1006,7 @@ Rate	Rate	Ацаніць
 Resume	Resume	Працягнуць
 View Queue	View Queue	Паказаць чаргу
 Go to Folder	Go to Folder	Да папкі
+Repair Playlist	Repair Playlist	Выправіць плэйліст
 Rate Artist	Rate Artist	Ацаніць выканаўцу
 Rate Album	Rate Album	Ацаніць альбом
 Group by: Folder	Group by: Folder	Групаванне: Папка
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Акцэнт: Мандарын
 Accent: Plum	Accent: Plum	Акцэнт: Слівавы
 Accent: Ivory	Accent: Ivory	Акцэнт: Слановая костка
 Accent: Green	Accent: Green	Акцэнт: Зялёны
+Accent: Pink	Accent: Pink	Акцэнт: Ружовы
 Favorites	Favorites	Абранае
 Rated Albums	Rated Albums	Альбомы з рэйтынгам
 Podcasts	Podcasts	Падкасты

@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Retomar músicas
 Wheel Sensitivity	Wheel Sensitivity	Sensibilidade da roda
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Disco %d
 Measuring song lengths…	Measuring song lengths…	Medindo a duração das músicas…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Paciência
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Nenhum álbum com data ainda
 No songs over 10 minutes	No songs over 10 minutes	Nenhuma música com mais de 10 minutos
 Measuring songs… %d/%d	Measuring songs… %d/%d	Medindo músicas… %d/%d
 Measuring songs…	Measuring songs…	Medindo músicas…
+Full scan	Full scan	Busca completa
 Sunday	Sunday	domingo
 Monday	Monday	segunda-feira
 Tuesday	Tuesday	terça-feira
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Registrar capas com falha
 Hide Duplicate Albums	Hide Duplicate Albums	Ocultar álbuns duplicados
 Hide Duplicate Songs	Hide Duplicate Songs	Ocultar músicas duplicadas
 Show Sample Rate	Show Sample Rate	Taxa de amostragem
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Desativado
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Baixo
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Médio
+Crossfeed: High	Crossfeed: High	Crossfeed: Alto
+Split Artists	Split Artists	Separar artistas
+Split Genres	Split Genres	Separar gêneros
+Album Skip	Album Skip	Pular álbum
 Layout: Default	Layout: Default	Layout: Padrão
 Layout: At a Glance	Layout: At a Glance	Layout: Num relance
 Background: Cover Colour	Background: Cover Colour	Fundo: Cor da capa
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Não foi possível salva
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Longo demais para tocar no Q2: divida em partes
 Press again to restart	Press again to restart	Pressione de novo para reiniciar
 Could not save playlist	Could not save playlist	Não foi possível salvar a playlist
+No missing songs	No missing songs	Nenhuma música ausente
+%u song repaired	%u song repaired	%u música reparada
+%u songs repaired	%u songs repaired	%u músicas reparadas
+%u song still missing	%u song still missing	%u música ainda ausente
+%u songs still missing	%u songs still missing	%u músicas ainda ausentes
 Already in playlist	Already in playlist	Já está na playlist
 Added to Playlist	Added to Playlist	Adicionada à playlist
 Search songs	Search songs	Buscar músicas
@@ -992,6 +1006,7 @@ Rate	Rate	Avaliar
 Resume	Resume	Retomar
 View Queue	View Queue	Ver fila
 Go to Folder	Go to Folder	Ir para a pasta
+Repair Playlist	Repair Playlist	Reparar playlist
 Rate Artist	Rate Artist	Avaliar artista
 Rate Album	Rate Album	Avaliar álbum
 Group by: Folder	Group by: Folder	Agrupar por: Pasta
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Cor de destaque: Tangerina
 Accent: Plum	Accent: Plum	Cor de destaque: Ameixa
 Accent: Ivory	Accent: Ivory	Cor de destaque: Marfim
 Accent: Green	Accent: Green	Cor de destaque: Verde
+Accent: Pink	Accent: Pink	Cor de destaque: Rosa
 Favorites	Favorites	Favoritos
 Rated Albums	Rated Albums	Álbuns avaliados
 Podcasts	Podcasts	Podcasts

@@ -523,6 +523,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Nummers hervatten
 Wheel Sensitivity	Wheel Sensitivity	Wielgevoeligheid
 Crossfade	Crossfade	Crossfade
+Disc %d	Disc %d	Schijf %d
 Measuring song lengths…	Measuring song lengths…	Duur van nummers meten…
 Sudoku	Sudoku	Sudoku
 Solitaire	Solitaire	Solitaire
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	Nog geen albums met jaartal
 No songs over 10 minutes	No songs over 10 minutes	Geen nummers van meer dan 10 minuten
 Measuring songs… %d/%d	Measuring songs… %d/%d	Nummers meten… %d/%d
 Measuring songs…	Measuring songs…	Nummers meten…
+Full scan	Full scan	Volledig scannen
 Sunday	Sunday	zondag
 Monday	Monday	maandag
 Tuesday	Tuesday	dinsdag
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	Mislukte hoezen loggen
 Hide Duplicate Albums	Hide Duplicate Albums	Dubbele albums verbergen
 Hide Duplicate Songs	Hide Duplicate Songs	Dubbele nummers verbergen
 Show Sample Rate	Show Sample Rate	Samplefrequentie
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Uit
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Laag
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Gemiddeld
+Crossfeed: High	Crossfeed: High	Crossfeed: Hoog
+Split Artists	Split Artists	Artiesten splitsen
+Split Genres	Split Genres	Genres splitsen
+Album Skip	Album Skip	Album overslaan
 Layout: Default	Layout: Default	Indeling: Standaard
 Layout: At a Glance	Layout: At a Glance	Indeling: Overzicht
 Background: Cover Colour	Background: Cover Colour	Achtergrond: Hoeskleur
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	Mapsnelheid kon niet wor
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Te lang om af te spelen op de Q2: splits het in delen
 Press again to restart	Press again to restart	Druk nogmaals om opnieuw te starten
 Could not save playlist	Could not save playlist	Afspeellijst kon niet worden opgeslagen
+No missing songs	No missing songs	Geen ontbrekende nummers
+%u song repaired	%u song repaired	%u nummer gerepareerd
+%u songs repaired	%u songs repaired	%u nummers gerepareerd
+%u song still missing	%u song still missing	%u nummer ontbreekt nog
+%u songs still missing	%u songs still missing	%u nummers ontbreken nog
 Already in playlist	Already in playlist	Staat al in de afspeellijst
 Added to Playlist	Added to Playlist	Toegevoegd aan afspeellijst
 Search songs	Search songs	Nummers zoeken
@@ -992,6 +1006,7 @@ Rate	Rate	Beoordelen
 Resume	Resume	Hervatten
 View Queue	View Queue	Wachtrij bekijken
 Go to Folder	Go to Folder	Naar map
+Repair Playlist	Repair Playlist	Afspeellijst repareren
 Rate Artist	Rate Artist	Artiest beoordelen
 Rate Album	Rate Album	Album beoordelen
 Group by: Folder	Group by: Folder	Groeperen op: Map
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	Accent: Mandarijn
 Accent: Plum	Accent: Plum	Accent: Pruim
 Accent: Ivory	Accent: Ivory	Accent: Ivoor
 Accent: Green	Accent: Green	Accent: Groen
+Accent: Pink	Accent: Pink	Accent: Roze
 Favorites	Favorites	Favorieten
 Rated Albums	Rated Albums	Beoordeelde albums
 Podcasts	Podcasts	Podcasts

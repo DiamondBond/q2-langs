@@ -523,6 +523,7 @@ Night Shift	Night Shift	ナイトシフト
 Resume Songs	Resume Songs	続きから再生
 Wheel Sensitivity	Wheel Sensitivity	ホイール感度
 Crossfade	Crossfade	クロスフェード
+Disc %d	Disc %d	ディスク %d
 Measuring song lengths…	Measuring song lengths…	曲の長さを測定中…
 Sudoku	Sudoku	数独
 Solitaire	Solitaire	ソリティア
@@ -598,6 +599,7 @@ No dated albums yet	No dated albums yet	年のあるアルバムがありませ�
 No songs over 10 minutes	No songs over 10 minutes	10分を超える曲がありません
 Measuring songs… %d/%d	Measuring songs… %d/%d	曲を測定中… %d/%d
 Measuring songs…	Measuring songs…	曲を測定中…
+Full scan	Full scan	フルスキャン
 Sunday	Sunday	日曜日
 Monday	Monday	月曜日
 Tuesday	Tuesday	火曜日
@@ -668,6 +670,13 @@ Log Failed Artwork	Log Failed Artwork	失敗したアートワークを記録
 Hide Duplicate Albums	Hide Duplicate Albums	重複したアルバムを非表示
 Hide Duplicate Songs	Hide Duplicate Songs	重複した曲を非表示
 Show Sample Rate	Show Sample Rate	サンプリングレート
+Crossfeed: Off	Crossfeed: Off	クロスフィード: オフ
+Crossfeed: Low	Crossfeed: Low	クロスフィード: 低
+Crossfeed: Medium	Crossfeed: Medium	クロスフィード: 中
+Crossfeed: High	Crossfeed: High	クロスフィード: 高
+Split Artists	Split Artists	アーティストを分割
+Split Genres	Split Genres	ジャンルを分割
+Album Skip	Album Skip	アルバム間スキップ
 Layout: Default	Layout: Default	レイアウト: 標準
 Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
 Background: Cover Colour	Background: Cover Colour	背景: カバーの色
@@ -924,6 +933,11 @@ Could not save folder speed	Could not save folder speed	フォルダの再生速
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Q2で再生するには長すぎます。分割してください
 Press again to restart	Press again to restart	もう一度押すと再起動
 Could not save playlist	Could not save playlist	プレイリストを保存できませんでした
+No missing songs	No missing songs	欠落している曲はありません
+%u song repaired	%u song repaired	%u曲を修復しました
+%u songs repaired	%u songs repaired	%u曲を修復しました
+%u song still missing	%u song still missing	%u曲がまだ欠落しています
+%u songs still missing	%u songs still missing	%u曲がまだ欠落しています
 Already in playlist	Already in playlist	すでにプレイリストにあります
 Added to Playlist	Added to Playlist	プレイリストに追加しました
 Search songs	Search songs	曲を検索
@@ -992,6 +1006,7 @@ Rate	Rate	評価
 Resume	Resume	再開
 View Queue	View Queue	キューを表示
 Go to Folder	Go to Folder	フォルダへ移動
+Repair Playlist	Repair Playlist	プレイリストを修復
 Rate Artist	Rate Artist	アーティストを評価
 Rate Album	Rate Album	アルバムを評価
 Group by: Folder	Group by: Folder	グループ化: フォルダ
@@ -1127,6 +1142,7 @@ Accent: Tangerine	Accent: Tangerine	アクセント: タンジェリン
 Accent: Plum	Accent: Plum	アクセント: プラム
 Accent: Ivory	Accent: Ivory	アクセント: アイボリー
 Accent: Green	Accent: Green	アクセント: グリーン
+Accent: Pink	Accent: Pink	アクセント: ピンク
 Favorites	Favorites	お気に入り
 Rated Albums	Rated Albums	評価済みアルバム
 Podcasts	Podcasts	ポッドキャスト
