@@ -678,6 +678,7 @@ Split Artists	Split Artists	Del opp artister
 Split Genres	Split Genres	Del opp sjangre
 Album Skip	Album Skip	Hopp over album
 Disc Headings	Disc Headings	Diskoverskrifter
+24-Hour	24-Hour	24-timers
 Layout: Default	Layout: Default	Oppsett: Standard
 Layout: At a Glance	Layout: At a Glance	Oppsett: Oversikt
 Background: Cover Colour	Background: Cover Colour	Bakgrunn: Omslagsfarge
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Hold
 No rated albums yet	No rated albums yet	Ingen vurderte album ennå
 No rated artists yet	No rated artists yet	Ingen vurderte artister ennå
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 opplastinger mislyktes: automatisk opplasting slått av
+%s didn't answer: try again	%s didn't answer: try again	%s svarte ikke: prøv igjen
 Upload failed, %d sent	Upload failed, %d sent	Opplasting mislyktes, %d sendt
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles sendt: %d
 Nothing to upload	Nothing to upload	Ingenting å laste opp

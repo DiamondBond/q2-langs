@@ -678,6 +678,7 @@ Split Artists	Split Artists	Separar artistas
 Split Genres	Split Genres	Separar gêneros
 Album Skip	Album Skip	Pular álbum
 Disc Headings	Disc Headings	Cabeçalhos de disco
+24-Hour	24-Hour	24 horas
 Layout: Default	Layout: Default	Layout: Padrão
 Layout: At a Glance	Layout: At a Glance	Layout: Num relance
 Background: Cover Colour	Background: Cover Colour	Fundo: Cor da capa
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Segu
 No rated albums yet	No rated albums yet	Nenhum álbum avaliado ainda
 No rated artists yet	No rated artists yet	Nenhum artista avaliado ainda
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 envios falharam: envios automáticos desativados
+%s didn't answer: try again	%s didn't answer: try again	%s não respondeu: tente de novo
 Upload failed, %d sent	Upload failed, %d sent	Falha no envio, %d enviados
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles enviados: %d
 Nothing to upload	Nothing to upload	Nada para enviar

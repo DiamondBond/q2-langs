@@ -678,6 +678,7 @@ Split Artists	Split Artists	Асобныя выканаўцы
 Split Genres	Split Genres	Асобныя жанры
 Album Skip	Album Skip	Альбомы запар
 Disc Headings	Disc Headings	Загалоўкі дыскаў
+24-Hour	24-Hour	24-гадзінны фармат
 Layout: Default	Layout: Default	Макет: Звычайны
 Layout: At a Glance	Layout: At a Glance	Макет: Агляд
 Background: Cover Colour	Background: Cover Colour	Фон: Тон вокладкі
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Ут
 No rated albums yet	No rated albums yet	Ацэненых альбомаў пакуль няма
 No rated artists yet	No rated artists yet	Ацэненых выканаўцаў пакуль няма
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 збоі адпраўкі: аўтаадпраўка выключана
+%s didn't answer: try again	%s didn't answer: try again	%s не адказвае: паспрабуйце яшчэ раз
 Upload failed, %d sent	Upload failed, %d sent	Збой адпраўкі, адпраўлена: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Скроблаў адпраўлена: %d
 Nothing to upload	Nothing to upload	Няма чаго адпраўляць

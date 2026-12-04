@@ -678,6 +678,7 @@ Split Artists	Split Artists	アーティストを分割
 Split Genres	Split Genres	ジャンルを分割
 Album Skip	Album Skip	アルバム間スキップ
 Disc Headings	Disc Headings	ディスクの見出し
+24-Hour	24-Hour	24時間表示
 Layout: Default	Layout: Default	レイアウト: 標準
 Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
 Background: Cover Colour	Background: Cover Colour	背景: カバーの色
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	再�
 No rated albums yet	No rated albums yet	評価済みのアルバムはまだありません
 No rated artists yet	No rated artists yet	評価済みのアーティストはまだいません
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	送信に3回失敗: 自動送信をオフにしました
+%s didn't answer: try again	%s didn't answer: try again	%sから応答がありません: もう一度お試しください
 Upload failed, %d sent	Upload failed, %d sent	送信失敗(%d件送信済み)
 Scrobbles sent: %d	Scrobbles sent: %d	スクロブル送信: %d
 Nothing to upload	Nothing to upload	送信するものがありません

@@ -678,6 +678,7 @@ Split Artists	Split Artists	拆分歌手
 Split Genres	Split Genres	拆分流派
 Album Skip	Album Skip	自动跳下一张专辑
 Disc Headings	Disc Headings	光盘标题
+24-Hour	24-Hour	24 小时制
 Layout: Default	Layout: Default	布局: 标准
 Layout: At a Glance	Layout: At a Glance	布局: 概览
 Background: Cover Colour	Background: Cover Colour	背景: 封面颜色
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	在�
 No rated albums yet	No rated albums yet	还没有评分的专辑
 No rated artists yet	No rated artists yet	还没有评分的歌手
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 次上传失败: 已关闭自动上传
+%s didn't answer: try again	%s didn't answer: try again	%s 没有响应: 请重试
 Upload failed, %d sent	Upload failed, %d sent	上传失败，已发送 %d 条
 Scrobbles sent: %d	Scrobbles sent: %d	已发送听歌记录: %d 条
 Nothing to upload	Nothing to upload	没有可上传的内容

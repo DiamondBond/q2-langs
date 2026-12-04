@@ -678,6 +678,7 @@ Split Artists	Split Artists	Separar artistas
 Split Genres	Split Genres	Separar géneros
 Album Skip	Album Skip	Salto de álbum
 Disc Headings	Disc Headings	Encabezados de disco
+24-Hour	24-Hour	24 horas
 Layout: Default	Layout: Default	Disposición: Estándar
 Layout: At a Glance	Layout: At a Glance	Disposición: Vista general
 Background: Cover Colour	Background: Cover Colour	Fondo: Color de portada
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Mant
 No rated albums yet	No rated albums yet	Aún no hay álbumes valorados
 No rated artists yet	No rated artists yet	Aún no hay artistas valorados
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 envíos fallidos: envíos automáticos desactivados
+%s didn't answer: try again	%s didn't answer: try again	%s no respondió: inténtalo de nuevo
 Upload failed, %d sent	Upload failed, %d sent	Error al enviar, %d enviados
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles enviados: %d
 Nothing to upload	Nothing to upload	Nada que enviar

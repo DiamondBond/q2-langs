@@ -678,6 +678,7 @@ Split Artists	Split Artists	Erottele esittäjät
 Split Genres	Split Genres	Erottele tyylilajit
 Album Skip	Album Skip	Albumin ohitus
 Disc Headings	Disc Headings	Levyotsikot
+24-Hour	24-Hour	24 tuntia
 Layout: Default	Layout: Default	Asettelu: Oletus
 Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
 Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Arvo
 No rated albums yet	No rated albums yet	Ei vielä arvosteltuja albumeita
 No rated artists yet	No rated artists yet	Ei vielä arvosteltuja esittäjiä
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 lähetystä epäonnistui: automaattinen lähetys pois
+%s didn't answer: try again	%s didn't answer: try again	%s ei vastannut: yritä uudelleen
 Upload failed, %d sent	Upload failed, %d sent	Lähetys epäonnistui, %d lähetetty
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobblet lähetetty: %d
 Nothing to upload	Nothing to upload	Ei lähetettävää

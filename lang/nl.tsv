@@ -678,6 +678,7 @@ Split Artists	Split Artists	Artiesten splitsen
 Split Genres	Split Genres	Genres splitsen
 Album Skip	Album Skip	Album overslaan
 Disc Headings	Disc Headings	Schijftitels
+24-Hour	24-Hour	24-uurs
 Layout: Default	Layout: Default	Indeling: Standaard
 Layout: At a Glance	Layout: At a Glance	Indeling: Overzicht
 Background: Cover Colour	Background: Cover Colour	Achtergrond: Hoeskleur
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Houd
 No rated albums yet	No rated albums yet	Nog geen beoordeelde albums
 No rated artists yet	No rated artists yet	Nog geen beoordeelde artiesten
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 keer uploaden mislukt: automatisch uploaden uit
+%s didn't answer: try again	%s didn't answer: try again	%s reageert niet: probeer opnieuw
 Upload failed, %d sent	Upload failed, %d sent	Uploaden mislukt, %d verzonden
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles verzonden: %d
 Nothing to upload	Nothing to upload	Niets om te uploaden

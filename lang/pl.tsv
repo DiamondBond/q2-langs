@@ -678,6 +678,7 @@ Split Artists	Split Artists	Rozdziel wykonawców
 Split Genres	Split Genres	Rozdziel gatunki
 Album Skip	Album Skip	Albumy po kolei
 Disc Headings	Disc Headings	Nagłówki płyt
+24-Hour	24-Hour	24-godzinny
 Layout: Default	Layout: Default	Układ: Standardowy
 Layout: At a Glance	Layout: At a Glance	Układ: Przegląd
 Background: Cover Colour	Background: Cover Colour	Tło: Kolor okładki
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Przy
 No rated albums yet	No rated albums yet	Brak ocenionych albumów
 No rated artists yet	No rated artists yet	Brak ocenionych wykonawców
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 błędy wysyłania: automatyczne wysyłanie wyłączone
+%s didn't answer: try again	%s didn't answer: try again	%s nie odpowiada: spróbuj ponownie
 Upload failed, %d sent	Upload failed, %d sent	Wysyłanie nie powiodło się, wysłano: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Wysłano scrobble: %d
 Nothing to upload	Nothing to upload	Nic do wysłania

@@ -678,6 +678,7 @@ Split Artists	Split Artists	Tách nghệ sĩ
 Split Genres	Split Genres	Tách thể loại
 Album Skip	Album Skip	Chuyển album
 Disc Headings	Disc Headings	Tiêu đề đĩa
+24-Hour	24-Hour	24 giờ
 Layout: Default	Layout: Default	Bố cục: Tiêu chuẩn
 Layout: At a Glance	Layout: At a Glance	Bố cục: Tổng quan
 Background: Cover Colour	Background: Cover Colour	Nền: Màu từ bìa
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Gi�
 No rated albums yet	No rated albums yet	Chưa có album nào được xếp hạng
 No rated artists yet	No rated artists yet	Chưa có nghệ sĩ nào được xếp hạng
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 lần gửi thất bại: đã tắt tự động gửi
+%s didn't answer: try again	%s didn't answer: try again	%s không phản hồi: hãy thử lại
 Upload failed, %d sent	Upload failed, %d sent	Tải lên thất bại, đã gửi %d
 Scrobbles sent: %d	Scrobbles sent: %d	Đã gửi scrobble: %d
 Nothing to upload	Nothing to upload	Không có gì để tải lên

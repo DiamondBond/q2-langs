@@ -678,6 +678,7 @@ Split Artists	Split Artists	아티스트 분리
 Split Genres	Split Genres	장르 분리
 Album Skip	Album Skip	다음 앨범 자동 재생
 Disc Headings	Disc Headings	디스크 머리글
+24-Hour	24-Hour	24시간제
 Layout: Default	Layout: Default	레이아웃: 표준
 Layout: At a Glance	Layout: At a Glance	레이아웃: 한눈에 보기
 Background: Cover Colour	Background: Cover Colour	배경: 커버 색상
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	재�
 No rated albums yet	No rated albums yet	평가한 앨범 없음
 No rated artists yet	No rated artists yet	평가한 아티스트 없음
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	업로드 3회 실패: 자동 업로드 꺼짐
+%s didn't answer: try again	%s didn't answer: try again	%s 응답 없음: 다시 시도하세요
 Upload failed, %d sent	Upload failed, %d sent	업로드 실패, %d개 전송됨
 Scrobbles sent: %d	Scrobbles sent: %d	스크로블 전송: %d개
 Nothing to upload	Nothing to upload	업로드할 항목 없음

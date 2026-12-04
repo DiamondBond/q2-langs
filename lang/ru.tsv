@@ -678,6 +678,7 @@ Split Artists	Split Artists	Разделять артистов
 Split Genres	Split Genres	Разделять жанры
 Album Skip	Album Skip	Альбомы подряд
 Disc Headings	Disc Headings	Заголовки дисков
+24-Hour	24-Hour	24-часовой формат
 Layout: Default	Layout: Default	Макет: Обычный
 Layout: At a Glance	Layout: At a Glance	Макет: Обзор
 Background: Cover Colour	Background: Cover Colour	Фон: Тон обложки
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Уд
 No rated albums yet	No rated albums yet	Оценённых альбомов пока нет
 No rated artists yet	No rated artists yet	Оценённых исполнителей пока нет
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 сбоя отправки: автоотправка выключена
+%s didn't answer: try again	%s didn't answer: try again	Нет ответа от %s: повторите
 Upload failed, %d sent	Upload failed, %d sent	Сбой отправки, отправлено: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Скробблов отправлено: %d
 Nothing to upload	Nothing to upload	Нечего отправлять

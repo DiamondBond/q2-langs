@@ -678,6 +678,7 @@ Split Artists	Split Artists	Rozdělit interprety
 Split Genres	Split Genres	Rozdělit žánry
 Album Skip	Album Skip	Přejít na další album
 Disc Headings	Disc Headings	Nadpisy disků
+24-Hour	24-Hour	24hodinový
 Layout: Default	Layout: Default	Rozvržení: Standardní
 Layout: At a Glance	Layout: At a Glance	Rozvržení: Přehled
 Background: Cover Colour	Background: Cover Colour	Pozadí: Barva obalu
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Podr
 No rated albums yet	No rated albums yet	Zatím žádná hodnocená alba
 No rated artists yet	No rated artists yet	Zatím žádní hodnocení interpreti
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 odeslání selhala: automatické odesílání vypnuto
+%s didn't answer: try again	%s didn't answer: try again	%s neodpovídá: zkuste to znovu
 Upload failed, %d sent	Upload failed, %d sent	Odeslání selhalo, odesláno: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Odeslané scrobbly: %d
 Nothing to upload	Nothing to upload	Není co odeslat

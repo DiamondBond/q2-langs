@@ -678,6 +678,7 @@ Split Artists	Split Artists	Razdvoji izvođače
 Split Genres	Split Genres	Razdvoji žanrove
 Album Skip	Album Skip	Pređi na sljedeći album
 Disc Headings	Disc Headings	Naslovi diskova
+24-Hour	24-Hour	24-satni format
 Layout: Default	Layout: Default	Raspored: Standardni
 Layout: At a Glance	Layout: At a Glance	Raspored: Pregled
 Background: Cover Colour	Background: Cover Colour	Pozadina: Boja omota
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Drž
 No rated albums yet	No rated albums yet	Još nema ocijenjenih albuma
 No rated artists yet	No rated artists yet	Još nema ocijenjenih izvođača
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 slanja nisu uspjela: automatsko slanje isključeno
+%s didn't answer: try again	%s didn't answer: try again	%s ne odgovara: pokušajte ponovo
 Upload failed, %d sent	Upload failed, %d sent	Slanje nije uspjelo, poslano: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Poslano scrobbleova: %d
 Nothing to upload	Nothing to upload	Nema šta poslati

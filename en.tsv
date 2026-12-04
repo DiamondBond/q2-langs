@@ -677,6 +677,7 @@ Split Artists	Split Artists	navigation.c
 Split Genres	Split Genres	navigation.c
 Album Skip	Album Skip	navigation.c
 Disc Headings	Disc Headings	settings.c
+24-Hour	24-Hour	settings.c
 Layout: Default	Layout: Default	navigation.c
 Layout: At a Glance	Layout: At a Glance	navigation.c
 Background: Cover Colour	Background: Cover Colour	navigation.c
@@ -1055,6 +1056,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	rati
 No rated albums yet	No rated albums yet	ratings.c
 No rated artists yet	No rated artists yet	ratings.c
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	scrobble_ui.c
+%s didn't answer: try again	%s didn't answer: try again	scrobble_ui.c
 Upload failed, %d sent	Upload failed, %d sent	scrobble_ui.c
 Scrobbles sent: %d	Scrobbles sent: %d	scrobble_ui.c
 Nothing to upload	Nothing to upload	scrobble_ui.c

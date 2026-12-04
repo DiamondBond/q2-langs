@@ -678,6 +678,7 @@ Split Artists	Split Artists	Dela upp artister
 Split Genres	Split Genres	Dela upp genrer
 Album Skip	Album Skip	Hoppa över album
 Disc Headings	Disc Headings	Skivrubriker
+24-Hour	24-Hour	24-timmars
 Layout: Default	Layout: Default	Upplägg: Standard
 Layout: At a Glance	Layout: At a Glance	Upplägg: Översikt
 Background: Cover Colour	Background: Cover Colour	Bakgrund: Omslagsfärg
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Hål
 No rated albums yet	No rated albums yet	Inga betygsatta album än
 No rated artists yet	No rated artists yet	Inga betygsatta artister än
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 uppladdningar misslyckades: automatisk uppladdning avstängd
+%s didn't answer: try again	%s didn't answer: try again	%s svarade inte: försök igen
 Upload failed, %d sent	Upload failed, %d sent	Uppladdningen misslyckades, %d skickade
 Scrobbles sent: %d	Scrobbles sent: %d	Skickade scrobblar: %d
 Nothing to upload	Nothing to upload	Inget att ladda upp

@@ -678,6 +678,7 @@ Split Artists	Split Artists	Sanatçıları ayır
 Split Genres	Split Genres	Türleri ayır
 Album Skip	Album Skip	Albüm atlama
 Disc Headings	Disc Headings	Disk başlıkları
+24-Hour	24-Hour	24 saat
 Layout: Default	Layout: Default	Düzen: Varsayılan
 Layout: At a Glance	Layout: At a Glance	Düzen: Genel bakış
 Background: Cover Colour	Background: Cover Colour	Arka plan: Kapak rengi
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Puan
 No rated albums yet	No rated albums yet	Henüz puanlanmış albüm yok
 No rated artists yet	No rated artists yet	Henüz puanlanmış sanatçı yok
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 gönderim başarısız: otomatik gönderim kapalı
+%s didn't answer: try again	%s didn't answer: try again	%s yanıt vermedi: yeniden deneyin
 Upload failed, %d sent	Upload failed, %d sent	Gönderilemedi, %d gönderildi
 Scrobbles sent: %d	Scrobbles sent: %d	Gönderilen scrobble: %d
 Nothing to upload	Nothing to upload	Gönderilecek bir şey yok

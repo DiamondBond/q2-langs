@@ -678,6 +678,7 @@ Split Artists	Split Artists	Separă artiştii
 Split Genres	Split Genres	Separă genurile
 Album Skip	Album Skip	Salt între albume
 Disc Headings	Disc Headings	Antete de disc
+24-Hour	24-Hour	24 de ore
 Layout: Default	Layout: Default	Aspect: Standard
 Layout: At a Glance	Layout: At a Glance	Aspect: Panoramă
 Background: Cover Colour	Background: Cover Colour	Fundal: Culoare copertă
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Ţin
 No rated albums yet	No rated albums yet	Niciun album evaluat încă
 No rated artists yet	No rated artists yet	Niciun artist evaluat încă
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 trimiteri eşuate: trimiteri automate oprite
+%s didn't answer: try again	%s didn't answer: try again	%s nu a răspuns: încercaţi din nou
 Upload failed, %d sent	Upload failed, %d sent	Trimitere eşuată, %d trimise
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobble-uri trimise: %d
 Nothing to upload	Nothing to upload	Nimic de trimis

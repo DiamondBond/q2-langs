@@ -678,6 +678,7 @@ Split Artists	Split Artists	Pisahkan artis
 Split Genres	Split Genres	Pisahkan genre
 Album Skip	Album Skip	Lompat album
 Disc Headings	Disc Headings	Judul disk
+24-Hour	24-Hour	24 jam
 Layout: Default	Layout: Default	Tata letak: Standar
 Layout: At a Glance	Layout: At a Glance	Tata letak: Sekilas
 Background: Cover Colour	Background: Cover Colour	Latar: Warna sampul
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Taha
 No rated albums yet	No rated albums yet	Belum ada album berperingkat
 No rated artists yet	No rated artists yet	Belum ada artis berperingkat
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 unggahan gagal: unggah otomatis mati
+%s didn't answer: try again	%s didn't answer: try again	%s tidak menjawab: coba lagi
 Upload failed, %d sent	Upload failed, %d sent	Unggahan gagal, %d terkirim
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobble terkirim: %d
 Nothing to upload	Nothing to upload	Tidak ada yang diunggah

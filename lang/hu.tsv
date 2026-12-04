@@ -678,6 +678,7 @@ Split Artists	Split Artists	Előadók szétbontása
 Split Genres	Split Genres	Műfajok szétbontása
 Album Skip	Album Skip	Albumok átugrása
 Disc Headings	Disc Headings	Lemezfejlécek
+24-Hour	24-Hour	24 órás
 Layout: Default	Layout: Default	Elrendezés: Alap
 Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
 Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Ért
 No rated albums yet	No rated albums yet	Még nincs értékelt album
 No rated artists yet	No rated artists yet	Még nincs értékelt előadó
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 feltöltés sikertelen: az automatikus feltöltés kikapcsolva
+%s didn't answer: try again	%s didn't answer: try again	%s nem válaszolt: próbálja újra
 Upload failed, %d sent	Upload failed, %d sent	A feltöltés sikertelen, %d elküldve
 Scrobbles sent: %d	Scrobbles sent: %d	Elküldött scrobble-ök: %d
 Nothing to upload	Nothing to upload	Nincs mit feltölteni

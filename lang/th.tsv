@@ -678,6 +678,7 @@ Split Artists	Split Artists	แยกศิลปิน
 Split Genres	Split Genres	แยกแนวเพลง
 Album Skip	Album Skip	ข้ามอัลบั้ม
 Disc Headings	Disc Headings	หัวข้อแผ่น
+24-Hour	24-Hour	24 ชั่วโมง
 Layout: Default	Layout: Default	การจัดวาง: มาตรฐาน
 Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพรวม
 Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	ก�
 No rated albums yet	No rated albums yet	ยังไม่มีอัลบั้มที่ให้คะแนน
 No rated artists yet	No rated artists yet	ยังไม่มีศิลปินที่ให้คะแนน
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	อัปโหลดล้มเหลว 3 ครั้ง: ปิดอัปโหลดอัตโนมัติแล้ว
+%s didn't answer: try again	%s didn't answer: try again	%s ไม่ตอบสนอง: ลองอีกครั้ง
 Upload failed, %d sent	Upload failed, %d sent	อัปโหลดไม่สำเร็จ ส่งแล้ว %d
 Scrobbles sent: %d	Scrobbles sent: %d	ส่ง Scrobble แล้ว: %d
 Nothing to upload	Nothing to upload	ไม่มีรายการที่ต้องอัปโหลด

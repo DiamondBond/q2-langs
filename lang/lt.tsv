@@ -678,6 +678,7 @@ Split Artists	Split Artists	Skaidyti atlikėjus
 Split Genres	Split Genres	Skaidyti žanrus
 Album Skip	Album Skip	Albumų praleidimas
 Disc Headings	Disc Headings	Diskų antraštės
+24-Hour	24-Hour	24 val.
 Layout: Default	Layout: Default	Išdėstymas: numatytasis
 Layout: At a Glance	Layout: At a Glance	Išdėstymas: apžvalga
 Background: Cover Colour	Background: Cover Colour	Fonas: viršelio spalva
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Nor�
 No rated albums yet	No rated albums yet	Įvertintų albumų dar nėra
 No rated artists yet	No rated artists yet	Įvertintų atlikėjų dar nėra
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	Nepavyko išsiųsti 3 kartus: automatinis siuntimas išjungtas
+%s didn't answer: try again	%s didn't answer: try again	%s neatsako: bandykite dar kartą
 Upload failed, %d sent	Upload failed, %d sent	Nepavyko išsiųsti, išsiųsta: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Išsiųsta scrobblų: %d
 Nothing to upload	Nothing to upload	Nėra ko siųsti

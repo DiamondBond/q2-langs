@@ -678,6 +678,7 @@ Split Artists	Split Artists	Separa artisti
 Split Genres	Split Genres	Separa generi
 Album Skip	Album Skip	Salto album
 Disc Headings	Disc Headings	Intestazioni dischi
+24-Hour	24-Hour	24 ore
 Layout: Default	Layout: Default	Disposizione: Standard
 Layout: At a Glance	Layout: At a Glance	Disposizione: Panoramica
 Background: Cover Colour	Background: Cover Colour	Sfondo: Colore copertina
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Tien
 No rated albums yet	No rated albums yet	Ancora nessun album valutato
 No rated artists yet	No rated artists yet	Ancora nessun artista valutato
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 invii non riusciti: invii automatici disattivati
+%s didn't answer: try again	%s didn't answer: try again	%s non ha risposto: riprova
 Upload failed, %d sent	Upload failed, %d sent	Invio non riuscito, %d inviati
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobble inviati: %d
 Nothing to upload	Nothing to upload	Niente da inviare

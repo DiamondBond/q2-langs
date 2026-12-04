@@ -678,6 +678,7 @@ Split Artists	Split Artists	فصل الفنانين
 Split Genres	Split Genres	فصل الأنواع
 Album Skip	Album Skip	تخطي الألبوم
 Disc Headings	Disc Headings	عناوين الأقراص
+24-Hour	24-Hour	24 ساعة
 Layout: Default	Layout: Default	التخطيط: عادي
 Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
 Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	اض
 No rated albums yet	No rated albums yet	لا توجد ألبومات مقيمة بعد
 No rated artists yet	No rated artists yet	لا يوجد فنانون مقيمون بعد
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	فشلت 3 عمليات رفع: تم إيقاف الرفع التلقائي
+%s didn't answer: try again	%s didn't answer: try again	%s لم يستجب: حاول مرة أخرى
 Upload failed, %d sent	Upload failed, %d sent	فشل الرفع، المرسل: %d
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles المرسلة: %d
 Nothing to upload	Nothing to upload	لا شيء للرفع

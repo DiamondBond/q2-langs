@@ -678,6 +678,7 @@ Split Artists	Split Artists	Separa els artistes
 Split Genres	Split Genres	Separa els gèneres
 Album Skip	Album Skip	Salt d'àlbum
 Disc Headings	Disc Headings	Capçaleres de disc
+24-Hour	24-Hour	24 hores
 Layout: Default	Layout: Default	Disposició: Estàndard
 Layout: At a Glance	Layout: At a Glance	Disposició: D'un cop d'ull
 Background: Cover Colour	Background: Cover Colour	Fons: Color de portada
@@ -1056,6 +1057,7 @@ Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Mant
 No rated albums yet	No rated albums yet	Encara no hi ha àlbums valorats
 No rated artists yet	No rated artists yet	Encara no hi ha artistes valorats
 3 uploads failed: automatic uploads off	3 uploads failed: automatic uploads off	3 enviaments fallits: enviaments automàtics desactivats
+%s didn't answer: try again	%s didn't answer: try again	%s no ha respost: torna-ho a provar
 Upload failed, %d sent	Upload failed, %d sent	Error en enviar, %d enviats
 Scrobbles sent: %d	Scrobbles sent: %d	Scrobbles enviats: %d
 Nothing to upload	Nothing to upload	Res per a enviar
