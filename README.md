@@ -10,6 +10,8 @@ It also carries an Arabic font, so Arabic, Persian and Urdu titles, artists, alb
 
 With Q2 Pod 1.9.7 or later, the font also shows Tamil and Hindi lyrics on Now Playing's lyrics page, in any language, their letters joined: it carries each syllable shaped beforehand as one glyph. For Devanagari that is every letter, each consonant with each vowel sign and nasal, and the conjuncts common in Hindi; a conjunct it doesn't list shows its halant. Titles, artists and albums in these scripts stay blank. The font is 0.8 MB, and is copied to the Q2 too.
 
+With Q2 Pod 2.0.0 or later, it also carries every Chinese, Japanese and Korean character (`lang/cjk.ttf`, 8.9 MB, copied to the Q2 too). Q2 Pod's own font keeps the common ones; the pack's shows the rarer ones in titles, artists, albums, lyrics and the pinyin keyboard, in any language. Without it they are blank.
+
 ## Languages
 
 | Language | Table |
