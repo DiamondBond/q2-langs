@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	是否啟用自動關機？
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	待機可能令 Q2 失去反應。
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	改用自動關機。仍啟用待機？
+15min	15min	15分鐘
+20min	20min	20分鐘
+25min	25min	25分鐘
+30min	30min	30分鐘
+45min	45min	45分鐘
+1h	1h	1 小時
 Accept	Accept	啟用
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	開機畫面必須是 320x375 的 JPEG
 Could not save boot logo	Could not save boot logo	無法儲存開機畫面

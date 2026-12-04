@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	自動シャットダウンを有効にしますか？
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	スタンバイで固まることがあります
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	自動シャットダウンをおすすめします。スタンバイを有効にしますか？
+15min	15min	15分
+20min	20min	20分
+25min	25min	25分
+30min	30min	30分
+45min	45min	45分
+1h	1h	1時間
 Accept	Accept	有効にする
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	起動ロゴは320x375のJPEGにしてください
 Could not save boot logo	Could not save boot logo	起動ロゴを保存できませんでした

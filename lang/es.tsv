@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	¿Activar el apagado automático?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	El modo de espera puede dejar la Q2 sin respuesta.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Mejor el apagado automático. ¿Activar el modo de espera?
+15min	15min	15min
+20min	20min	20min
+25min	25min	25min
+30min	30min	30min
+45min	45min	45min
+1h	1h	1 h
 Accept	Accept	Activar
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	El logo de arranque debe ser un JPEG de 320x375
 Could not save boot logo	Could not save boot logo	No se pudo guardar el logo de arranque

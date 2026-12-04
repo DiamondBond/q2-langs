@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	เปิดใช้งาน ปิดเครื่องอัตโนมัติหรือไม่
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	สแตนด์บายอาจทำให้ Q2 ไม่ตอบสนอง
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	ควรใช้การปิดเครื่องอัตโนมัติแทน เปิดใช้งานสแตนด์บายหรือไม่
+15min	15min	15 นาที
+20min	20min	20 นาที
+25min	25min	25 นาที
+30min	30min	30 นาที
+45min	45min	45 นาที
+1h	1h	1 ชม.
 Accept	Accept	ยอมรับ
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	โลโก้ตอนเปิดเครื่องต้องเป็น JPEG ขนาด 320x375
 Could not save boot logo	Could not save boot logo	บันทึกโลโก้ตอนเปิดเครื่องไม่ได้

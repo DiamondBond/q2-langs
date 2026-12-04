@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Zapnout Auto-vypnutí?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Pohotovost může způsobit, že Q2 přestane reagovat.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Použijte raději Auto-vypnutí. Zapnout pohotovost?
+15min	15min	15 min
+20min	20min	20 min
+25min	25min	25 min
+30min	30min	30 min
+45min	45min	45 min
+1h	1h	1 h
 Accept	Accept	Zapnout
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo při spuštění musí být JPEG 320x375
 Could not save boot logo	Could not save boot logo	Logo při spuštění se nepodařilo uložit

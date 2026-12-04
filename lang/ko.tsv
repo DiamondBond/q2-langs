@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	자동 종료를 사용할까요?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	대기 모드에서 깨어나면 Q2가 응답하지 않을 수 있습니다.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	대신 자동 종료를 사용하세요. 대기 모드를 사용할까요?
+15min	15min	15분
+20min	20min	20분
+25min	25min	25분
+30min	30min	30분
+45min	45min	45분
+1h	1h	1시간
 Accept	Accept	사용
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	부팅 로고는 320x375 JPEG여야 합니다
 Could not save boot logo	Could not save boot logo	부팅 로고를 저장하지 못했습니다

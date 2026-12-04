@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Kích hoạt Tự động tắt máy?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Chế độ chờ có thể khiến Q2 không phản hồi.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Nên dùng Tự động tắt máy hơn. Vẫn kích hoạt Chờ?
+15min	15min	15 phút
+20min	20min	20 phút
+25min	25min	25 phút
+30min	30min	30 phút
+45min	45min	45 phút
+1h	1h	1 giờ
 Accept	Accept	Chấp nhận
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo khởi động phải là JPEG 320x375
 Could not save boot logo	Could not save boot logo	Không lưu được logo khởi động

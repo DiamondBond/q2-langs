@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktifkan Mati otomatis?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Siaga dapat membuat Q2 tidak merespons.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Gunakan Mati otomatis saja. Tetap aktifkan Siaga?
+15min	15min	15 mnt
+20min	20min	20 mnt
+25min	25min	25 mnt
+30min	30min	30 mnt
+45min	45min	45 mnt
+1h	1h	1 jam
 Accept	Accept	Terima
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo boot harus JPEG 320x375
 Could not save boot logo	Could not save boot logo	Tidak dapat menyimpan logo boot

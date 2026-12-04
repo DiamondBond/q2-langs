@@ -1132,6 +1132,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	system.c
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	system.c
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	system.c
+15min	15min	system.c
+20min	20min	system.c
+25min	25min	system.c
+30min	30min	system.c
+45min	45min	system.c
+1h	1h	system.c
 Accept	Accept	system.c
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	system.c
 Could not save boot logo	Could not save boot logo	system.c

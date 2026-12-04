@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	تفعيل الإيقاف التلقائي؟
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	الاستعداد قد يجعل Q2 غير مستجيب.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	استخدم الإيقاف التلقائي بدلاً منه. تفعيل الاستعداد؟
+15min	15min	15 د
+20min	20min	20 د
+25min	25min	25 د
+30min	30min	30 د
+45min	45min	45 د
+1h	1h	1 س
 Accept	Accept	قبول
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	يجب أن يكون شعار التشغيل JPEG بحجم 320x375
 Could not save boot logo	Could not save boot logo	تعذر حفظ شعار التشغيل

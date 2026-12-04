@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Engedélyezi az automatikus kikapcsolást?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	A készenlét után a Q2 lefagyhat.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Használja inkább az automatikus kikapcsolást. Engedélyezi a készenlétet?
+15min	15min	15 perc
+20min	20min	20 perc
+25min	25min	25 perc
+30min	30min	30 perc
+45min	45min	45 perc
+1h	1h	1 ó
 Accept	Accept	Elfogadás
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Az indítólogó JPEG legyen, 320x375
 Could not save boot logo	Could not save boot logo	Az indítólogó nem menthető

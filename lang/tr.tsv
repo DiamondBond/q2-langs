@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Otomatik kapanma açılsın mı?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Q2, beklemeden sonra yanıt vermeyebilir.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Otomatik kapanmayı tercih edin. Bekleme açılsın mı?
+15min	15min	15 dk
+20min	20min	20 dk
+25min	25min	25 dk
+30min	30min	30 dk
+45min	45min	45 dk
+1h	1h	1 sa
 Accept	Accept	Kabul et
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Açılış logosu 320x375 JPEG olmalı
 Could not save boot logo	Could not save boot logo	Açılış logosu kaydedilemedi

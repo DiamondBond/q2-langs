@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Vols activar l'apagada automàtica?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	El mode d'espera pot deixar la Q2 sense resposta.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Millor l'apagada automàtica. Vols activar el mode d'espera?
+15min	15min	15 min
+20min	20min	20 min
+25min	25min	25 min
+30min	30min	30 min
+45min	45min	45 min
+1h	1h	1 h
 Accept	Accept	Accepta
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	El logotip d'arrencada ha de ser un JPEG de 320x375
 Could not save boot logo	Could not save boot logo	No s'ha pogut desar el logotip d'arrencada

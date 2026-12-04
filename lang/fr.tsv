@@ -1133,6 +1133,12 @@ Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced w
 Enable Auto-shutdown?	Enable Auto-shutdown?	Activer l'arrêt auto ?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	La veille peut figer le Q2.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Préférez l'arrêt auto. Activer la veille quand même ?
+15min	15min	15 min
+20min	20min	20 min
+25min	25min	25 min
+30min	30min	30 min
+45min	45min	45 min
+1h	1h	1 h
 Accept	Accept	Activer
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Le logo de démarrage doit être un JPEG 320x375
 Could not save boot logo	Could not save boot logo	Logo de démarrage non enregistré
