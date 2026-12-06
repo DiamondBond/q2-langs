@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Snake
 Paused	Paused	Gepauzeerd
 Continue	Continue	Doorgaan
+Welcome to Q2 Pod	Welcome to Q2 Pod	Welkom bij Q2 Pod
+Get Started	Get Started	Aan de slag
+Skip	Skip	Overslaan
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi is nodig om meer talen te downloaden
 Quit	Quit	Stoppen
 New best!	New best!	Nieuw record!
 Game over	Game over	Game over
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Wacht op het lopende p
 Stop Streaming Services	Stop Streaming Services	Streamingdiensten stoppen
 No %s folder on the card	No %s folder on the card	Geen map %s op de kaart
 CFW. Version	CFW. Version	CFW-versie
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilvormige balken en afgeronde tegels
+Full-width bars in the accent colour	Full-width bars in the accent colour	Balken over de volle breedte in de accentkleur
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	De iPod-look: glanzende balk, kleinere rijen
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic met platte Snelinstellingen en dialogen
+More Languages…	More Languages…	Meer talen…
 Automatic Uploads	Automatic Uploads	Automatisch uploaden
 Update to %s	Update to %s	Bijwerken naar %s
 Latest firmware installed	Latest firmware installed	Nieuwste firmware geïnstalleerd
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotify-login 
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s wordt ook geïnstalleerd, want %s heeft het nodig
 Stopped checking for updates	Stopped checking for updates	Zoeken naar updates gestopt
 Install Rockbox first	Install Rockbox first	Installeer eerst Rockbox
+Themes	Themes	Thema's
 Check for Updates	Check for Updates	Controleren op updates
 Update All	Update All	Alles bijwerken
 %d of %d	%d of %d	%d van %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Afspeellijsten importeren
 Export	Export	Exporteren
 No other group	No other group	Geen andere groep
 Too many songs to add	Too many songs to add	Te veel nummers om toe te voegen
+Saved as %s	Saved as %s	Opgeslagen als %s
 Folder not found	Folder not found	Map niet gevonden
 All Songs	All Songs	Alle nummers
 Songs in Album	Songs in Album	Nummers in album
@@ -1009,6 +1020,7 @@ Resume	Resume	Hervatten
 View Queue	View Queue	Wachtrij bekijken
 Go to Folder	Go to Folder	Naar map
 Repair Playlist	Repair Playlist	Afspeellijst repareren
+Save Queue as Playlist	Save Queue as Playlist	Wachtrij opslaan als lijst
 Rate Artist	Rate Artist	Artiest beoordelen
 Rate Album	Rate Album	Album beoordelen
 Group by: Folder	Group by: Folder	Groeperen op: Map
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Luisterboeken
 None	None	Geen
 Rated Artists	Rated Artists	Beoordeelde artiesten
 %s is not on the card	%s is not on the card	%s staat niet op de kaart
+Card Theme	Card Theme	Kaartthema
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan niet vanaf de kaart starten
 Groovebox is not on the card	Groovebox is not on the card	Groovebox staat niet op de kaart
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Speel eerst een Tidal-album of -afspeellijst af

@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Snake
 Paused	Paused	Pauză
 Continue	Continue	Continuă
+Welcome to Q2 Pod	Welcome to Q2 Pod	Bun venit la Q2 Pod
+Get Started	Get Started	Începe
+Skip	Skip	Omite
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi necesar pentru a descărca mai multe limbi
 Quit	Quit	Ieşire
 New best!	New best!	Record nou!
 Game over	Game over	Joc terminat
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Aşteptaţi-l pe cel �
 Stop Streaming Services	Stop Streaming Services	Opreşte serviciile de streaming
 No %s folder on the card	No %s folder on the card	Niciun dosar %s pe card
 CFW. Version	CFW. Version	Versiune CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Bare în formă de pilulă şi plăci rotunjite
+Full-width bars in the accent colour	Full-width bars in the accent colour	Bare pe toată lăţimea, în culoarea accentului
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Aspectul iPod: bară lucioasă, rânduri mai mici
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic cu Setări rapide şi mesaje plate
+More Languages…	More Languages…	Mai multe limbi…
 Automatic Uploads	Automatic Uploads	Trimiteri automate
 Update to %s	Update to %s	Actualizare la %s
 Latest firmware installed	Latest firmware installed	Firmware la zi
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Autentificarea
 Also installing %s, which %s needs	Also installing %s, which %s needs	Se instalează şi %s, de care are nevoie %s
 Stopped checking for updates	Stopped checking for updates	Verificarea actualizărilor s-a oprit
 Install Rockbox first	Install Rockbox first	Instalaţi mai întâi Rockbox
+Themes	Themes	Teme
 Check for Updates	Check for Updates	Caută actualizări
 Update All	Update All	Actualizează tot
 %d of %d	%d of %d	%d din %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Importă playlisturi
 Export	Export	Exportă
 No other group	No other group	Niciun alt grup
 Too many songs to add	Too many songs to add	Prea multe melodii de adăugat
+Saved as %s	Saved as %s	Salvat ca %s
 Folder not found	Folder not found	Dosar negăsit
 All Songs	All Songs	Toate melodiile
 Songs in Album	Songs in Album	Melodii din album
@@ -1009,6 +1020,7 @@ Resume	Resume	Reia
 View Queue	View Queue	Vezi coada
 Go to Folder	Go to Folder	Mergi la dosar
 Repair Playlist	Repair Playlist	Repară playlistul
+Save Queue as Playlist	Save Queue as Playlist	Salvează coada ca playlist
 Rate Artist	Rate Artist	Evaluează artistul
 Rate Album	Rate Album	Evaluează albumul
 Group by: Folder	Group by: Folder	Grupează după: Dosar
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Cărţi audio
 None	None	Niciuna
 Rated Artists	Rated Artists	Artişti evaluaţi
 %s is not on the card	%s is not on the card	%s nu este pe card
+Card Theme	Card Theme	Tema cardului
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nu poate porni de pe card
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nu este pe card
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Redaţi mai întâi un album sau un playlist Tidal

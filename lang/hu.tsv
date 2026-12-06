@@ -530,6 +530,10 @@ Solitaire	Solitaire	Pasziánsz
 Snake	Snake	Snake
 Paused	Paused	Szünet
 Continue	Continue	Folytatás
+Welcome to Q2 Pod	Welcome to Q2 Pod	Üdvözli a Q2 Pod
+Get Started	Get Started	Kezdés
+Skip	Skip	Kihagyás
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Több nyelv letöltéséhez Wi-Fi szükséges
 Quit	Quit	Kilépés
 New best!	New best!	Új rekord!
 Game over	Game over	Vége a játéknak
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Várja meg a folyamatb
 Stop Streaming Services	Stop Streaming Services	Streaming-szolgáltatások leállítása
 No %s folder on the card	No %s folder on the card	Nincs %s mappa a kártyán
 CFW. Version	CFW. Version	CFW-verzió
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pirula alakú sávok és lekerekített csempék
+Full-width bars in the accent colour	Full-width bars in the accent colour	Teljes szélességű sávok kiemelőszínnel
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-stílus: fényes sáv, kisebb sorok
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – lapos gyorsbeállítások és kérdések
+More Languages…	More Languages…	További nyelvek…
 Automatic Uploads	Automatic Uploads	Automatikus feltöltés
 Update to %s	Update to %s	Frissítés: %s
 Latest firmware installed	Latest firmware installed	A legújabb firmware telepítve
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	A Spotify-beje
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s is települ, mert %s igényli
 Stopped checking for updates	Stopped checking for updates	A frissítések keresése leállt
 Install Rockbox first	Install Rockbox first	Előbb telepítse a Rockboxot
+Themes	Themes	Témák
 Check for Updates	Check for Updates	Frissítések keresése
 Update All	Update All	Összes frissítése
 %d of %d	%d of %d	%d / %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Lejátszási listák importálása
 Export	Export	Exportálás
 No other group	No other group	Nincs másik csoport
 Too many songs to add	Too many songs to add	Túl sok dal a hozzáadáshoz
+Saved as %s	Saved as %s	Mentve %s néven
 Folder not found	Folder not found	A mappa nem található
 All Songs	All Songs	Összes dal
 Songs in Album	Songs in Album	Az album dalai
@@ -1009,6 +1020,7 @@ Resume	Resume	Folytatás
 View Queue	View Queue	Várólista megtekintése
 Go to Folder	Go to Folder	Ugrás a mappához
 Repair Playlist	Repair Playlist	Lejátszási lista javítása
+Save Queue as Playlist	Save Queue as Playlist	Várólista mentése listaként
 Rate Artist	Rate Artist	Előadó értékelése
 Rate Album	Rate Album	Album értékelése
 Group by: Folder	Group by: Folder	Csoportosítás: Mappa
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Hangoskönyvek
 None	None	Nincs
 Rated Artists	Rated Artists	Értékelt előadók
 %s is not on the card	%s is not on the card	A(z) %s nincs a kártyán
+Card Theme	Card Theme	Kártyatéma
 Groovebox can't start from the card	Groovebox can't start from the card	A Groovebox nem indítható a kártyáról
 Groovebox is not on the card	Groovebox is not on the card	A Groovebox nincs a kártyán
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Előbb játsszon le egy Tidal-albumot vagy lejátszási listát

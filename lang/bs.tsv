@@ -530,6 +530,10 @@ Solitaire	Solitaire	Pasijans
 Snake	Snake	Zmijica
 Paused	Paused	Pauzirano
 Continue	Continue	Nastavi
+Welcome to Q2 Pod	Welcome to Q2 Pod	Dobrodošli u Q2 Pod
+Get Started	Get Started	Započni
+Skip	Skip	Preskoči
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Za preuzimanje više jezika potreban je Wi-Fi
 Quit	Quit	Izađi
 New best!	New best!	Novi rekord!
 Game over	Game over	Kraj igre
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Sačekajte onu koja je
 Stop Streaming Services	Stop Streaming Services	Zaustavi streaming servise
 No %s folder on the card	No %s folder on the card	Na kartici nema foldera %s
 CFW. Version	CFW. Version	CFW verzija
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Trake u obliku pilule i zaobljene pločice
+Full-width bars in the accent colour	Full-width bars in the accent colour	Trake preko cijele širine u boji akcenta
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod izgled: sjajna traka, manji redovi
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic s ravnim brzim postavkama i upitima
+More Languages…	More Languages…	Više jezika…
 Automatic Uploads	Automatic Uploads	Automatsko slanje
 Update to %s	Update to %s	Ažuriraj na %s
 Latest firmware installed	Latest firmware installed	Najnoviji firmver je instaliran
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotify prijav
 Also installing %s, which %s needs	Also installing %s, which %s needs	Instalira se i aplikacija %s, koja je potrebna aplikaciji %s
 Stopped checking for updates	Stopped checking for updates	Provjera ažuriranja zaustavljena
 Install Rockbox first	Install Rockbox first	Prvo instalirajte Rockbox
+Themes	Themes	Teme
 Check for Updates	Check for Updates	Provjeri ažuriranja
 Update All	Update All	Ažuriraj sve
 %d of %d	%d of %d	%d od %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Uvezi plejliste
 Export	Export	Izvezi
 No other group	No other group	Nema druge grupe
 Too many songs to add	Too many songs to add	Previše pjesama za dodavanje
+Saved as %s	Saved as %s	Spremljeno kao %s
 Folder not found	Folder not found	Folder nije pronađen
 All Songs	All Songs	Sve pjesme
 Songs in Album	Songs in Album	Pjesme u albumu
@@ -1009,6 +1020,7 @@ Resume	Resume	Nastavi
 View Queue	View Queue	Prikaži red čekanja
 Go to Folder	Go to Folder	Idi na folder
 Repair Playlist	Repair Playlist	Popravi plejlistu
+Save Queue as Playlist	Save Queue as Playlist	Spremi red u plejlistu
 Rate Artist	Rate Artist	Ocijeni izvođača
 Rate Album	Rate Album	Ocijeni album
 Group by: Folder	Group by: Folder	Grupiši po: Folder
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Audioknjige
 None	None	Nijedna
 Rated Artists	Rated Artists	Ocijenjeni izvođači
 %s is not on the card	%s is not on the card	%s nije na kartici
+Card Theme	Card Theme	Tema s kartice
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox se ne može pokrenuti s kartice
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nije na kartici
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Prvo reproducirajte Tidal album ili plejlistu

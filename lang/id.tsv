@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Snake
 Paused	Paused	Dijeda
 Continue	Continue	Lanjutkan
+Welcome to Q2 Pod	Welcome to Q2 Pod	Selamat datang di Q2 Pod
+Get Started	Get Started	Mulai
+Skip	Skip	Lewati
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi diperlukan untuk mengunduh bahasa lainnya
 Quit	Quit	Keluar
 New best!	New best!	Rekor baru!
 Game over	Game over	Permainan selesai
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Tunggu yang sedang ber
 Stop Streaming Services	Stop Streaming Services	Hentikan layanan streaming
 No %s folder on the card	No %s folder on the card	Tidak ada folder %s di kartu
 CFW. Version	CFW. Version	Versi CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Bilah berbentuk pil dan ubin membulat
+Full-width bars in the accent colour	Full-width bars in the accent colour	Bilah selebar layar dengan warna aksen
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Tampilan iPod: bilah mengilap, baris lebih kecil
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, Pengaturan Cepat dan prompt datar
+More Languages…	More Languages…	Bahasa Lainnya…
 Automatic Uploads	Automatic Uploads	Unggah otomatis
 Update to %s	Update to %s	Perbarui ke %s
 Latest firmware installed	Latest firmware installed	Firmware terbaru terpasang
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Login dan cach
 Also installing %s, which %s needs	Also installing %s, which %s needs	Juga memasang %s, yang dibutuhkan %s
 Stopped checking for updates	Stopped checking for updates	Pemeriksaan pembaruan dihentikan
 Install Rockbox first	Install Rockbox first	Pasang Rockbox dulu
+Themes	Themes	Tema
 Check for Updates	Check for Updates	Periksa pembaruan
 Update All	Update All	Perbarui semua
 %d of %d	%d of %d	%d dari %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Impor playlist
 Export	Export	Ekspor
 No other group	No other group	Tidak ada grup lain
 Too many songs to add	Too many songs to add	Terlalu banyak lagu untuk ditambahkan
+Saved as %s	Saved as %s	Disimpan sebagai %s
 Folder not found	Folder not found	Folder tidak ditemukan
 All Songs	All Songs	Semua lagu
 Songs in Album	Songs in Album	Lagu di album
@@ -1009,6 +1020,7 @@ Resume	Resume	Lanjutkan
 View Queue	View Queue	Lihat antrean
 Go to Folder	Go to Folder	Ke folder
 Repair Playlist	Repair Playlist	Perbaiki playlist
+Save Queue as Playlist	Save Queue as Playlist	Simpan antrean jadi playlist
 Rate Artist	Rate Artist	Beri peringkat artis
 Rate Album	Rate Album	Beri peringkat album
 Group by: Folder	Group by: Folder	Kelompokkan menurut: Folder
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Buku audio
 None	None	Tidak ada
 Rated Artists	Rated Artists	Artis berperingkat
 %s is not on the card	%s is not on the card	%s tidak ada di kartu
+Card Theme	Card Theme	Tema kartu
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox tidak dapat dimulai dari kartu
 Groovebox is not on the card	Groovebox is not on the card	Groovebox tidak ada di kartu
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Putar album atau playlist Tidal dulu

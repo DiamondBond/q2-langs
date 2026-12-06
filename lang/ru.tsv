@@ -530,6 +530,10 @@ Solitaire	Solitaire	Пасьянс
 Snake	Snake	Змейка
 Paused	Paused	Пауза
 Continue	Continue	Продолжить
+Welcome to Q2 Pod	Welcome to Q2 Pod	Добро пожаловать в Q2 Pod
+Get Started	Get Started	Начать
+Skip	Skip	Пропустить
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для загрузки других языков нужен Wi-Fi
 Quit	Quit	Выйти
 New best!	New best!	Новый рекорд!
 Game over	Game over	Игра окончена
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Дождитесь т�
 Stop Streaming Services	Stop Streaming Services	Остановить стриминг-сервисы
 No %s folder on the card	No %s folder on the card	На карте нет папки %s
 CFW. Version	CFW. Version	Версия CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Панели-таблетки и скруглённые плитки
+Full-width bars in the accent colour	Full-width bars in the accent colour	Панели на всю ширину в цвете акцента
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Вид iPod: глянцевая полоса, мелкие строки
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic с плоской шторкой и окнами
+More Languages…	More Languages…	Другие языки…
 Automatic Uploads	Automatic Uploads	Автоотправка
 Update to %s	Update to %s	Обновить до %s
 Latest firmware installed	Latest firmware installed	Установлена последняя прошивка
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Вход и к
 Also installing %s, which %s needs	Also installing %s, which %s needs	Также устанавливается %s — это нужно для %s
 Stopped checking for updates	Stopped checking for updates	Проверка обновлений остановлена
 Install Rockbox first	Install Rockbox first	Сначала установите Rockbox
+Themes	Themes	Темы
 Check for Updates	Check for Updates	Проверить обновления
 Update All	Update All	Обновить все
 %d of %d	%d of %d	%d из %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Импорт плейлистов
 Export	Export	Экспорт
 No other group	No other group	Другой группы нет
 Too many songs to add	Too many songs to add	Слишком много песен для добавления
+Saved as %s	Saved as %s	Сохранено как %s
 Folder not found	Folder not found	Папка не найдена
 All Songs	All Songs	Все песни
 Songs in Album	Songs in Album	Песни альбома
@@ -1009,6 +1020,7 @@ Resume	Resume	Продолжить
 View Queue	View Queue	Показать очередь
 Go to Folder	Go to Folder	К папке
 Repair Playlist	Repair Playlist	Исправить плейлист
+Save Queue as Playlist	Save Queue as Playlist	Очередь в плейлист
 Rate Artist	Rate Artist	Оценить исполнителя
 Rate Album	Rate Album	Оценить альбом
 Group by: Folder	Group by: Folder	Группировка: Папка
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Аудиокниги
 None	None	Нет
 Rated Artists	Rated Artists	Оценки исполнителей
 %s is not on the card	%s is not on the card	%s нет на карте
+Card Theme	Card Theme	Тема с карты
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не запускается с карты
 Groovebox is not on the card	Groovebox is not on the card	Groovebox нет на карте
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Сначала включите альбом или плейлист Tidal

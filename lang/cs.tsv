@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Had
 Paused	Paused	Pozastaveno
 Continue	Continue	Pokračovat
+Welcome to Q2 Pod	Welcome to Q2 Pod	Vítejte v Q2 Pod
+Get Started	Get Started	Začít
+Skip	Skip	Přeskočit
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	K stažení dalších jazyků je třeba Wi-Fi
 Quit	Quit	Ukončit
 New best!	New best!	Nový rekord!
 Game over	Game over	Konec hry
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Počkejte na probíhaj
 Stop Streaming Services	Stop Streaming Services	Zastavit streamovací služby
 No %s folder on the card	No %s folder on the card	Na kartě není složka %s
 CFW. Version	CFW. Version	Verze CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilulkové lišty a zaoblené dlaždice
+Full-width bars in the accent colour	Full-width bars in the accent colour	Lišty přes celou šířku v barvě zvýraznění
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Vzhled iPod: lesklá lišta, menší řádky
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – ploché rychlé nastavení a výzvy
+More Languages…	More Languages…	Další jazyky…
 Automatic Uploads	Automatic Uploads	Odesílat automaticky
 Update to %s	Update to %s	Aktualizovat na %s
 Latest firmware installed	Latest firmware installed	Je nainstalován nejnovější firmware
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Přihlášení
 Also installing %s, which %s needs	Also installing %s, which %s needs	Instaluje se také aplikace %s, kterou potřebuje %s
 Stopped checking for updates	Stopped checking for updates	Kontrola aktualizací zastavena
 Install Rockbox first	Install Rockbox first	Nejprve nainstalujte Rockbox
+Themes	Themes	Motivy
 Check for Updates	Check for Updates	Zkontrolovat aktualizace
 Update All	Update All	Aktualizovat vše
 %d of %d	%d of %d	%d z %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Importovat playlisty
 Export	Export	Exportovat
 No other group	No other group	Žádná jiná skupina
 Too many songs to add	Too many songs to add	Příliš mnoho skladeb k přidání
+Saved as %s	Saved as %s	Uloženo jako %s
 Folder not found	Folder not found	Složka nenalezena
 All Songs	All Songs	Všechny skladby
 Songs in Album	Songs in Album	Skladby v albu
@@ -1009,6 +1020,7 @@ Resume	Resume	Pokračovat
 View Queue	View Queue	Zobrazit frontu
 Go to Folder	Go to Folder	Přejít do složky
 Repair Playlist	Repair Playlist	Opravit playlist
+Save Queue as Playlist	Save Queue as Playlist	Uložit frontu jako playlist
 Rate Artist	Rate Artist	Ohodnotit interpreta
 Rate Album	Rate Album	Ohodnotit album
 Group by: Folder	Group by: Folder	Seskupit podle: Složka
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Audioknihy
 None	None	Žádná
 Rated Artists	Rated Artists	Hodnocení interpreti
 %s is not on the card	%s is not on the card	%s není na kartě
+Card Theme	Card Theme	Motiv z karty
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nelze spustit z karty
 Groovebox is not on the card	Groovebox is not on the card	Groovebox není na kartě
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Nejprve přehrajte album nebo playlist z Tidalu

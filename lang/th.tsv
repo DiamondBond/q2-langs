@@ -530,6 +530,10 @@ Solitaire	Solitaire	ไพ่คนเดียว
 Snake	Snake	งู
 Paused	Paused	หยุดชั่วคราว
 Continue	Continue	เล่นต่อ
+Welcome to Q2 Pod	Welcome to Q2 Pod	ยินดีต้อนรับสู่ Q2 Pod
+Get Started	Get Started	เริ่มต้นใช้งาน
+Skip	Skip	ข้าม
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	ต้องใช้ Wi-Fi เพื่อดาวน์โหลดภาษาเพิ่มเติม
 Quit	Quit	ออก
 New best!	New best!	สถิติใหม่!
 Game over	Game over	จบเกม
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	รอรายกา�
 Stop Streaming Services	Stop Streaming Services	หยุดบริการสตรีมมิง
 No %s folder on the card	No %s folder on the card	ไม่มีโฟลเดอร์ %s ในการ์ด
 CFW. Version	CFW. Version	เวอร์ชัน CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	แถบทรงเม็ดยาและไทล์มุมมน
+Full-width bars in the accent colour	Full-width bars in the accent colour	แถบเต็มความกว้างสีเน้น
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	ดีไซน์แบบ iPod แถบเงา แถวเล็กลง
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic พร้อมการตั้งค่าด่วนและพรอมต์แบบเรียบ
+More Languages…	More Languages…	ภาษาเพิ่มเติม…
 Automatic Uploads	Automatic Uploads	อัปโหลดอัตโนมัติ
 Update to %s	Update to %s	อัปเดตเป็น %s
 Latest firmware installed	Latest firmware installed	ติดตั้งเฟิร์มแวร์ล่าสุดแล้ว
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	ลบกา�
 Also installing %s, which %s needs	Also installing %s, which %s needs	กำลังติดตั้ง %s ด้วย เพราะ %s ต้องใช้
 Stopped checking for updates	Stopped checking for updates	หยุดตรวจสอบอัปเดตแล้ว
 Install Rockbox first	Install Rockbox first	ติดตั้ง Rockbox ก่อน
+Themes	Themes	ธีม
 Check for Updates	Check for Updates	ตรวจสอบอัปเดต
 Update All	Update All	อัปเดตทั้งหมด
 %d of %d	%d of %d	%d จาก %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	นำเข้าเพลย์ลิสต�
 Export	Export	ส่งออก
 No other group	No other group	ไม่มีกลุ่มอื่น
 Too many songs to add	Too many songs to add	มีเพลงมากเกินกว่าจะเพิ่มได้
+Saved as %s	Saved as %s	บันทึกเป็น %s
 Folder not found	Folder not found	ไม่พบโฟลเดอร์
 All Songs	All Songs	เพลงทั้งหมด
 Songs in Album	Songs in Album	เพลงในอัลบั้ม
@@ -1009,6 +1020,7 @@ Resume	Resume	เล่นต่อ
 View Queue	View Queue	ดูคิว
 Go to Folder	Go to Folder	ไปที่โฟลเดอร์
 Repair Playlist	Repair Playlist	ซ่อมแซมเพลย์ลิสต์
+Save Queue as Playlist	Save Queue as Playlist	บันทึกคิวเป็นเพลย์ลิสต์
 Rate Artist	Rate Artist	ให้คะแนนศิลปิน
 Rate Album	Rate Album	ให้คะแนนอัลบั้ม
 Group by: Folder	Group by: Folder	จัดกลุ่มตาม: โฟลเดอร์
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	หนังสือเสียง
 None	None	ไม่มี
 Rated Artists	Rated Artists	ศิลปินที่ให้คะแนน
 %s is not on the card	%s is not on the card	ไม่มี %s ในการ์ด
+Card Theme	Card Theme	ธีมจากการ์ด
 Groovebox can't start from the card	Groovebox can't start from the card	เริ่ม Groovebox จากการ์ดไม่ได้
 Groovebox is not on the card	Groovebox is not on the card	ไม่มี Groovebox ในการ์ด
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	เล่นอัลบั้มหรือเพลย์ลิสต์ Tidal ก่อน

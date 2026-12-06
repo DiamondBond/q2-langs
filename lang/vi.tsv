@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Snake
 Paused	Paused	Đã tạm dừng
 Continue	Continue	Tiếp tục
+Welcome to Q2 Pod	Welcome to Q2 Pod	Chào mừng đến với Q2 Pod
+Get Started	Get Started	Bắt đầu
+Skip	Skip	Bỏ qua
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cần Wi-Fi để tải thêm ngôn ngữ
 Quit	Quit	Thoát
 New best!	New best!	Kỷ lục mới!
 Game over	Game over	Kết thúc
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Hãy chờ tác vụ �
 Stop Streaming Services	Stop Streaming Services	Dừng các dịch vụ streaming
 No %s folder on the card	No %s folder on the card	Không có thư mục %s trên thẻ
 CFW. Version	CFW. Version	Phiên bản CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Thanh hình viên thuốc và ô bo tròn
+Full-width bars in the accent colour	Full-width bars in the accent colour	Thanh toàn chiều rộng theo màu nhấn
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Giao diện iPod: thanh bóng, hàng nhỏ hơn
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic với Cài đặt nhanh và hộp thoại phẳng
+More Languages…	More Languages…	Thêm ngôn ngữ…
 Automatic Uploads	Automatic Uploads	Tự động gửi
 Update to %s	Update to %s	Cập nhật lên %s
 Latest firmware installed	Latest firmware installed	Đã là firmware mới nhất
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Đã xóa đă
 Also installing %s, which %s needs	Also installing %s, which %s needs	Đang cài thêm %s vì %s cần đến
 Stopped checking for updates	Stopped checking for updates	Đã dừng kiểm tra cập nhật
 Install Rockbox first	Install Rockbox first	Hãy cài Rockbox trước
+Themes	Themes	Giao diện
 Check for Updates	Check for Updates	Kiểm tra cập nhật
 Update All	Update All	Cập nhật tất cả
 %d of %d	%d of %d	%d trên %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Nhập danh sách phát
 Export	Export	Xuất
 No other group	No other group	Không có nhóm khác
 Too many songs to add	Too many songs to add	Quá nhiều bài hát để thêm
+Saved as %s	Saved as %s	Đã lưu thành %s
 Folder not found	Folder not found	Không tìm thấy thư mục
 All Songs	All Songs	Tất cả bài hát
 Songs in Album	Songs in Album	Bài hát trong album
@@ -1009,6 +1020,7 @@ Resume	Resume	Tiếp tục
 View Queue	View Queue	Xem hàng đợi
 Go to Folder	Go to Folder	Đến thư mục
 Repair Playlist	Repair Playlist	Sửa danh sách phát
+Save Queue as Playlist	Save Queue as Playlist	Lưu thành danh sách phát
 Rate Artist	Rate Artist	Xếp hạng nghệ sĩ
 Rate Album	Rate Album	Xếp hạng album
 Group by: Folder	Group by: Folder	Nhóm theo: Thư mục
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Sách nói
 None	None	Không
 Rated Artists	Rated Artists	Nghệ sĩ đã xếp hạng
 %s is not on the card	%s is not on the card	Không có %s trên thẻ
+Card Theme	Card Theme	Giao diện thẻ
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox không khởi động được từ thẻ
 Groovebox is not on the card	Groovebox is not on the card	Không có Groovebox trên thẻ
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Hãy phát album hoặc danh sách phát Tidal trước

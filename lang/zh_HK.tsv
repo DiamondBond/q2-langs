@@ -530,6 +530,10 @@ Solitaire	Solitaire	紙牌接龍
 Snake	Snake	貪食蛇
 Paused	Paused	已暫停
 Continue	Continue	繼續
+Welcome to Q2 Pod	Welcome to Q2 Pod	歡迎使用 Q2 Pod
+Get Started	Get Started	開始使用
+Skip	Skip	略過
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	下載更多語言需要連接 Wi-Fi
 Quit	Quit	退出
 New best!	New best!	新紀錄！
 Game over	Game over	遊戲結束
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	請等待進行中的�
 Stop Streaming Services	Stop Streaming Services	停止流媒體服務
 No %s folder on the card	No %s folder on the card	存儲卡中沒有 %s 文件夾
 CFW. Version	CFW. Version	自製固件版本
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	膠囊形選擇條和圓角方塊
+Full-width bars in the accent colour	Full-width bars in the accent colour	強調色的全寬選擇條
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 外觀: 光澤選擇條，行較小
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic 搭配扁平的快速設置和提示框
+More Languages…	More Languages…	更多語言…
 Automatic Uploads	Automatic Uploads	自動上傳
 Update to %s	Update to %s	更新至 %s
 Latest firmware installed	Latest firmware installed	已是最新固件
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	已清除 Spot
 Also installing %s, which %s needs	Also installing %s, which %s needs	同時安裝 %s，因為 %s 需要它
 Stopped checking for updates	Stopped checking for updates	已停止檢查更新
 Install Rockbox first	Install Rockbox first	請先安裝 Rockbox
+Themes	Themes	主題
 Check for Updates	Check for Updates	檢查更新
 Update All	Update All	全部更新
 %d of %d	%d of %d	%d / %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	導入歌單
 Export	Export	導出
 No other group	No other group	沒有其他分組
 Too many songs to add	Too many songs to add	要添加的歌曲太多
+Saved as %s	Saved as %s	已儲存為 %s
 Folder not found	Folder not found	找不到文件夾
 All Songs	All Songs	所有歌曲
 Songs in Album	Songs in Album	專輯內歌曲
@@ -1009,6 +1020,7 @@ Resume	Resume	繼續播放
 View Queue	View Queue	查看播放列表
 Go to Folder	Go to Folder	前往文件夾
 Repair Playlist	Repair Playlist	修復歌單
+Save Queue as Playlist	Save Queue as Playlist	將播放列表儲存為歌單
 Rate Artist	Rate Artist	歌手評分
 Rate Album	Rate Album	專輯評分
 Group by: Folder	Group by: Folder	分組方式: 文件夾
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	有聲書
 None	None	無
 Rated Artists	Rated Artists	已評分歌手
 %s is not on the card	%s is not on the card	存儲卡中沒有 %s
+Card Theme	Card Theme	存儲卡主題
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox 無法從存儲卡啟動
 Groovebox is not on the card	Groovebox is not on the card	存儲卡中沒有 Groovebox
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	請先播放 Tidal 專輯或歌單

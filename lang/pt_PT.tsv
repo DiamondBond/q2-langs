@@ -530,6 +530,10 @@ Solitaire	Solitaire	Paciência
 Snake	Snake	Snake
 Paused	Paused	Em pausa
 Continue	Continue	Continuar
+Welcome to Q2 Pod	Welcome to Q2 Pod	Bem-vindo ao Q2 Pod
+Get Started	Get Started	Começar
+Skip	Skip	Ignorar
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	É necessário Wi-Fi para transferir mais idiomas
 Quit	Quit	Sair
 New best!	New best!	Novo recorde!
 Game over	Game over	Fim do jogo
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Aguarde pelo que está
 Stop Streaming Services	Stop Streaming Services	Parar serviços de streaming
 No %s folder on the card	No %s folder on the card	Sem pasta %s no cartão
 CFW. Version	CFW. Version	Versão CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Barras de pílula e mosaicos arredondados
+Full-width bars in the accent colour	Full-width bars in the accent colour	Barras de largura total na cor de destaque
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Aspeto iPod: barra brilhante, linhas menores
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic com Definições rápidas e avisos planos
+More Languages…	More Languages…	Mais idiomas…
 Automatic Uploads	Automatic Uploads	Envios automáticos
 Update to %s	Update to %s	Atualizar para %s
 Latest firmware installed	Latest firmware installed	Firmware já atualizado
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Início de ses
 Also installing %s, which %s needs	Also installing %s, which %s needs	A instalar também %s, que %s requer
 Stopped checking for updates	Stopped checking for updates	Verificação de atualizações parada
 Install Rockbox first	Install Rockbox first	Instale primeiro o Rockbox
+Themes	Themes	Temas
 Check for Updates	Check for Updates	Procurar atualizações
 Update All	Update All	Atualizar tudo
 %d of %d	%d of %d	%d de %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Importar listas de reprodução
 Export	Export	Exportar
 No other group	No other group	Sem outro grupo
 Too many songs to add	Too many songs to add	Demasiadas músicas para adicionar
+Saved as %s	Saved as %s	Guardada como %s
 Folder not found	Folder not found	Pasta não encontrada
 All Songs	All Songs	Todas as músicas
 Songs in Album	Songs in Album	Músicas do álbum
@@ -1009,6 +1020,7 @@ Resume	Resume	Retomar
 View Queue	View Queue	Ver fila
 Go to Folder	Go to Folder	Ir para a pasta
 Repair Playlist	Repair Playlist	Reparar lista
+Save Queue as Playlist	Save Queue as Playlist	Guardar fila como lista
 Rate Artist	Rate Artist	Classificar artista
 Rate Album	Rate Album	Classificar álbum
 Group by: Folder	Group by: Folder	Agrupar por: Pasta
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Audiolivros
 None	None	Nenhum
 Rated Artists	Rated Artists	Artistas classificados
 %s is not on the card	%s is not on the card	%s não está no cartão
+Card Theme	Card Theme	Tema do cartão
 Groovebox can't start from the card	Groovebox can't start from the card	O Groovebox não pode arrancar a partir do cartão
 Groovebox is not on the card	Groovebox is not on the card	O Groovebox não está no cartão
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Reproduza primeiro um álbum ou uma lista de reprodução do Tidal

@@ -530,6 +530,10 @@ Solitaire	Solitaire	솔리테어
 Snake	Snake	스네이크
 Paused	Paused	일시정지
 Continue	Continue	계속
+Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod에 오신 것을 환영합니다
+Get Started	Get Started	시작하기
+Skip	Skip	건너뛰기
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	언어를 더 다운로드하려면 Wi-Fi가 필요합니다
 Quit	Quit	종료
 New best!	New best!	신기록!
 Game over	Game over	게임 오버
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	진행 중인 작업�
 Stop Streaming Services	Stop Streaming Services	스트리밍 서비스 중지
 No %s folder on the card	No %s folder on the card	카드에 %s 폴더가 없습니다
 CFW. Version	CFW. Version	CFW 버전
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	알약 모양 막대와 둥근 타일
+Full-width bars in the accent colour	Full-width bars in the accent colour	강조색의 전체 너비 막대
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 스타일: 광택 막대, 더 작은 행
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic에 플랫한 빠른 설정과 확인창
+More Languages…	More Languages…	언어 더 보기…
 Automatic Uploads	Automatic Uploads	자동 업로드
 Update to %s	Update to %s	업데이트: %s
 Latest firmware installed	Latest firmware installed	최신 펌웨어입니다
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotify 로그
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s도 함께 설치 중 (%s에 필요)
 Stopped checking for updates	Stopped checking for updates	업데이트 확인 중지됨
 Install Rockbox first	Install Rockbox first	먼저 Rockbox를 설치하세요
+Themes	Themes	테마
 Check for Updates	Check for Updates	업데이트 확인
 Update All	Update All	모두 업데이트
 %d of %d	%d of %d	%d / %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	재생목록 가져오기
 Export	Export	내보내기
 No other group	No other group	다른 그룹 없음
 Too many songs to add	Too many songs to add	추가할 노래가 너무 많음
+Saved as %s	Saved as %s	%s(으)로 저장됨
 Folder not found	Folder not found	폴더를 찾을 수 없음
 All Songs	All Songs	모든 노래
 Songs in Album	Songs in Album	앨범의 노래
@@ -1009,6 +1020,7 @@ Resume	Resume	재개
 View Queue	View Queue	대기열 보기
 Go to Folder	Go to Folder	폴더로 이동
 Repair Playlist	Repair Playlist	재생목록 복구
+Save Queue as Playlist	Save Queue as Playlist	대기열을 재생목록에 저장
 Rate Artist	Rate Artist	아티스트 평가
 Rate Album	Rate Album	앨범 평가
 Group by: Folder	Group by: Folder	그룹 기준: 폴더
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	오디오북
 None	None	없음
 Rated Artists	Rated Artists	평가한 아티스트
 %s is not on the card	%s is not on the card	%s - 카드에 없음
+Card Theme	Card Theme	카드 테마
 Groovebox can't start from the card	Groovebox can't start from the card	카드에서 Groovebox를 시작할 수 없습니다
 Groovebox is not on the card	Groovebox is not on the card	카드에 Groovebox가 없습니다
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	먼저 Tidal 앨범이나 재생목록을 재생하세요

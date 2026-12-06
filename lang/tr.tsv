@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Yılan
 Paused	Paused	Duraklatıldı
 Continue	Continue	Devam
+Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod'a Hoş Geldiniz
+Get Started	Get Started	Başlayın
+Skip	Skip	Atla
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Daha fazla dil indirmek için Wi-Fi gerekir
 Quit	Quit	Çık
 New best!	New best!	Yeni rekor!
 Game over	Game over	Oyun bitti
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Devam edeni bekleyin
 Stop Streaming Services	Stop Streaming Services	Akış hizmetlerini durdur
 No %s folder on the card	No %s folder on the card	Kartta %s klasörü yok
 CFW. Version	CFW. Version	CFW sürümü
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Hap biçimli çubuklar ve yuvarlak kutucuklar
+Full-width bars in the accent colour	Full-width bars in the accent colour	Vurgu renginde tam genişlikte çubuklar
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod görünümü: parlak çubuk, küçük satırlar
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, düz Hızlı Ayarlar ve istemlerle
+More Languages…	More Languages…	Daha fazla dil…
 Automatic Uploads	Automatic Uploads	Otomatik gönderim
 Update to %s	Update to %s	Güncelle: %s
 Latest firmware installed	Latest firmware installed	En son bellenim yüklü
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotify giriş
 Also installing %s, which %s needs	Also installing %s, which %s needs	Ayrıca %s yükleniyor, çünkü %s buna ihtiyaç duyuyor
 Stopped checking for updates	Stopped checking for updates	Güncelleme denetimi durduruldu
 Install Rockbox first	Install Rockbox first	Önce Rockbox'ı yükleyin
+Themes	Themes	Temalar
 Check for Updates	Check for Updates	Güncellemeleri denetle
 Update All	Update All	Tümünü güncelle
 %d of %d	%d of %d	%d / %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Çalma listelerini içe aktar
 Export	Export	Dışa aktar
 No other group	No other group	Başka grup yok
 Too many songs to add	Too many songs to add	Eklemek için çok fazla şarkı var
+Saved as %s	Saved as %s	%s olarak kaydedildi
 Folder not found	Folder not found	Klasör bulunamadı
 All Songs	All Songs	Tüm şarkılar
 Songs in Album	Songs in Album	Albümdeki şarkılar
@@ -1009,6 +1020,7 @@ Resume	Resume	Devam et
 View Queue	View Queue	Sırayı göster
 Go to Folder	Go to Folder	Klasöre git
 Repair Playlist	Repair Playlist	Çalma listesini onar
+Save Queue as Playlist	Save Queue as Playlist	Sırayı listeye kaydet
 Rate Artist	Rate Artist	Sanatçıyı puanla
 Rate Album	Rate Album	Albümü puanla
 Group by: Folder	Group by: Folder	Grupla: Klasör
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Sesli kitaplar
 None	None	Yok
 Rated Artists	Rated Artists	Puanlanan sanatçılar
 %s is not on the card	%s is not on the card	%s kartta yok
+Card Theme	Card Theme	Kart teması
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox karttan başlatılamıyor
 Groovebox is not on the card	Groovebox is not on the card	Groovebox kartta yok
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Önce bir Tidal albümü veya çalma listesi çalın

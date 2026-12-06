@@ -530,6 +530,10 @@ Solitaire	Solitaire	Kabale
 Snake	Snake	Snake
 Paused	Paused	Sat på pause
 Continue	Continue	Fortsæt
+Welcome to Q2 Pod	Welcome to Q2 Pod	Velkommen til Q2 Pod
+Get Started	Get Started	Kom i gang
+Skip	Skip	Spring over
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi er nødvendigt for at downloade flere sprog
 Quit	Quit	Afslut
 New best!	New best!	Ny rekord!
 Game over	Game over	Spillet er slut
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Vent på den igangvær
 Stop Streaming Services	Stop Streaming Services	Stop streamingtjenester
 No %s folder on the card	No %s folder on the card	Ingen %s-mappe på kortet
 CFW. Version	CFW. Version	CFW-version
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilleformede bjælker og afrundede felter
+Full-width bars in the accent colour	Full-width bars in the accent colour	Bjælker i fuld bredde i accentfarven
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-udseendet: blank bjælke, mindre rækker
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic med flade hurtigindstillinger og dialoger
+More Languages…	More Languages…	Flere sprog…
 Automatic Uploads	Automatic Uploads	Automatisk upload
 Update to %s	Update to %s	Opdatér til %s
 Latest firmware installed	Latest firmware installed	Nyeste firmware er installeret
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotify-login 
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s installeres også, da %s har brug for det
 Stopped checking for updates	Stopped checking for updates	Søgning efter opdateringer stoppet
 Install Rockbox first	Install Rockbox first	Installér først Rockbox
+Themes	Themes	Temaer
 Check for Updates	Check for Updates	Søg efter opdateringer
 Update All	Update All	Opdater alle
 %d of %d	%d of %d	%d af %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Importér afspilningslister
 Export	Export	Eksportér
 No other group	No other group	Ingen anden gruppe
 Too many songs to add	Too many songs to add	For mange sange at tilføje
+Saved as %s	Saved as %s	Gemt som %s
 Folder not found	Folder not found	Mappen blev ikke fundet
 All Songs	All Songs	Alle sange
 Songs in Album	Songs in Album	Sange i album
@@ -1009,6 +1020,7 @@ Resume	Resume	Genoptag
 View Queue	View Queue	Vis kø
 Go to Folder	Go to Folder	Gå til mappe
 Repair Playlist	Repair Playlist	Reparér afspilningsliste
+Save Queue as Playlist	Save Queue as Playlist	Gem kø som playliste
 Rate Artist	Rate Artist	Bedøm kunstner
 Rate Album	Rate Album	Bedøm album
 Group by: Folder	Group by: Folder	Gruppér efter: Mappe
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Lydbøger
 None	None	Ingen
 Rated Artists	Rated Artists	Bedømte kunstnere
 %s is not on the card	%s is not on the card	%s findes ikke på kortet
+Card Theme	Card Theme	Korttema
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan ikke starte fra kortet
 Groovebox is not on the card	Groovebox is not on the card	Groovebox findes ikke på kortet
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Afspil først et Tidal-album eller en afspilningsliste

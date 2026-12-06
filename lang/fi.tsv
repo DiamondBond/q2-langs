@@ -530,6 +530,10 @@ Solitaire	Solitaire	Pasianssi
 Snake	Snake	Snake
 Paused	Paused	Tauolla
 Continue	Continue	Jatka
+Welcome to Q2 Pod	Welcome to Q2 Pod	Tervetuloa Q2 Pod -soittimeen
+Get Started	Get Started	Aloita
+Skip	Skip	Ohita
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Lisäkielten lataus vaatii Wi-Fi-yhteyden
 Quit	Quit	Lopeta
 New best!	New best!	Uusi ennätys!
 Game over	Game over	Peli ohi
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Odota käynnissä olev
 Stop Streaming Services	Stop Streaming Services	Pysäytä suoratoistopalvelut
 No %s folder on the card	No %s folder on the card	Ei %s-kansiota kortilla
 CFW. Version	CFW. Version	CFW-versio
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pillerinmuotoiset palkit ja pyöristetyt laatat
+Full-width bars in the accent colour	Full-width bars in the accent colour	Täysleveät palkit korostusvärillä
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-ulkoasu: kiiltävä palkki, pienemmät rivit
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic litteillä pikaasetuksilla ja kehotteilla
+More Languages…	More Languages…	Lisää kieliä…
 Automatic Uploads	Automatic Uploads	Automaattinen lähetys
 Update to %s	Update to %s	Päivitä versioon %s
 Latest firmware installed	Latest firmware installed	Uusin laiteohjelmisto asennettu
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotify-kirjau
 Also installing %s, which %s needs	Also installing %s, which %s needs	Asennetaan myös %s, jota %s tarvitsee
 Stopped checking for updates	Stopped checking for updates	Päivitysten haku lopetettu
 Install Rockbox first	Install Rockbox first	Asenna Rockbox ensin
+Themes	Themes	Teemat
 Check for Updates	Check for Updates	Hae päivityksiä
 Update All	Update All	Päivitä kaikki
 %d of %d	%d of %d	%d / %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Tuo soittolistoja
 Export	Export	Vie
 No other group	No other group	Ei toista ryhmää
 Too many songs to add	Too many songs to add	Liian monta kappaletta lisättäväksi
+Saved as %s	Saved as %s	Tallennettu nimellä %s
 Folder not found	Folder not found	Kansiota ei löydy
 All Songs	All Songs	Kaikki kappaleet
 Songs in Album	Songs in Album	Albumin kappaleet
@@ -1009,6 +1020,7 @@ Resume	Resume	Jatka
 View Queue	View Queue	Näytä jono
 Go to Folder	Go to Folder	Siirry kansioon
 Repair Playlist	Repair Playlist	Korjaa soittolista
+Save Queue as Playlist	Save Queue as Playlist	Tallenna jono soittolistaksi
 Rate Artist	Rate Artist	Arvostele esittäjä
 Rate Album	Rate Album	Arvostele albumi
 Group by: Folder	Group by: Folder	Ryhmittely: Kansio
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Äänikirjat
 None	None	Ei mitään
 Rated Artists	Rated Artists	Arvostellut esittäjät
 %s is not on the card	%s is not on the card	%s ei ole kortilla
+Card Theme	Card Theme	Kortin teema
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ei voi käynnistyä kortilta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox ei ole kortilla
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Soita ensin Tidal-albumi tai -soittolista

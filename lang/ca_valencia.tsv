@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitari
 Snake	Snake	Snake
 Paused	Paused	En pausa
 Continue	Continue	Continua
+Welcome to Q2 Pod	Welcome to Q2 Pod	Et donem la benvinguda a Q2 Pod
+Get Started	Get Started	Comença
+Skip	Skip	Omet
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cal Wi-Fi per a descarregar més idiomes
 Quit	Quit	Ix
 New best!	New best!	Nou rècord!
 Game over	Game over	Fi del joc
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Espera que acabe el qu
 Stop Streaming Services	Stop Streaming Services	Atura els servicis de streaming
 No %s folder on the card	No %s folder on the card	No hi ha carpeta %s en la targeta
 CFW. Version	CFW. Version	Versió CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Barres de píndola i mosaics arredonits
+Full-width bars in the accent colour	Full-width bars in the accent colour	Barres a tota l'amplària amb el color d'accent
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Estil iPod: barra brillant, files menudes
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic amb Configuració ràpida i avisos plans
+More Languages…	More Languages…	Més idiomes…
 Automatic Uploads	Automatic Uploads	Enviaments automàtics
 Update to %s	Update to %s	Actualitza a %s
 Latest firmware installed	Latest firmware installed	Ja tens l'últim firmware
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	S'han esborrat
 Also installing %s, which %s needs	Also installing %s, which %s needs	També s'instal·la %s, que %s necessita
 Stopped checking for updates	Stopped checking for updates	Comprovació d'actualitzacions detinguda
 Install Rockbox first	Install Rockbox first	Instal·la primer Rockbox
+Themes	Themes	Temes
 Check for Updates	Check for Updates	Busca actualitzacions
 Update All	Update All	Actualitza-ho tot
 %d of %d	%d of %d	%d de %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Importa llistes
 Export	Export	Exporta
 No other group	No other group	No hi ha cap altre grup
 Too many songs to add	Too many songs to add	Massa cançons per a afegir
+Saved as %s	Saved as %s	Guardat com a %s
 Folder not found	Folder not found	Carpeta no trobada
 All Songs	All Songs	Totes les cançons
 Songs in Album	Songs in Album	Cançons de l'àlbum
@@ -1009,6 +1020,7 @@ Resume	Resume	Reprén
 View Queue	View Queue	Mostra la cua
 Go to Folder	Go to Folder	Ves a la carpeta
 Repair Playlist	Repair Playlist	Repara la llista
+Save Queue as Playlist	Save Queue as Playlist	Guarda la cua com a llista
 Rate Artist	Rate Artist	Valora l'artista
 Rate Album	Rate Album	Valora l'àlbum
 Group by: Folder	Group by: Folder	Agrupa per: Carpeta
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Audiollibres
 None	None	Cap
 Rated Artists	Rated Artists	Artistes valorats
 %s is not on the card	%s is not on the card	%s no està en la targeta
+Card Theme	Card Theme	Tema de la targeta
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox no pot iniciar-se des de la targeta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox no està en la targeta
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Primer reprodueix un àlbum o llista de Tidal

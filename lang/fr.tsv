@@ -530,6 +530,10 @@ Solitaire	Solitaire	Solitaire
 Snake	Snake	Snake
 Paused	Paused	Pause
 Continue	Continue	Continuer
+Welcome to Q2 Pod	Welcome to Q2 Pod	Bienvenue sur Q2 Pod
+Get Started	Get Started	Commencer
+Skip	Skip	Passer
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi requis pour télécharger d'autres langues
 Quit	Quit	Quitter
 New best!	New best!	Nouveau record !
 Game over	Game over	Partie terminée
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	Attendez celui en cour
 Stop Streaming Services	Stop Streaming Services	Arrêter les services de streaming
 No %s folder on the card	No %s folder on the card	Pas de dossier %s sur la carte
 CFW. Version	CFW. Version	Version CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Barres en pilule et vignettes arrondies
+Full-width bars in the accent colour	Full-width bars in the accent colour	Barres pleine largeur de la couleur d'accent
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Style iPod : barre brillante, lignes plus petites
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic avec réglages rapides et alertes plats
+More Languages…	More Languages…	Plus de langues…
 Automatic Uploads	Automatic Uploads	Envois automatiques
 Update to %s	Update to %s	Mettre à jour vers %s
 Latest firmware installed	Latest firmware installed	Firmware à jour
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Connexion et c
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s est aussi installé, car %s en a besoin
 Stopped checking for updates	Stopped checking for updates	Recherche de mises à jour arrêtée
 Install Rockbox first	Install Rockbox first	Installez d'abord Rockbox
+Themes	Themes	Thèmes
 Check for Updates	Check for Updates	Rechercher des mises à jour
 Update All	Update All	Tout mettre à jour
 %d of %d	%d of %d	%d sur %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	Importer des playlists
 Export	Export	Exporter
 No other group	No other group	Aucun autre groupe
 Too many songs to add	Too many songs to add	Trop de morceaux à ajouter
+Saved as %s	Saved as %s	Enregistrée sous %s
 Folder not found	Folder not found	Dossier introuvable
 All Songs	All Songs	Tous les morceaux
 Songs in Album	Songs in Album	Morceaux de l'album
@@ -1009,6 +1020,7 @@ Resume	Resume	Reprendre
 View Queue	View Queue	Voir la file d'attente
 Go to Folder	Go to Folder	Aller au dossier
 Repair Playlist	Repair Playlist	Réparer la playlist
+Save Queue as Playlist	Save Queue as Playlist	Enregistrer la file en playlist
 Rate Artist	Rate Artist	Noter l'artiste
 Rate Album	Rate Album	Noter l'album
 Group by: Folder	Group by: Folder	Grouper par: Dossier
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	Livres audio
 None	None	Aucun
 Rated Artists	Rated Artists	Artistes notés
 %s is not on the card	%s is not on the card	%s n'est pas sur la carte
+Card Theme	Card Theme	Thème de la carte
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ne peut pas démarrer depuis la carte
 Groovebox is not on the card	Groovebox is not on the card	Groovebox n'est pas sur la carte
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Lisez d'abord un album ou une playlist Tidal

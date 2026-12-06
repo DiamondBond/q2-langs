@@ -530,6 +530,10 @@ Solitaire	Solitaire	ソリティア
 Snake	Snake	スネーク
 Paused	Paused	一時停止中
 Continue	Continue	続ける
+Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Podへようこそ
+Get Started	Get Started	はじめる
+Skip	Skip	スキップ
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	言語を追加でダウンロードするにはWi-Fiが必要です
 Quit	Quit	終了
 New best!	New best!	新記録！
 Game over	Game over	ゲームオーバー
@@ -762,6 +766,11 @@ Wait for the one in progress	Wait for the one in progress	実行中の処理を�
 Stop Streaming Services	Stop Streaming Services	ストリーミングサービスを停止
 No %s folder on the card	No %s folder on the card	カードに%sフォルダがありません
 CFW. Version	CFW. Version	CFWバージョン
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	ピル型のバーと角丸のタイル
+Full-width bars in the accent colour	Full-width bars in the accent colour	アクセント色の全幅バー
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPodスタイル: 光沢のあるバーと小さめの行
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic、クイック設定とプロンプトはフラット
+More Languages…	More Languages…	その他の言語…
 Automatic Uploads	Automatic Uploads	自動送信
 Update to %s	Update to %s	%sにアップデート
 Latest firmware installed	Latest firmware installed	最新のファームウェアです
@@ -806,6 +815,7 @@ Spotify's login and cache erased	Spotify's login and cache erased	Spotifyのロ�
 Also installing %s, which %s needs	Also installing %s, which %s needs	%sは%sに必要なため、一緒にインストールします
 Stopped checking for updates	Stopped checking for updates	アップデートの確認を中止しました
 Install Rockbox first	Install Rockbox first	先にRockboxをインストールしてください
+Themes	Themes	テーマ
 Check for Updates	Check for Updates	アップデートを確認
 Update All	Update All	すべてアップデート
 %d of %d	%d of %d	%d / %d
@@ -977,6 +987,7 @@ Import Playlists	Import Playlists	プレイリストをインポート
 Export	Export	エクスポート
 No other group	No other group	ほかのグループはありません
 Too many songs to add	Too many songs to add	曲が多すぎて追加できません
+Saved as %s	Saved as %s	%sとして保存しました
 Folder not found	Folder not found	フォルダが見つかりません
 All Songs	All Songs	すべての曲
 Songs in Album	Songs in Album	アルバム内の曲
@@ -1009,6 +1020,7 @@ Resume	Resume	再開
 View Queue	View Queue	キューを表示
 Go to Folder	Go to Folder	フォルダへ移動
 Repair Playlist	Repair Playlist	プレイリストを修復
+Save Queue as Playlist	Save Queue as Playlist	プレイリストとして保存
 Rate Artist	Rate Artist	アーティストを評価
 Rate Album	Rate Album	アルバムを評価
 Group by: Folder	Group by: Folder	グループ化: フォルダ
@@ -1159,6 +1171,7 @@ Audiobooks	Audiobooks	オーディオブック
 None	None	なし
 Rated Artists	Rated Artists	評価済みアーティスト
 %s is not on the card	%s is not on the card	%sがカードにありません
+Card Theme	Card Theme	カードのテーマ
 Groovebox can't start from the card	Groovebox can't start from the card	Grooveboxをカードから起動できません
 Groovebox is not on the card	Groovebox is not on the card	Grooveboxがカードにありません
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	先にTidalのアルバムかプレイリストを再生してください
