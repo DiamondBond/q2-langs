@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Tervetuloa Q2 Pod -soittimeen
 Get Started	Get Started	Aloita
 Skip	Skip	Ohita
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Lisäkielten lataus vaatii Wi-Fi-yhteyden
+Tips	Tips	Vinkit
 Quit	Quit	Lopeta
 New best!	New best!	Uusi ennätys!
 Game over	Game over	Peli ohi
@@ -683,6 +684,7 @@ Split Genres	Split Genres	Erottele tyylilajit
 Album Skip	Album Skip	Albumin ohitus
 Disc Headings	Disc Headings	Levyotsikot
 24-Hour	24-Hour	24 tuntia
+Auto Reconnect	Auto Reconnect	Yhdistä automaattisesti
 Layout: Default	Layout: Default	Asettelu: Oletus
 Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
 Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pillerinmu
 Full-width bars in the accent colour	Full-width bars in the accent colour	Täysleveät palkit korostusvärillä
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-ulkoasu: kiiltävä palkki, pienemmät rivit
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic litteillä pikaasetuksilla ja kehotteilla
+Hold Play/Pause	Hold Play/Pause	Pidä Toisto/Tauko painettuna
+Options for a song, album or playlist.	Options for a song, album or playlist.	Kappaleen, albumin tai soittolistan valinnat.
+Hold Return	Hold Return	Pidä Paluu painettuna
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Avaa Nyt soi -näkymän. Palaa pitämällä taas.
+Hold the heart	Hold the heart	Pidä sydäntä painettuna
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Arvostele Nyt soi -näkymässä: 0–5 sydäntä.
+Pull the Library list down	Pull the Library list down	Vedä Kirjaston luetteloa alaspäin
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Haku. Valitse Classic-teemoissa Haku.
+Swipe down from the top	Swipe down from the top	Pyyhkäise ylhäältä alas
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Pika-asetukset. Siellä Toisto/Tauon pito: äänenvoimakkuus.
+Push Centre two times	Push Centre two times	Paina Keskipainiketta kahdesti
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Näyttö pois. Nyt soi -näkymässä paina kerran.
+Controls → Volume Guard	Controls → Volume Guard	Ohjaus → Äänenvoimakkuuden suoja
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Kytke päälle: hipaisu taskussa ei muuta äänenvoimakkuutta.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Napauta lukkoa pika-asetuksissa
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Näyttö sammutettuna: lukitse painikkeet, äänenvoimakkuus tai molemmat.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Ohjaus → Herätys: Kaksoispainallus
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Kolahdus taskussa ei sytytä näyttöä.
+Hold Next or Previous	Hold Next or Previous	Pidä Seuraava tai Edellinen painettuna
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Näyttö sammutettuna: kelaa eteen tai taakse.
 More Languages…	More Languages…	Lisää kieliä…
 Automatic Uploads	Automatic Uploads	Automaattinen lähetys
 Update to %s	Update to %s	Päivitä versioon %s

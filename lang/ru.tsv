@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Добро пожаловать в Q2 Pod
 Get Started	Get Started	Начать
 Skip	Skip	Пропустить
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для загрузки других языков нужен Wi-Fi
+Tips	Tips	Советы
 Quit	Quit	Выйти
 New best!	New best!	Новый рекорд!
 Game over	Game over	Игра окончена
@@ -683,6 +684,7 @@ Split Genres	Split Genres	Разделять жанры
 Album Skip	Album Skip	Альбомы подряд
 Disc Headings	Disc Headings	Заголовки дисков
 24-Hour	24-Hour	24-часовой формат
+Auto Reconnect	Auto Reconnect	Автоподключение
 Layout: Default	Layout: Default	Макет: Обычный
 Layout: At a Glance	Layout: At a Glance	Макет: Обзор
 Background: Cover Colour	Background: Cover Colour	Фон: Тон обложки
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Панел
 Full-width bars in the accent colour	Full-width bars in the accent colour	Панели на всю ширину в цвете акцента
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Вид iPod: глянцевая полоса, мелкие строки
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic с плоской шторкой и окнами
+Hold Play/Pause	Hold Play/Pause	Удерживайте Play/Pause
+Options for a song, album or playlist.	Options for a song, album or playlist.	Меню песни, альбома или плейлиста.
+Hold Return	Hold Return	Удерживайте «Назад»
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Открывает «Сейчас играет». Снова — назад.
+Hold the heart	Hold the heart	Удерживайте сердце
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	В «Сейчас играет»: оценка от 0 до 5 сердец.
+Pull the Library list down	Pull the Library list down	Потяните Библиотеку вниз
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Поиск. В темах Classic выберите «Поиск».
+Swipe down from the top	Swipe down from the top	Свайп вниз от верхнего края
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Шторка. Удерживайте там Play/Pause: громкость.
+Push Centre two times	Push Centre two times	Нажмите Центр дважды
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Гасит экран. В «Сейчас играет» — один раз.
+Controls → Volume Guard	Controls → Volume Guard	Управление → Защита громкости
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Включите: касание в кармане не изменит громкость.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Коснитесь замка в шторке
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Экран выключен: блокировка кнопок, громкости или всего.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Управление → Пробуждение: двойное нажатие
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Толчок в кармане не включит экран.
+Hold Next or Previous	Hold Next or Previous	Удерживайте «Далее» или «Предыдущий»
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Экран выключен: перемотка вперёд или назад.
 More Languages…	More Languages…	Другие языки…
 Automatic Uploads	Automatic Uploads	Автоотправка
 Update to %s	Update to %s	Обновить до %s

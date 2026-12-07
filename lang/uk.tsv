@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Ласкаво просимо до Q2 Pod
 Get Started	Get Started	Почати
 Skip	Skip	Пропустити
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для завантаження інших мов потрібен Wi-Fi
+Tips	Tips	Поради
 Quit	Quit	Вийти
 New best!	New best!	Новий рекорд!
 Game over	Game over	Гру закінчено
@@ -683,6 +684,7 @@ Split Genres	Split Genres	Окремі жанри
 Album Skip	Album Skip	Альбоми поспіль
 Disc Headings	Disc Headings	Заголовки дисків
 24-Hour	24-Hour	24-годинний
+Auto Reconnect	Auto Reconnect	Автоперепідключення
 Layout: Default	Layout: Default	Макет: Стандартний
 Layout: At a Glance	Layout: At a Glance	Макет: Огляд
 Background: Cover Colour	Background: Cover Colour	Фон: Колір обкладинки
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Панел
 Full-width bars in the accent colour	Full-width bars in the accent colour	Панелі на всю ширину в кольорі акценту
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Вигляд iPod: глянцева панель, менші рядки
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic з плоскою шторкою та вікнами
+Hold Play/Pause	Hold Play/Pause	Утримуйте Грати/Пауза
+Options for a song, album or playlist.	Options for a song, album or playlist.	Дії з піснею, альбомом чи плейлистом.
+Hold Return	Hold Return	Утримуйте Назад
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Відкриває Зараз грає. Ще раз — повернення.
+Hold the heart	Hold the heart	Утримуйте серце
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Зараз грає: оцініть пісню від 0 до 5 сердець.
+Pull the Library list down	Pull the Library list down	Потягніть Медіатеку вниз
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Пошук. У темах Classic виберіть Пошук.
+Swipe down from the top	Swipe down from the top	Проведіть пальцем згори вниз
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Шторка. Утримуйте там Грати/Пауза: гучність.
+Push Centre two times	Push Centre two times	Натисніть Центр двічі
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Вимикає екран. На Зараз грає — один раз.
+Controls → Volume Guard	Controls → Volume Guard	Керування → Захист гучності
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Увімкніть: дотик у кишені не змінить гучність.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Торкніться замка в шторці
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Екран вимкнено: блокує кнопки, гучність чи все.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Керування → Пробудження: подвійне натискання
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Поштовх у кишені не ввімкне екран.
+Hold Next or Previous	Hold Next or Previous	Утримуйте Далі чи Попередній
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Екран вимкнено: перемотує вперед чи назад.
 More Languages…	More Languages…	Інші мови…
 Automatic Uploads	Automatic Uploads	Автонадсилання
 Update to %s	Update to %s	Оновити до %s

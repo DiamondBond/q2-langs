@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Podへようこそ
 Get Started	Get Started	はじめる
 Skip	Skip	スキップ
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	言語を追加でダウンロードするにはWi-Fiが必要です
+Tips	Tips	ヒント
 Quit	Quit	終了
 New best!	New best!	新記録！
 Game over	Game over	ゲームオーバー
@@ -683,6 +684,7 @@ Split Genres	Split Genres	ジャンルを分割
 Album Skip	Album Skip	アルバム間スキップ
 Disc Headings	Disc Headings	ディスクの見出し
 24-Hour	24-Hour	24時間表示
+Auto Reconnect	Auto Reconnect	自動再接続
 Layout: Default	Layout: Default	レイアウト: 標準
 Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
 Background: Cover Colour	Background: Cover Colour	背景: カバーの色
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	ピル型�
 Full-width bars in the accent colour	Full-width bars in the accent colour	アクセント色の全幅バー
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPodスタイル: 光沢のあるバーと小さめの行
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic、クイック設定とプロンプトはフラット
+Hold Play/Pause	Hold Play/Pause	再生/一時停止を長押し
+Options for a song, album or playlist.	Options for a song, album or playlist.	曲、アルバム、プレイリストのメニュー。
+Hold Return	Hold Return	戻るを長押し
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	再生中を開く。もう一度長押しで元の画面へ。
+Hold the heart	Hold the heart	ハートを長押し
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	再生中: 曲を0から5個のハートで評価。
+Pull the Library list down	Pull the Library list down	ライブラリのリストを下に引く
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	検索。Classicテーマでは検索を選択。
+Swipe down from the top	Swipe down from the top	画面の上端から下にスワイプ
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	クイック設定。そこで再生/一時停止の長押しで音量。
+Push Centre two times	Push Centre two times	センターを2回押す
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	画面をオフ。再生中の画面で1回押す。
+Controls → Volume Guard	Controls → Volume Guard	操作 → 音量ガード
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	オン: ポケットで触れても音量は変わらない。
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	クイック設定のロックをタップ
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	画面オフ時: ボタン/音量/両方をロック。
+Controls → Wake: Double Press	Controls → Wake: Double Press	操作 → 復帰: 2回押し
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ポケットで当たっても画面はオフのまま。
+Hold Next or Previous	Hold Next or Previous	次へまたは前へを長押し
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	画面オフ時: 曲を早送り/巻き戻し。
 More Languages…	More Languages…	その他の言語…
 Automatic Uploads	Automatic Uploads	自動送信
 Update to %s	Update to %s	%sにアップデート

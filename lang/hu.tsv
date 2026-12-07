@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Üdvözli a Q2 Pod
 Get Started	Get Started	Kezdés
 Skip	Skip	Kihagyás
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Több nyelv letöltéséhez Wi-Fi szükséges
+Tips	Tips	Tippek
 Quit	Quit	Kilépés
 New best!	New best!	Új rekord!
 Game over	Game over	Vége a játéknak
@@ -683,6 +684,7 @@ Split Genres	Split Genres	Műfajok szétbontása
 Album Skip	Album Skip	Albumok átugrása
 Disc Headings	Disc Headings	Lemezfejlécek
 24-Hour	24-Hour	24 órás
+Auto Reconnect	Auto Reconnect	Automatikus újracsatlakozás
 Layout: Default	Layout: Default	Elrendezés: Alap
 Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
 Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pirula ala
 Full-width bars in the accent colour	Full-width bars in the accent colour	Teljes szélességű sávok kiemelőszínnel
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-stílus: fényes sáv, kisebb sorok
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – lapos gyorsbeállítások és kérdések
+Hold Play/Pause	Hold Play/Pause	Tartsa nyomva a Lejátszás/Szünetet
+Options for a song, album or playlist.	Options for a song, album or playlist.	Dal, album vagy lejátszási lista műveletei.
+Hold Return	Hold Return	Tartsa nyomva a Vissza gombot
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Most szól nézet. Újra nyomva tartva visszalép.
+Hold the heart	Hold the heart	Tartsa nyomva a szívet
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Most szól: a dal értékelése 0–5 szívvel.
+Pull the Library list down	Pull the Library list down	Húzza le a Könyvtár listáját
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Keresés. Classic témákban válassza a Keresést.
+Swipe down from the top	Swipe down from the top	Húzzon lefelé a képernyő tetejéről
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Gyorsbeállítások. Ott Lejátszás/Szünet hosszan: hangerő.
+Push Centre two times	Push Centre two times	Nyomja meg kétszer a Közép gombot
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Kikapcsolja a kijelzőt. Most szól nézetben egyszer.
+Controls → Volume Guard	Controls → Volume Guard	Vezérlés → Hangerővédelem
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Kapcsolja be: zsebben egy érintés nem állít a hangerőn.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Koppintson a lakatra a gyorsbeállításokban
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Kikapcsolt kijelzőnél: gombok, hangerő vagy mindkettő zárolása.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Vezérlés → Ébresztés: Dupla nyomás
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Zsebben egy ütés nem kapcsolja be a kijelzőt.
+Hold Next or Previous	Hold Next or Previous	Tartsa nyomva a Következőt vagy az Előzőt
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Kikapcsolt kijelzőnél: előre-hátra a dalban.
 More Languages…	More Languages…	További nyelvek…
 Automatic Uploads	Automatic Uploads	Automatikus feltöltés
 Update to %s	Update to %s	Frissítés: %s

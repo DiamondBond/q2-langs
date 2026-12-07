@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	ยินดีต้อนรับสู�
 Get Started	Get Started	เริ่มต้นใช้งาน
 Skip	Skip	ข้าม
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	ต้องใช้ Wi-Fi เพื่อดาวน์โหลดภาษาเพิ่มเติม
+Tips	Tips	เคล็ดลับ
 Quit	Quit	ออก
 New best!	New best!	สถิติใหม่!
 Game over	Game over	จบเกม
@@ -683,6 +684,7 @@ Split Genres	Split Genres	แยกแนวเพลง
 Album Skip	Album Skip	ข้ามอัลบั้ม
 Disc Headings	Disc Headings	หัวข้อแผ่น
 24-Hour	24-Hour	24 ชั่วโมง
+Auto Reconnect	Auto Reconnect	เชื่อมต่อใหม่อัตโนมัติ
 Layout: Default	Layout: Default	การจัดวาง: มาตรฐาน
 Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพรวม
 Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	แถบ�
 Full-width bars in the accent colour	Full-width bars in the accent colour	แถบเต็มความกว้างสีเน้น
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	ดีไซน์แบบ iPod แถบเงา แถวเล็กลง
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic พร้อมการตั้งค่าด่วนและพรอมต์แบบเรียบ
+Hold Play/Pause	Hold Play/Pause	กดค้างเล่น/หยุด
+Options for a song, album or playlist.	Options for a song, album or playlist.	ตัวเลือกของเพลง อัลบั้ม หรือเพลย์ลิสต์
+Hold Return	Hold Return	กดค้างกลับ
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	เปิดหน้ากำลังเล่น กดค้างอีกครั้งเพื่อกลับไปหน้าเดิม
+Hold the heart	Hold the heart	กดหัวใจค้าง
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	ในหน้ากำลังเล่น: ให้คะแนนเพลง 0 ถึง 5 หัวใจ
+Pull the Library list down	Pull the Library list down	ดึงรายการในคลังเพลงลง
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	ค้นหา ในธีม Classic ให้เลือกค้นหา
+Swipe down from the top	Swipe down from the top	ปัดลงจากขอบบน
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	การตั้งค่าด่วน กดค้างเล่น/หยุดในนั้น: ระดับเสียง
+Push Centre two times	Push Centre two times	กดปุ่มกลางสองครั้ง
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	ปิดหน้าจอ ในหน้ากำลังเล่น กดครั้งเดียว
+Controls → Volume Guard	Controls → Volume Guard	การควบคุม → ป้องกันเสียงดัง
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	เปิดใช้: เผลอปัดโดนในกระเป๋า ระดับเสียงจะไม่เปลี่ยน
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	แตะไอคอนล็อกในการตั้งค่าด่วน
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	เมื่อปิดหน้าจอ: ล็อกปุ่ม ระดับเสียง หรือทั้งสองอย่าง
+Controls → Wake: Double Press	Controls → Wake: Double Press	การควบคุม → ปลุก: กดสองครั้ง
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ถูกกระแทกในกระเป๋า หน้าจอก็ยังปิดอยู่
+Hold Next or Previous	Hold Next or Previous	กดค้างปุ่มถัดไปหรือก่อนหน้า
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	เมื่อปิดหน้าจอ: กรอเพลงไปข้างหน้าหรือย้อนกลับ
 More Languages…	More Languages…	ภาษาเพิ่มเติม…
 Automatic Uploads	Automatic Uploads	อัปโหลดอัตโนมัติ
 Update to %s	Update to %s	อัปเดตเป็น %s

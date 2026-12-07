@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	歡迎使用 Q2 Pod
 Get Started	Get Started	開始使用
 Skip	Skip	略過
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	下載更多語言需要連接 Wi-Fi
+Tips	Tips	提示
 Quit	Quit	退出
 New best!	New best!	新紀錄！
 Game over	Game over	遊戲結束
@@ -683,6 +684,7 @@ Split Genres	Split Genres	拆分風格
 Album Skip	Album Skip	自動跳下一張專輯
 Disc Headings	Disc Headings	光碟標題
 24-Hour	24-Hour	24 小時制
+Auto Reconnect	Auto Reconnect	自動重新連接
 Layout: Default	Layout: Default	佈局: 標準
 Layout: At a Glance	Layout: At a Glance	佈局: 概覽
 Background: Cover Colour	Background: Cover Colour	背景: 封面顏色
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	膠囊形�
 Full-width bars in the accent colour	Full-width bars in the accent colour	強調色的全寬選擇條
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 外觀: 光澤選擇條，行較小
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic 搭配扁平的快速設置和提示框
+Hold Play/Pause	Hold Play/Pause	長按播放/暫停
+Options for a song, album or playlist.	Options for a song, album or playlist.	歌曲、專輯或歌單的選項。
+Hold Return	Hold Return	長按返回
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	開啟正在播放頁。再次長按回到原頁。
+Hold the heart	Hold the heart	長按愛心
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	在正在播放頁為歌曲評分，0 至 5 顆心。
+Pull the Library list down	Pull the Library list down	下拉曲庫列表
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	搜索。在 Classic 主題中，選取「搜索」。
+Swipe down from the top	Swipe down from the top	從頂部向下滑
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	快速設置。在此長按播放/暫停可調音量。
+Push Centre two times	Push Centre two times	雙按中鍵
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	熄屏。在正在播放頁按一下即可。
+Controls → Volume Guard	Controls → Volume Guard	操作 → 音量保護
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	開啟後，口袋中誤觸也不會改變音量。
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	輕觸快速設置中的鎖頭
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	熄屏時鎖定按鍵、音量或兩者。
+Controls → Wake: Double Press	Controls → Wake: Double Press	操作 → 喚醒: 雙按
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	在口袋中誤碰按鍵也不會亮屏。
+Hold Next or Previous	Hold Next or Previous	長按「下一步」或「上一步」
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	熄屏時在歌曲中快進或快退。
 More Languages…	More Languages…	更多語言…
 Automatic Uploads	Automatic Uploads	自動上傳
 Update to %s	Update to %s	更新至 %s

@@ -534,6 +534,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	مرحبا بك في Q2 Pod
 Get Started	Get Started	ابدأ
 Skip	Skip	تخطي
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	يلزم Wi-Fi لتنزيل المزيد من اللغات
+Tips	Tips	نصائح
 Quit	Quit	خروج
 New best!	New best!	رقم قياسي جديد!
 Game over	Game over	انتهت اللعبة
@@ -683,6 +684,7 @@ Split Genres	Split Genres	فصل الأنواع
 Album Skip	Album Skip	تخطي الألبوم
 Disc Headings	Disc Headings	عناوين الأقراص
 24-Hour	24-Hour	24 ساعة
+Auto Reconnect	Auto Reconnect	إعادة الاتصال تلقائيا
 Layout: Default	Layout: Default	التخطيط: عادي
 Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
 Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
@@ -770,6 +772,26 @@ Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	أشرطة
 Full-width bars in the accent colour	Full-width bars in the accent colour	أشرطة بعرض الشاشة باللون المميز
 The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	مظهر iPod: شريط لامع وصفوف أصغر
 Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic مع إعدادات سريعة ومطالبات مسطحة
+Hold Play/Pause	Hold Play/Pause	اضغط مطولا على تشغيل/إيقاف مؤقت
+Options for a song, album or playlist.	Options for a song, album or playlist.	خيارات أغنية أو ألبوم أو قائمة تشغيل.
+Hold Return	Hold Return	اضغط مطولا على رجوع
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	يفتح قيد التشغيل. اضغط مطولا مجددا للعودة.
+Hold the heart	Hold the heart	اضغط مطولا على القلب
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	في قيد التشغيل: قيم الأغنية من 0 إلى 5 قلوب.
+Pull the Library list down	Pull the Library list down	اسحب قائمة المكتبة للأسفل
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	بحث. في سمات Classic، اختر بحث.
+Swipe down from the top	Swipe down from the top	اسحب للأسفل من أعلى الشاشة
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	الإعدادات السريعة. اضغط مطولا هناك على تشغيل/إيقاف مؤقت: الصوت.
+Push Centre two times	Push Centre two times	اضغط على المركز مرتين
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	يطفئ الشاشة. في قيد التشغيل، اضغط مرة واحدة.
+Controls → Volume Guard	Controls → Volume Guard	عناصر التحكم ← حماية الصوت
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	شغلها: لمسة خفيفة في الجيب لا تغير الصوت.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	المس القفل في الإعدادات السريعة
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	عند إطفاء الشاشة: قفل الأزرار أو الصوت أو كليهما.
+Controls → Wake: Double Press	Controls → Wake: Double Press	عناصر التحكم ← الإيقاظ: ضغطتان
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ارتطام في الجيب يبقي الشاشة مطفأة.
+Hold Next or Previous	Hold Next or Previous	اضغط مطولا على التالي أو السابق
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	عند إطفاء الشاشة: تقدم أو تراجع في الأغنية.
 More Languages…	More Languages…	المزيد من اللغات…
 Automatic Uploads	Automatic Uploads	رفع تلقائي
 Update to %s	Update to %s	التحديث إلى %s
