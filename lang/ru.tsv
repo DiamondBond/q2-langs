@@ -263,6 +263,7 @@ playset_gapless	Gapless	Без пауз
 playset_maxvol	Max Volume	Макс. громкость
 playset_memplay	Memory Playback	Запоминать позицию
 playset_noplay	Require Output (Beta)	Требовать выход (бета)
+playset_noplay	Require Output	Требовать выход
 playset_playmode	Play Mode	Режим воспроизведения
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Вывод звука по USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Добро пожаловать в Q2 Pod
 Get Started	Get Started	Начать
 Skip	Skip	Пропустить
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для загрузки других языков нужен Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Выберите Wi-Fi и сеть, нажмите «Назад»
 Tips	Tips	Советы
 Quit	Quit	Выйти
 New best!	New best!	Новый рекорд!
@@ -742,6 +744,7 @@ Controls	Controls	Управление
 Theme	Theme	Тема
 Hide	Hide	Скрыть
 Shortcut	Shortcut	Ярлык
+Startup Screen	Startup Screen	Экран загрузки
 Boot to: %s	Boot to: %s	Загрузка: %s
 Boot to: Rockbox	Boot to: Rockbox	Загрузка: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Загрузка: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Не хв�
 No presets found	No presets found	Пресеты не найдены
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Импортировано: %u; уже сохранено: %u; ошибок: %u%s
 ; storage full	; storage full	; память заполнена
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Экспортировано: %u; уже есть: %u; ошибок: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Имя недопустимо, пресет не изменён
 Name taken; preset kept	Name taken; preset kept	Имя занято, пресет не изменён
 Rename failed; preset kept	Rename failed; preset kept	Не удалось переименовать, пресет не изменён
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Отменить замену
 Save as Manual %02d	Save as Manual %02d	Сохранить как Manual %02d
 Stock presets	Stock presets	Стандартные пресеты
 Import from SD /EQ	Import from SD /EQ	Импорт из SD /EQ
+Export to SD /EQ	Export to SD /EQ	Экспорт на SD /EQ
 Save editor preset	Save editor preset	Сохранить пресет редактора
 Rename a preset	Rename a preset	Переименовать пресет
 Delete a preset	Delete a preset	Удалить пресет
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Поиск в Spotify
 Select Tracks	Select Tracks	Выбор треков
 Select at least one item	Select at least one item	Выберите хотя бы один пункт
 Selection full. Remove these first	Selection full. Remove these first	Выбрано максимум. Сначала удалите эти
+Could not save startup animation	Could not save startup animation	Не удалось сохранить анимацию загрузки
+Startup animation saved	Startup animation saved	Анимация загрузки сохранена
+Startup animation is too large	Startup animation is too large	Анимация загрузки слишком большая
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF загрузки должен быть 375x320, до 512 КБ, 3 с и 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Недостаточно места для анимации загрузки
+Preparing startup animation	Preparing startup animation	Подготовка анимации загрузки
+Default	Default	По умолчанию
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Лимит заряда не действует, пока Q2 выключен.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Включить «Автовыключение»?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Ожидание может привести к зависанию Q2.

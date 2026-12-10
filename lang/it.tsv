@@ -263,6 +263,7 @@ playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Volume massimo
 playset_memplay	Memory Playback	Riprendi riproduzione
 playset_noplay	Require Output (Beta)	Richiedi uscita (Beta)
+playset_noplay	Require Output	Richiedi uscita
 playset_playmode	Play Mode	Modalità riproduzione
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Uscita audio USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Benvenuto su Q2 Pod
 Get Started	Get Started	Inizia
 Skip	Skip	Salta
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Il Wi-Fi è necessario per scaricare altre lingue
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Seleziona Wi-Fi, collegati a una rete e premi Indietro
 Tips	Tips	Suggerimenti
 Quit	Quit	Esci
 New best!	New best!	Nuovo record!
@@ -742,6 +744,7 @@ Controls	Controls	Controlli
 Theme	Theme	Tema
 Hide	Hide	Nascondi
 Shortcut	Shortcut	Scorciatoia
+Startup Screen	Startup Screen	Schermata di avvio
 Boot to: %s	Boot to: %s	Avvia: %s
 Boot to: Rockbox	Boot to: Rockbox	Avvia: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Avvia: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Memoria es
 No presets found	No presets found	Nessun preset trovato
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Importati: %u; già salvati: %u; non riusciti: %u%s
 ; storage full	; storage full	; memoria piena
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Esportati: %u; già presenti: %u; non riusciti: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Nome non consentito: preset mantenuto
 Name taken; preset kept	Name taken; preset kept	Nome già in uso: preset mantenuto
 Rename failed; preset kept	Rename failed; preset kept	Rinomina non riuscita: preset mantenuto
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Annulla sostituzione
 Save as Manual %02d	Save as Manual %02d	Salva come Manuale %02d
 Stock presets	Stock presets	Preset di serie
 Import from SD /EQ	Import from SD /EQ	Importa da SD /EQ
+Export to SD /EQ	Export to SD /EQ	Esporta su SD /EQ
 Save editor preset	Save editor preset	Salva preset dell'editor
 Rename a preset	Rename a preset	Rinomina un preset
 Delete a preset	Delete a preset	Elimina un preset
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Cerca su Spotify
 Select Tracks	Select Tracks	Seleziona tracce
 Select at least one item	Select at least one item	Seleziona almeno un elemento
 Selection full. Remove these first	Selection full. Remove these first	Selezione piena. Rimuovi prima questi
+Could not save startup animation	Could not save startup animation	Impossibile salvare l'animazione di avvio
+Startup animation saved	Startup animation saved	Animazione di avvio salvata
+Startup animation is too large	Startup animation is too large	L'animazione di avvio è troppo grande
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	La GIF di avvio deve essere 375x320, fino a 512 KB, 3 s e 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Spazio insufficiente per l'animazione di avvio
+Preparing startup animation	Preparing startup animation	Preparazione dell'animazione di avvio
+Default	Default	Predefinito
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Il limite carica non si applica mentre il Q2 è spento.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Attivare lo spegnimento automatico?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Lo standby può lasciare il Q2 bloccato.

@@ -263,6 +263,7 @@ playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Max. volume
 playset_memplay	Memory Playback	Afspelen onthouden
 playset_noplay	Require Output (Beta)	Uitvoer vereist (bèta)
+playset_noplay	Require Output	Uitvoer vereist
 playset_playmode	Play Mode	Afspeelmodus
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB-audio-uitvoer
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Welkom bij Q2 Pod
 Get Started	Get Started	Aan de slag
 Skip	Skip	Overslaan
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi is nodig om meer talen te downloaden
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Kies Wi-Fi, maak verbinding en druk dan op Terug
 Tips	Tips	Tips
 Quit	Quit	Stoppen
 New best!	New best!	Nieuw record!
@@ -742,6 +744,7 @@ Controls	Controls	Bediening
 Theme	Theme	Thema
 Hide	Hide	Verbergen
 Shortcut	Shortcut	Snelkoppeling
+Startup Screen	Startup Screen	Opstartscherm
 Boot to: %s	Boot to: %s	Opstarten naar: %s
 Boot to: Rockbox	Boot to: Rockbox	Opstarten naar: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Opstarten naar: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Onvoldoend
 No presets found	No presets found	Geen presets gevonden
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	%u geïmporteerd; %u al opgeslagen; %u mislukt%s
 ; storage full	; storage full	; opslag vol
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	%u geëxporteerd; %u al aanwezig; %u mislukt
 Name not allowed; preset kept	Name not allowed; preset kept	Naam ongeldig; preset behouden
 Name taken; preset kept	Name taken; preset kept	Naam bezet; preset behouden
 Rename failed; preset kept	Rename failed; preset kept	Hernoemen mislukt; preset blijft
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Vervangen annuleren
 Save as Manual %02d	Save as Manual %02d	Opslaan als Manual %02d
 Stock presets	Stock presets	Standaardpresets
 Import from SD /EQ	Import from SD /EQ	Importeren van SD /EQ
+Export to SD /EQ	Export to SD /EQ	Exporteren naar SD /EQ
 Save editor preset	Save editor preset	Editorpreset opslaan
 Rename a preset	Rename a preset	Preset hernoemen
 Delete a preset	Delete a preset	Preset verwijderen
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Spotify doorzoeken
 Select Tracks	Select Tracks	Nummers selecteren
 Select at least one item	Select at least one item	Selecteer minstens één item
 Selection full. Remove these first	Selection full. Remove these first	Selectie vol. Verwijder eerst deze
+Could not save startup animation	Could not save startup animation	Opstartanimatie kon niet worden opgeslagen
+Startup animation saved	Startup animation saved	Opstartanimatie opgeslagen
+Startup animation is too large	Startup animation is too large	Opstartanimatie is te groot
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Opstart-GIF moet 375x320 zijn en maximaal 512 KB, 3 s en 15 fps hebben
+Not enough room for the startup animation	Not enough room for the startup animation	Onvoldoende ruimte voor de opstartanimatie
+Preparing startup animation	Preparing startup animation	Opstartanimatie wordt voorbereid
+Default	Default	Standaard
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	De laadlimiet geldt niet terwijl de Q2 uit staat.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Automatisch uitschakelen inschakelen?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Stand-by kan ertoe leiden dat de Q2 niet meer reageert.

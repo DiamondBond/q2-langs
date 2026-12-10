@@ -263,6 +263,7 @@ playset_gapless	Gapless	Szünetmentes
 playset_maxvol	Max Volume	Max. hangerő
 playset_memplay	Memory Playback	Lejátszás megjegyzése
 playset_noplay	Require Output (Beta)	Kimenet szükséges (béta)
+playset_noplay	Require Output	Kimenet szükséges
 playset_playmode	Play Mode	Lejátszási mód
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB hangkimenet
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Üdvözli a Q2 Pod
 Get Started	Get Started	Kezdés
 Skip	Skip	Kihagyás
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Több nyelv letöltéséhez Wi-Fi szükséges
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Csatlakozzon Wi-Fi-hez, majd nyomja meg a Visszát
 Tips	Tips	Tippek
 Quit	Quit	Kilépés
 New best!	New best!	Új rekord!
@@ -742,6 +744,7 @@ Controls	Controls	Vezérlés
 Theme	Theme	Téma
 Hide	Hide	Elrejtés
 Shortcut	Shortcut	Gyorsgomb
+Startup Screen	Startup Screen	Indítóképernyő
 Boot to: %s	Boot to: %s	Indítás: %s
 Boot to: Rockbox	Boot to: Rockbox	Indítás: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Indítás: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Elfogyott 
 No presets found	No presets found	Nincs előbeállítás
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Importálva: %u; már mentve: %u; sikertelen: %u%s
 ; storage full	; storage full	; a tároló megtelt
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Exportálva: %u; már létezik: %u; sikertelen: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Név nem engedélyezett; megmarad
 Name taken; preset kept	Name taken; preset kept	Név foglalt; megmarad
 Rename failed; preset kept	Rename failed; preset kept	Átnevezés sikertelen; megmarad
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Csere megszakítása
 Save as Manual %02d	Save as Manual %02d	Mentés – Manual %02d
 Stock presets	Stock presets	Gyári előbeállítások
 Import from SD /EQ	Import from SD /EQ	Importálás az SD /EQ mappából
+Export to SD /EQ	Export to SD /EQ	Exportálás az SD /EQ mappába
 Save editor preset	Save editor preset	Szerkesztő előbeállítás mentése
 Rename a preset	Rename a preset	Előbeállítás átnevezése
 Delete a preset	Delete a preset	Előbeállítás törlése
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Keresés a Spotifyban
 Select Tracks	Select Tracks	Számok kijelölése
 Select at least one item	Select at least one item	Jelöljön ki legalább egy elemet
 Selection full. Remove these first	Selection full. Remove these first	A kijelölés megtelt. Előbb távolítsa el ezeket
+Could not save startup animation	Could not save startup animation	Az indítóanimáció nem menthető
+Startup animation saved	Startup animation saved	Indítóanimáció mentve
+Startup animation is too large	Startup animation is too large	Az indítóanimáció túl nagy
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Az indító GIF legyen 375x320, legfeljebb 512 KB, 3 mp és 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Nincs elég hely az indítóanimációhoz
+Preparing startup animation	Preparing startup animation	Indítóanimáció előkészítése
+Default	Default	Alap
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Kikapcsolt Q2 esetén a töltési korlát nem érvényesül.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Engedélyezi az automatikus kikapcsolást?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	A készenlét után a Q2 lefagyhat.

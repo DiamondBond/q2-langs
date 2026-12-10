@@ -263,6 +263,7 @@ playset_gapless	Gapless	Be pauzių
 playset_maxvol	Max Volume	Didžiausias garsumas
 playset_memplay	Memory Playback	Prisiminti grojimą
 playset_noplay	Require Output (Beta)	Reikalauti išvesties (beta)
+playset_noplay	Require Output	Reikalauti išvesties
 playset_playmode	Play Mode	Grojimo režimas
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB garso išvestis
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Sveiki atvykę į Q2 Pod
 Get Started	Get Started	Pradėti
 Skip	Skip	Praleisti
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Norint atsisiųsti daugiau kalbų, reikia Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pasirinkite Wi-Fi, prisijunkite ir spauskite „Atgal“
 Tips	Tips	Patarimai
 Quit	Quit	Išeiti
 New best!	New best!	Naujas rekordas!
@@ -742,6 +744,7 @@ Controls	Controls	Valdymas
 Theme	Theme	Tema
 Hide	Hide	Slėpti
 Shortcut	Shortcut	Nuoroda
+Startup Screen	Startup Screen	Paleidimo ekranas
 Boot to: %s	Boot to: %s	Paleisti: %s
 Boot to: Rockbox	Boot to: Rockbox	Paleisti: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Paleisti: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Pritrūko 
 No presets found	No presets found	Išankstinių nustatymų nerasta
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Importuota: %u; jau išsaugota: %u; nepavyko: %u%s
 ; storage full	; storage full	; atmintis pilna
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Eksportuota: %u; jau yra: %u; nepavyko: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Netinkamas pavadinimas; paliktas
 Name taken; preset kept	Name taken; preset kept	Pavadinimas užimtas; paliktas
 Rename failed; preset kept	Rename failed; preset kept	Nepavyko pervardyti; paliktas
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Atšaukti pakeitimą
 Save as Manual %02d	Save as Manual %02d	Išsaugoti kaip Manual %02d
 Stock presets	Stock presets	Standartiniai nustatymai
 Import from SD /EQ	Import from SD /EQ	Importuoti iš SD /EQ
+Export to SD /EQ	Export to SD /EQ	Eksportuoti į SD /EQ
 Save editor preset	Save editor preset	Išsaugoti redaktoriaus nustatymą
 Rename a preset	Rename a preset	Pervardyti nustatymą
 Delete a preset	Delete a preset	Ištrinti nustatymą
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Ieškoti Spotify
 Select Tracks	Select Tracks	Pasirinkti takelius
 Select at least one item	Select at least one item	Pasirinkite bent vieną elementą
 Selection full. Remove these first	Selection full. Remove these first	Pasirinkimas pilnas. Pirmiausia pašalinkite šiuos
+Could not save startup animation	Could not save startup animation	Nepavyko išsaugoti paleidimo animacijos
+Startup animation saved	Startup animation saved	Paleidimo animacija išsaugota
+Startup animation is too large	Startup animation is too large	Paleidimo animacija per didelė
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Paleidimo GIF turi būti 375x320, iki 512 KB, 3 s ir 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Nepakanka vietos paleidimo animacijai
+Preparing startup animation	Preparing startup animation	Ruošiama paleidimo animacija
+Default	Default	Numatytasis
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Įkrovos riba netaikoma, kai Q2 išjungtas.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Įjungti automatinį išjungimą?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Po budėjimo Q2 gali nebereaguoti.

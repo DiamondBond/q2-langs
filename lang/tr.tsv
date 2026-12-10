@@ -263,6 +263,7 @@ playset_gapless	Gapless	Kesintisiz
 playset_maxvol	Max Volume	En yüksek ses
 playset_memplay	Memory Playback	Oynatmayı hatırla
 playset_noplay	Require Output (Beta)	Çıkış gerekli (Beta)
+playset_noplay	Require Output	Çıkış gerekli
 playset_playmode	Play Mode	Oynatma modu
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB ses çıkışı
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod'a Hoş Geldiniz
 Get Started	Get Started	Başlayın
 Skip	Skip	Atla
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Daha fazla dil indirmek için Wi-Fi gerekir
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi'yi seçin, ağa bağlanıp Geri tuşuna basın
 Tips	Tips	İpuçları
 Quit	Quit	Çık
 New best!	New best!	Yeni rekor!
@@ -742,6 +744,7 @@ Controls	Controls	Denetimler
 Theme	Theme	Tema
 Hide	Hide	Gizle
 Shortcut	Shortcut	Kısayol
+Startup Screen	Startup Screen	Açılış ekranı
 Boot to: %s	Boot to: %s	Açılış: %s
 Boot to: Rockbox	Boot to: Rockbox	Açılış: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Açılış: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Bellek yet
 No presets found	No presets found	Hazır ayar bulunamadı
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	%u içe aktarıldı; %u zaten kaydedilmiş; %u başarısız%s
 ; storage full	; storage full	; depolama dolu
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	%u dışa aktarıldı; %u zaten var; %u başarısız
 Name not allowed; preset kept	Name not allowed; preset kept	Ad kabul edilmedi; ayar korundu
 Name taken; preset kept	Name taken; preset kept	Ad kullanımda; ayar korundu
 Rename failed; preset kept	Rename failed; preset kept	Ad değişmedi; ayar korundu
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Değiştirmeyi iptal et
 Save as Manual %02d	Save as Manual %02d	Manual %02d olarak kaydet
 Stock presets	Stock presets	Yerleşik hazır ayarlar
 Import from SD /EQ	Import from SD /EQ	SD /EQ'dan içe aktar
+Export to SD /EQ	Export to SD /EQ	SD /EQ'ya dışa aktar
 Save editor preset	Save editor preset	Düzenleyici ayarını kaydet
 Rename a preset	Rename a preset	Hazır ayarı yeniden adlandır
 Delete a preset	Delete a preset	Hazır ayarı sil
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Spotify'da ara
 Select Tracks	Select Tracks	Parça seç
 Select at least one item	Select at least one item	En az bir öğe seçin
 Selection full. Remove these first	Selection full. Remove these first	Seçim dolu. Önce bunları kaldırın
+Could not save startup animation	Could not save startup animation	Açılış animasyonu kaydedilemedi
+Startup animation saved	Startup animation saved	Açılış animasyonu kaydedildi
+Startup animation is too large	Startup animation is too large	Açılış animasyonu çok büyük
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Açılış GIF'i 375x320, en fazla 512 KB, 3 sn ve 15 fps olmalı
+Not enough room for the startup animation	Not enough room for the startup animation	Açılış animasyonu için yeterli yer yok
+Preparing startup animation	Preparing startup animation	Açılış animasyonu hazırlanıyor
+Default	Default	Varsayılan
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2 kapalıyken şarj sınırı uygulanmaz.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Otomatik kapanma açılsın mı?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Q2, beklemeden sonra yanıt vermeyebilir.

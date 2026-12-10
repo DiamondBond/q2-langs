@@ -263,6 +263,7 @@ playset_gapless	Gapless	Saumaton toisto
 playset_maxvol	Max Volume	Enimmäisäänenvoimakkuus
 playset_memplay	Memory Playback	Toiston muisti
 playset_noplay	Require Output (Beta)	Vaadi lähtö (beta)
+playset_noplay	Require Output	Vaadi lähtö
 playset_playmode	Play Mode	Toistotila
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB-äänilähtö
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Tervetuloa Q2 Pod -soittimeen
 Get Started	Get Started	Aloita
 Skip	Skip	Ohita
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Lisäkielten lataus vaatii Wi-Fi-yhteyden
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Valitse Wi-Fi, yhdistä verkkoon ja paina sitten Paluu
 Tips	Tips	Vinkit
 Quit	Quit	Lopeta
 New best!	New best!	Uusi ennätys!
@@ -742,6 +744,7 @@ Controls	Controls	Ohjaus
 Theme	Theme	Teema
 Hide	Hide	Piilota
 Shortcut	Shortcut	Pikavalinta
+Startup Screen	Startup Screen	Käynnistysnäyttö
 Boot to: %s	Boot to: %s	Käynnistys: %s
 Boot to: Rockbox	Boot to: Rockbox	Käynnistys: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Käynnistys: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Muisti lop
 No presets found	No presets found	Esiasetuksia ei löytynyt
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	%u tuotu; %u jo tallennettu; %u epäonnistui%s
 ; storage full	; storage full	; tallennustila täynnä
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	%u viety; %u jo olemassa; %u epäonnistui
 Name not allowed; preset kept	Name not allowed; preset kept	Nimi ei kelpaa; esiasetus säilyy
 Name taken; preset kept	Name taken; preset kept	Nimi on käytössä; säilyy
 Rename failed; preset kept	Rename failed; preset kept	Nimeäminen epäonnistui; säilyy
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Peruuta korvaus
 Save as Manual %02d	Save as Manual %02d	Tallenna nimellä Manual %02d
 Stock presets	Stock presets	Vakioesiasetukset
 Import from SD /EQ	Import from SD /EQ	Tuo SD-kortin kansiosta /EQ
+Export to SD /EQ	Export to SD /EQ	Vie SD-kortin kansioon /EQ
 Save editor preset	Save editor preset	Tallenna editorin esiasetus
 Rename a preset	Rename a preset	Nimeä esiasetus uudelleen
 Delete a preset	Delete a preset	Poista esiasetus
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Hae Spotify-palvelusta
 Select Tracks	Select Tracks	Valitse kappaleita
 Select at least one item	Select at least one item	Valitse vähintään yksi kohde
 Selection full. Remove these first	Selection full. Remove these first	Valinta täynnä. Poista nämä ensin
+Could not save startup animation	Could not save startup animation	Käynnistysanimaation tallennus epäonnistui
+Startup animation saved	Startup animation saved	Käynnistysanimaatio tallennettu
+Startup animation is too large	Startup animation is too large	Käynnistysanimaatio on liian suuri
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Käynnistyksen GIF-kuvan on oltava 375x320, enintään 512 kt, 3 s ja 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Tallennustila ei riitä käynnistysanimaatiolle
+Preparing startup animation	Preparing startup animation	Valmistellaan käynnistysanimaatiota
+Default	Default	Oletus
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Latausrajaa ei noudateta, kun Q2 on sammutettuna.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Otetaanko automaattinen sammutus käyttöön?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Valmiustilan jälkeen Q2 ei välttämättä reagoi.

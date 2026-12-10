@@ -263,6 +263,7 @@ playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Volum maxim
 playset_memplay	Memory Playback	Reluare redare
 playset_noplay	Require Output (Beta)	Cere ieşire (Beta)
+playset_noplay	Require Output	Cere ieşire
 playset_playmode	Play Mode	Mod de redare
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Ieşire audio USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Bun venit la Q2 Pod
 Get Started	Get Started	Începe
 Skip	Skip	Omite
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi necesar pentru a descărca mai multe limbi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Alegeţi Wi-Fi, conectaţi-vă la reţea şi apăsaţi Înapoi
 Tips	Tips	Sfaturi
 Quit	Quit	Ieşire
 New best!	New best!	Record nou!
@@ -742,6 +744,7 @@ Controls	Controls	Comenzi
 Theme	Theme	Temă
 Hide	Hide	Ascunde
 Shortcut	Shortcut	Comandă rapidă
+Startup Screen	Startup Screen	Ecran de pornire
 Boot to: %s	Boot to: %s	Pornire în: %s
 Boot to: Rockbox	Boot to: Rockbox	Pornire în: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Pornire în: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Memorie ep
 No presets found	No presets found	Nicio presetare găsită
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Importate: %u; deja salvate: %u; eşuate: %u%s
 ; storage full	; storage full	; memorie plină
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Exportate: %u; deja existente: %u; eşuate: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Nume nepermis; se păstrează
 Name taken; preset kept	Name taken; preset kept	Nume ocupat; se păstrează
 Rename failed; preset kept	Rename failed; preset kept	Redenumire eşuată; se păstrează
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Anulează înlocuirea
 Save as Manual %02d	Save as Manual %02d	Salvează ca Manual %02d
 Stock presets	Stock presets	Presetări din fabrică
 Import from SD /EQ	Import from SD /EQ	Importă de pe SD /EQ
+Export to SD /EQ	Export to SD /EQ	Exportă pe SD /EQ
 Save editor preset	Save editor preset	Salvează presetarea
 Rename a preset	Rename a preset	Redenumeşte o presetare
 Delete a preset	Delete a preset	Şterge o presetare
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Caută în Spotify
 Select Tracks	Select Tracks	Selectează piese
 Select at least one item	Select at least one item	Selectaţi cel puţin un element
 Selection full. Remove these first	Selection full. Remove these first	Selecţie plină. Eliminaţi mai întâi acestea
+Could not save startup animation	Could not save startup animation	Animaţia de pornire nu a putut fi salvată
+Startup animation saved	Startup animation saved	Animaţia de pornire a fost salvată
+Startup animation is too large	Startup animation is too large	Animaţia de pornire este prea mare
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF-ul de pornire trebuie să aibă 375x320, cel mult 512 KB, 3 s şi 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Spaţiu insuficient pentru animaţia de pornire
+Preparing startup animation	Preparing startup animation	Se pregăteşte animaţia de pornire
+Default	Default	Implicit
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Limita de încărcare nu se aplică cât timp Q2 este oprit.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Activaţi oprirea automată?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Standby poate face ca Q2 să nu mai răspundă.

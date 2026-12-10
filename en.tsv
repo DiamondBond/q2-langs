@@ -262,6 +262,7 @@ playset_gapless	Gapless	stock
 playset_maxvol	Max Volume	stock
 playset_memplay	Memory Playback	stock
 playset_noplay	Require Output (Beta)	stock
+playset_noplay	Require Output	stock
 playset_playmode	Play Mode	stock
 playset_replaygain	ReplayGain	stock
 playset_usbaudiovol	USB Audio Output	stock
@@ -533,7 +534,8 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	setup.c
 Get Started	Get Started	setup.c
 Skip	Skip	setup.c
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	setup.c
-Tips	Tips	setup.c
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	setup.c
+Tips	Tips	settings.c
 Quit	Quit	games.c
 New best!	New best!	games.c
 Game over	Game over	games.c
@@ -741,6 +743,7 @@ Controls	Controls	settings.c
 Theme	Theme	settings.c
 Hide	Hide	settings.c
 Shortcut	Shortcut	settings.c
+Startup Screen	Startup Screen	settings.c
 Boot to: %s	Boot to: %s	settings.c
 Boot to: Rockbox	Boot to: Rockbox	navigation.c
 Boot to: Q2 Pod	Boot to: Q2 Pod	settings.c
@@ -886,6 +889,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	peq_ui.c
 No presets found	No presets found	peq_ui.c
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	peq_ui.c
 ; storage full	; storage full	peq_ui.c
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	peq_ui.c
 Name not allowed; preset kept	Name not allowed; preset kept	peq_ui.c
 Name taken; preset kept	Name taken; preset kept	peq_ui.c
 Rename failed; preset kept	Rename failed; preset kept	peq_ui.c
@@ -939,6 +943,7 @@ Cancel replacement	Cancel replacement	peq_ui.c
 Save as Manual %02d	Save as Manual %02d	peq_ui.c
 Stock presets	Stock presets	peq_ui.c
 Import from SD /EQ	Import from SD /EQ	peq_ui.c
+Export to SD /EQ	Export to SD /EQ	peq_ui.c
 Save editor preset	Save editor preset	peq_ui.c
 Rename a preset	Rename a preset	peq_ui.c
 Delete a preset	Delete a preset	peq_ui.c
@@ -1162,6 +1167,13 @@ Search Spotify	Search Spotify	spotify.c
 Select Tracks	Select Tracks	spotify.c
 Select at least one item	Select at least one item	spotify.c
 Selection full. Remove these first	Selection full. Remove these first	spotify.c
+Could not save startup animation	Could not save startup animation	startup_pick.c
+Startup animation saved	Startup animation saved	startup_pick.c
+Startup animation is too large	Startup animation is too large	startup_pick.c
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	startup_pick.c
+Not enough room for the startup animation	Not enough room for the startup animation	startup_pick.c
+Preparing startup animation	Preparing startup animation	startup_pick.c
+Default	Default	startup_pick.c
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	system.c
 Enable Auto-shutdown?	Enable Auto-shutdown?	system.c
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	system.c

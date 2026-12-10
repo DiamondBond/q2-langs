@@ -263,6 +263,7 @@ playset_gapless	Gapless	Bez mezer
 playset_maxvol	Max Volume	Max. hlasitost
 playset_memplay	Memory Playback	Zapamatovat přehrávání
 playset_noplay	Require Output (Beta)	Vyžadovat výstup (beta)
+playset_noplay	Require Output	Vyžadovat výstup
 playset_playmode	Play Mode	Režim přehrávání
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Zvukový výstup USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Vítejte v Q2 Pod
 Get Started	Get Started	Začít
 Skip	Skip	Přeskočit
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	K stažení dalších jazyků je třeba Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, připojte se k síti a stiskněte Zpět
 Tips	Tips	Tipy
 Quit	Quit	Ukončit
 New best!	New best!	Nový rekord!
@@ -742,6 +744,7 @@ Controls	Controls	Ovládání
 Theme	Theme	Motiv
 Hide	Hide	Skrýt
 Shortcut	Shortcut	Zkratka
+Startup Screen	Startup Screen	Spouštěcí obrazovka
 Boot to: %s	Boot to: %s	Po zapnutí: %s
 Boot to: Rockbox	Boot to: Rockbox	Po zapnutí: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Po zapnutí: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Nedostatek
 No presets found	No presets found	Žádné předvolby nenalezeny
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Importováno: %u; již uloženo: %u; selhalo: %u%s
 ; storage full	; storage full	; úložiště plné
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Exportováno: %u; již na kartě: %u; selhalo: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Název nepovolen; beze změny
 Name taken; preset kept	Name taken; preset kept	Název je obsazen; beze změny
 Rename failed; preset kept	Rename failed; preset kept	Přejmenování selhalo; beze změny
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Zrušit nahrazení
 Save as Manual %02d	Save as Manual %02d	Uložit jako Ruční %02d
 Stock presets	Stock presets	Výchozí předvolby
 Import from SD /EQ	Import from SD /EQ	Import z SD /EQ
+Export to SD /EQ	Export to SD /EQ	Export na SD /EQ
 Save editor preset	Save editor preset	Uložit předvolbu editoru
 Rename a preset	Rename a preset	Přejmenovat předvolbu
 Delete a preset	Delete a preset	Smazat předvolbu
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Hledat ve Spotify
 Select Tracks	Select Tracks	Vybrat skladby
 Select at least one item	Select at least one item	Vyberte alespoň jednu položku
 Selection full. Remove these first	Selection full. Remove these first	Výběr je plný. Nejdřív odeberte tyto
+Could not save startup animation	Could not save startup animation	Spouštěcí animaci se nepodařilo uložit
+Startup animation saved	Startup animation saved	Spouštěcí animace uložena
+Startup animation is too large	Startup animation is too large	Spouštěcí animace je příliš velká
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Spouštěcí GIF musí mít 375x320, nejvýše 512 KB, 3 s a 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Pro spouštěcí animaci není dost místa
+Preparing startup animation	Preparing startup animation	Příprava spouštěcí animace
+Default	Default	Výchozí
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Limit nabíjení nefunguje, když je Q2 vypnuté.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Zapnout Auto-vypnutí?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Pohotovost může způsobit, že Q2 přestane reagovat.

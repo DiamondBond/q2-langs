@@ -263,6 +263,7 @@ playset_gapless	Gapless	Phát liền mạch
 playset_maxvol	Max Volume	Âm lượng tối đa
 playset_memplay	Memory Playback	Ghi nhớ phát
 playset_noplay	Require Output (Beta)	Yêu cầu đầu ra (Beta)
+playset_noplay	Require Output	Yêu cầu đầu ra
 playset_playmode	Play Mode	Chế độ phát
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Đầu ra âm thanh USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Chào mừng đến với Q2 Pod
 Get Started	Get Started	Bắt đầu
 Skip	Skip	Bỏ qua
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cần Wi-Fi để tải thêm ngôn ngữ
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Chọn Wi-Fi, kết nối mạng rồi nhấn Quay lại
 Tips	Tips	Mẹo
 Quit	Quit	Thoát
 New best!	New best!	Kỷ lục mới!
@@ -742,6 +744,7 @@ Controls	Controls	Điều khiển
 Theme	Theme	Giao diện
 Hide	Hide	Ẩn
 Shortcut	Shortcut	Lối tắt
+Startup Screen	Startup Screen	Màn hình khởi động
 Boot to: %s	Boot to: %s	Khởi động vào: %s
 Boot to: Rockbox	Boot to: Rockbox	Khởi động vào: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Khởi động vào: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Hết bộ
 No presets found	No presets found	Không tìm thấy cài đặt sẵn
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Đã nhập %u; %u đã lưu; %u không thành công%s
 ; storage full	; storage full	; bộ nhớ đầy
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Đã xuất %u; %u đã có sẵn; %u không thành công
 Name not allowed; preset kept	Name not allowed; preset kept	Tên không hợp lệ; đã giữ lại
 Name taken; preset kept	Name taken; preset kept	Tên đã có; đã giữ lại
 Rename failed; preset kept	Rename failed; preset kept	Đổi tên lỗi; đã giữ lại
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Hủy thay thế
 Save as Manual %02d	Save as Manual %02d	Lưu thành Thủ công %02d
 Stock presets	Stock presets	Cài đặt sẵn gốc
 Import from SD /EQ	Import from SD /EQ	Nhập từ thẻ SD /EQ
+Export to SD /EQ	Export to SD /EQ	Xuất ra thẻ SD /EQ
 Save editor preset	Save editor preset	Lưu cài đặt sẵn của trình sửa
 Rename a preset	Rename a preset	Đổi tên cài đặt sẵn
 Delete a preset	Delete a preset	Xóa cài đặt sẵn
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Tìm trên Spotify
 Select Tracks	Select Tracks	Chọn bài hát
 Select at least one item	Select at least one item	Chọn ít nhất một mục
 Selection full. Remove these first	Selection full. Remove these first	Đã chọn đầy. Hãy xóa các mục này trước
+Could not save startup animation	Could not save startup animation	Không lưu được hoạt ảnh khởi động
+Startup animation saved	Startup animation saved	Đã lưu hoạt ảnh khởi động
+Startup animation is too large	Startup animation is too large	Dung lượng hoạt ảnh khởi động quá lớn
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF khởi động phải có kích thước 375x320, tối đa 512 KB, 3 giây và 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Không đủ dung lượng cho hoạt ảnh khởi động
+Preparing startup animation	Preparing startup animation	Đang chuẩn bị hoạt ảnh khởi động
+Default	Default	Mặc định
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Giới hạn sạc không có hiệu lực khi Q2 đang tắt.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Kích hoạt Tự động tắt máy?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Chế độ chờ có thể khiến Q2 không phản hồi.

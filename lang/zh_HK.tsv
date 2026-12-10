@@ -263,6 +263,7 @@ playset_gapless	Gapless	無縫播放
 playset_maxvol	Max Volume	音量限制
 playset_memplay	Memory Playback	記憶播放
 playset_noplay	Require Output (Beta)	需接輸出設備 (Beta)
+playset_noplay	Require Output	需接輸出設備
 playset_playmode	Play Mode	播放模式
 playset_replaygain	ReplayGain	回放增益
 playset_usbaudiovol	USB Audio Output	USB AUDIO 輸出
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	歡迎使用 Q2 Pod
 Get Started	Get Started	開始使用
 Skip	Skip	略過
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	下載更多語言需要連接 Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	選擇 Wi-Fi，連接網絡後按返回
 Tips	Tips	提示
 Quit	Quit	退出
 New best!	New best!	新紀錄！
@@ -742,6 +744,7 @@ Controls	Controls	操作
 Theme	Theme	主題
 Hide	Hide	隱藏
 Shortcut	Shortcut	快捷鍵
+Startup Screen	Startup Screen	開機畫面
 Boot to: %s	Boot to: %s	預設啟動: %s
 Boot to: Rockbox	Boot to: Rockbox	預設啟動: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	預設啟動: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	內存不�
 No presets found	No presets found	找不到預設
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	已導入 %u 個；%u 個已儲存；%u 個失敗%s
 ; storage full	; storage full	；存儲空間已滿
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	已導出 %u 個；%u 個已存在；%u 個失敗
 Name not allowed; preset kept	Name not allowed; preset kept	名稱不允許；預設已保留
 Name taken; preset kept	Name taken; preset kept	名稱已被使用；預設已保留
 Rename failed; preset kept	Rename failed; preset kept	重新命名失敗；預設已保留
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	取消取代
 Save as Manual %02d	Save as Manual %02d	儲存為 Manual %02d
 Stock presets	Stock presets	內置預設
 Import from SD /EQ	Import from SD /EQ	從 SD 卡 /EQ 導入
+Export to SD /EQ	Export to SD /EQ	導出到 SD 卡 /EQ
 Save editor preset	Save editor preset	儲存編輯器預設
 Rename a preset	Rename a preset	重新命名預設
 Delete a preset	Delete a preset	刪除預設
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	搜索 Spotify
 Select Tracks	Select Tracks	選擇曲目
 Select at least one item	Select at least one item	請至少選擇一項
 Selection full. Remove these first	Selection full. Remove these first	選擇已滿，請先移除這些
+Could not save startup animation	Could not save startup animation	無法儲存開機動畫
+Startup animation saved	Startup animation saved	已儲存開機動畫
+Startup animation is too large	Startup animation is too large	開機動畫文件太大
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	開機 GIF 必須是 375x320，不超過 512 KB、3 秒、15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	空間不足，無法儲存開機動畫
+Preparing startup animation	Preparing startup animation	正在準備開機動畫
+Default	Default	預設
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2 關機時充電上限不會生效。
 Enable Auto-shutdown?	Enable Auto-shutdown?	是否啟用自動關機？
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	待機可能令 Q2 失去反應。

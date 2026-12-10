@@ -263,6 +263,7 @@ playset_gapless	Gapless	Sense pauses
 playset_maxvol	Max Volume	Volum màxim
 playset_memplay	Memory Playback	Recorda la reproducció
 playset_noplay	Require Output (Beta)	Exigeix sortida (beta)
+playset_noplay	Require Output	Exigeix sortida
 playset_playmode	Play Mode	Mode de reproducció
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Sortida d'àudio USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Et donem la benvinguda a Q2 Pod
 Get Started	Get Started	Comença
 Skip	Skip	Omet
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cal Wi-Fi per baixar més idiomes
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Tria Wi-Fi, connecta't a una xarxa i prem Enrere
 Tips	Tips	Consells
 Quit	Quit	Surt
 New best!	New best!	Nou rècord!
@@ -742,6 +744,7 @@ Controls	Controls	Controls
 Theme	Theme	Tema
 Hide	Hide	Amaga
 Shortcut	Shortcut	Drecera
+Startup Screen	Startup Screen	Pantalla d'arrencada
 Boot to: %s	Boot to: %s	Arrenca a: %s
 Boot to: Rockbox	Boot to: Rockbox	Arrenca a: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Arrenca a: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Sense mem�
 No presets found	No presets found	No hi ha cap predefinit
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Importats: %u; ja desats: %u; fallits: %u%s
 ; storage full	; storage full	; emmagatzematge ple
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Exportats: %u; ja existents: %u; fallits: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Nom no permès; es conserva
 Name taken; preset kept	Name taken; preset kept	Nom en ús; es conserva
 Rename failed; preset kept	Rename failed; preset kept	Error en renomenar; es conserva
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Cancel·la la substitució
 Save as Manual %02d	Save as Manual %02d	Desa com a Manual %02d
 Stock presets	Stock presets	Predefinits de sèrie
 Import from SD /EQ	Import from SD /EQ	Importa de SD /EQ
+Export to SD /EQ	Export to SD /EQ	Exporta a SD /EQ
 Save editor preset	Save editor preset	Desa el predefinit
 Rename a preset	Rename a preset	Canvia el nom d'un predefinit
 Delete a preset	Delete a preset	Elimina un predefinit
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Cerca a Spotify
 Select Tracks	Select Tracks	Selecciona pistes
 Select at least one item	Select at least one item	Selecciona almenys un element
 Selection full. Remove these first	Selection full. Remove these first	Selecció plena. Treu-ne primer aquests
+Could not save startup animation	Could not save startup animation	No s'ha pogut desar l'animació d'arrencada
+Startup animation saved	Startup animation saved	Animació d'arrencada desada
+Startup animation is too large	Startup animation is too large	L'animació d'arrencada és massa gran
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	El GIF d'arrencada ha de ser de 375x320, fins a 512 KB, 3 s i 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	No hi ha prou espai per a l'animació d'arrencada
+Preparing startup animation	Preparing startup animation	Preparant l'animació d'arrencada
+Default	Default	Estàndard
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	El límit de càrrega no s'aplica mentre la Q2 està apagada.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Vols activar l'apagada automàtica?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	El mode d'espera pot deixar la Q2 sense resposta.

@@ -263,6 +263,7 @@ playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Maks. lydstyrke
 playset_memplay	Memory Playback	Husk afspilning
 playset_noplay	Require Output (Beta)	Kræv udgang (beta)
+playset_noplay	Require Output	Kræv udgang
 playset_playmode	Play Mode	Afspilningstilstand
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB-lydudgang
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Velkommen til Q2 Pod
 Get Started	Get Started	Kom i gang
 Skip	Skip	Spring over
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi er nødvendigt for at downloade flere sprog
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vælg Wi-Fi, opret forbindelse og tryk på Tilbage
 Tips	Tips	Tips
 Quit	Quit	Afslut
 New best!	New best!	Ny rekord!
@@ -742,6 +744,7 @@ Controls	Controls	Betjening
 Theme	Theme	Tema
 Hide	Hide	Skjul
 Shortcut	Shortcut	Genvej
+Startup Screen	Startup Screen	Opstartsskærm
 Boot to: %s	Boot to: %s	Start i: %s
 Boot to: Rockbox	Boot to: Rockbox	Start i: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Start i: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Ikke nok h
 No presets found	No presets found	Ingen forudindstillinger fundet
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	%u importeret; %u allerede gemt; %u mislykkedes%s
 ; storage full	; storage full	; lageret er fuldt
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	%u eksporteret; %u fandtes allerede; %u mislykkedes
 Name not allowed; preset kept	Name not allowed; preset kept	Navnet er ikke tilladt; beholdt
 Name taken; preset kept	Name taken; preset kept	Navnet er optaget; beholdt
 Rename failed; preset kept	Rename failed; preset kept	Omdøbning mislykkedes; beholdt
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Annuller erstatning
 Save as Manual %02d	Save as Manual %02d	Gem som Manual %02d
 Stock presets	Stock presets	Standardforudindstillinger
 Import from SD /EQ	Import from SD /EQ	Importér fra SD /EQ
+Export to SD /EQ	Export to SD /EQ	Eksportér til SD /EQ
 Save editor preset	Save editor preset	Gem editor-forudindstilling
 Rename a preset	Rename a preset	Omdøb en forudindstilling
 Delete a preset	Delete a preset	Slet en forudindstilling
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Søg i Spotify
 Select Tracks	Select Tracks	Vælg numre
 Select at least one item	Select at least one item	Vælg mindst ét element
 Selection full. Remove these first	Selection full. Remove these first	Valget er fyldt. Fjern først disse
+Could not save startup animation	Could not save startup animation	Opstartsanimationen kunne ikke gemmes
+Startup animation saved	Startup animation saved	Opstartsanimation gemt
+Startup animation is too large	Startup animation is too large	Opstartsanimationen er for stor
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Opstarts-GIF skal være 375x320 og højst 512 KB, 3 s og 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Ikke nok plads til opstartsanimationen
+Preparing startup animation	Preparing startup animation	Klargør opstartsanimation
+Default	Default	Standard
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Opladningsgrænsen gælder ikke, mens Q2 er slukket.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktivér automatisk slukning?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Standby kan gøre, at Q2 ikke reagerer.

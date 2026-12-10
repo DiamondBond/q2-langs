@@ -263,6 +263,7 @@ playset_gapless	Gapless	ギャップレス
 playset_maxvol	Max Volume	最大音量
 playset_memplay	Memory Playback	再生位置の記憶
 playset_noplay	Require Output (Beta)	出力接続時のみ再生(ベータ)
+playset_noplay	Require Output	出力接続時のみ再生
 playset_playmode	Play Mode	再生モード
 playset_replaygain	ReplayGain	リプレイゲイン
 playset_usbaudiovol	USB Audio Output	USBオーディオ出力
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Podへようこそ
 Get Started	Get Started	はじめる
 Skip	Skip	スキップ
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	言語を追加でダウンロードするにはWi-Fiが必要です
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fiを選んでネットワークに接続し、戻るを押す
 Tips	Tips	ヒント
 Quit	Quit	終了
 New best!	New best!	新記録！
@@ -742,6 +744,7 @@ Controls	Controls	操作
 Theme	Theme	テーマ
 Hide	Hide	非表示
 Shortcut	Shortcut	ショートカット
+Startup Screen	Startup Screen	起動画面
 Boot to: %s	Boot to: %s	起動先: %s
 Boot to: Rockbox	Boot to: Rockbox	起動先: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	起動先: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	メモリ�
 No presets found	No presets found	プリセットが見つかりません
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	%u件読み込み、%u件は保存済み、%u件失敗%s
 ; storage full	; storage full	、空き容量がありません
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	%u件エクスポート、%u件は既に存在、%u件失敗
 Name not allowed; preset kept	Name not allowed; preset kept	使えない名前です。プリセットはそのままです
 Name taken; preset kept	Name taken; preset kept	その名前は使用中です。プリセットはそのままです
 Rename failed; preset kept	Rename failed; preset kept	名前を変更できませんでした。プリセットはそのままです
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	置き換えをキャンセル
 Save as Manual %02d	Save as Manual %02d	手動%02dとして保存
 Stock presets	Stock presets	標準プリセット
 Import from SD /EQ	Import from SD /EQ	SDの/EQから読み込み
+Export to SD /EQ	Export to SD /EQ	SDの/EQへエクスポート
 Save editor preset	Save editor preset	編集中のプリセットを保存
 Rename a preset	Rename a preset	プリセットの名前を変更
 Delete a preset	Delete a preset	プリセットを削除
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Spotifyを検索
 Select Tracks	Select Tracks	トラックを選択
 Select at least one item	Select at least one item	1つ以上選択してください
 Selection full. Remove these first	Selection full. Remove these first	選択がいっぱいです。先にこれらを削除してください
+Could not save startup animation	Could not save startup animation	起動アニメーションを保存できませんでした
+Startup animation saved	Startup animation saved	起動アニメーションを保存しました
+Startup animation is too large	Startup animation is too large	起動アニメーションの容量が大きすぎます
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	起動用GIFは375x320、512 KB以下、3秒以内、15 fps以下にしてください
+Not enough room for the startup animation	Not enough room for the startup animation	起動アニメーション用の空き容量が足りません
+Preparing startup animation	Preparing startup animation	起動アニメーションを準備中
+Default	Default	標準
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2がオフ中は充電上限が効きません
 Enable Auto-shutdown?	Enable Auto-shutdown?	自動シャットダウンを有効にしますか？
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	スタンバイで固まることがあります

@@ -263,6 +263,7 @@ playset_gapless	Gapless	Tanpa jeda
 playset_maxvol	Max Volume	Volume maks.
 playset_memplay	Memory Playback	Ingat pemutaran
 playset_noplay	Require Output (Beta)	Wajib ada output (Beta)
+playset_noplay	Require Output	Wajib ada output
 playset_playmode	Play Mode	Mode putar
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Output audio USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Selamat datang di Q2 Pod
 Get Started	Get Started	Mulai
 Skip	Skip	Lewati
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi diperlukan untuk mengunduh bahasa lainnya
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pilih Wi-Fi, sambungkan, lalu tekan Kembali
 Tips	Tips	Tips
 Quit	Quit	Keluar
 New best!	New best!	Rekor baru!
@@ -742,6 +744,7 @@ Controls	Controls	Kontrol
 Theme	Theme	Tema
 Hide	Hide	Sembunyikan
 Shortcut	Shortcut	Pintasan
+Startup Screen	Startup Screen	Layar boot
 Boot to: %s	Boot to: %s	Boot ke: %s
 Boot to: Rockbox	Boot to: Rockbox	Boot ke: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Boot ke: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Memori hab
 No presets found	No presets found	Preset tidak ditemukan
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Diimpor %u; %u sudah disimpan; %u gagal%s
 ; storage full	; storage full	; penyimpanan penuh
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Diekspor %u; %u sudah ada; %u gagal
 Name not allowed; preset kept	Name not allowed; preset kept	Nama ditolak; preset tetap ada
 Name taken; preset kept	Name taken; preset kept	Nama dipakai; preset tetap ada
 Rename failed; preset kept	Rename failed; preset kept	Ganti nama gagal; preset tetap
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Batalkan penggantian
 Save as Manual %02d	Save as Manual %02d	Simpan sebagai Manual %02d
 Stock presets	Stock presets	Preset bawaan
 Import from SD /EQ	Import from SD /EQ	Impor dari SD /EQ
+Export to SD /EQ	Export to SD /EQ	Ekspor ke SD /EQ
 Save editor preset	Save editor preset	Simpan preset editor
 Rename a preset	Rename a preset	Ganti nama preset
 Delete a preset	Delete a preset	Hapus preset
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Cari di Spotify
 Select Tracks	Select Tracks	Pilih trek
 Select at least one item	Select at least one item	Pilih setidaknya satu item
 Selection full. Remove these first	Selection full. Remove these first	Pilihan penuh. Hapus ini dulu
+Could not save startup animation	Could not save startup animation	Tidak dapat menyimpan animasi boot
+Startup animation saved	Startup animation saved	Animasi boot disimpan
+Startup animation is too large	Startup animation is too large	Animasi boot terlalu besar
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF boot harus 375x320, maksimal 512 KB, 3 dtk, dan 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Ruang tidak cukup untuk animasi boot
+Preparing startup animation	Preparing startup animation	Menyiapkan animasi boot
+Default	Default	Standar
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Batas pengisian tidak berlaku saat Q2 mati.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktifkan Mati otomatis?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Siaga dapat membuat Q2 tidak merespons.

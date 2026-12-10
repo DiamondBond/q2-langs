@@ -263,6 +263,7 @@ playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Maxvolym
 playset_memplay	Memory Playback	Minnesuppspelning
 playset_noplay	Require Output (Beta)	Kräv utgång (beta)
+playset_noplay	Require Output	Kräv utgång
 playset_playmode	Play Mode	Uppspelningsläge
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	USB-ljudutgång
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Välkommen till Q2 Pod
 Get Started	Get Started	Kom igång
 Skip	Skip	Hoppa över
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi behövs för att ladda ned fler språk
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Välj Wi-Fi, anslut och tryck sedan på Tillbaka
 Tips	Tips	Tips
 Quit	Quit	Avsluta
 New best!	New best!	Nytt rekord!
@@ -742,6 +744,7 @@ Controls	Controls	Kontroller
 Theme	Theme	Tema
 Hide	Hide	Dölj
 Shortcut	Shortcut	Genväg
+Startup Screen	Startup Screen	Uppstartsskärm
 Boot to: %s	Boot to: %s	Starta i: %s
 Boot to: Rockbox	Boot to: Rockbox	Starta i: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Starta i: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Slut på m
 No presets found	No presets found	Inga förinställningar hittades
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	%u importerade; %u redan sparade; %u misslyckades%s
 ; storage full	; storage full	; lagringen är full
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	%u exporterade; %u fanns redan; %u misslyckades
 Name not allowed; preset kept	Name not allowed; preset kept	Ogiltigt namn; behålls
 Name taken; preset kept	Name taken; preset kept	Namnet upptaget; behålls
 Rename failed; preset kept	Rename failed; preset kept	Namnbyte misslyckades; behålls
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Avbryt ersättning
 Save as Manual %02d	Save as Manual %02d	Spara som Manual %02d
 Stock presets	Stock presets	Standardförinställningar
 Import from SD /EQ	Import from SD /EQ	Importera från SD /EQ
+Export to SD /EQ	Export to SD /EQ	Exportera till SD /EQ
 Save editor preset	Save editor preset	Spara editorns förinställning
 Rename a preset	Rename a preset	Byt namn på en förinställning
 Delete a preset	Delete a preset	Ta bort en förinställning
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Sök på Spotify
 Select Tracks	Select Tracks	Välj spår
 Select at least one item	Select at least one item	Välj minst ett objekt
 Selection full. Remove these first	Selection full. Remove these first	Urvalet är fullt. Ta bort dessa först
+Could not save startup animation	Could not save startup animation	Det gick inte att spara uppstartsanimationen
+Startup animation saved	Startup animation saved	Uppstartsanimationen har sparats
+Startup animation is too large	Startup animation is too large	Uppstartsanimationen är för stor
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Uppstarts-GIF:en måste vara 375x320 och högst 512 KB, 3 s och 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Utrymmet räcker inte till uppstartsanimationen
+Preparing startup animation	Preparing startup animation	Förbereder uppstartsanimationen
+Default	Default	Standard
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Laddningsgränsen gäller inte när Q2 är av.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktivera automatisk avstängning?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Standby kan göra att Q2 inte svarar.

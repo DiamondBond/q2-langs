@@ -263,6 +263,7 @@ playset_gapless	Gapless	Brez premorov
 playset_maxvol	Max Volume	Najv. glasnost
 playset_memplay	Memory Playback	Pomnjenje predvajanja
 playset_noplay	Require Output (Beta)	Zahtevaj izhod (beta)
+playset_noplay	Require Output	Zahtevaj izhod
 playset_playmode	Play Mode	Način predvajanja
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	Zvočni izhod USB
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	Dobrodošli v Q2 Pod
 Get Started	Get Started	Začni
 Skip	Skip	Preskoči
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Za prenos več jezikov je potreben Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Izberite Wi-Fi, povežite se in pritisnite Nazaj
 Tips	Tips	Nasveti
 Quit	Quit	Izhod
 New best!	New best!	Nov rekord!
@@ -742,6 +744,7 @@ Controls	Controls	Upravljanje
 Theme	Theme	Tema
 Hide	Hide	Skrij
 Shortcut	Shortcut	Bližnjica
+Startup Screen	Startup Screen	Zagonski zaslon
 Boot to: %s	Boot to: %s	Zaženi v: %s
 Boot to: Rockbox	Boot to: Rockbox	Zaženi v: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	Zaženi v: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	Zmanjkalo 
 No presets found	No presets found	Ni najdenih prednastavitev
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	Uvoženo: %u; že shranjeno: %u; neuspešno: %u%s
 ; storage full	; storage full	; pomnilnik poln
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	Izvoženo: %u; že na kartici: %u; neuspešno: %u
 Name not allowed; preset kept	Name not allowed; preset kept	Ime ni dovoljeno; ohranjeno
 Name taken; preset kept	Name taken; preset kept	Ime zasedeno; ohranjeno
 Rename failed; preset kept	Rename failed; preset kept	Preimen. ni uspelo; ohranjeno
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	Prekliči zamenjavo
 Save as Manual %02d	Save as Manual %02d	Shrani kot Ročno %02d
 Stock presets	Stock presets	Tovarniške prednastavitve
 Import from SD /EQ	Import from SD /EQ	Uvoz s kartice SD /EQ
+Export to SD /EQ	Export to SD /EQ	Izvoz na kartico SD /EQ
 Save editor preset	Save editor preset	Shrani prednastavitev
 Rename a preset	Rename a preset	Preimenuj prednastavitev
 Delete a preset	Delete a preset	Izbriši prednastavitev
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	Išči v Spotify
 Select Tracks	Select Tracks	Izberi skladbe
 Select at least one item	Select at least one item	Izberite vsaj eno postavko
 Selection full. Remove these first	Selection full. Remove these first	Izbor je poln. Najprej odstranite te
+Could not save startup animation	Could not save startup animation	Zagonske animacije ni bilo mogoče shraniti
+Startup animation saved	Startup animation saved	Zagonska animacija shranjena
+Startup animation is too large	Startup animation is too large	Zagonska animacija je prevelika
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Zagonski GIF mora biti 375x320, največ 512 KB, 3 s in 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	Ni dovolj prostora za zagonsko animacijo
+Preparing startup animation	Preparing startup animation	Priprava zagonske animacije
+Default	Default	Privzeti
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Omejitev polnjenja ne deluje, ko je Q2 izklopljena.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Vklopim samodejni izklop?
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Pripravljenost lahko povzroči, da se Q2 ne odziva.

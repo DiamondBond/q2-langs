@@ -263,6 +263,7 @@ playset_gapless	Gapless	เล่นไร้รอยต่อ
 playset_maxvol	Max Volume	ระดับเสียงสูงสุด
 playset_memplay	Memory Playback	จำตำแหน่งเล่น
 playset_noplay	Require Output (Beta)	ต้องมีเอาต์พุต (เบต้า)
+playset_noplay	Require Output	ต้องมีเอาต์พุต
 playset_playmode	Play Mode	โหมดการเล่น
 playset_replaygain	ReplayGain	ReplayGain
 playset_usbaudiovol	USB Audio Output	เอาต์พุต USB Audio
@@ -534,6 +535,7 @@ Welcome to Q2 Pod	Welcome to Q2 Pod	ยินดีต้อนรับสู�
 Get Started	Get Started	เริ่มต้นใช้งาน
 Skip	Skip	ข้าม
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	ต้องใช้ Wi-Fi เพื่อดาวน์โหลดภาษาเพิ่มเติม
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	เลือก Wi-Fi เชื่อมต่อเครือข่าย แล้วกดกลับ
 Tips	Tips	เคล็ดลับ
 Quit	Quit	ออก
 New best!	New best!	สถิติใหม่!
@@ -742,6 +744,7 @@ Controls	Controls	การควบคุม
 Theme	Theme	ธีม
 Hide	Hide	ซ่อน
 Shortcut	Shortcut	ทางลัด
+Startup Screen	Startup Screen	หน้าจอตอนเปิดเครื่อง
 Boot to: %s	Boot to: %s	เปิดเครื่องไปที่: %s
 Boot to: Rockbox	Boot to: Rockbox	เปิดเครื่องไปที่: Rockbox
 Boot to: Q2 Pod	Boot to: Q2 Pod	เปิดเครื่องไปที่: Q2 Pod
@@ -887,6 +890,7 @@ Out of memory; cannot list presets	Out of memory; cannot list presets	หน่�
 No presets found	No presets found	ไม่พบพรีเซ็ต
 Imported %u; %u already saved; %u failed%s	Imported %u; %u already saved; %u failed%s	นำเข้าแล้ว %u; บันทึกไว้แล้ว %u; ล้มเหลว %u%s
 ; storage full	; storage full	; พื้นที่เก็บข้อมูลเต็ม
+Exported %u; %u already there; %u failed	Exported %u; %u already there; %u failed	ส่งออกแล้ว %u; มีอยู่แล้ว %u; ล้มเหลว %u
 Name not allowed; preset kept	Name not allowed; preset kept	ใช้ชื่อนี้ไม่ได้ คงพรีเซ็ตไว้
 Name taken; preset kept	Name taken; preset kept	มีชื่อนี้แล้ว คงพรีเซ็ตไว้
 Rename failed; preset kept	Rename failed; preset kept	เปลี่ยนชื่อไม่สำเร็จ คงพรีเซ็ตไว้
@@ -940,6 +944,7 @@ Cancel replacement	Cancel replacement	ยกเลิกการแทนที
 Save as Manual %02d	Save as Manual %02d	บันทึกเป็นแมนวล %02d
 Stock presets	Stock presets	พรีเซ็ตมาตรฐาน
 Import from SD /EQ	Import from SD /EQ	นำเข้าจาก SD /EQ
+Export to SD /EQ	Export to SD /EQ	ส่งออกไปยัง SD /EQ
 Save editor preset	Save editor preset	บันทึกพรีเซ็ตจากตัวแก้ไข
 Rename a preset	Rename a preset	เปลี่ยนชื่อพรีเซ็ต
 Delete a preset	Delete a preset	ลบพรีเซ็ต
@@ -1163,6 +1168,13 @@ Search Spotify	Search Spotify	ค้นหา Spotify
 Select Tracks	Select Tracks	เลือกแทร็ก
 Select at least one item	Select at least one item	เลือกอย่างน้อยหนึ่งรายการ
 Selection full. Remove these first	Selection full. Remove these first	เลือกเต็มแล้ว ลบรายการเหล่านี้ก่อน
+Could not save startup animation	Could not save startup animation	บันทึกแอนิเมชันตอนเปิดเครื่องไม่ได้
+Startup animation saved	Startup animation saved	บันทึกแอนิเมชันตอนเปิดเครื่องแล้ว
+Startup animation is too large	Startup animation is too large	ไฟล์แอนิเมชันตอนเปิดเครื่องใหญ่เกินไป
+Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF ตอนเปิดเครื่องต้องมีขนาด 375x320 ไฟล์ไม่เกิน 512 KB ยาวไม่เกิน 3 วิ และไม่เกิน 15 fps
+Not enough room for the startup animation	Not enough room for the startup animation	พื้นที่ไม่พอสำหรับแอนิเมชันตอนเปิดเครื่อง
+Preparing startup animation	Preparing startup animation	กำลังเตรียมแอนิเมชันตอนเปิดเครื่อง
+Default	Default	ค่าเริ่มต้น
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	จำกัดการชาร์จจะไม่ทำงานขณะที่ Q2 ปิดอยู่
 Enable Auto-shutdown?	Enable Auto-shutdown?	เปิดใช้งาน ปิดเครื่องอัตโนมัติหรือไม่
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	สแตนด์บายอาจทำให้ Q2 ไม่ตอบสนอง
