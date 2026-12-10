@@ -114,7 +114,6 @@ memplay_location	Location	Hely
 memplay_off	Off	Ki
 memplay_track	Track	Szám
 msg_actionnotsupport	Non-local songs, not currently supported	A nem helyi dalok jelenleg nem támogatottak
-msg_actionnotsupport	Non-local songs,not currently supported	A nem helyi dalok jelenleg nem támogatottak
 msg_actionscan	Scan music?	Zene beolvasása?
 msg_add_task	Please enter the URL of the file you want to download	Adja meg a letölteni kívánt fájl URL-jét
 msg_addfailed	Adding Failed	Sikertelen hozzáadás
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Minden beállítás vis
 msg_latestfw	Latest Fw. Installed	A legújabb firmware telepítve
 msg_linkerror	WiFi Connection Error	Wi-Fi-kapcsolati hiba
 msg_lowarn	Line Out sets max volume, continue?	A Line Out maximális hangerőt állít be. Folytatja?
-msg_lowarn	Line Out sets max volume,continue?	A Line Out maximális hangerőt állít be. Folytatja?
 msg_lowpower	Low Battery	Alacsony akkumulátorszint
 msg_namenull	The name can't be empty	A név nem lehet üres
 msg_netnameerr	Network Must Be Named	A hálózatnak nevet kell adni
 msg_no	Cancel	Mégse
 msg_no_storage	Storage is full. Some songs couldn't be added.	A tároló megtelt. Néhány dal nem adható hozzá.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Fejhallgató nélkül a lejátszás le van tiltva. Csatlakoztasson fejhallgatót.
-msg_no_storage	Storage is full.Some songs couldn't be added.	A tároló megtelt. Néhány dal nem adható hozzá.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Fejhallgató nélkül a lejátszás le van tiltva. Csatlakoztasson fejhallgatót.
 msg_nosongs	No songs in this folder	Nincs dal ebben a mappában
 msg_notalbuminfo	This file has no Album data	Ennek a fájlnak nincsenek albumadatai
 msg_notfile	File Not Found	A fájl nem található
@@ -262,7 +258,6 @@ playset_gain	Gain	Erősítés
 playset_gapless	Gapless	Szünetmentes
 playset_maxvol	Max Volume	Max. hangerő
 playset_memplay	Memory Playback	Lejátszás megjegyzése
-playset_noplay	Require Output (Beta)	Kimenet szükséges (béta)
 playset_noplay	Require Output	Kimenet szükséges
 playset_playmode	Play Mode	Lejátszási mód
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Mégse
 %s isn't running	%s isn't running	%s nem fut
 %s didn't answer	%s didn't answer	%s nem válaszolt
 Too long	Too long	Túl hosszú
+Search is too long	Search is too long	A keresés túl hosszú
 %s stopped	%s stopped	%s leállt
 %s isn't on the card	%s isn't on the card	%s nincs a kártyán
 Apps	Apps	Alkalmazások
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	%s importálása sikertelen
 Playlists updated	Playlists updated	Lejátszási listák frissítve
 No memory card	No memory card	Nincs memóriakártya
-Games	Games	Játékok
-No games	No games	Nincs játék
-%d update	%d update	%d frissítés
-%d updates	%d updates	%d frissítés
 INSTALL	INSTALL	TELEPÍTÉS
 UPDATE	UPDATE	FRISSÍTÉS
 INSTALLED	INSTALLED	TELEPÍTVE
 AM	AM	de.
 PM	PM	du.
-Jan	Jan	jan.
-Feb	Feb	febr.
-Mar	Mar	márc.
-Apr	Apr	ápr.
-May	May	máj.
-Jun	Jun	jún.
-Jul	Jul	júl.
-Aug	Aug	aug.
-Sep	Sep	szept.
-Oct	Oct	okt.
-Nov	Nov	nov.
-Dec	Dec	dec.
 The card is in use over USB	The card is in use over USB	A kártyát USB-n használják
 Storage unavailable	Storage unavailable	A tároló nem érhető el
 The card is full	The card is full	A kártya megtelt
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kár
 Card theme file can't be used	Card theme file can't be used	A kártyatéma-fájl nem használható
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kártyatéma mentve. Indítsa újra az alkalmazáshoz
 Could not save card theme	Could not save card theme	A kártyatéma nem menthető
+Chapter %d	Chapter %d	%d. fejezet
+Chapters	Chapters	Fejezetek
+Could not read chapters	Could not read chapters	A fejezetek nem olvashatók
+No embedded chapters	No embedded chapters	Nincs beágyazott fejezet
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Túl hosszú a fejezetek olvasásához a Q2-n
+Loading chapters…	Loading chapters…	Fejezetek betöltése…
 Done	Done	Kész
 space	space	szóköz
 New Playlist	New Playlist	Új lejátszási lista
@@ -481,6 +467,18 @@ Connected	Connected	Csatlakoztatva
 Eject before disconnecting	Eject before disconnecting	Leválasztás előtt oldja ki
 %d:%02d AM	%d:%02d AM	%d:%02d de.
 %d:%02d PM	%d:%02d PM	%d:%02d du.
+Jan	Jan	jan.
+Feb	Feb	febr.
+Mar	Mar	márc.
+Apr	Apr	ápr.
+May	May	máj.
+Jun	Jun	jún.
+Jul	Jul	júl.
+Aug	Aug	aug.
+Sep	Sep	szept.
+Oct	Oct	okt.
+Nov	Nov	nov.
+Dec	Dec	dec.
 Save	Save	Mentés
 Sort: Album	Sort: Album	Rendezés: Album
 Sort: Artist	Sort: Artist	Rendezés: Előadó
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Rendezés: Év
 %u song	%u song	%u dal
 %u songs	%u songs	%u dal
 Also Appears On…	Also Appears On…	Más albumokon is szerepel…
+Favourites	Favourites	Kedvencek
 All albums	All albums	Összes album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Borítók előkészítése… %d/%d
 Update Library first	Update Library first	Előbb frissítse a könyvtárat
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Dalok folytatása: Ki
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Ki
-Mono Audio	Mono Audio	Mono hang
 Swap L/R	Swap L/R	B/J csere
+Mono Audio	Mono Audio	Mono hang
 Crossfade needs Gapless	Crossfade needs Gapless	Az átúsztatáshoz szünetmentes lejátszás kell
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Tárcsa érzékenysége
 Crossfade	Crossfade	Átúsztatás
 Disc %d	Disc %d	%d. lemez
 Measuring song lengths…	Measuring song lengths…	Dalok hosszának mérése…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Pasziánsz
-Snake	Snake	Snake
-Paused	Paused	Szünet
-Continue	Continue	Folytatás
-Welcome to Q2 Pod	Welcome to Q2 Pod	Üdvözli a Q2 Pod
-Get Started	Get Started	Kezdés
-Skip	Skip	Kihagyás
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Több nyelv letöltéséhez Wi-Fi szükséges
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Csatlakozzon Wi-Fi-hez, majd nyomja meg a Visszát
-Tips	Tips	Tippek
-Quit	Quit	Kilépés
-New best!	New best!	Új rekord!
-Game over	Game over	Vége a játéknak
-Centre: play again	Centre: play again	Közép: új játék
-Play/Pause: resume	Play/Pause: resume	Lejátszás/Szünet: folytatás
-New game?	New game?	Új játék?
-Centre: yes   Return: no	Centre: yes   Return: no	Közép: igen   Vissza: nem
-Solved!	Solved!	Megoldva!
-Play/Pause: new game	Play/Pause: new game	Lejátszás/Szünet: új játék
-Score	Score	Pontszám
-Best	Best	Rekord
-Level	Level	Szint
-Centre	Centre	Közép
-You win!	You win!	Nyert!
+Games	Games	Játékok
+No games	No games	Nincs játék
 Shuffle	Shuffle	Keverés
 Era	Era	Évtized
 Ratings	Ratings	Értékelések
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Hosszú dalok
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobble-feltöltés
 Tidal Downloads	Tidal Downloads	Tidal-letöltések
-Internet Radio	Internet Radio	Internetrádió
 Configuration	Configuration	Konfiguráció
-Restart to apply?	Restart to apply?	Újraindítja a módosításhoz?
-Restart	Restart	Újraindítás
 Couldn't copy the language	Couldn't copy the language	A nyelv másolása sikertelen
 Could not save to this card	Could not save to this card	Nem sikerült menteni erre a kártyára
 This code is no longer valid	This code is no longer valid	A kód már nem érvényes
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Még nincs keltezett album
 No songs over 10 minutes	No songs over 10 minutes	Nincs 10 percnél hosszabb dal
 Measuring songs… %d/%d	Measuring songs… %d/%d	Dalok mérése… %d/%d
 Measuring songs…	Measuring songs…	Dalok mérése…
+No albums	No albums	Nincs album
+No artists	No artists	Nincs előadó
+No composers	No composers	Nincs zeneszerző
+No genres	No genres	Nincs műfaj
+No %s folder on the card	No %s folder on the card	Nincs %s mappa a kártyán
 Full scan	Full scan	Teljes beolvasás
 Sunday	Sunday	vasárnap
 Monday	Monday	hétfő
@@ -619,183 +597,9 @@ MD	MD	MD
 slide to unlock	slide to unlock	csúsztassa a feloldáshoz
 Release to search	Release to search	Engedje el a kereséshez
 Pull to search	Pull to search	Húzza le a kereséshez
-Shut Down	Shut Down	Leállítás
-Sleep Timer	Sleep Timer	Alvásidőzítő
-Lock Screen	Lock Screen	Képernyőzár
-Accent	Accent	Kiemelőszín
-Everything	Everything	Minden
-Buttons only	Buttons only	Csak gombok
-Volume only	Volume only	Csak hangerő
-Wake: Single Press	Wake: Single Press	Ébresztés: Egy nyomás
-Wake: Double Press	Wake: Double Press	Ébresztés: Dupla nyomás
-Artist View: Grid	Artist View: Grid	Előadó nézet: Rács
-Artist View: Cover Flow	Artist View: Cover Flow	Előadó nézet: Cover Flow
-Artist View: List	Artist View: List	Előadó nézet: Lista
-Year Order: Newest First	Year Order: Newest First	Évek sorrendje: Legújabb elöl
-Year Order: Oldest First	Year Order: Oldest First	Évek sorrendje: Legrégebbi elöl
-Artists: Artist	Artists: Artist	Előadók: Előadó
-Artists: Album Artist	Artists: Album Artist	Előadók: Albumelőadó
-Resume on Connect: Off	Resume on Connect: Off	Folytatás csatlakozáskor: Ki
-Resume on Connect: On	Resume on Connect: On	Folytatás csatlakozáskor: Be
-Clock: Standard	Clock: Standard	Óra: Normál
-Clock: Large	Clock: Large	Óra: Nagy
-Artist Album Order: Year	Artist Album Order: Year	Előadó albumai: Év
-Artist Album Order: A–Z	Artist Album Order: A–Z	Előadó albumai: A–Z
-Volume Guard: Off	Volume Guard: Off	Hangerővédelem: Ki
-Volume Guard: On	Volume Guard: On	Hangerővédelem: Be
-Hold Return: Recent	Hold Return: Recent	Vissza hosszan: Nemrég játszott
-Hold Return: Home	Hold Return: Home	Vissza hosszan: Kezdőlap
-Standby Limit: Off	Standby Limit: Off	Készenléti korlát: Ki
-Standby Limit: %u h	Standby Limit: %u h	Készenléti korlát: %u ó
-Refresh Cover Flow	Refresh Cover Flow	Cover Flow frissítése
-Playlist View: List	Playlist View: List	Lejátszási listák nézete: Lista
-Playlist View: Cover Flow	Playlist View: Cover Flow	Lejátszási listák nézete: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Frissítési értesítések: Ki
-Update Notifications: On	Update Notifications: On	Frissítési értesítések: Be
-Album View: List	Album View: List	Albumnézet: Lista
-Album View: Grid	Album View: Grid	Albumnézet: Rács
-Charge Limit (%u%%)	Charge Limit (%u%%)	Töltési korlát (%u%%)
-Resume on Connect	Resume on Connect	Folytatás csatlakozáskor
-Volume Guard	Volume Guard	Hangerővédelem
-Control Device Volume	Control Device Volume	Eszköz hangerejének vezérlése
-Key Tone	Key Tone	Gombhang
-In-Vehicle Mode	In-Vehicle Mode	Autós mód
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Nagy albumborító
-Folder Album Cover	Folder Album Cover	Mappa albumborítója
-Fast Navigation	Fast Navigation	Gyors navigáció
-Scan Song Durations	Scan Song Durations	Dalok hosszának beolvasása
-Position Bar	Position Bar	Pozíciósáv
-Hide Streaming	Hide Streaming	Streaming elrejtése
-Hide Folder	Hide Folder	Mappa elrejtése
-Hide Apps	Hide Apps	Alkalmazások elrejtése
-Hide Games	Hide Games	Játékok elrejtése
-Hide App Store	Hide App Store	App Store elrejtése
-Hide Hi-Res	Hide Hi-Res	Hi-Res elrejtése
-Receive Audio	Receive Audio	Hang fogadása
-Log Failed Artwork	Log Failed Artwork	Borítóhibák naplózása
-Hide Duplicate Albums	Hide Duplicate Albums	Ismétlődő albumok elrejtése
-Hide Duplicate Songs	Hide Duplicate Songs	Ismétlődő dalok elrejtése
-Show Sample Rate	Show Sample Rate	Mintavételi frekvencia
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Ki
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Alacsony
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Közepes
-Crossfeed: High	Crossfeed: High	Crossfeed: Magas
-Split Artists	Split Artists	Előadók szétbontása
-Split Genres	Split Genres	Műfajok szétbontása
-Album Skip	Album Skip	Albumok átugrása
-Disc Headings	Disc Headings	Lemezfejlécek
-24-Hour	24-Hour	24 órás
-Auto Reconnect	Auto Reconnect	Automatikus újracsatlakozás
-Layout: Default	Layout: Default	Elrendezés: Alap
-Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
-Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
-Background: Plain	Background: Plain	Háttér: Egyszerű
-Background: Blurred Cover	Background: Blurred Cover	Háttér: Elmosódott
-Slider: Flat	Slider: Flat	Csúszka: Lapos
-Slider: Classic	Slider: Classic	Csúszka: Klasszikus
-Slider: Off	Slider: Off	Csúszka: Ki
-Classic Slider	Classic Slider	Klasszikus csúszka
-Shine	Shine	Csillogás
-Return Unlocks	Return Unlocks	Vissza feloldja a zárat
-Wheel Unlocks	Wheel Unlocks	Tárcsa feloldja a zárat
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	A Cover Flow legközelebb újraépíti a borítókat
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	A módosításhoz kapcsolja ki, majd be a Bluetooth funkciót
-Folder Root: %s	Folder Root: %s	Gyökérmappa: %s
-Folder Root: Card	Folder Root: Card	Gyökérmappa: Kártya
-Library & Folders	Library & Folders	Könyvtár és mappák
-Press Centre to Change Mode	Press Centre to Change Mode	Mód váltása a Közép gombbal
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Be- vagy kikapcsolás a Közép gombbal
-Press Centre When Finished	Press Centre When Finished	Kész – nyomja meg a Közép gombot
+Delete	Delete	Törlés
 OK to Disconnect	OK to Disconnect	Biztonságosan leválasztható
-Now Playing	Now Playing	Most szól
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Könyvtár frissítése
-Balance	Balance	Balansz
-Home: Split	Home: Split	Kezdőlap: Osztott
-Home: Full	Home: Full	Kezdőlap: Teljes
-Home: Carousel	Home: Carousel	Kezdőlap: Körhinta
-Battery: Icon	Battery: Icon	Akku: Ikon
-Battery: Percent	Battery: Percent	Akku: Százalék
-Battery: Icon + Percent	Battery: Icon + Percent	Akku: Ikon + százalék
-Battery: Percent Inside	Battery: Percent Inside	Akku: Százalék benne
-Light Mode: Off	Light Mode: Off	Világos mód: Ki
-Light Mode: On	Light Mode: On	Világos mód: Be
-Light Mode: Auto	Light Mode: Auto	Világos mód: Auto
-Accent: Card Theme	Accent: Card Theme	Kiemelőszín: Kártyatéma
-Battery: Card Theme	Battery: Card Theme	Akku: Kártyatéma
-Light Mode: Card Theme	Light Mode: Card Theme	Világos mód: Kártyatéma
-Accent: %s	Accent: %s	Kiemelőszín: %s
-Theme: %s	Theme: %s	Téma: %s
-Shortcut: None	Shortcut: None	Gyorsgomb: Nincs
-Shortcut: %s	Shortcut: %s	Gyorsgomb: %s
-Rounded Corners	Rounded Corners	Kerek sarkok
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Középre igazított lejátszó
-Click With Headphones	Click With Headphones	Kattintás fejhallgatóval
-Single Press Scrub	Single Press Scrub	Léptetés egy nyomással
-Time in Title	Time in Title	Idő a címsorban
-Set by the card theme	Set by the card theme	A kártyatéma állítja be
-Location	Location	Hely
-Unknown	Unknown	Ismeretlen
-Appearance	Appearance	Megjelenés
-Controls	Controls	Vezérlés
-Theme	Theme	Téma
-Hide	Hide	Elrejtés
-Shortcut	Shortcut	Gyorsgomb
-Startup Screen	Startup Screen	Indítóképernyő
-Boot to: %s	Boot to: %s	Indítás: %s
-Boot to: Rockbox	Boot to: Rockbox	Indítás: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Indítás: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	A Rockbox nincs a kártyán
-Could not save boot choice	Could not save boot choice	Az indítási választás nem menthető
-No albums	No albums	Nincs album
-No artists	No artists	Nincs előadó
-No composers	No composers	Nincs zeneszerző
-No genres	No genres	Nincs műfaj
-Chapter %d	Chapter %d	%d. fejezet
-Chapters	Chapters	Fejezetek
-Could not read chapters	Could not read chapters	A fejezetek nem olvashatók
-No embedded chapters	No embedded chapters	Nincs beágyazott fejezet
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Túl hosszú a fejezetek olvasásához a Q2-n
-Loading chapters…	Loading chapters…	Fejezetek betöltése…
-Spotify Cache: %s	Spotify Cache: %s	Spotify-gyorsítótár: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal-gyorsítótár: %s
-Erasing…	Erasing…	Törlés…
-Press again to erase login and cache	Press again to erase login and cache	Nyomja meg újra a bejelentkezés és a gyorsítótár törléséhez
-Erase Spotify Data	Erase Spotify Data	Spotify-adatok törlése
-Could not save setting	Could not save setting	A beállítás nem menthető
-Streaming stopped	Streaming stopped	Streaming leállítva
-Wait for the one in progress	Wait for the one in progress	Várja meg a folyamatban lévőt
-Stop Streaming Services	Stop Streaming Services	Streaming-szolgáltatások leállítása
-No %s folder on the card	No %s folder on the card	Nincs %s mappa a kártyán
-CFW. Version	CFW. Version	CFW-verzió
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pirula alakú sávok és lekerekített csempék
-Full-width bars in the accent colour	Full-width bars in the accent colour	Teljes szélességű sávok kiemelőszínnel
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-stílus: fényes sáv, kisebb sorok
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – lapos gyorsbeállítások és kérdések
-Hold Play/Pause	Hold Play/Pause	Tartsa nyomva a Lejátszás/Szünetet
-Options for a song, album or playlist.	Options for a song, album or playlist.	Dal, album vagy lejátszási lista műveletei.
-Hold Return	Hold Return	Tartsa nyomva a Vissza gombot
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Most szól nézet. Újra nyomva tartva visszalép.
-Hold the heart	Hold the heart	Tartsa nyomva a szívet
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Most szól: a dal értékelése 0–5 szívvel.
-Pull the Library list down	Pull the Library list down	Húzza le a Könyvtár listáját
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Keresés. Classic témákban válassza a Keresést.
-Swipe down from the top	Swipe down from the top	Húzzon lefelé a képernyő tetejéről
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Gyorsbeállítások. Ott Lejátszás/Szünet hosszan: hangerő.
-Push Centre two times	Push Centre two times	Nyomja meg kétszer a Közép gombot
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Kikapcsolja a kijelzőt. Most szól nézetben egyszer.
-Controls → Volume Guard	Controls → Volume Guard	Vezérlés → Hangerővédelem
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Kapcsolja be: zsebben egy érintés nem állít a hangerőn.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Koppintson a lakatra a gyorsbeállításokban
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Kikapcsolt kijelzőnél: gombok, hangerő vagy mindkettő zárolása.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Vezérlés → Ébresztés: Dupla nyomás
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Zsebben egy ütés nem kapcsolja be a kijelzőt.
-Hold Next or Previous	Hold Next or Previous	Tartsa nyomva a Következőt vagy az Előzőt
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Kikapcsolt kijelzőnél: előre-hátra a dalban.
-More Languages…	More Languages…	További nyelvek…
+Shut Down	Shut Down	Leállítás
 Automatic Uploads	Automatic Uploads	Automatikus feltöltés
 Update to %s	Update to %s	Frissítés: %s
 Latest firmware installed	Latest firmware installed	A legújabb firmware telepítve
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	A lista bet�
 Checked just now	Checked just now	Épp most ellenőrizve
 Checked %u min ago	Checked %u min ago	Ellenőrizve %u perce
 Checked %u h ago	Checked %u h ago	Ellenőrizve %u órája
+%d update	%d update	%d frissítés
+%d updates	%d updates	%d frissítés
 Waiting…	Waiting…	Várakozás…
 Press again to remove	Press again to remove	Nyomja meg újra az eltávolításhoz
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Bekapcsoláskor indul. Nyomja meg újra a telepítéshez
 %d app can be updated	%d app can be updated	%d alkalmazás frissíthető
 %d apps can be updated	%d apps can be updated	%d alkalmazás frissíthető
 All apps are up to date	All apps are up to date	Minden alkalmazás naprakész
 The download is not a usable app	The download is not a usable app	A letöltés nem használható alkalmazás
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	A Rockbox kész. Megtalálja a Kezdőlapon
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	A Rockbox-témák készen állnak a Rockbox témabeállításaiban
+Appearance	Appearance	Megjelenés
 %s is ready in %s	%s is ready in %s	%s kész: %s
 %s is ready	%s is ready	%s kész
 %s removed	%s removed	%s eltávolítva
 Spotify's login and cache erased	Spotify's login and cache erased	A Spotify-bejelentkezés és -gyorsítótár törölve
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s is települ, mert %s igényli
 Stopped checking for updates	Stopped checking for updates	A frissítések keresése leállt
+Wait for the one in progress	Wait for the one in progress	Várja meg a folyamatban lévőt
 Install Rockbox first	Install Rockbox first	Előbb telepítse a Rockboxot
 Themes	Themes	Témák
 Check for Updates	Check for Updates	Frissítések keresése
 Update All	Update All	Összes frissítése
+Location	Location	Hely
+Unknown	Unknown	Ismeretlen
 %d of %d	%d of %d	%d / %d
+Now Playing	Now Playing	Most szól
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albumdalszövegek
 LRCLIB stopped answering	LRCLIB stopped answering	A LRCLIB nem válaszol tovább
 Cancelled	Cancelled	Megszakítva
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Nincs mit alkalmazni
 Reset to defaults	Reset to defaults	Alapértékek visszaállítása
 Enabled	Enabled	Engedélyezve
 EQ per Output	EQ per Output	EQ kimenetenként
+Centre	Centre	Közép
+Balance	Balance	Balansz
 Preamp	Preamp	Preamp
 Presets	Presets	Előbeállítások
 Band	Band	Sáv
@@ -963,11 +775,6 @@ Low	Low	Mély
 Mid	Mid	Közép
 High	High	Magas
 Simple	Simple	Egyszerű
-No photos	No photos	Nincs fotó
-All Photos	All Photos	Összes fotó
-Photos	Photos	Fotók
-Can't open this photo	Can't open this photo	Ez a fotó nem nyitható meg
-%d of %d  %s	%d of %d  %s	%d / %d  %s
 Could not save folder speed	Could not save folder speed	A mappa sebessége nem menthető
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Túl hosszú a Q2-n való lejátszáshoz: bontsa részekre
 Press again to restart	Press again to restart	Nyomja meg újra az újraindításhoz
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Eltávolítás a lejátszási listár�
 Search: %s	Search: %s	Keresés: %s
 No songs match	No songs match	Nincs egyező dal
 Search for more songs	Search for more songs	További dalok keresése
+Too many songs to add	Too many songs to add	Túl sok dal a hozzáadáshoz
+Saved as %s	Saved as %s	Mentve %s néven
 Delete Playlist?	Delete Playlist?	Törli a lejátszási listát?
-Delete	Delete	Törlés
 Playlist deleted	Playlist deleted	Lejátszási lista törölve
 Could not delete playlist	Could not delete playlist	A lejátszási lista nem törölhető
 Delete Playlist	Delete Playlist	Lejátszási lista törlése
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Lejátszási listák kijelölése…
 Import Playlists	Import Playlists	Lejátszási listák importálása
 Export	Export	Exportálás
 No other group	No other group	Nincs másik csoport
-Too many songs to add	Too many songs to add	Túl sok dal a hozzáadáshoz
-Saved as %s	Saved as %s	Mentve %s néven
+No songs yet	No songs yet	Még nincs dal
 Folder not found	Folder not found	A mappa nem található
 All Songs	All Songs	Összes dal
 Songs in Album	Songs in Album	Az album dalai
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Következő mappa
 Previous Folder	Previous Folder	Előző mappa
 Wheel: Volume	Wheel: Volume	Tárcsa: Hangerő
 Wheel: Brightness	Wheel: Brightness	Tárcsa: Fényerő
-Could not save Favourites	Could not save Favourites	A kedvencek nem menthetők
-Added to Favourites	Added to Favourites	Hozzáadva a kedvencekhez
-Removed from Favourites	Removed from Favourites	Eltávolítva a kedvencek közül
-Stopped	Stopped	Leállítva
-Can't play: %s	Can't play: %s	Nem játszható le: %s
-Can't play this station	Can't play this station	Az adó nem játszható le
-Connecting…	Connecting…	Csatlakozás…
-Search is too long	Search is too long	A keresés túl hosszú
-Search stations	Search stations	Adók keresése
-Favourites	Favourites	Kedvencek
-Featured	Featured	Kiemelt
-Top Stations	Top Stations	Legnépszerűbb adók
-By Country	By Country	Ország szerint
-By Genre	By Genre	Műfaj szerint
-Countries	Countries	Országok
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Csatlakozás Wi-Fi-hez…
-Directory unavailable	Directory unavailable	A jegyzék nem érhető el
-No Wi-Fi	No Wi-Fi	Nincs Wi-Fi
-No stations	No stations	Nincs adó
-No favourites	No favourites	Nincs kedvenc
 Rating not saved	Rating not saved	Az értékelés nincs mentve
 Ratings are full	Ratings are full	Az értékelések megteltek
 Favourite not sent to the app	Favourite not sent to the app	A kedvenc nem lett elküldve az alkalmazásnak
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Legjobbra értékelt
 Loved	Loved	Kedvelt
 All Rated	All Rated	Összes értékelt
 Disliked	Disliked	Nem kedvelt
-No songs yet	No songs yet	Még nincs dal
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Értékeléshez tartsa nyomva a szívet a Most játszott képernyőn
 No rated albums yet	No rated albums yet	Még nincs értékelt album
 No rated artists yet	No rated artists yet	Még nincs értékelt előadó
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nem sikerült módos
 Uploading scrobbles	Uploading scrobbles	Scrobble-ök feltöltése
 Already uploading	Already uploading	Már folyamatban van a feltöltés
 Upload failed	Upload failed	A feltöltés sikertelen
+Press Centre to Change Mode	Press Centre to Change Mode	Mód váltása a Közép gombbal
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Be- vagy kikapcsolás a Közép gombbal
+Press Centre When Finished	Press Centre When Finished	Kész – nyomja meg a Közép gombot
+Sleep Timer	Sleep Timer	Alvásidőzítő
+Lock Screen	Lock Screen	Képernyőzár
+Accent	Accent	Kiemelőszín
+Everything	Everything	Minden
+Buttons only	Buttons only	Csak gombok
+Volume only	Volume only	Csak hangerő
+Charge Limit (%u%%)	Charge Limit (%u%%)	Töltési korlát (%u%%)
+Wake: Single Press	Wake: Single Press	Ébresztés: Egy nyomás
+Wake: Double Press	Wake: Double Press	Ébresztés: Dupla nyomás
+Artist View: Grid	Artist View: Grid	Előadó nézet: Rács
+Artist View: Cover Flow	Artist View: Cover Flow	Előadó nézet: Cover Flow
+Artist View: List	Artist View: List	Előadó nézet: Lista
+Year Order: Newest First	Year Order: Newest First	Évek sorrendje: Legújabb elöl
+Year Order: Oldest First	Year Order: Oldest First	Évek sorrendje: Legrégebbi elöl
+Artists: Artist	Artists: Artist	Előadók: Előadó
+Artists: Album Artist	Artists: Album Artist	Előadók: Albumelőadó
+Resume on Connect	Resume on Connect	Folytatás csatlakozáskor
+Clock: Standard	Clock: Standard	Óra: Normál
+Clock: Large	Clock: Large	Óra: Nagy
+Artist Album Order: Year	Artist Album Order: Year	Előadó albumai: Év
+Artist Album Order: A–Z	Artist Album Order: A–Z	Előadó albumai: A–Z
+Volume Guard	Volume Guard	Hangerővédelem
+Hold Return: Recent	Hold Return: Recent	Vissza hosszan: Nemrég játszott
+Hold Return: Home	Hold Return: Home	Vissza hosszan: Kezdőlap
+Standby Limit: Off	Standby Limit: Off	Készenléti korlát: Ki
+Standby Limit: %u h	Standby Limit: %u h	Készenléti korlát: %u ó
+Control Device Volume	Control Device Volume	Eszköz hangerejének vezérlése
+Refresh Cover Flow	Refresh Cover Flow	Cover Flow frissítése
+Key Tone	Key Tone	Gombhang
+In-Vehicle Mode	In-Vehicle Mode	Autós mód
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Nagy albumborító
+Folder Album Cover	Folder Album Cover	Mappa albumborítója
+Fast Navigation	Fast Navigation	Gyors navigáció
+Playlist View: List	Playlist View: List	Lejátszási listák nézete: Lista
+Playlist View: Cover Flow	Playlist View: Cover Flow	Lejátszási listák nézete: Cover Flow
+Scan Song Durations	Scan Song Durations	Dalok hosszának beolvasása
+Position Bar	Position Bar	Pozíciósáv
+Hide Streaming	Hide Streaming	Streaming elrejtése
+Hide Folder	Hide Folder	Mappa elrejtése
+Update Notifications: Off	Update Notifications: Off	Frissítési értesítések: Ki
+Update Notifications: On	Update Notifications: On	Frissítési értesítések: Be
+Album View: List	Album View: List	Albumnézet: Lista
+Album View: Grid	Album View: Grid	Albumnézet: Rács
+Hide Apps	Hide Apps	Alkalmazások elrejtése
+Hide Games	Hide Games	Játékok elrejtése
+Hide App Store	Hide App Store	App Store elrejtése
+Hide Hi-Res	Hide Hi-Res	Hi-Res elrejtése
+Receive Audio	Receive Audio	Hang fogadása
+Log Failed Artwork	Log Failed Artwork	Borítóhibák naplózása
+Hide Duplicate Albums	Hide Duplicate Albums	Ismétlődő albumok elrejtése
+Hide Duplicate Songs	Hide Duplicate Songs	Ismétlődő dalok elrejtése
+Layout: Default	Layout: Default	Elrendezés: Alap
+Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
+Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
+Background: Plain	Background: Plain	Háttér: Egyszerű
+Background: Blurred Cover	Background: Blurred Cover	Háttér: Elmosódott
+Slider: Flat	Slider: Flat	Csúszka: Lapos
+Slider: Classic	Slider: Classic	Csúszka: Klasszikus
+Slider: Off	Slider: Off	Csúszka: Ki
+Return Unlocks	Return Unlocks	Vissza feloldja a zárat
+Wheel Unlocks	Wheel Unlocks	Tárcsa feloldja a zárat
+Show Sample Rate	Show Sample Rate	Mintavételi frekvencia
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Ki
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Alacsony
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Közepes
+Crossfeed: High	Crossfeed: High	Crossfeed: Magas
+Split Artists	Split Artists	Előadók szétbontása
+Split Genres	Split Genres	Műfajok szétbontása
+Album Skip	Album Skip	Albumok átugrása
+Disc Headings	Disc Headings	Lemezfejlécek
+24-Hour	24-Hour	24 órás
+Auto Reconnect	Auto Reconnect	Automatikus újracsatlakozás
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	A Cover Flow legközelebb újraépíti a borítókat
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	A módosításhoz kapcsolja ki, majd be a Bluetooth funkciót
+Folder Root: %s	Folder Root: %s	Gyökérmappa: %s
+Folder Root: Card	Folder Root: Card	Gyökérmappa: Kártya
+Library & Folders	Library & Folders	Könyvtár és mappák
+Home: Split	Home: Split	Kezdőlap: Osztott
+Home: Full	Home: Full	Kezdőlap: Teljes
+Home: Carousel	Home: Carousel	Kezdőlap: Körhinta
+Battery: Icon	Battery: Icon	Akku: Ikon
+Battery: Percent	Battery: Percent	Akku: Százalék
+Battery: Icon + Percent	Battery: Icon + Percent	Akku: Ikon + százalék
+Battery: Percent Inside	Battery: Percent Inside	Akku: Százalék benne
+Light Mode: Off	Light Mode: Off	Világos mód: Ki
+Light Mode: On	Light Mode: On	Világos mód: Be
+Light Mode: Auto	Light Mode: Auto	Világos mód: Auto
+Accent: Card Theme	Accent: Card Theme	Kiemelőszín: Kártyatéma
+Battery: Card Theme	Battery: Card Theme	Akku: Kártyatéma
+Light Mode: Card Theme	Light Mode: Card Theme	Világos mód: Kártyatéma
+Accent: %s	Accent: %s	Kiemelőszín: %s
+Theme: %s	Theme: %s	Téma: %s
+Shortcut: None	Shortcut: None	Gyorsgomb: Nincs
+Shortcut: %s	Shortcut: %s	Gyorsgomb: %s
+Rounded Corners	Rounded Corners	Kerek sarkok
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Középre igazított lejátszó
+Click With Headphones	Click With Headphones	Kattintás fejhallgatóval
+Single Press Scrub	Single Press Scrub	Léptetés egy nyomással
+Time in Title	Time in Title	Idő a címsorban
+Set by the card theme	Set by the card theme	A kártyatéma állítja be
+Restart to apply?	Restart to apply?	Újraindítja a módosításhoz?
+Restart	Restart	Újraindítás
+Controls	Controls	Vezérlés
+Theme	Theme	Téma
+Hide	Hide	Elrejtés
+Shortcut	Shortcut	Gyorsgomb
+Startup Screen	Startup Screen	Indítóképernyő
+Boot to: %s	Boot to: %s	Indítás: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Indítás: Q2 Pod
+Could not save boot choice	Could not save boot choice	Az indítási választás nem menthető
+Tips	Tips	Tippek
+Spotify Cache: %s	Spotify Cache: %s	Spotify-gyorsítótár: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal-gyorsítótár: %s
+Erasing…	Erasing…	Törlés…
+Press again to erase login and cache	Press again to erase login and cache	Nyomja meg újra a bejelentkezés és a gyorsítótár törléséhez
+Erase Spotify Data	Erase Spotify Data	Spotify-adatok törlése
+Could not save setting	Could not save setting	A beállítás nem menthető
+Streaming stopped	Streaming stopped	Streaming leállítva
+Stop Streaming Services	Stop Streaming Services	Streaming-szolgáltatások leállítása
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Köszönet a Shanling cégnek, a Shanling szoftvercsapatának és Frankie-nek a Q2-ért, valamint a firmware-ért és az alapért, amelyre a Q2 Pod épül.
+Code	Code	Programkód
+Apps and games	Apps and games	Alkalmazások és játékok
+Credits	Credits	Közreműködők
+CFW. Version	CFW. Version	CFW-verzió
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pirula alakú sávok és lekerekített csempék
+Full-width bars in the accent colour	Full-width bars in the accent colour	Teljes szélességű sávok kiemelőszínnel
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-stílus: fényes sáv, kisebb sorok
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – lapos gyorsbeállítások és kérdések
+Hold Play/Pause	Hold Play/Pause	Tartsa nyomva a Lejátszás/Szünetet
+Options for a song, album or playlist.	Options for a song, album or playlist.	Dal, album vagy lejátszási lista műveletei.
+Hold Return	Hold Return	Tartsa nyomva a Vissza gombot
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Most szól nézet. Újra nyomva tartva visszalép.
+Hold the heart	Hold the heart	Tartsa nyomva a szívet
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Most szól: a dal értékelése 0–5 szívvel.
+Pull the Library list down	Pull the Library list down	Húzza le a Könyvtár listáját
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Keresés. Classic témákban válassza a Keresést.
+Swipe down from the top	Swipe down from the top	Húzzon lefelé a képernyő tetejéről
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Gyorsbeállítások. Ott Lejátszás/Szünet hosszan: hangerő.
+Push Centre two times	Push Centre two times	Nyomja meg kétszer a Közép gombot
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Kikapcsolja a kijelzőt. Most szól nézetben egyszer.
+Controls → Volume Guard	Controls → Volume Guard	Vezérlés → Hangerővédelem
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Kapcsolja be: zsebben egy érintés nem állít a hangerőn.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Koppintson a lakatra a gyorsbeállításokban
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Kikapcsolt kijelzőnél: gombok, hangerő vagy mindkettő zárolása.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Vezérlés → Ébresztés: Dupla nyomás
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Zsebben egy ütés nem kapcsolja be a kijelzőt.
+Hold Next or Previous	Hold Next or Previous	Tartsa nyomva a Következőt vagy az Előzőt
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Kikapcsolt kijelzőnél: előre-hátra a dalban.
+Connecting…	Connecting…	Csatlakozás…
+More Languages…	More Languages…	További nyelvek…
+Continue	Continue	Folytatás
+Welcome to Q2 Pod	Welcome to Q2 Pod	Üdvözli a Q2 Pod
+Get Started	Get Started	Kezdés
+Skip	Skip	Kihagyás
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Több nyelv letöltéséhez Wi-Fi szükséges
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Csatlakozzon Wi-Fi-hez, majd nyomja meg a Visszát
 Sleep Timer: %d min	Sleep Timer: %d min	Alvásidőzítő: %d perc
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Alvásidőzítő: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Csatlakozás Wi-Fi-hez…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Előbb csatlakozzon Wi-Fi-hez
+Nothing playing	Nothing playing	Nincs lejátszás
 Waiting for Spotify	Waiting for Spotify	Várakozás a Spotifyra
 Spotify isn't on the card	Spotify isn't on the card	A Spotify nincs a kártyán
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	A hozzáadáshoz lásd a Q2 Pod útmutatóját
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Lépjen vissza, és próbálja újra
 Starting playback	Starting playback	Lejátszás indítása
 Update Spotify on the card	Update Spotify on the card	Frissítse a Spotifyt a kártyán
 See the Q2 Pod guide	See the Q2 Pod guide	Lásd a Q2 Pod útmutatóját
-Nothing playing	Nothing playing	Nincs lejátszás
 Choose music in Spotify	Choose music in Spotify	Válasszon zenét a Spotifyban
 Liked Songs	Liked Songs	Kedvelt dalok
 Queue	Queue	Várólista
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Nincs elég hely az indítóanimációhoz
 Preparing startup animation	Preparing startup animation	Indítóanimáció előkészítése
 Default	Default	Alap
+Stopped	Stopped	Leállítva
+Can't play: %s	Can't play: %s	Nem játszható le: %s
+Can't play this station	Can't play this station	Az adó nem játszható le
+EQ	EQ	EQ
+Update Library	Update Library	Könyvtár frissítése
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Kikapcsolt Q2 esetén a töltési korlát nem érvényesül.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Engedélyezi az automatikus kikapcsolást?
+Accept	Accept	Elfogadás
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	A készenlét után a Q2 lefagyhat.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Használja inkább az automatikus kikapcsolást. Engedélyezi a készenlétet?
 15min	15min	15 perc
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 perc
 45min	45min	45 perc
 1h	1h	1 ó
-Accept	Accept	Elfogadás
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Az indítólogó JPEG legyen, 320x375
 Could not save boot logo	Could not save boot logo	Az indítólogó nem menthető
 Accent: Graphite	Accent: Graphite	Kiemelőszín: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Kiemelőszín: Szilva
 Accent: Ivory	Accent: Ivory	Kiemelőszín: Elefántcsont
 Accent: Green	Accent: Green	Kiemelőszín: Zöld
 Accent: Pink	Accent: Pink	Kiemelőszín: Rózsaszín
-Favorites	Favorites	Kedvencek
 Rated Albums	Rated Albums	Értékelt albumok
 Podcasts	Podcasts	Podcastok
 Audiobooks	Audiobooks	Hangoskönyvek
@@ -1206,8 +1158,6 @@ None	None	Nincs
 Rated Artists	Rated Artists	Értékelt előadók
 %s is not on the card	%s is not on the card	A(z) %s nincs a kártyán
 Card Theme	Card Theme	Kártyatéma
-Groovebox can't start from the card	Groovebox can't start from the card	A Groovebox nem indítható a kártyáról
-Groovebox is not on the card	Groovebox is not on the card	A Groovebox nincs a kártyán
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Előbb játsszon le egy Tidal-albumot vagy lejátszási listát
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Letöltés: %u / %u. Nyomja meg a leállításhoz
 Download Playing Songs	Download Playing Songs	Játszott dalok letöltése
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Könyvtár a Kezdőlapon
 Row Preview	Row Preview	Sorelőnézet
 Row Art	Row Art	Sorborító
 Classic Blue	Classic Blue	Klasszikus kék
+msg_actionnotsupport	Non-local songs,not currently supported	A nem helyi dalok jelenleg nem támogatottak
+msg_lowarn	Line Out sets max volume,continue?	A Line Out maximális hangerőt állít be. Folytatja?
+msg_no_storage	Storage is full.Some songs couldn't be added.	A tároló megtelt. Néhány dal nem adható hozzá.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Fejhallgató nélkül a lejátszás le van tiltva. Csatlakoztasson fejhallgatót.
+playset_noplay	Require Output (Beta)	Kimenet szükséges (béta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Pasziánsz
+Snake	Snake	Snake
+Paused	Paused	Szünet
+Quit	Quit	Kilépés
+New best!	New best!	Új rekord!
+Game over	Game over	Vége a játéknak
+Centre: play again	Centre: play again	Közép: új játék
+Play/Pause: resume	Play/Pause: resume	Lejátszás/Szünet: folytatás
+New game?	New game?	Új játék?
+Centre: yes   Return: no	Centre: yes   Return: no	Közép: igen   Vissza: nem
+Solved!	Solved!	Megoldva!
+Play/Pause: new game	Play/Pause: new game	Lejátszás/Szünet: új játék
+Score	Score	Pontszám
+Best	Best	Rekord
+Level	Level	Szint
+You win!	You win!	Nyert!
+Internet Radio	Internet Radio	Internetrádió
+Resume on Connect: Off	Resume on Connect: Off	Folytatás csatlakozáskor: Ki
+Resume on Connect: On	Resume on Connect: On	Folytatás csatlakozáskor: Be
+Volume Guard: Off	Volume Guard: Off	Hangerővédelem: Ki
+Volume Guard: On	Volume Guard: On	Hangerővédelem: Be
+Classic Slider	Classic Slider	Klasszikus csúszka
+Shine	Shine	Csillogás
+Boot to: Rockbox	Boot to: Rockbox	Indítás: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	A Rockbox nincs a kártyán
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Bekapcsoláskor indul. Nyomja meg újra a telepítéshez
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	A Rockbox kész. Megtalálja a Kezdőlapon
+No photos	No photos	Nincs fotó
+All Photos	All Photos	Összes fotó
+Photos	Photos	Fotók
+Can't open this photo	Can't open this photo	Ez a fotó nem nyitható meg
+%d of %d  %s	%d of %d  %s	%d / %d  %s
+Could not save Favourites	Could not save Favourites	A kedvencek nem menthetők
+Added to Favourites	Added to Favourites	Hozzáadva a kedvencekhez
+Removed from Favourites	Removed from Favourites	Eltávolítva a kedvencek közül
+Search stations	Search stations	Adók keresése
+Featured	Featured	Kiemelt
+Top Stations	Top Stations	Legnépszerűbb adók
+By Country	By Country	Ország szerint
+By Genre	By Genre	Műfaj szerint
+Countries	Countries	Országok
+Directory unavailable	Directory unavailable	A jegyzék nem érhető el
+No Wi-Fi	No Wi-Fi	Nincs Wi-Fi
+No stations	No stations	Nincs adó
+No favourites	No favourites	Nincs kedvenc
+Favorites	Favorites	Kedvencek
+Groovebox can't start from the card	Groovebox can't start from the card	A Groovebox nem indítható a kártyáról
+Groovebox is not on the card	Groovebox is not on the card	A Groovebox nincs a kártyán

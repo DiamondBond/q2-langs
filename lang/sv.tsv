@@ -114,7 +114,6 @@ memplay_location	Location	Plats
 memplay_off	Off	Av
 memplay_track	Track	Spår
 msg_actionnotsupport	Non-local songs, not currently supported	Icke-lokala låtar stöds inte just nu
-msg_actionnotsupport	Non-local songs,not currently supported	Icke-lokala låtar stöds inte just nu
 msg_actionscan	Scan music?	Söka igenom musiken?
 msg_add_task	Please enter the URL of the file you want to download	Ange webbadressen till filen du vill ladda ned
 msg_addfailed	Adding Failed	Det gick inte att lägga till
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Alla inställningar har
 msg_latestfw	Latest Fw. Installed	Senaste firmware är installerad
 msg_linkerror	WiFi Connection Error	Wi-Fi-anslutningsfel
 msg_lowarn	Line Out sets max volume, continue?	Line Out ställer in maxvolym. Fortsätta?
-msg_lowarn	Line Out sets max volume,continue?	Line Out ställer in maxvolym. Fortsätta?
 msg_lowpower	Low Battery	Lågt batteri
 msg_namenull	The name can't be empty	Namnet får inte vara tomt
 msg_netnameerr	Network Must Be Named	Nätverket måste ha ett namn
 msg_no	Cancel	Avbryt
 msg_no_storage	Storage is full. Some songs couldn't be added.	Lagringen är full. Vissa låtar kunde inte läggas till.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Uppspelning är inaktiverad utan hörlurar. Anslut hörlurar.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Lagringen är full. Vissa låtar kunde inte läggas till.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Uppspelning är inaktiverad utan hörlurar. Anslut hörlurar.
 msg_nosongs	No songs in this folder	Inga låtar i den här mappen
 msg_notalbuminfo	This file has no Album data	Filen saknar albuminformation
 msg_notfile	File Not Found	Filen hittades inte
@@ -262,7 +258,6 @@ playset_gain	Gain	Förstärkning
 playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Maxvolym
 playset_memplay	Memory Playback	Minnesuppspelning
-playset_noplay	Require Output (Beta)	Kräv utgång (beta)
 playset_noplay	Require Output	Kräv utgång
 playset_playmode	Play Mode	Uppspelningsläge
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Avbryt
 %s isn't running	%s isn't running	%s körs inte
 %s didn't answer	%s didn't answer	%s svarade inte
 Too long	Too long	För lång
+Search is too long	Search is too long	Sökningen är för lång
 %s stopped	%s stopped	%s har stoppats
 %s isn't on the card	%s isn't on the card	%s finns inte på kortet
 Apps	Apps	Appar
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Det gick inte att importera %s
 Playlists updated	Playlists updated	Spellistor uppdaterade
 No memory card	No memory card	Inget minneskort
-Games	Games	Spel
-No games	No games	Inga spel
-%d update	%d update	%d uppdatering
-%d updates	%d updates	%d uppdateringar
 INSTALL	INSTALL	INSTALLERA
 UPDATE	UPDATE	UPPDATERA
 INSTALLED	INSTALLED	INSTALLERAD
 AM	AM	fm
 PM	PM	em
-Jan	Jan	jan
-Feb	Feb	feb
-Mar	Mar	mar
-Apr	Apr	apr
-May	May	maj
-Jun	Jun	jun
-Jul	Jul	jul
-Aug	Aug	aug
-Sep	Sep	sep
-Oct	Oct	okt
-Nov	Nov	nov
-Dec	Dec	dec
 The card is in use over USB	The card is in use over USB	Kortet används via USB
 Storage unavailable	Storage unavailable	Lagringen är inte tillgänglig
 The card is full	The card is full	Kortet är fullt
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Korttemafilen kan inte användas
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Korttemat har sparats. Starta om för att använda det
 Could not save card theme	Could not save card theme	Det gick inte att spara korttemat
+Chapter %d	Chapter %d	Kapitel %d
+Chapters	Chapters	Kapitel
+Could not read chapters	Could not read chapters	Det gick inte att läsa kapitlen
+No embedded chapters	No embedded chapters	Inga inbäddade kapitel
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	För långt för att läsa kapitel på Q2
+Loading chapters…	Loading chapters…	Läser in kapitel…
 Done	Done	Klar
 space	space	mellanslag
 New Playlist	New Playlist	Ny spellista
@@ -481,6 +467,18 @@ Connected	Connected	Ansluten
 Eject before disconnecting	Eject before disconnecting	Mata ut innan du kopplar från
 %d:%02d AM	%d:%02d AM	%d:%02d fm
 %d:%02d PM	%d:%02d PM	%d:%02d em
+Jan	Jan	jan
+Feb	Feb	feb
+Mar	Mar	mar
+Apr	Apr	apr
+May	May	maj
+Jun	Jun	jun
+Jul	Jul	jul
+Aug	Aug	aug
+Sep	Sep	sep
+Oct	Oct	okt
+Nov	Nov	nov
+Dec	Dec	dec
 Save	Save	Spara
 Sort: Album	Sort: Album	Sortering: Album
 Sort: Artist	Sort: Artist	Sortering: Artist
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Sortering: År
 %u song	%u song	%u låt
 %u songs	%u songs	%u låtar
 Also Appears On…	Also Appears On…	Medverkar även på…
+Favourites	Favourites	Favoriter
 All albums	All albums	Alla album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Förbereder omslag… %d/%d
 Update Library first	Update Library first	Uppdatera biblioteket först
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Återuppta låtar: Av
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Av
-Mono Audio	Mono Audio	Monoljud
 Swap L/R	Swap L/R	Växla V/H
+Mono Audio	Mono Audio	Monoljud
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade kräver Gapless
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Hjulkänslighet
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Skiva %d
 Measuring song lengths…	Measuring song lengths…	Mäter låtlängder…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Patiens
-Snake	Snake	Snake
-Paused	Paused	Pausad
-Continue	Continue	Fortsätt
-Welcome to Q2 Pod	Welcome to Q2 Pod	Välkommen till Q2 Pod
-Get Started	Get Started	Kom igång
-Skip	Skip	Hoppa över
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi behövs för att ladda ned fler språk
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Välj Wi-Fi, anslut och tryck sedan på Tillbaka
-Tips	Tips	Tips
-Quit	Quit	Avsluta
-New best!	New best!	Nytt rekord!
-Game over	Game over	Spelet slut
-Centre: play again	Centre: play again	Mitten: spela igen
-Play/Pause: resume	Play/Pause: resume	Spela/Paus: fortsätt
-New game?	New game?	Nytt spel?
-Centre: yes   Return: no	Centre: yes   Return: no	Mitten: ja   Tillbaka: nej
-Solved!	Solved!	Löst!
-Play/Pause: new game	Play/Pause: new game	Spela/Paus: nytt spel
-Score	Score	Poäng
-Best	Best	Rekord
-Level	Level	Nivå
-Centre	Centre	Mitten
-You win!	You win!	Du vann!
+Games	Games	Spel
+No games	No games	Inga spel
 Shuffle	Shuffle	Blanda
 Era	Era	Årtionde
 Ratings	Ratings	Betyg
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Långa låtar
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Ladda upp scrobblar
 Tidal Downloads	Tidal Downloads	Tidal-nedladdningar
-Internet Radio	Internet Radio	Internetradio
 Configuration	Configuration	Konfiguration
-Restart to apply?	Restart to apply?	Starta om för att tillämpa?
-Restart	Restart	Starta om
 Couldn't copy the language	Couldn't copy the language	Det gick inte att kopiera språket
 Could not save to this card	Could not save to this card	Kunde inte spara på det här kortet
 This code is no longer valid	This code is no longer valid	Koden är inte längre giltig
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Inga daterade album än
 No songs over 10 minutes	No songs over 10 minutes	Inga låtar över 10 minuter
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mäter låtar… %d/%d
 Measuring songs…	Measuring songs…	Mäter låtar…
+No albums	No albums	Inga album
+No artists	No artists	Inga artister
+No composers	No composers	Inga kompositörer
+No genres	No genres	Inga genrer
+No %s folder on the card	No %s folder on the card	Ingen %s-mapp på kortet
 Full scan	Full scan	Fullständig genomsökning
 Sunday	Sunday	söndag
 Monday	Monday	måndag
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Dra för att låsa upp
 Release to search	Release to search	Släpp för att söka
 Pull to search	Pull to search	Dra för att söka
-Shut Down	Shut Down	Stäng av
-Sleep Timer	Sleep Timer	Insomningstimer
-Lock Screen	Lock Screen	Lås skärmen
-Accent	Accent	Accent
-Everything	Everything	Allt
-Buttons only	Buttons only	Bara knappar
-Volume only	Volume only	Bara volym
-Wake: Single Press	Wake: Single Press	Väck: Ett tryck
-Wake: Double Press	Wake: Double Press	Väck: Dubbeltryck
-Artist View: Grid	Artist View: Grid	Artistvy: Rutnät
-Artist View: Cover Flow	Artist View: Cover Flow	Artistvy: Cover Flow
-Artist View: List	Artist View: List	Artistvy: Lista
-Year Order: Newest First	Year Order: Newest First	Årsordning: Nyaste först
-Year Order: Oldest First	Year Order: Oldest First	Årsordning: Äldsta först
-Artists: Artist	Artists: Artist	Artister: Artist
-Artists: Album Artist	Artists: Album Artist	Artister: Albumartist
-Resume on Connect: Off	Resume on Connect: Off	Återuppta vid anslutning: Av
-Resume on Connect: On	Resume on Connect: On	Återuppta vid anslutning: På
-Clock: Standard	Clock: Standard	Klocka: Standard
-Clock: Large	Clock: Large	Klocka: Stor
-Artist Album Order: Year	Artist Album Order: Year	Artistens albumordning: År
-Artist Album Order: A–Z	Artist Album Order: A–Z	Artistens albumordning: A–Ö
-Volume Guard: Off	Volume Guard: Off	Volymskydd: Av
-Volume Guard: On	Volume Guard: On	Volymskydd: På
-Hold Return: Recent	Hold Return: Recent	Håll Tillbaka: Senast spelat
-Hold Return: Home	Hold Return: Home	Håll Tillbaka: Hem
-Standby Limit: Off	Standby Limit: Off	Standbygräns: Av
-Standby Limit: %u h	Standby Limit: %u h	Standbygräns: %u h
-Refresh Cover Flow	Refresh Cover Flow	Uppdatera Cover Flow
-Playlist View: List	Playlist View: List	Spellistvy: Lista
-Playlist View: Cover Flow	Playlist View: Cover Flow	Spellistvy: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Uppdateringsaviseringar: Av
-Update Notifications: On	Update Notifications: On	Uppdateringsaviseringar: På
-Album View: List	Album View: List	Albumvy: Lista
-Album View: Grid	Album View: Grid	Albumvy: Rutnät
-Charge Limit (%u%%)	Charge Limit (%u%%)	Laddningsgräns (%u%%)
-Resume on Connect	Resume on Connect	Återuppta vid anslutning
-Volume Guard	Volume Guard	Volymskydd
-Control Device Volume	Control Device Volume	Styr enhetens volym
-Key Tone	Key Tone	Knappljud
-In-Vehicle Mode	In-Vehicle Mode	Billäge
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Förstorat albumomslag
-Folder Album Cover	Folder Album Cover	Mappomslag
-Fast Navigation	Fast Navigation	Snabbnavigering
-Scan Song Durations	Scan Song Durations	Mät låtlängder
-Position Bar	Position Bar	Positionsfält
-Hide Streaming	Hide Streaming	Dölj Streaming
-Hide Folder	Hide Folder	Dölj Mapp
-Hide Apps	Hide Apps	Dölj Appar
-Hide Games	Hide Games	Dölj Spel
-Hide App Store	Hide App Store	Dölj App Store
-Hide Hi-Res	Hide Hi-Res	Dölj Hi-Res
-Receive Audio	Receive Audio	Ta emot ljud
-Log Failed Artwork	Log Failed Artwork	Logga misslyckade omslag
-Hide Duplicate Albums	Hide Duplicate Albums	Dölj dubbletter av album
-Hide Duplicate Songs	Hide Duplicate Songs	Dölj dubbletter av låtar
-Show Sample Rate	Show Sample Rate	Samplingsfrekvens
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Av
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Låg
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Medel
-Crossfeed: High	Crossfeed: High	Crossfeed: Hög
-Split Artists	Split Artists	Dela upp artister
-Split Genres	Split Genres	Dela upp genrer
-Album Skip	Album Skip	Hoppa över album
-Disc Headings	Disc Headings	Skivrubriker
-24-Hour	24-Hour	24-timmars
-Auto Reconnect	Auto Reconnect	Automatisk återanslutning
-Layout: Default	Layout: Default	Upplägg: Standard
-Layout: At a Glance	Layout: At a Glance	Upplägg: Översikt
-Background: Cover Colour	Background: Cover Colour	Bakgrund: Omslagsfärg
-Background: Plain	Background: Plain	Bakgrund: Enkel
-Background: Blurred Cover	Background: Blurred Cover	Bakgrund: Suddig
-Slider: Flat	Slider: Flat	Reglage: Platt
-Slider: Classic	Slider: Classic	Reglage: Classic
-Slider: Off	Slider: Off	Reglage: Av
-Classic Slider	Classic Slider	Classic-reglage
-Shine	Shine	Glans
-Return Unlocks	Return Unlocks	Tillbaka låser upp
-Wheel Unlocks	Wheel Unlocks	Hjul låser upp
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bygger om omslagen nästa gång
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Stäng av och slå på Bluetooth för att tillämpa
-Folder Root: %s	Folder Root: %s	Rotmapp: %s
-Folder Root: Card	Folder Root: Card	Rotmapp: Kort
-Library & Folders	Library & Folders	Bibliotek och mappar
-Press Centre to Change Mode	Press Centre to Change Mode	Tryck på Mitten för att byta läge
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Tryck på Mitten för att slå på eller av
-Press Centre When Finished	Press Centre When Finished	Tryck på Mitten när du är klar
+Delete	Delete	Ta bort
 OK to Disconnect	OK to Disconnect	OK att koppla från
-Now Playing	Now Playing	Nu spelas
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Uppdatera biblioteket
-Balance	Balance	Balans
-Home: Split	Home: Split	Hem: Delat
-Home: Full	Home: Full	Hem: Helskärm
-Home: Carousel	Home: Carousel	Hem: Karusell
-Battery: Icon	Battery: Icon	Batteri: Ikon
-Battery: Percent	Battery: Percent	Batteri: Procent
-Battery: Icon + Percent	Battery: Icon + Percent	Batteri: Ikon + procent
-Battery: Percent Inside	Battery: Percent Inside	Batteri: Procent i ikonen
-Light Mode: Off	Light Mode: Off	Ljust läge: Av
-Light Mode: On	Light Mode: On	Ljust läge: På
-Light Mode: Auto	Light Mode: Auto	Ljust läge: Auto
-Accent: Card Theme	Accent: Card Theme	Accent: Korttema
-Battery: Card Theme	Battery: Card Theme	Batteri: Korttema
-Light Mode: Card Theme	Light Mode: Card Theme	Ljust läge: Korttema
-Accent: %s	Accent: %s	Accent: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Genväg: Ingen
-Shortcut: %s	Shortcut: %s	Genväg: %s
-Rounded Corners	Rounded Corners	Rundade hörn
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Centrerad Nu spelas
-Click With Headphones	Click With Headphones	Klick med hörlurar
-Single Press Scrub	Single Press Scrub	Spola med ett tryck
-Time in Title	Time in Title	Tid i titeln
-Set by the card theme	Set by the card theme	Bestäms av korttemat
-Location	Location	Plats
-Unknown	Unknown	Okänd
-Appearance	Appearance	Utseende
-Controls	Controls	Kontroller
-Theme	Theme	Tema
-Hide	Hide	Dölj
-Shortcut	Shortcut	Genväg
-Startup Screen	Startup Screen	Uppstartsskärm
-Boot to: %s	Boot to: %s	Starta i: %s
-Boot to: Rockbox	Boot to: Rockbox	Starta i: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Starta i: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox finns inte på kortet
-Could not save boot choice	Could not save boot choice	Det gick inte att spara startvalet
-No albums	No albums	Inga album
-No artists	No artists	Inga artister
-No composers	No composers	Inga kompositörer
-No genres	No genres	Inga genrer
-Chapter %d	Chapter %d	Kapitel %d
-Chapters	Chapters	Kapitel
-Could not read chapters	Could not read chapters	Det gick inte att läsa kapitlen
-No embedded chapters	No embedded chapters	Inga inbäddade kapitel
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	För långt för att läsa kapitel på Q2
-Loading chapters…	Loading chapters…	Läser in kapitel…
-Spotify Cache: %s	Spotify Cache: %s	Spotify-cache: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal-cache: %s
-Erasing…	Erasing…	Raderar…
-Press again to erase login and cache	Press again to erase login and cache	Tryck igen för att radera inloggning och cache
-Erase Spotify Data	Erase Spotify Data	Radera Spotify-data
-Could not save setting	Could not save setting	Det gick inte att spara inställningen
-Streaming stopped	Streaming stopped	Streaming stoppad
-Wait for the one in progress	Wait for the one in progress	Vänta på den som pågår
-Stop Streaming Services	Stop Streaming Services	Stoppa streamingtjänster
-No %s folder on the card	No %s folder on the card	Ingen %s-mapp på kortet
-CFW. Version	CFW. Version	CFW-version
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pillerformade fält och rundade rutor
-Full-width bars in the accent colour	Full-width bars in the accent colour	Fält i full bredd i accentfärgen
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-utseendet: ett blankt fält, mindre rader
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, platta snabbinställningar och frågor
-Hold Play/Pause	Hold Play/Pause	Håll Spela/Paus
-Options for a song, album or playlist.	Options for a song, album or playlist.	Alternativ för en låt, ett album eller en spellista.
-Hold Return	Hold Return	Håll Tillbaka
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Öppnar Nu spelas. Håll igen för att gå tillbaka.
-Hold the heart	Hold the heart	Håll hjärtat
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	I Nu spelas: betygsätt låten, 0 till 5 hjärtan.
-Pull the Library list down	Pull the Library list down	Dra ned listan i Bibliotek
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Sök. I Classic-temana väljer du Sök.
-Swipe down from the top	Swipe down from the top	Svep nedåt från överkanten
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Snabbinställningar. Håll Spela/Paus där: volym.
-Push Centre two times	Push Centre two times	Tryck två gånger på Mitten
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Skärmen släcks. Tryck en gång i Nu spelas.
-Controls → Volume Guard	Controls → Volume Guard	Kontroller → Volymskydd
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Slå på: beröring i fickan ändrar inte volymen.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tryck på låset i snabbinställningar
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Skärm av: lås knapparna, volymen eller båda.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Kontroller → Väck: Dubbeltryck
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	En stöt i fickan tänder inte skärmen.
-Hold Next or Previous	Hold Next or Previous	Håll Nästa eller Föregående
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Skärm av: spola framåt eller bakåt i låten.
-More Languages…	More Languages…	Fler språk…
+Shut Down	Shut Down	Stäng av
 Automatic Uploads	Automatic Uploads	Ladda upp automatiskt
 Update to %s	Update to %s	Uppdatera till %s
 Latest firmware installed	Latest firmware installed	Senaste firmware är installerad
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Anslut till 
 Checked just now	Checked just now	Kontrollerad nyss
 Checked %u min ago	Checked %u min ago	Kontrollerad för %u min sedan
 Checked %u h ago	Checked %u h ago	Kontrollerad för %u h sedan
+%d update	%d update	%d uppdatering
+%d updates	%d updates	%d uppdateringar
 Waiting…	Waiting…	Väntar…
 Press again to remove	Press again to remove	Tryck igen för att ta bort
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Startar vid uppstart. Tryck igen för att installera
 %d app can be updated	%d app can be updated	%d app kan uppdateras
 %d apps can be updated	%d apps can be updated	%d appar kan uppdateras
 All apps are up to date	All apps are up to date	Alla appar är uppdaterade
 The download is not a usable app	The download is not a usable app	Nedladdningen är ingen användbar app
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox är klart. Hitta det på Hem
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox-teman finns i Rockboxs temainställningar
+Appearance	Appearance	Utseende
 %s is ready in %s	%s is ready in %s	%s finns nu i %s
 %s is ready	%s is ready	%s är klar
 %s removed	%s removed	%s har tagits bort
 Spotify's login and cache erased	Spotify's login and cache erased	Spotifys inloggning och cache har raderats
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s installeras också eftersom %s behöver det
 Stopped checking for updates	Stopped checking for updates	Slutade söka efter uppdateringar
+Wait for the one in progress	Wait for the one in progress	Vänta på den som pågår
 Install Rockbox first	Install Rockbox first	Installera Rockbox först
 Themes	Themes	Teman
 Check for Updates	Check for Updates	Sök efter uppdateringar
 Update All	Update All	Uppdatera alla
+Location	Location	Plats
+Unknown	Unknown	Okänd
 %d of %d	%d of %d	%d av %d
+Now Playing	Now Playing	Nu spelas
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albumtexter
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB svarar inte längre
 Cancelled	Cancelled	Avbruten
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Inget att tillämpa
 Reset to defaults	Reset to defaults	Återställ till standard
 Enabled	Enabled	Aktiverad
 EQ per Output	EQ per Output	EQ per utgång
+Centre	Centre	Mitten
+Balance	Balance	Balans
 Preamp	Preamp	Preamp
 Presets	Presets	Förinställningar
 Band	Band	Band
@@ -963,11 +775,6 @@ Low	Low	Bas
 Mid	Mid	Mellan
 High	High	Diskant
 Simple	Simple	Enkel
-No photos	No photos	Inga foton
-All Photos	All Photos	Alla foton
-Photos	Photos	Foton
-Can't open this photo	Can't open this photo	Det går inte att öppna fotot
-%d of %d  %s	%d of %d  %s	%d av %d  %s
 Could not save folder speed	Could not save folder speed	Det gick inte att spara mapphastigheten
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	För långt för att spelas på Q2: dela upp det i delar
 Press again to restart	Press again to restart	Tryck igen för att starta om
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Ta bort från spellistan
 Search: %s	Search: %s	Sök: %s
 No songs match	No songs match	Inga låtar matchar
 Search for more songs	Search for more songs	Sök efter fler låtar
+Too many songs to add	Too many songs to add	För många låtar att lägga till
+Saved as %s	Saved as %s	Sparad som %s
 Delete Playlist?	Delete Playlist?	Ta bort spellistan?
-Delete	Delete	Ta bort
 Playlist deleted	Playlist deleted	Spellistan har tagits bort
 Could not delete playlist	Could not delete playlist	Det gick inte att ta bort spellistan
 Delete Playlist	Delete Playlist	Ta bort spellista
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Välj spellistor…
 Import Playlists	Import Playlists	Importera spellistor
 Export	Export	Exportera
 No other group	No other group	Ingen annan grupp
-Too many songs to add	Too many songs to add	För många låtar att lägga till
-Saved as %s	Saved as %s	Sparad som %s
+No songs yet	No songs yet	Inga låtar än
 Folder not found	Folder not found	Mappen hittades inte
 All Songs	All Songs	Alla låtar
 Songs in Album	Songs in Album	Låtar i albumet
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Nästa mapp
 Previous Folder	Previous Folder	Föregående mapp
 Wheel: Volume	Wheel: Volume	Hjul: Volym
 Wheel: Brightness	Wheel: Brightness	Hjul: Ljusstyrka
-Could not save Favourites	Could not save Favourites	Det gick inte att spara favoriterna
-Added to Favourites	Added to Favourites	Tillagd i favoriter
-Removed from Favourites	Removed from Favourites	Borttagen från favoriter
-Stopped	Stopped	Stoppad
-Can't play: %s	Can't play: %s	Kan inte spelas: %s
-Can't play this station	Can't play this station	Kan inte spela den här stationen
-Connecting…	Connecting…	Ansluter…
-Search is too long	Search is too long	Sökningen är för lång
-Search stations	Search stations	Sök stationer
-Favourites	Favourites	Favoriter
-Featured	Featured	Utvalda
-Top Stations	Top Stations	Toppstationer
-By Country	By Country	Efter land
-By Genre	By Genre	Efter genre
-Countries	Countries	Länder
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Ansluter till Wi-Fi…
-Directory unavailable	Directory unavailable	Katalogen är inte tillgänglig
-No Wi-Fi	No Wi-Fi	Inget Wi-Fi
-No stations	No stations	Inga stationer
-No favourites	No favourites	Inga favoriter
 Rating not saved	Rating not saved	Betyget sparades inte
 Ratings are full	Ratings are full	Betygslagringen är full
 Favourite not sent to the app	Favourite not sent to the app	Favoriten skickades inte till appen
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Högst betyg
 Loved	Loved	Älskade
 All Rated	All Rated	Alla betygsatta
 Disliked	Disliked	Ogillade
-No songs yet	No songs yet	Inga låtar än
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Håll hjärtat i Nu spelas för att betygsätta
 No rated albums yet	No rated albums yet	Inga betygsatta album än
 No rated artists yet	No rated artists yet	Inga betygsatta artister än
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Kunde inte ändra .s
 Uploading scrobbles	Uploading scrobbles	Laddar upp scrobblar
 Already uploading	Already uploading	Laddar redan upp
 Upload failed	Upload failed	Uppladdningen misslyckades
+Press Centre to Change Mode	Press Centre to Change Mode	Tryck på Mitten för att byta läge
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Tryck på Mitten för att slå på eller av
+Press Centre When Finished	Press Centre When Finished	Tryck på Mitten när du är klar
+Sleep Timer	Sleep Timer	Insomningstimer
+Lock Screen	Lock Screen	Lås skärmen
+Accent	Accent	Accent
+Everything	Everything	Allt
+Buttons only	Buttons only	Bara knappar
+Volume only	Volume only	Bara volym
+Charge Limit (%u%%)	Charge Limit (%u%%)	Laddningsgräns (%u%%)
+Wake: Single Press	Wake: Single Press	Väck: Ett tryck
+Wake: Double Press	Wake: Double Press	Väck: Dubbeltryck
+Artist View: Grid	Artist View: Grid	Artistvy: Rutnät
+Artist View: Cover Flow	Artist View: Cover Flow	Artistvy: Cover Flow
+Artist View: List	Artist View: List	Artistvy: Lista
+Year Order: Newest First	Year Order: Newest First	Årsordning: Nyaste först
+Year Order: Oldest First	Year Order: Oldest First	Årsordning: Äldsta först
+Artists: Artist	Artists: Artist	Artister: Artist
+Artists: Album Artist	Artists: Album Artist	Artister: Albumartist
+Resume on Connect	Resume on Connect	Återuppta vid anslutning
+Clock: Standard	Clock: Standard	Klocka: Standard
+Clock: Large	Clock: Large	Klocka: Stor
+Artist Album Order: Year	Artist Album Order: Year	Artistens albumordning: År
+Artist Album Order: A–Z	Artist Album Order: A–Z	Artistens albumordning: A–Ö
+Volume Guard	Volume Guard	Volymskydd
+Hold Return: Recent	Hold Return: Recent	Håll Tillbaka: Senast spelat
+Hold Return: Home	Hold Return: Home	Håll Tillbaka: Hem
+Standby Limit: Off	Standby Limit: Off	Standbygräns: Av
+Standby Limit: %u h	Standby Limit: %u h	Standbygräns: %u h
+Control Device Volume	Control Device Volume	Styr enhetens volym
+Refresh Cover Flow	Refresh Cover Flow	Uppdatera Cover Flow
+Key Tone	Key Tone	Knappljud
+In-Vehicle Mode	In-Vehicle Mode	Billäge
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Förstorat albumomslag
+Folder Album Cover	Folder Album Cover	Mappomslag
+Fast Navigation	Fast Navigation	Snabbnavigering
+Playlist View: List	Playlist View: List	Spellistvy: Lista
+Playlist View: Cover Flow	Playlist View: Cover Flow	Spellistvy: Cover Flow
+Scan Song Durations	Scan Song Durations	Mät låtlängder
+Position Bar	Position Bar	Positionsfält
+Hide Streaming	Hide Streaming	Dölj Streaming
+Hide Folder	Hide Folder	Dölj Mapp
+Update Notifications: Off	Update Notifications: Off	Uppdateringsaviseringar: Av
+Update Notifications: On	Update Notifications: On	Uppdateringsaviseringar: På
+Album View: List	Album View: List	Albumvy: Lista
+Album View: Grid	Album View: Grid	Albumvy: Rutnät
+Hide Apps	Hide Apps	Dölj Appar
+Hide Games	Hide Games	Dölj Spel
+Hide App Store	Hide App Store	Dölj App Store
+Hide Hi-Res	Hide Hi-Res	Dölj Hi-Res
+Receive Audio	Receive Audio	Ta emot ljud
+Log Failed Artwork	Log Failed Artwork	Logga misslyckade omslag
+Hide Duplicate Albums	Hide Duplicate Albums	Dölj dubbletter av album
+Hide Duplicate Songs	Hide Duplicate Songs	Dölj dubbletter av låtar
+Layout: Default	Layout: Default	Upplägg: Standard
+Layout: At a Glance	Layout: At a Glance	Upplägg: Översikt
+Background: Cover Colour	Background: Cover Colour	Bakgrund: Omslagsfärg
+Background: Plain	Background: Plain	Bakgrund: Enkel
+Background: Blurred Cover	Background: Blurred Cover	Bakgrund: Suddig
+Slider: Flat	Slider: Flat	Reglage: Platt
+Slider: Classic	Slider: Classic	Reglage: Classic
+Slider: Off	Slider: Off	Reglage: Av
+Return Unlocks	Return Unlocks	Tillbaka låser upp
+Wheel Unlocks	Wheel Unlocks	Hjul låser upp
+Show Sample Rate	Show Sample Rate	Samplingsfrekvens
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Av
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Låg
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Medel
+Crossfeed: High	Crossfeed: High	Crossfeed: Hög
+Split Artists	Split Artists	Dela upp artister
+Split Genres	Split Genres	Dela upp genrer
+Album Skip	Album Skip	Hoppa över album
+Disc Headings	Disc Headings	Skivrubriker
+24-Hour	24-Hour	24-timmars
+Auto Reconnect	Auto Reconnect	Automatisk återanslutning
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bygger om omslagen nästa gång
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Stäng av och slå på Bluetooth för att tillämpa
+Folder Root: %s	Folder Root: %s	Rotmapp: %s
+Folder Root: Card	Folder Root: Card	Rotmapp: Kort
+Library & Folders	Library & Folders	Bibliotek och mappar
+Home: Split	Home: Split	Hem: Delat
+Home: Full	Home: Full	Hem: Helskärm
+Home: Carousel	Home: Carousel	Hem: Karusell
+Battery: Icon	Battery: Icon	Batteri: Ikon
+Battery: Percent	Battery: Percent	Batteri: Procent
+Battery: Icon + Percent	Battery: Icon + Percent	Batteri: Ikon + procent
+Battery: Percent Inside	Battery: Percent Inside	Batteri: Procent i ikonen
+Light Mode: Off	Light Mode: Off	Ljust läge: Av
+Light Mode: On	Light Mode: On	Ljust läge: På
+Light Mode: Auto	Light Mode: Auto	Ljust läge: Auto
+Accent: Card Theme	Accent: Card Theme	Accent: Korttema
+Battery: Card Theme	Battery: Card Theme	Batteri: Korttema
+Light Mode: Card Theme	Light Mode: Card Theme	Ljust läge: Korttema
+Accent: %s	Accent: %s	Accent: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Genväg: Ingen
+Shortcut: %s	Shortcut: %s	Genväg: %s
+Rounded Corners	Rounded Corners	Rundade hörn
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Centrerad Nu spelas
+Click With Headphones	Click With Headphones	Klick med hörlurar
+Single Press Scrub	Single Press Scrub	Spola med ett tryck
+Time in Title	Time in Title	Tid i titeln
+Set by the card theme	Set by the card theme	Bestäms av korttemat
+Restart to apply?	Restart to apply?	Starta om för att tillämpa?
+Restart	Restart	Starta om
+Controls	Controls	Kontroller
+Theme	Theme	Tema
+Hide	Hide	Dölj
+Shortcut	Shortcut	Genväg
+Startup Screen	Startup Screen	Uppstartsskärm
+Boot to: %s	Boot to: %s	Starta i: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Starta i: Q2 Pod
+Could not save boot choice	Could not save boot choice	Det gick inte att spara startvalet
+Tips	Tips	Tips
+Spotify Cache: %s	Spotify Cache: %s	Spotify-cache: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal-cache: %s
+Erasing…	Erasing…	Raderar…
+Press again to erase login and cache	Press again to erase login and cache	Tryck igen för att radera inloggning och cache
+Erase Spotify Data	Erase Spotify Data	Radera Spotify-data
+Could not save setting	Could not save setting	Det gick inte att spara inställningen
+Streaming stopped	Streaming stopped	Streaming stoppad
+Stop Streaming Services	Stop Streaming Services	Stoppa streamingtjänster
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Tack till Shanling, Shanlings mjukvaruteam och Frankie, för Q2 och för firmwaren och grunden som Q2 Pod bygger på.
+Code	Code	Programkod
+Apps and games	Apps and games	Appar och spel
+Credits	Credits	Medverkande
+CFW. Version	CFW. Version	CFW-version
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pillerformade fält och rundade rutor
+Full-width bars in the accent colour	Full-width bars in the accent colour	Fält i full bredd i accentfärgen
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-utseendet: ett blankt fält, mindre rader
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, platta snabbinställningar och frågor
+Hold Play/Pause	Hold Play/Pause	Håll Spela/Paus
+Options for a song, album or playlist.	Options for a song, album or playlist.	Alternativ för en låt, ett album eller en spellista.
+Hold Return	Hold Return	Håll Tillbaka
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Öppnar Nu spelas. Håll igen för att gå tillbaka.
+Hold the heart	Hold the heart	Håll hjärtat
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	I Nu spelas: betygsätt låten, 0 till 5 hjärtan.
+Pull the Library list down	Pull the Library list down	Dra ned listan i Bibliotek
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Sök. I Classic-temana väljer du Sök.
+Swipe down from the top	Swipe down from the top	Svep nedåt från överkanten
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Snabbinställningar. Håll Spela/Paus där: volym.
+Push Centre two times	Push Centre two times	Tryck två gånger på Mitten
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Skärmen släcks. Tryck en gång i Nu spelas.
+Controls → Volume Guard	Controls → Volume Guard	Kontroller → Volymskydd
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Slå på: beröring i fickan ändrar inte volymen.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tryck på låset i snabbinställningar
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Skärm av: lås knapparna, volymen eller båda.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Kontroller → Väck: Dubbeltryck
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	En stöt i fickan tänder inte skärmen.
+Hold Next or Previous	Hold Next or Previous	Håll Nästa eller Föregående
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Skärm av: spola framåt eller bakåt i låten.
+Connecting…	Connecting…	Ansluter…
+More Languages…	More Languages…	Fler språk…
+Continue	Continue	Fortsätt
+Welcome to Q2 Pod	Welcome to Q2 Pod	Välkommen till Q2 Pod
+Get Started	Get Started	Kom igång
+Skip	Skip	Hoppa över
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi behövs för att ladda ned fler språk
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Välj Wi-Fi, anslut och tryck sedan på Tillbaka
 Sleep Timer: %d min	Sleep Timer: %d min	Insomningstimer: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Insomningstimer: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Ansluter till Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Anslut till Wi-Fi först
+Nothing playing	Nothing playing	Inget spelas
 Waiting for Spotify	Waiting for Spotify	Väntar på Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify finns inte på kortet
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Se Q2 Pod-guiden för att lägga till det
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Gå tillbaka och försök igen
 Starting playback	Starting playback	Startar uppspelning
 Update Spotify on the card	Update Spotify on the card	Uppdatera Spotify på kortet
 See the Q2 Pod guide	See the Q2 Pod guide	Se Q2 Pod-guiden
-Nothing playing	Nothing playing	Inget spelas
 Choose music in Spotify	Choose music in Spotify	Välj musik i Spotify
 Liked Songs	Liked Songs	Gillade låtar
 Queue	Queue	Kö
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Utrymmet räcker inte till uppstartsanimationen
 Preparing startup animation	Preparing startup animation	Förbereder uppstartsanimationen
 Default	Default	Standard
+Stopped	Stopped	Stoppad
+Can't play: %s	Can't play: %s	Kan inte spelas: %s
+Can't play this station	Can't play this station	Kan inte spela den här stationen
+EQ	EQ	EQ
+Update Library	Update Library	Uppdatera biblioteket
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Laddningsgränsen gäller inte när Q2 är av.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktivera automatisk avstängning?
+Accept	Accept	Aktivera
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Standby kan göra att Q2 inte svarar.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Använd hellre automatisk avstängning. Aktivera standby?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Aktivera
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Startlogotypen måste vara en JPEG på 320x375
 Could not save boot logo	Could not save boot logo	Det gick inte att spara startlogotypen
 Accent: Graphite	Accent: Graphite	Accent: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Accent: Plommon
 Accent: Ivory	Accent: Ivory	Accent: Elfenben
 Accent: Green	Accent: Green	Accent: Grön
 Accent: Pink	Accent: Pink	Accent: Rosa
-Favorites	Favorites	Favoriter
 Rated Albums	Rated Albums	Betygsatta album
 Podcasts	Podcasts	Poddar
 Audiobooks	Audiobooks	Ljudböcker
@@ -1206,8 +1158,6 @@ None	None	Ingen
 Rated Artists	Rated Artists	Betygsatta artister
 %s is not on the card	%s is not on the card	%s finns inte på kortet
 Card Theme	Card Theme	Korttema
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan inte startas från kortet
-Groovebox is not on the card	Groovebox is not on the card	Groovebox finns inte på kortet
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Spela först ett Tidal-album eller en spellista
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Laddar ned %u av %u. Tryck för att stoppa
 Download Playing Songs	Download Playing Songs	Ladda ned spelade låtar
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Bibliotek på Hem
 Row Preview	Row Preview	Radförhandsvisning
 Row Art	Row Art	Radbild
 Classic Blue	Classic Blue	Classic blå
+msg_actionnotsupport	Non-local songs,not currently supported	Icke-lokala låtar stöds inte just nu
+msg_lowarn	Line Out sets max volume,continue?	Line Out ställer in maxvolym. Fortsätta?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Lagringen är full. Vissa låtar kunde inte läggas till.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Uppspelning är inaktiverad utan hörlurar. Anslut hörlurar.
+playset_noplay	Require Output (Beta)	Kräv utgång (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Patiens
+Snake	Snake	Snake
+Paused	Paused	Pausad
+Quit	Quit	Avsluta
+New best!	New best!	Nytt rekord!
+Game over	Game over	Spelet slut
+Centre: play again	Centre: play again	Mitten: spela igen
+Play/Pause: resume	Play/Pause: resume	Spela/Paus: fortsätt
+New game?	New game?	Nytt spel?
+Centre: yes   Return: no	Centre: yes   Return: no	Mitten: ja   Tillbaka: nej
+Solved!	Solved!	Löst!
+Play/Pause: new game	Play/Pause: new game	Spela/Paus: nytt spel
+Score	Score	Poäng
+Best	Best	Rekord
+Level	Level	Nivå
+You win!	You win!	Du vann!
+Internet Radio	Internet Radio	Internetradio
+Resume on Connect: Off	Resume on Connect: Off	Återuppta vid anslutning: Av
+Resume on Connect: On	Resume on Connect: On	Återuppta vid anslutning: På
+Volume Guard: Off	Volume Guard: Off	Volymskydd: Av
+Volume Guard: On	Volume Guard: On	Volymskydd: På
+Classic Slider	Classic Slider	Classic-reglage
+Shine	Shine	Glans
+Boot to: Rockbox	Boot to: Rockbox	Starta i: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox finns inte på kortet
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Startar vid uppstart. Tryck igen för att installera
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox är klart. Hitta det på Hem
+No photos	No photos	Inga foton
+All Photos	All Photos	Alla foton
+Photos	Photos	Foton
+Can't open this photo	Can't open this photo	Det går inte att öppna fotot
+%d of %d  %s	%d of %d  %s	%d av %d  %s
+Could not save Favourites	Could not save Favourites	Det gick inte att spara favoriterna
+Added to Favourites	Added to Favourites	Tillagd i favoriter
+Removed from Favourites	Removed from Favourites	Borttagen från favoriter
+Search stations	Search stations	Sök stationer
+Featured	Featured	Utvalda
+Top Stations	Top Stations	Toppstationer
+By Country	By Country	Efter land
+By Genre	By Genre	Efter genre
+Countries	Countries	Länder
+Directory unavailable	Directory unavailable	Katalogen är inte tillgänglig
+No Wi-Fi	No Wi-Fi	Inget Wi-Fi
+No stations	No stations	Inga stationer
+No favourites	No favourites	Inga favoriter
+Favorites	Favorites	Favoriter
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan inte startas från kortet
+Groovebox is not on the card	Groovebox is not on the card	Groovebox finns inte på kortet

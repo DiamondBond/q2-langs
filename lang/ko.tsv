@@ -114,7 +114,6 @@ memplay_location	Location	위치
 memplay_off	Off	끔
 memplay_track	Track	트랙
 msg_actionnotsupport	Non-local songs, not currently supported	로컬이 아닌 노래는 지원되지 않습니다
-msg_actionnotsupport	Non-local songs,not currently supported	로컬이 아닌 노래는 지원되지 않습니다
 msg_actionscan	Scan music?	음악을 스캔할까요?
 msg_add_task	Please enter the URL of the file you want to download	다운로드할 파일의 URL을 입력하세요
 msg_addfailed	Adding Failed	추가하지 못했습니다
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	모든 설정이 초기
 msg_latestfw	Latest Fw. Installed	최신 펌웨어입니다
 msg_linkerror	WiFi Connection Error	Wi-Fi 연결 오류
 msg_lowarn	Line Out sets max volume, continue?	라인 출력은 최대 볼륨으로 설정됩니다. 계속할까요?
-msg_lowarn	Line Out sets max volume,continue?	라인 출력은 최대 볼륨으로 설정됩니다. 계속할까요?
 msg_lowpower	Low Battery	배터리 부족
 msg_namenull	The name can't be empty	이름을 비워 둘 수 없습니다
 msg_netnameerr	Network Must Be Named	네트워크 이름이 필요합니다
 msg_no	Cancel	취소
 msg_no_storage	Storage is full. Some songs couldn't be added.	저장 공간이 가득 찼습니다. 일부 노래를 추가하지 못했습니다.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	헤드폰이 없으면 재생할 수 없습니다. 헤드폰을 연결하세요.
-msg_no_storage	Storage is full.Some songs couldn't be added.	저장 공간이 가득 찼습니다. 일부 노래를 추가하지 못했습니다.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	헤드폰이 없으면 재생할 수 없습니다. 헤드폰을 연결하세요.
 msg_nosongs	No songs in this folder	이 폴더에 노래가 없습니다
 msg_notalbuminfo	This file has no Album data	이 파일에 앨범 정보가 없습니다
 msg_notfile	File Not Found	파일을 찾을 수 없음
@@ -262,7 +258,6 @@ playset_gain	Gain	게인
 playset_gapless	Gapless	갭리스
 playset_maxvol	Max Volume	최대 볼륨
 playset_memplay	Memory Playback	재생 기억
-playset_noplay	Require Output (Beta)	출력 장치 필요(베타)
 playset_noplay	Require Output	출력 장치 필요
 playset_playmode	Play Mode	재생 모드
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	취소
 %s isn't running	%s isn't running	%s: 실행 중이 아님
 %s didn't answer	%s didn't answer	%s: 응답 없음
 Too long	Too long	너무 김
+Search is too long	Search is too long	검색어가 너무 깁니다
 %s stopped	%s stopped	%s: 중지됨
 %s isn't on the card	%s isn't on the card	%s: 카드에 없음
 Apps	Apps	앱
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	가져오지 못함: %s
 Playlists updated	Playlists updated	재생목록이 업데이트됨
 No memory card	No memory card	메모리 카드 없음
-Games	Games	게임
-No games	No games	게임 없음
-%d update	%d update	업데이트 %d개
-%d updates	%d updates	업데이트 %d개
 INSTALL	INSTALL	설치
 UPDATE	UPDATE	업데이트
 INSTALLED	INSTALLED	설치됨
 AM	AM	오전
 PM	PM	오후
-Jan	Jan	1월
-Feb	Feb	2월
-Mar	Mar	3월
-Apr	Apr	4월
-May	May	5월
-Jun	Jun	6월
-Jul	Jul	7월
-Aug	Aug	8월
-Sep	Sep	9월
-Oct	Oct	10월
-Nov	Nov	11월
-Dec	Dec	12월
 The card is in use over USB	The card is in use over USB	USB로 카드를 사용 중입니다
 Storage unavailable	Storage unavailable	저장소를 사용할 수 없음
 The card is full	The card is full	카드가 가득 참
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	카�
 Card theme file can't be used	Card theme file can't be used	카드 테마 파일을 사용할 수 없습니다
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	카드 테마를 저장했습니다. 다시 시작하면 적용됩니다
 Could not save card theme	Could not save card theme	카드 테마를 저장하지 못했습니다
+Chapter %d	Chapter %d	챕터 %d
+Chapters	Chapters	챕터
+Could not read chapters	Could not read chapters	챕터를 읽지 못했습니다
+No embedded chapters	No embedded chapters	내장 챕터 없음
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Q2에서 챕터를 읽기에는 너무 깁니다
+Loading chapters…	Loading chapters…	챕터 불러오는 중…
 Done	Done	완료
 space	space	띄어쓰기
 New Playlist	New Playlist	새 재생목록
@@ -481,6 +467,18 @@ Connected	Connected	연결됨
 Eject before disconnecting	Eject before disconnecting	연결 해제 전에 꺼내세요
 %d:%02d AM	%d:%02d AM	오전 %d:%02d
 %d:%02d PM	%d:%02d PM	오후 %d:%02d
+Jan	Jan	1월
+Feb	Feb	2월
+Mar	Mar	3월
+Apr	Apr	4월
+May	May	5월
+Jun	Jun	6월
+Jul	Jul	7월
+Aug	Aug	8월
+Sep	Sep	9월
+Oct	Oct	10월
+Nov	Nov	11월
+Dec	Dec	12월
 Save	Save	저장
 Sort: Album	Sort: Album	정렬: 앨범
 Sort: Artist	Sort: Artist	정렬: 아티스트
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	정렬: 연도
 %u song	%u song	%u곡
 %u songs	%u songs	%u곡
 Also Appears On…	Also Appears On…	다른 참여 앨범…
+Favourites	Favourites	즐겨찾기
 All albums	All albums	모든 앨범
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	아트워크 준비 중… %d/%d
 Update Library first	Update Library first	먼저 라이브러리를 업데이트하세요
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	이어 재생: 끔
 Night Shift: %dK	Night Shift: %dK	야간 모드: %dK
 Night Shift: Auto	Night Shift: Auto	야간 모드: 자동
 Night Shift: Off	Night Shift: Off	야간 모드: 끔
-Mono Audio	Mono Audio	모노 오디오
 Swap L/R	Swap L/R	좌우 바꾸기
+Mono Audio	Mono Audio	모노 오디오
 Crossfade needs Gapless	Crossfade needs Gapless	크로스페이드에는 갭리스가 필요합니다
 Auto	Auto	자동
 Night Shift	Night Shift	야간 모드
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	휠 감도
 Crossfade	Crossfade	크로스페이드
 Disc %d	Disc %d	디스크 %d
 Measuring song lengths…	Measuring song lengths…	노래 길이 측정 중…
-Sudoku	Sudoku	스도쿠
-Solitaire	Solitaire	솔리테어
-Snake	Snake	스네이크
-Paused	Paused	일시정지
-Continue	Continue	계속
-Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod에 오신 것을 환영합니다
-Get Started	Get Started	시작하기
-Skip	Skip	건너뛰기
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	언어를 더 다운로드하려면 Wi-Fi가 필요합니다
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi를 선택해 네트워크에 연결 후 뒤로를 누르세요
-Tips	Tips	팁
-Quit	Quit	종료
-New best!	New best!	신기록!
-Game over	Game over	게임 오버
-Centre: play again	Centre: play again	가운데: 다시 하기
-Play/Pause: resume	Play/Pause: resume	재생/일시정지: 계속
-New game?	New game?	새 게임?
-Centre: yes   Return: no	Centre: yes   Return: no	가운데: 예   뒤로: 아니오
-Solved!	Solved!	완료!
-Play/Pause: new game	Play/Pause: new game	재생/일시정지: 새 게임
-Score	Score	점수
-Best	Best	최고
-Level	Level	레벨
-Centre	Centre	가운데
-You win!	You win!	승리!
+Games	Games	게임
+No games	No games	게임 없음
 Shuffle	Shuffle	셔플
 Era	Era	연대
 Ratings	Ratings	평점
@@ -559,10 +535,7 @@ Long Songs	Long Songs	긴 노래
 App Store	App Store	앱 스토어
 Upload Scrobbles	Upload Scrobbles	스크로블 업로드
 Tidal Downloads	Tidal Downloads	Tidal 다운로드
-Internet Radio	Internet Radio	인터넷 라디오
 Configuration	Configuration	구성
-Restart to apply?	Restart to apply?	다시 시작해서 적용할까요?
-Restart	Restart	다시 시작
 Couldn't copy the language	Couldn't copy the language	언어를 복사하지 못했습니다
 Could not save to this card	Could not save to this card	이 카드에 저장할 수 없음
 This code is no longer valid	This code is no longer valid	이 코드는 만료됨
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	연도 정보가 있는 앨범 없음
 No songs over 10 minutes	No songs over 10 minutes	10분이 넘는 노래 없음
 Measuring songs… %d/%d	Measuring songs… %d/%d	노래 측정 중… %d/%d
 Measuring songs…	Measuring songs…	노래 측정 중…
+No albums	No albums	앨범 없음
+No artists	No artists	아티스트 없음
+No composers	No composers	작곡가 없음
+No genres	No genres	장르 없음
+No %s folder on the card	No %s folder on the card	카드에 %s 폴더가 없습니다
 Full scan	Full scan	전체 스캔
 Sunday	Sunday	일요일
 Monday	Monday	월요일
@@ -619,183 +597,9 @@ MD	MD	MD
 slide to unlock	slide to unlock	밀어서 잠금해제
 Release to search	Release to search	놓으면 검색
 Pull to search	Pull to search	당겨서 검색
-Shut Down	Shut Down	종료
-Sleep Timer	Sleep Timer	슬립 타이머
-Lock Screen	Lock Screen	잠금 화면
-Accent	Accent	강조색
-Everything	Everything	모두
-Buttons only	Buttons only	버튼만
-Volume only	Volume only	볼륨만
-Wake: Single Press	Wake: Single Press	깨우기: 한 번 누름
-Wake: Double Press	Wake: Double Press	깨우기: 두 번 누름
-Artist View: Grid	Artist View: Grid	아티스트 보기: 그리드
-Artist View: Cover Flow	Artist View: Cover Flow	아티스트 보기: Cover Flow
-Artist View: List	Artist View: List	아티스트 보기: 목록
-Year Order: Newest First	Year Order: Newest First	연도순: 최신 먼저
-Year Order: Oldest First	Year Order: Oldest First	연도순: 오래된 순
-Artists: Artist	Artists: Artist	아티스트: 아티스트
-Artists: Album Artist	Artists: Album Artist	아티스트: 앨범 아티스트
-Resume on Connect: Off	Resume on Connect: Off	연결 시 이어 재생: 끔
-Resume on Connect: On	Resume on Connect: On	연결 시 이어 재생: 켬
-Clock: Standard	Clock: Standard	시계: 표준
-Clock: Large	Clock: Large	시계: 크게
-Artist Album Order: Year	Artist Album Order: Year	아티스트 앨범 순서: 연도
-Artist Album Order: A–Z	Artist Album Order: A–Z	아티스트 앨범 순서: 가나다순
-Volume Guard: Off	Volume Guard: Off	볼륨 보호: 끔
-Volume Guard: On	Volume Guard: On	볼륨 보호: 켬
-Hold Return: Recent	Hold Return: Recent	뒤로 길게: 최근
-Hold Return: Home	Hold Return: Home	뒤로 길게: 홈
-Standby Limit: Off	Standby Limit: Off	대기 제한: 끔
-Standby Limit: %u h	Standby Limit: %u h	대기 제한: %u시간
-Refresh Cover Flow	Refresh Cover Flow	Cover Flow 새로고침
-Playlist View: List	Playlist View: List	재생목록 보기: 목록
-Playlist View: Cover Flow	Playlist View: Cover Flow	재생목록 보기: Cover Flow
-Update Notifications: Off	Update Notifications: Off	업데이트 알림: 끔
-Update Notifications: On	Update Notifications: On	업데이트 알림: 켬
-Album View: List	Album View: List	앨범 보기: 목록
-Album View: Grid	Album View: Grid	앨범 보기: 그리드
-Charge Limit (%u%%)	Charge Limit (%u%%)	충전 한도(%u%%)
-Resume on Connect	Resume on Connect	연결 시 이어 재생
-Volume Guard	Volume Guard	볼륨 보호
-Control Device Volume	Control Device Volume	기기 볼륨 제어
-Key Tone	Key Tone	버튼음
-In-Vehicle Mode	In-Vehicle Mode	차량 모드
-Smart Wi-Fi	Smart Wi-Fi	스마트 Wi-Fi
-Enlarged Album Art	Enlarged Album Art	앨범 아트 확대
-Folder Album Cover	Folder Album Cover	폴더 앨범 커버
-Fast Navigation	Fast Navigation	빠른 탐색
-Scan Song Durations	Scan Song Durations	노래 길이 스캔
-Position Bar	Position Bar	위치 바
-Hide Streaming	Hide Streaming	스트리밍 숨기기
-Hide Folder	Hide Folder	폴더 숨기기
-Hide Apps	Hide Apps	앱 숨기기
-Hide Games	Hide Games	게임 숨기기
-Hide App Store	Hide App Store	앱 스토어 숨기기
-Hide Hi-Res	Hide Hi-Res	하이레스 숨기기
-Receive Audio	Receive Audio	오디오 수신
-Log Failed Artwork	Log Failed Artwork	실패한 아트워크 기록
-Hide Duplicate Albums	Hide Duplicate Albums	중복 앨범 숨기기
-Hide Duplicate Songs	Hide Duplicate Songs	중복 노래 숨기기
-Show Sample Rate	Show Sample Rate	샘플 레이트 표시
-Crossfeed: Off	Crossfeed: Off	크로스피드: 끔
-Crossfeed: Low	Crossfeed: Low	크로스피드: 낮음
-Crossfeed: Medium	Crossfeed: Medium	크로스피드: 중간
-Crossfeed: High	Crossfeed: High	크로스피드: 높음
-Split Artists	Split Artists	아티스트 분리
-Split Genres	Split Genres	장르 분리
-Album Skip	Album Skip	다음 앨범 자동 재생
-Disc Headings	Disc Headings	디스크 머리글
-24-Hour	24-Hour	24시간제
-Auto Reconnect	Auto Reconnect	자동 재연결
-Layout: Default	Layout: Default	레이아웃: 표준
-Layout: At a Glance	Layout: At a Glance	레이아웃: 한눈에 보기
-Background: Cover Colour	Background: Cover Colour	배경: 커버 색상
-Background: Plain	Background: Plain	배경: 민무늬
-Background: Blurred Cover	Background: Blurred Cover	배경: 흐린 커버
-Slider: Flat	Slider: Flat	슬라이더: 플랫
-Slider: Classic	Slider: Classic	슬라이더: 클래식
-Slider: Off	Slider: Off	슬라이더: 끔
-Classic Slider	Classic Slider	클래식 슬라이더
-Shine	Shine	반짝임
-Return Unlocks	Return Unlocks	뒤로 버튼으로 잠금 해제
-Wheel Unlocks	Wheel Unlocks	휠로 잠금 해제
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	다음에 Cover Flow가 아트워크를 다시 만듭니다
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	블루투스를 껐다 켜면 적용됩니다
-Folder Root: %s	Folder Root: %s	폴더 루트: %s
-Folder Root: Card	Folder Root: Card	폴더 루트: 카드
-Library & Folders	Library & Folders	라이브러리 및 폴더
-Press Centre to Change Mode	Press Centre to Change Mode	가운데를 눌러 모드 변경
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	가운데를 눌러 켜기/끄기
-Press Centre When Finished	Press Centre When Finished	완료하면 가운데를 누르세요
+Delete	Delete	삭제
 OK to Disconnect	OK to Disconnect	연결을 해제해도 됩니다
-Now Playing	Now Playing	지금 재생 중
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	라이브러리 업데이트
-Balance	Balance	밸런스
-Home: Split	Home: Split	홈: 분할
-Home: Full	Home: Full	홈: 전체
-Home: Carousel	Home: Carousel	홈: 캐러셀
-Battery: Icon	Battery: Icon	배터리: 아이콘
-Battery: Percent	Battery: Percent	배터리: 퍼센트
-Battery: Icon + Percent	Battery: Icon + Percent	배터리: 아이콘 + 퍼센트
-Battery: Percent Inside	Battery: Percent Inside	배터리: 퍼센트 안쪽
-Light Mode: Off	Light Mode: Off	라이트 모드: 끔
-Light Mode: On	Light Mode: On	라이트 모드: 켬
-Light Mode: Auto	Light Mode: Auto	라이트 모드: 자동
-Accent: Card Theme	Accent: Card Theme	강조색: 카드 테마
-Battery: Card Theme	Battery: Card Theme	배터리: 카드 테마
-Light Mode: Card Theme	Light Mode: Card Theme	라이트 모드: 카드 테마
-Accent: %s	Accent: %s	강조색: %s
-Theme: %s	Theme: %s	테마: %s
-Shortcut: None	Shortcut: None	바로가기: 없음
-Shortcut: %s	Shortcut: %s	바로가기: %s
-Rounded Corners	Rounded Corners	둥근 모서리
-Smart Awake	Smart Awake	스마트 화면 유지
-Centred Now Playing	Centred Now Playing	중앙 정렬 재생 화면
-Click With Headphones	Click With Headphones	헤드폰 연결 시 클릭음
-Single Press Scrub	Single Press Scrub	한 번 눌러 탐색
-Time in Title	Time in Title	제목에 시간 표시
-Set by the card theme	Set by the card theme	카드 테마에서 설정됨
-Location	Location	위치
-Unknown	Unknown	알 수 없음
-Appearance	Appearance	모양
-Controls	Controls	컨트롤
-Theme	Theme	테마
-Hide	Hide	숨기기
-Shortcut	Shortcut	바로가기
-Startup Screen	Startup Screen	부팅 화면
-Boot to: %s	Boot to: %s	부팅: %s
-Boot to: Rockbox	Boot to: Rockbox	부팅: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	부팅: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	카드에 Rockbox가 없습니다
-Could not save boot choice	Could not save boot choice	부팅 선택을 저장하지 못했습니다
-No albums	No albums	앨범 없음
-No artists	No artists	아티스트 없음
-No composers	No composers	작곡가 없음
-No genres	No genres	장르 없음
-Chapter %d	Chapter %d	챕터 %d
-Chapters	Chapters	챕터
-Could not read chapters	Could not read chapters	챕터를 읽지 못했습니다
-No embedded chapters	No embedded chapters	내장 챕터 없음
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Q2에서 챕터를 읽기에는 너무 깁니다
-Loading chapters…	Loading chapters…	챕터 불러오는 중…
-Spotify Cache: %s	Spotify Cache: %s	Spotify 캐시: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal 캐시: %s
-Erasing…	Erasing…	삭제 중…
-Press again to erase login and cache	Press again to erase login and cache	다시 누르면 로그인과 캐시를 삭제합니다
-Erase Spotify Data	Erase Spotify Data	Spotify 데이터 삭제
-Could not save setting	Could not save setting	설정을 저장하지 못했습니다
-Streaming stopped	Streaming stopped	스트리밍 중지됨
-Wait for the one in progress	Wait for the one in progress	진행 중인 작업이 끝날 때까지 기다리세요
-Stop Streaming Services	Stop Streaming Services	스트리밍 서비스 중지
-No %s folder on the card	No %s folder on the card	카드에 %s 폴더가 없습니다
-CFW. Version	CFW. Version	CFW 버전
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	알약 모양 막대와 둥근 타일
-Full-width bars in the accent colour	Full-width bars in the accent colour	강조색의 전체 너비 막대
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 스타일: 광택 막대, 더 작은 행
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic에 플랫한 빠른 설정과 확인창
-Hold Play/Pause	Hold Play/Pause	재생/일시정지 길게 누르기
-Options for a song, album or playlist.	Options for a song, album or playlist.	노래, 앨범, 재생목록의 옵션을 엽니다.
-Hold Return	Hold Return	뒤로 길게 누르기
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	지금 재생 중을 엽니다. 다시 길게 누르면 복귀.
-Hold the heart	Hold the heart	하트 길게 누르기
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	재생 화면: 노래를 하트 0~5개로 평가합니다.
-Pull the Library list down	Pull the Library list down	라이브러리 목록을 아래로 당기기
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	검색. Classic 테마에서는 검색을 선택하세요.
-Swipe down from the top	Swipe down from the top	화면 위쪽에서 아래로 스와이프
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	빠른 설정. 거기서 재생/일시정지 길게: 볼륨.
-Push Centre two times	Push Centre two times	가운데를 두 번 누르기
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	화면이 꺼집니다. 재생 화면에선 한 번 누르세요.
-Controls → Volume Guard	Controls → Volume Guard	컨트롤 → 볼륨 보호
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	켜면 주머니에서 스쳐도 볼륨이 그대로입니다.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	빠른 설정에서 잠금 아이콘 탭하기
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	화면 꺼짐 시 버튼, 볼륨 또는 둘 다 잠급니다.
-Controls → Wake: Double Press	Controls → Wake: Double Press	컨트롤 → 깨우기: 두 번 누름
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	주머니에서 부딪혀도 화면이 켜지지 않습니다.
-Hold Next or Previous	Hold Next or Previous	다음 또는 이전 길게 누르기
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	화면 꺼짐 시 노래를 앞뒤로 탐색합니다.
-More Languages…	More Languages…	언어 더 보기…
+Shut Down	Shut Down	종료
 Automatic Uploads	Automatic Uploads	자동 업로드
 Update to %s	Update to %s	업데이트: %s
 Latest firmware installed	Latest firmware installed	최신 펌웨어입니다
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	목록을 �
 Checked just now	Checked just now	방금 확인함
 Checked %u min ago	Checked %u min ago	%u분 전 확인
 Checked %u h ago	Checked %u h ago	%u시간 전 확인
+%d update	%d update	업데이트 %d개
+%d updates	%d updates	업데이트 %d개
 Waiting…	Waiting…	대기 중…
 Press again to remove	Press again to remove	다시 누르면 제거
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	전원을 켤 때 시작됩니다. 다시 누르면 설치
 %d app can be updated	%d app can be updated	앱 %d개 업데이트 가능
 %d apps can be updated	%d apps can be updated	앱 %d개 업데이트 가능
 All apps are up to date	All apps are up to date	모든 앱이 최신입니다
 The download is not a usable app	The download is not a usable app	받은 파일은 사용할 수 있는 앱이 아닙니다
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox 준비됨. 홈에서 찾으세요
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox 테마가 Rockbox의 테마 설정에 준비되었습니다
+Appearance	Appearance	모양
 %s is ready in %s	%s is ready in %s	%s 준비됨: %s
 %s is ready	%s is ready	%s 준비됨
 %s removed	%s removed	%s 제거됨
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify 로그인과 캐시가 삭제됨
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s도 함께 설치 중 (%s에 필요)
 Stopped checking for updates	Stopped checking for updates	업데이트 확인 중지됨
+Wait for the one in progress	Wait for the one in progress	진행 중인 작업이 끝날 때까지 기다리세요
 Install Rockbox first	Install Rockbox first	먼저 Rockbox를 설치하세요
 Themes	Themes	테마
 Check for Updates	Check for Updates	업데이트 확인
 Update All	Update All	모두 업데이트
+Location	Location	위치
+Unknown	Unknown	알 수 없음
 %d of %d	%d of %d	%d / %d
+Now Playing	Now Playing	지금 재생 중
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	앨범 가사
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB 응답 중단
 Cancelled	Cancelled	취소됨
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	적용할 내용 없음
 Reset to defaults	Reset to defaults	기본값으로 초기화
 Enabled	Enabled	사용
 EQ per Output	EQ per Output	출력별 EQ
+Centre	Centre	가운데
+Balance	Balance	밸런스
 Preamp	Preamp	프리앰프
 Presets	Presets	프리셋
 Band	Band	밴드
@@ -963,11 +775,6 @@ Low	Low	저음
 Mid	Mid	중음
 High	High	고음
 Simple	Simple	간단
-No photos	No photos	사진 없음
-All Photos	All Photos	모든 사진
-Photos	Photos	사진
-Can't open this photo	Can't open this photo	이 사진을 열 수 없음
-%d of %d  %s	%d of %d  %s	%d / %d  %s
 Could not save folder speed	Could not save folder speed	폴더 속도를 저장하지 못했습니다
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Q2에서 재생하기엔 너무 깁니다. 여러 부분으로 나누세요
 Press again to restart	Press again to restart	다시 누르면 다시 시작
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	재생목록에서 제거
 Search: %s	Search: %s	검색: %s
 No songs match	No songs match	일치하는 노래 없음
 Search for more songs	Search for more songs	노래 더 검색
+Too many songs to add	Too many songs to add	추가할 노래가 너무 많음
+Saved as %s	Saved as %s	%s(으)로 저장됨
 Delete Playlist?	Delete Playlist?	재생목록을 삭제할까요?
-Delete	Delete	삭제
 Playlist deleted	Playlist deleted	재생목록이 삭제됨
 Could not delete playlist	Could not delete playlist	재생목록을 삭제하지 못했습니다
 Delete Playlist	Delete Playlist	재생목록 삭제
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	재생목록 선택…
 Import Playlists	Import Playlists	재생목록 가져오기
 Export	Export	내보내기
 No other group	No other group	다른 그룹 없음
-Too many songs to add	Too many songs to add	추가할 노래가 너무 많음
-Saved as %s	Saved as %s	%s(으)로 저장됨
+No songs yet	No songs yet	아직 노래 없음
 Folder not found	Folder not found	폴더를 찾을 수 없음
 All Songs	All Songs	모든 노래
 Songs in Album	Songs in Album	앨범의 노래
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	다음 폴더
 Previous Folder	Previous Folder	이전 폴더
 Wheel: Volume	Wheel: Volume	휠: 볼륨
 Wheel: Brightness	Wheel: Brightness	휠: 밝기
-Could not save Favourites	Could not save Favourites	즐겨찾기를 저장하지 못했습니다
-Added to Favourites	Added to Favourites	즐겨찾기에 추가됨
-Removed from Favourites	Removed from Favourites	즐겨찾기에서 제거됨
-Stopped	Stopped	중지됨
-Can't play: %s	Can't play: %s	재생 불가: %s
-Can't play this station	Can't play this station	이 방송국은 재생할 수 없습니다
-Connecting…	Connecting…	연결 중…
-Search is too long	Search is too long	검색어가 너무 깁니다
-Search stations	Search stations	방송국 검색
-Favourites	Favourites	즐겨찾기
-Featured	Featured	추천
-Top Stations	Top Stations	인기 방송국
-By Country	By Country	국가별
-By Genre	By Genre	장르별
-Countries	Countries	국가
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fi에 연결 중…
-Directory unavailable	Directory unavailable	디렉터리를 사용할 수 없음
-No Wi-Fi	No Wi-Fi	Wi-Fi 없음
-No stations	No stations	방송국 없음
-No favourites	No favourites	즐겨찾기 없음
 Rating not saved	Rating not saved	평점을 저장하지 못했습니다
 Ratings are full	Ratings are full	평점이 가득 참
 Favourite not sent to the app	Favourite not sent to the app	앱에 즐겨찾기를 보내지 못했습니다
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	높은 평점
 Loved	Loved	아주 좋아함
 All Rated	All Rated	모든 평점
 Disliked	Disliked	싫어함
-No songs yet	No songs yet	아직 노래 없음
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	재생 화면에서 하트를 길게 눌러 평가하세요
 No rated albums yet	No rated albums yet	평가한 앨범 없음
 No rated artists yet	No rated artists yet	평가한 아티스트 없음
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	.scrobble.ini 변경
 Uploading scrobbles	Uploading scrobbles	스크로블 업로드 중
 Already uploading	Already uploading	이미 업로드 중
 Upload failed	Upload failed	업로드 실패
+Press Centre to Change Mode	Press Centre to Change Mode	가운데를 눌러 모드 변경
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	가운데를 눌러 켜기/끄기
+Press Centre When Finished	Press Centre When Finished	완료하면 가운데를 누르세요
+Sleep Timer	Sleep Timer	슬립 타이머
+Lock Screen	Lock Screen	잠금 화면
+Accent	Accent	강조색
+Everything	Everything	모두
+Buttons only	Buttons only	버튼만
+Volume only	Volume only	볼륨만
+Charge Limit (%u%%)	Charge Limit (%u%%)	충전 한도(%u%%)
+Wake: Single Press	Wake: Single Press	깨우기: 한 번 누름
+Wake: Double Press	Wake: Double Press	깨우기: 두 번 누름
+Artist View: Grid	Artist View: Grid	아티스트 보기: 그리드
+Artist View: Cover Flow	Artist View: Cover Flow	아티스트 보기: Cover Flow
+Artist View: List	Artist View: List	아티스트 보기: 목록
+Year Order: Newest First	Year Order: Newest First	연도순: 최신 먼저
+Year Order: Oldest First	Year Order: Oldest First	연도순: 오래된 순
+Artists: Artist	Artists: Artist	아티스트: 아티스트
+Artists: Album Artist	Artists: Album Artist	아티스트: 앨범 아티스트
+Resume on Connect	Resume on Connect	연결 시 이어 재생
+Clock: Standard	Clock: Standard	시계: 표준
+Clock: Large	Clock: Large	시계: 크게
+Artist Album Order: Year	Artist Album Order: Year	아티스트 앨범 순서: 연도
+Artist Album Order: A–Z	Artist Album Order: A–Z	아티스트 앨범 순서: 가나다순
+Volume Guard	Volume Guard	볼륨 보호
+Hold Return: Recent	Hold Return: Recent	뒤로 길게: 최근
+Hold Return: Home	Hold Return: Home	뒤로 길게: 홈
+Standby Limit: Off	Standby Limit: Off	대기 제한: 끔
+Standby Limit: %u h	Standby Limit: %u h	대기 제한: %u시간
+Control Device Volume	Control Device Volume	기기 볼륨 제어
+Refresh Cover Flow	Refresh Cover Flow	Cover Flow 새로고침
+Key Tone	Key Tone	버튼음
+In-Vehicle Mode	In-Vehicle Mode	차량 모드
+Smart Wi-Fi	Smart Wi-Fi	스마트 Wi-Fi
+Enlarged Album Art	Enlarged Album Art	앨범 아트 확대
+Folder Album Cover	Folder Album Cover	폴더 앨범 커버
+Fast Navigation	Fast Navigation	빠른 탐색
+Playlist View: List	Playlist View: List	재생목록 보기: 목록
+Playlist View: Cover Flow	Playlist View: Cover Flow	재생목록 보기: Cover Flow
+Scan Song Durations	Scan Song Durations	노래 길이 스캔
+Position Bar	Position Bar	위치 바
+Hide Streaming	Hide Streaming	스트리밍 숨기기
+Hide Folder	Hide Folder	폴더 숨기기
+Update Notifications: Off	Update Notifications: Off	업데이트 알림: 끔
+Update Notifications: On	Update Notifications: On	업데이트 알림: 켬
+Album View: List	Album View: List	앨범 보기: 목록
+Album View: Grid	Album View: Grid	앨범 보기: 그리드
+Hide Apps	Hide Apps	앱 숨기기
+Hide Games	Hide Games	게임 숨기기
+Hide App Store	Hide App Store	앱 스토어 숨기기
+Hide Hi-Res	Hide Hi-Res	하이레스 숨기기
+Receive Audio	Receive Audio	오디오 수신
+Log Failed Artwork	Log Failed Artwork	실패한 아트워크 기록
+Hide Duplicate Albums	Hide Duplicate Albums	중복 앨범 숨기기
+Hide Duplicate Songs	Hide Duplicate Songs	중복 노래 숨기기
+Layout: Default	Layout: Default	레이아웃: 표준
+Layout: At a Glance	Layout: At a Glance	레이아웃: 한눈에 보기
+Background: Cover Colour	Background: Cover Colour	배경: 커버 색상
+Background: Plain	Background: Plain	배경: 민무늬
+Background: Blurred Cover	Background: Blurred Cover	배경: 흐린 커버
+Slider: Flat	Slider: Flat	슬라이더: 플랫
+Slider: Classic	Slider: Classic	슬라이더: 클래식
+Slider: Off	Slider: Off	슬라이더: 끔
+Return Unlocks	Return Unlocks	뒤로 버튼으로 잠금 해제
+Wheel Unlocks	Wheel Unlocks	휠로 잠금 해제
+Show Sample Rate	Show Sample Rate	샘플 레이트 표시
+Crossfeed: Off	Crossfeed: Off	크로스피드: 끔
+Crossfeed: Low	Crossfeed: Low	크로스피드: 낮음
+Crossfeed: Medium	Crossfeed: Medium	크로스피드: 중간
+Crossfeed: High	Crossfeed: High	크로스피드: 높음
+Split Artists	Split Artists	아티스트 분리
+Split Genres	Split Genres	장르 분리
+Album Skip	Album Skip	다음 앨범 자동 재생
+Disc Headings	Disc Headings	디스크 머리글
+24-Hour	24-Hour	24시간제
+Auto Reconnect	Auto Reconnect	자동 재연결
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	다음에 Cover Flow가 아트워크를 다시 만듭니다
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	블루투스를 껐다 켜면 적용됩니다
+Folder Root: %s	Folder Root: %s	폴더 루트: %s
+Folder Root: Card	Folder Root: Card	폴더 루트: 카드
+Library & Folders	Library & Folders	라이브러리 및 폴더
+Home: Split	Home: Split	홈: 분할
+Home: Full	Home: Full	홈: 전체
+Home: Carousel	Home: Carousel	홈: 캐러셀
+Battery: Icon	Battery: Icon	배터리: 아이콘
+Battery: Percent	Battery: Percent	배터리: 퍼센트
+Battery: Icon + Percent	Battery: Icon + Percent	배터리: 아이콘 + 퍼센트
+Battery: Percent Inside	Battery: Percent Inside	배터리: 퍼센트 안쪽
+Light Mode: Off	Light Mode: Off	라이트 모드: 끔
+Light Mode: On	Light Mode: On	라이트 모드: 켬
+Light Mode: Auto	Light Mode: Auto	라이트 모드: 자동
+Accent: Card Theme	Accent: Card Theme	강조색: 카드 테마
+Battery: Card Theme	Battery: Card Theme	배터리: 카드 테마
+Light Mode: Card Theme	Light Mode: Card Theme	라이트 모드: 카드 테마
+Accent: %s	Accent: %s	강조색: %s
+Theme: %s	Theme: %s	테마: %s
+Shortcut: None	Shortcut: None	바로가기: 없음
+Shortcut: %s	Shortcut: %s	바로가기: %s
+Rounded Corners	Rounded Corners	둥근 모서리
+Smart Awake	Smart Awake	스마트 화면 유지
+Centred Now Playing	Centred Now Playing	중앙 정렬 재생 화면
+Click With Headphones	Click With Headphones	헤드폰 연결 시 클릭음
+Single Press Scrub	Single Press Scrub	한 번 눌러 탐색
+Time in Title	Time in Title	제목에 시간 표시
+Set by the card theme	Set by the card theme	카드 테마에서 설정됨
+Restart to apply?	Restart to apply?	다시 시작해서 적용할까요?
+Restart	Restart	다시 시작
+Controls	Controls	컨트롤
+Theme	Theme	테마
+Hide	Hide	숨기기
+Shortcut	Shortcut	바로가기
+Startup Screen	Startup Screen	부팅 화면
+Boot to: %s	Boot to: %s	부팅: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	부팅: Q2 Pod
+Could not save boot choice	Could not save boot choice	부팅 선택을 저장하지 못했습니다
+Tips	Tips	팁
+Spotify Cache: %s	Spotify Cache: %s	Spotify 캐시: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal 캐시: %s
+Erasing…	Erasing…	삭제 중…
+Press again to erase login and cache	Press again to erase login and cache	다시 누르면 로그인과 캐시를 삭제합니다
+Erase Spotify Data	Erase Spotify Data	Spotify 데이터 삭제
+Could not save setting	Could not save setting	설정을 저장하지 못했습니다
+Streaming stopped	Streaming stopped	스트리밍 중지됨
+Stop Streaming Services	Stop Streaming Services	스트리밍 서비스 중지
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Q2와 Q2 Pod의 바탕이 되는 펌웨어 및 기반을 마련해 주신 Shanling, Shanling 소프트웨어 팀, Frankie께 감사합니다.
+Code	Code	프로그램 코드
+Apps and games	Apps and games	앱과 게임
+Credits	Credits	크레딧
+CFW. Version	CFW. Version	CFW 버전
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	알약 모양 막대와 둥근 타일
+Full-width bars in the accent colour	Full-width bars in the accent colour	강조색의 전체 너비 막대
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 스타일: 광택 막대, 더 작은 행
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic에 플랫한 빠른 설정과 확인창
+Hold Play/Pause	Hold Play/Pause	재생/일시정지 길게 누르기
+Options for a song, album or playlist.	Options for a song, album or playlist.	노래, 앨범, 재생목록의 옵션을 엽니다.
+Hold Return	Hold Return	뒤로 길게 누르기
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	지금 재생 중을 엽니다. 다시 길게 누르면 복귀.
+Hold the heart	Hold the heart	하트 길게 누르기
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	재생 화면: 노래를 하트 0~5개로 평가합니다.
+Pull the Library list down	Pull the Library list down	라이브러리 목록을 아래로 당기기
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	검색. Classic 테마에서는 검색을 선택하세요.
+Swipe down from the top	Swipe down from the top	화면 위쪽에서 아래로 스와이프
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	빠른 설정. 거기서 재생/일시정지 길게: 볼륨.
+Push Centre two times	Push Centre two times	가운데를 두 번 누르기
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	화면이 꺼집니다. 재생 화면에선 한 번 누르세요.
+Controls → Volume Guard	Controls → Volume Guard	컨트롤 → 볼륨 보호
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	켜면 주머니에서 스쳐도 볼륨이 그대로입니다.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	빠른 설정에서 잠금 아이콘 탭하기
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	화면 꺼짐: 버튼, 볼륨 또는 둘 다 잠급니다.
+Controls → Wake: Double Press	Controls → Wake: Double Press	컨트롤 → 깨우기: 두 번 누름
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	주머니에서 부딪혀도 화면이 켜지지 않습니다.
+Hold Next or Previous	Hold Next or Previous	다음 또는 이전 길게 누르기
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	화면 꺼짐: 노래를 앞뒤로 탐색합니다.
+Connecting…	Connecting…	연결 중…
+More Languages…	More Languages…	언어 더 보기…
+Continue	Continue	계속
+Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod에 오신 것을 환영합니다
+Get Started	Get Started	시작하기
+Skip	Skip	건너뛰기
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	언어를 더 다운로드하려면 Wi-Fi가 필요합니다
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi를 선택해 네트워크에 연결 후 뒤로를 누르세요
 Sleep Timer: %d min	Sleep Timer: %d min	슬립 타이머: %d분
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	슬립 타이머: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fi에 연결 중…
 Connect to Wi-Fi first	Connect to Wi-Fi first	먼저 Wi-Fi에 연결하세요
+Nothing playing	Nothing playing	재생 중인 곡 없음
 Waiting for Spotify	Waiting for Spotify	Spotify 대기 중
 Spotify isn't on the card	Spotify isn't on the card	카드에 Spotify가 없습니다
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	추가 방법은 Q2 Pod 가이드를 보세요
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	뒤로 가서 다시 시도하세요
 Starting playback	Starting playback	재생 시작 중
 Update Spotify on the card	Update Spotify on the card	카드의 Spotify를 업데이트하세요
 See the Q2 Pod guide	See the Q2 Pod guide	Q2 Pod 가이드를 보세요
-Nothing playing	Nothing playing	재생 중인 곡 없음
 Choose music in Spotify	Choose music in Spotify	Spotify에서 음악을 선택하세요
 Liked Songs	Liked Songs	좋아요 표시한 곡
 Queue	Queue	대기열
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	부팅 애니메이션을 저장할 공간이 부족합니다
 Preparing startup animation	Preparing startup animation	부팅 애니메이션 준비 중
 Default	Default	기본
+Stopped	Stopped	중지됨
+Can't play: %s	Can't play: %s	재생 불가: %s
+Can't play this station	Can't play this station	이 방송국은 재생할 수 없습니다
+EQ	EQ	EQ
+Update Library	Update Library	라이브러리 업데이트
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2가 꺼져 있는 동안에는 충전 한도가 적용되지 않습니다.
 Enable Auto-shutdown?	Enable Auto-shutdown?	자동 종료를 사용할까요?
+Accept	Accept	사용
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	대기 모드에서 깨어나면 Q2가 응답하지 않을 수 있습니다.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	대신 자동 종료를 사용하세요. 대기 모드를 사용할까요?
 15min	15min	15분
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30분
 45min	45min	45분
 1h	1h	1시간
-Accept	Accept	사용
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	부팅 로고는 320x375 JPEG여야 합니다
 Could not save boot logo	Could not save boot logo	부팅 로고를 저장하지 못했습니다
 Accent: Graphite	Accent: Graphite	강조색: 그래파이트
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	강조색: 플럼
 Accent: Ivory	Accent: Ivory	강조색: 아이보리
 Accent: Green	Accent: Green	강조색: 그린
 Accent: Pink	Accent: Pink	강조색: 핑크
-Favorites	Favorites	즐겨찾기
 Rated Albums	Rated Albums	평가한 앨범
 Podcasts	Podcasts	팟캐스트
 Audiobooks	Audiobooks	오디오북
@@ -1206,8 +1158,6 @@ None	None	없음
 Rated Artists	Rated Artists	평가한 아티스트
 %s is not on the card	%s is not on the card	%s - 카드에 없음
 Card Theme	Card Theme	카드 테마
-Groovebox can't start from the card	Groovebox can't start from the card	카드에서 Groovebox를 시작할 수 없습니다
-Groovebox is not on the card	Groovebox is not on the card	카드에 Groovebox가 없습니다
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	먼저 Tidal 앨범이나 재생목록을 재생하세요
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	%u/%u 다운로드 중. 눌러서 중지
 Download Playing Songs	Download Playing Songs	재생 중인 노래 다운로드
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	홈에 라이브러리
 Row Preview	Row Preview	행 미리보기
 Row Art	Row Art	행 아트
 Classic Blue	Classic Blue	클래식 블루
+msg_actionnotsupport	Non-local songs,not currently supported	로컬이 아닌 노래는 지원되지 않습니다
+msg_lowarn	Line Out sets max volume,continue?	라인 출력은 최대 볼륨으로 설정됩니다. 계속할까요?
+msg_no_storage	Storage is full.Some songs couldn't be added.	저장 공간이 가득 찼습니다. 일부 노래를 추가하지 못했습니다.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	헤드폰이 없으면 재생할 수 없습니다. 헤드폰을 연결하세요.
+playset_noplay	Require Output (Beta)	출력 장치 필요(베타)
+Sudoku	Sudoku	스도쿠
+Solitaire	Solitaire	솔리테어
+Snake	Snake	스네이크
+Paused	Paused	일시정지
+Quit	Quit	종료
+New best!	New best!	신기록!
+Game over	Game over	게임 오버
+Centre: play again	Centre: play again	가운데: 다시 하기
+Play/Pause: resume	Play/Pause: resume	재생/일시정지: 계속
+New game?	New game?	새 게임?
+Centre: yes   Return: no	Centre: yes   Return: no	가운데: 예   뒤로: 아니오
+Solved!	Solved!	완료!
+Play/Pause: new game	Play/Pause: new game	재생/일시정지: 새 게임
+Score	Score	점수
+Best	Best	최고
+Level	Level	레벨
+You win!	You win!	승리!
+Internet Radio	Internet Radio	인터넷 라디오
+Resume on Connect: Off	Resume on Connect: Off	연결 시 이어 재생: 끔
+Resume on Connect: On	Resume on Connect: On	연결 시 이어 재생: 켬
+Volume Guard: Off	Volume Guard: Off	볼륨 보호: 끔
+Volume Guard: On	Volume Guard: On	볼륨 보호: 켬
+Classic Slider	Classic Slider	클래식 슬라이더
+Shine	Shine	반짝임
+Boot to: Rockbox	Boot to: Rockbox	부팅: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	카드에 Rockbox가 없습니다
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	전원을 켤 때 시작됩니다. 다시 누르면 설치
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox 준비됨. 홈에서 찾으세요
+No photos	No photos	사진 없음
+All Photos	All Photos	모든 사진
+Photos	Photos	사진
+Can't open this photo	Can't open this photo	이 사진을 열 수 없음
+%d of %d  %s	%d of %d  %s	%d / %d  %s
+Could not save Favourites	Could not save Favourites	즐겨찾기를 저장하지 못했습니다
+Added to Favourites	Added to Favourites	즐겨찾기에 추가됨
+Removed from Favourites	Removed from Favourites	즐겨찾기에서 제거됨
+Search stations	Search stations	방송국 검색
+Featured	Featured	추천
+Top Stations	Top Stations	인기 방송국
+By Country	By Country	국가별
+By Genre	By Genre	장르별
+Countries	Countries	국가
+Directory unavailable	Directory unavailable	디렉터리를 사용할 수 없음
+No Wi-Fi	No Wi-Fi	Wi-Fi 없음
+No stations	No stations	방송국 없음
+No favourites	No favourites	즐겨찾기 없음
+Favorites	Favorites	즐겨찾기
+Groovebox can't start from the card	Groovebox can't start from the card	카드에서 Groovebox를 시작할 수 없습니다
+Groovebox is not on the card	Groovebox is not on the card	카드에 Groovebox가 없습니다

@@ -114,7 +114,6 @@ memplay_location	Location	Placering
 memplay_off	Off	Fra
 memplay_track	Track	Nummer
 msg_actionnotsupport	Non-local songs, not currently supported	Ikke-lokale sange understøttes ikke i øjeblikket
-msg_actionnotsupport	Non-local songs,not currently supported	Ikke-lokale sange understøttes ikke i øjeblikket
 msg_actionscan	Scan music?	Scan musik?
 msg_add_task	Please enter the URL of the file you want to download	Indtast URL'en på den fil, du vil downloade
 msg_addfailed	Adding Failed	Tilføjelsen mislykkedes
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Alle indstillinger er n
 msg_latestfw	Latest Fw. Installed	Nyeste firmware er installeret
 msg_linkerror	WiFi Connection Error	Wi-Fi-forbindelsesfejl
 msg_lowarn	Line Out sets max volume, continue?	Line Out indstiller maksimal lydstyrke. Fortsæt?
-msg_lowarn	Line Out sets max volume,continue?	Line Out indstiller maksimal lydstyrke. Fortsæt?
 msg_lowpower	Low Battery	Lavt batteri
 msg_namenull	The name can't be empty	Navnet må ikke være tomt
 msg_netnameerr	Network Must Be Named	Netværket skal have et navn
 msg_no	Cancel	Annuller
 msg_no_storage	Storage is full. Some songs couldn't be added.	Lageret er fuldt. Nogle sange kunne ikke tilføjes.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Afspilning er slået fra uden hovedtelefoner. Tilslut hovedtelefoner.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Lageret er fuldt. Nogle sange kunne ikke tilføjes.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Afspilning er slået fra uden hovedtelefoner. Tilslut hovedtelefoner.
 msg_nosongs	No songs in this folder	Ingen sange i denne mappe
 msg_notalbuminfo	This file has no Album data	Filen har ingen albumdata
 msg_notfile	File Not Found	Filen blev ikke fundet
@@ -262,7 +258,6 @@ playset_gain	Gain	Forstærkning
 playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Maks. lydstyrke
 playset_memplay	Memory Playback	Husk afspilning
-playset_noplay	Require Output (Beta)	Kræv udgang (beta)
 playset_noplay	Require Output	Kræv udgang
 playset_playmode	Play Mode	Afspilningstilstand
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Annuller
 %s isn't running	%s isn't running	%s kører ikke
 %s didn't answer	%s didn't answer	%s svarede ikke
 Too long	Too long	For lang
+Search is too long	Search is too long	Søgningen er for lang
 %s stopped	%s stopped	%s stoppet
 %s isn't on the card	%s isn't on the card	%s findes ikke på kortet
 Apps	Apps	Apps
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	%s kunne ikke importeres
 Playlists updated	Playlists updated	Afspilningslister opdateret
 No memory card	No memory card	Intet hukommelseskort
-Games	Games	Spil
-No games	No games	Ingen spil
-%d update	%d update	%d opdatering
-%d updates	%d updates	%d opdateringer
 INSTALL	INSTALL	INSTALLÉR
 UPDATE	UPDATE	OPDATÉR
 INSTALLED	INSTALLED	INSTALLERET
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	jan
-Feb	Feb	feb
-Mar	Mar	mar
-Apr	Apr	apr
-May	May	maj
-Jun	Jun	jun
-Jul	Jul	jul
-Aug	Aug	aug
-Sep	Sep	sep
-Oct	Oct	okt
-Nov	Nov	nov
-Dec	Dec	dec
 The card is in use over USB	The card is in use over USB	Kortet bruges via USB
 Storage unavailable	Storage unavailable	Lager ikke tilgængeligt
 The card is full	The card is full	Kortet er fuldt
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Korttemafilen kan ikke bruges
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Korttema gemt. Genstart for at anvende
 Could not save card theme	Could not save card theme	Korttemaet kunne ikke gemmes
+Chapter %d	Chapter %d	Kapitel %d
+Chapters	Chapters	Kapitler
+Could not read chapters	Could not read chapters	Kapitler kunne ikke læses
+No embedded chapters	No embedded chapters	Ingen indlejrede kapitler
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	For lang til at læse kapitler på Q2
+Loading chapters…	Loading chapters…	Indlæser kapitler…
 Done	Done	Færdig
 space	space	mellemrum
 New Playlist	New Playlist	Ny afspilningsliste
@@ -481,6 +467,18 @@ Connected	Connected	Tilsluttet
 Eject before disconnecting	Eject before disconnecting	Skub ud, før du afbryder
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	jan
+Feb	Feb	feb
+Mar	Mar	mar
+Apr	Apr	apr
+May	May	maj
+Jun	Jun	jun
+Jul	Jul	jul
+Aug	Aug	aug
+Sep	Sep	sep
+Oct	Oct	okt
+Nov	Nov	nov
+Dec	Dec	dec
 Save	Save	Gem
 Sort: Album	Sort: Album	Sortering: Album
 Sort: Artist	Sort: Artist	Sortering: Kunstner
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Sortering: År
 %u song	%u song	%u sang
 %u songs	%u songs	%u sange
 Also Appears On…	Also Appears On…	Optræder også på…
+Favourites	Favourites	Favoritter
 All albums	All albums	Alle albummer
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Klargør cover… %d/%d
 Update Library first	Update Library first	Opdatér først biblioteket
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Genoptag sange: Fra
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Fra
-Mono Audio	Mono Audio	Monolyd
 Swap L/R	Swap L/R	Byt V/H
+Mono Audio	Mono Audio	Monolyd
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade kræver Gapless
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Hjulfølsomhed
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Måler sangenes længde…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Kabale
-Snake	Snake	Snake
-Paused	Paused	Sat på pause
-Continue	Continue	Fortsæt
-Welcome to Q2 Pod	Welcome to Q2 Pod	Velkommen til Q2 Pod
-Get Started	Get Started	Kom i gang
-Skip	Skip	Spring over
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi er nødvendigt for at downloade flere sprog
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vælg Wi-Fi, opret forbindelse og tryk på Tilbage
-Tips	Tips	Tips
-Quit	Quit	Afslut
-New best!	New best!	Ny rekord!
-Game over	Game over	Spillet er slut
-Centre: play again	Centre: play again	Midten: spil igen
-Play/Pause: resume	Play/Pause: resume	Afspil/Pause: fortsæt
-New game?	New game?	Nyt spil?
-Centre: yes   Return: no	Centre: yes   Return: no	Midten: ja   Tilbage: nej
-Solved!	Solved!	Løst!
-Play/Pause: new game	Play/Pause: new game	Afspil/Pause: nyt spil
-Score	Score	Point
-Best	Best	Bedste
-Level	Level	Niveau
-Centre	Centre	Midten
-You win!	You win!	Du vandt!
+Games	Games	Spil
+No games	No games	Ingen spil
 Shuffle	Shuffle	Bland
 Era	Era	Årti
 Ratings	Ratings	Vurderinger
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Lange sange
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Upload scrobbles
 Tidal Downloads	Tidal Downloads	Tidal-downloads
-Internet Radio	Internet Radio	Internetradio
 Configuration	Configuration	Konfiguration
-Restart to apply?	Restart to apply?	Genstart for at anvende?
-Restart	Restart	Genstart
 Couldn't copy the language	Couldn't copy the language	Sproget kunne ikke kopieres
 Could not save to this card	Could not save to this card	Kunne ikke gemme på dette kort
 This code is no longer valid	This code is no longer valid	Koden er ikke længere gyldig
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Ingen daterede albummer endnu
 No songs over 10 minutes	No songs over 10 minutes	Ingen sange over 10 minutter
 Measuring songs… %d/%d	Measuring songs… %d/%d	Måler sange… %d/%d
 Measuring songs…	Measuring songs…	Måler sange…
+No albums	No albums	Ingen albummer
+No artists	No artists	Ingen kunstnere
+No composers	No composers	Ingen komponister
+No genres	No genres	Ingen genrer
+No %s folder on the card	No %s folder on the card	Ingen %s-mappe på kortet
 Full scan	Full scan	Fuld scanning
 Sunday	Sunday	søndag
 Monday	Monday	mandag
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Skub for at låse op
 Release to search	Release to search	Slip for at søge
 Pull to search	Pull to search	Træk for at søge
-Shut Down	Shut Down	Sluk
-Sleep Timer	Sleep Timer	Sovetimer
-Lock Screen	Lock Screen	Låseskærm
-Accent	Accent	Accentfarve
-Everything	Everything	Alt
-Buttons only	Buttons only	Kun knapper
-Volume only	Volume only	Kun lydstyrke
-Wake: Single Press	Wake: Single Press	Vækning: Ét tryk
-Wake: Double Press	Wake: Double Press	Vækning: Dobbelt tryk
-Artist View: Grid	Artist View: Grid	Kunstnervisning: Gitter
-Artist View: Cover Flow	Artist View: Cover Flow	Kunstnervisning: Cover Flow
-Artist View: List	Artist View: List	Kunstnervisning: Liste
-Year Order: Newest First	Year Order: Newest First	Årsrækkefølge: Nyeste først
-Year Order: Oldest First	Year Order: Oldest First	Årsrækkefølge: Ældste først
-Artists: Artist	Artists: Artist	Kunstnere: Kunstner
-Artists: Album Artist	Artists: Album Artist	Kunstnere: Albumkunstner
-Resume on Connect: Off	Resume on Connect: Off	Genoptag ved tilslutning: Fra
-Resume on Connect: On	Resume on Connect: On	Genoptag ved tilslutning: Til
-Clock: Standard	Clock: Standard	Ur: Standard
-Clock: Large	Clock: Large	Ur: Stort
-Artist Album Order: Year	Artist Album Order: Year	Kunstnerens albummer: År
-Artist Album Order: A–Z	Artist Album Order: A–Z	Kunstnerens albummer: A–Å
-Volume Guard: Off	Volume Guard: Off	Lydstyrkebeskyttelse: Fra
-Volume Guard: On	Volume Guard: On	Lydstyrkebeskyttelse: Til
-Hold Return: Recent	Hold Return: Recent	Hold Tilbage: Senest afspillet
-Hold Return: Home	Hold Return: Home	Hold Tilbage: Hjem
-Standby Limit: Off	Standby Limit: Off	Standbygrænse: Fra
-Standby Limit: %u h	Standby Limit: %u h	Standbygrænse: %u t
-Refresh Cover Flow	Refresh Cover Flow	Opdatér Cover Flow
-Playlist View: List	Playlist View: List	Visning af afspilningslister: Liste
-Playlist View: Cover Flow	Playlist View: Cover Flow	Visning af afspilningslister: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Opdateringsbeskeder: Fra
-Update Notifications: On	Update Notifications: On	Opdateringsbeskeder: Til
-Album View: List	Album View: List	Albumvisning: Liste
-Album View: Grid	Album View: Grid	Albumvisning: Gitter
-Charge Limit (%u%%)	Charge Limit (%u%%)	Opladningsgrænse (%u%%)
-Resume on Connect	Resume on Connect	Genoptag ved tilslutning
-Volume Guard	Volume Guard	Lydstyrkebeskyttelse
-Control Device Volume	Control Device Volume	Styr enhedens lydstyrke
-Key Tone	Key Tone	Knaplyd
-In-Vehicle Mode	In-Vehicle Mode	Biltilstand
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Stort albumcover
-Folder Album Cover	Folder Album Cover	Mappens albumcover
-Fast Navigation	Fast Navigation	Hurtig navigation
-Scan Song Durations	Scan Song Durations	Scan sangenes længde
-Position Bar	Position Bar	Positionslinje
-Hide Streaming	Hide Streaming	Skjul Streaming
-Hide Folder	Hide Folder	Skjul Mappe
-Hide Apps	Hide Apps	Skjul Apps
-Hide Games	Hide Games	Skjul Spil
-Hide App Store	Hide App Store	Skjul App Store
-Hide Hi-Res	Hide Hi-Res	Skjul Hi-Res
-Receive Audio	Receive Audio	Modtag lyd
-Log Failed Artwork	Log Failed Artwork	Log mislykkede covers
-Hide Duplicate Albums	Hide Duplicate Albums	Skjul dobbelte albummer
-Hide Duplicate Songs	Hide Duplicate Songs	Skjul dobbelte sange
-Show Sample Rate	Show Sample Rate	Vis samplingfrekvens
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Fra
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Lav
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mellem
-Crossfeed: High	Crossfeed: High	Crossfeed: Høj
-Split Artists	Split Artists	Opdel kunstnere
-Split Genres	Split Genres	Opdel genrer
-Album Skip	Album Skip	Spring album over
-Disc Headings	Disc Headings	Diskoverskrifter
-24-Hour	24-Hour	24 timer
-Auto Reconnect	Auto Reconnect	Opret forbindelse automatisk
-Layout: Default	Layout: Default	Opstilling: Standard
-Layout: At a Glance	Layout: At a Glance	Opstilling: Overblik
-Background: Cover Colour	Background: Cover Colour	Baggrund: Coverfarve
-Background: Plain	Background: Plain	Baggrund: Enkel
-Background: Blurred Cover	Background: Blurred Cover	Baggrund: Sløret cover
-Slider: Flat	Slider: Flat	Skyder: Flad
-Slider: Classic	Slider: Classic	Skyder: Klassisk
-Slider: Off	Slider: Off	Skyder: Fra
-Classic Slider	Classic Slider	Klassisk skyder
-Shine	Shine	Glans
-Return Unlocks	Return Unlocks	Tilbage låser op
-Wheel Unlocks	Wheel Unlocks	Hjul låser op
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow genopbygger covers næste gang
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Slå Bluetooth fra og til for at anvende
-Folder Root: %s	Folder Root: %s	Rodmappe: %s
-Folder Root: Card	Folder Root: Card	Rodmappe: Kort
-Library & Folders	Library & Folders	Bibliotek og mapper
-Press Centre to Change Mode	Press Centre to Change Mode	Tryk på Midten for at skifte tilstand
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Tryk på Midten for at slå til eller fra
-Press Centre When Finished	Press Centre When Finished	Tryk på Midten, når du er færdig
+Delete	Delete	Slet
 OK to Disconnect	OK to Disconnect	Klar til frakobling
-Now Playing	Now Playing	Afspilles nu
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Opdatér bibliotek
-Balance	Balance	Balance
-Home: Split	Home: Split	Hjem: Delt
-Home: Full	Home: Full	Hjem: Fuld
-Home: Carousel	Home: Carousel	Hjem: Karrusel
-Battery: Icon	Battery: Icon	Batteri: Ikon
-Battery: Percent	Battery: Percent	Batteri: Procent
-Battery: Icon + Percent	Battery: Icon + Percent	Batteri: Ikon + procent
-Battery: Percent Inside	Battery: Percent Inside	Batteri: Procent i ikon
-Light Mode: Off	Light Mode: Off	Lys tilstand: Fra
-Light Mode: On	Light Mode: On	Lys tilstand: Til
-Light Mode: Auto	Light Mode: Auto	Lys tilstand: Auto
-Accent: Card Theme	Accent: Card Theme	Accentfarve: Korttema
-Battery: Card Theme	Battery: Card Theme	Batteri: Korttema
-Light Mode: Card Theme	Light Mode: Card Theme	Lys tilstand: Korttema
-Accent: %s	Accent: %s	Accentfarve: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Genvej: Ingen
-Shortcut: %s	Shortcut: %s	Genvej: %s
-Rounded Corners	Rounded Corners	Afrundede hjørner
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Afspilles nu centreret
-Click With Headphones	Click With Headphones	Klik med hovedtelefoner
-Single Press Scrub	Single Press Scrub	Spoling med enkelt tryk
-Time in Title	Time in Title	Tid i titel
-Set by the card theme	Set by the card theme	Indstillet af korttemaet
-Location	Location	Placering
-Unknown	Unknown	Ukendt
-Appearance	Appearance	Udseende
-Controls	Controls	Betjening
-Theme	Theme	Tema
-Hide	Hide	Skjul
-Shortcut	Shortcut	Genvej
-Startup Screen	Startup Screen	Opstartsskærm
-Boot to: %s	Boot to: %s	Start i: %s
-Boot to: Rockbox	Boot to: Rockbox	Start i: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Start i: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox findes ikke på kortet
-Could not save boot choice	Could not save boot choice	Startvalget kunne ikke gemmes
-No albums	No albums	Ingen albummer
-No artists	No artists	Ingen kunstnere
-No composers	No composers	Ingen komponister
-No genres	No genres	Ingen genrer
-Chapter %d	Chapter %d	Kapitel %d
-Chapters	Chapters	Kapitler
-Could not read chapters	Could not read chapters	Kapitler kunne ikke læses
-No embedded chapters	No embedded chapters	Ingen indlejrede kapitler
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	For lang til at læse kapitler på Q2
-Loading chapters…	Loading chapters…	Indlæser kapitler…
-Spotify Cache: %s	Spotify Cache: %s	Spotify-cache: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal-cache: %s
-Erasing…	Erasing…	Sletter…
-Press again to erase login and cache	Press again to erase login and cache	Tryk igen for at slette login og cache
-Erase Spotify Data	Erase Spotify Data	Slet Spotify-data
-Could not save setting	Could not save setting	Indstillingen kunne ikke gemmes
-Streaming stopped	Streaming stopped	Streaming stoppet
-Wait for the one in progress	Wait for the one in progress	Vent på den igangværende
-Stop Streaming Services	Stop Streaming Services	Stop streamingtjenester
-No %s folder on the card	No %s folder on the card	Ingen %s-mappe på kortet
-CFW. Version	CFW. Version	CFW-version
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilleformede bjælker og afrundede felter
-Full-width bars in the accent colour	Full-width bars in the accent colour	Bjælker i fuld bredde i accentfarven
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-udseendet: blank bjælke, mindre rækker
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic med flade hurtigindstillinger og dialoger
-Hold Play/Pause	Hold Play/Pause	Hold Afspil/Pause nede
-Options for a song, album or playlist.	Options for a song, album or playlist.	Muligheder for sang, album eller afspilningsliste.
-Hold Return	Hold Return	Hold Tilbage nede
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Åbner Afspilles nu. Hold igen for at gå tilbage.
-Hold the heart	Hold the heart	Hold hjertet nede
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	På Afspilles nu: bedøm sangen, 0 til 5 hjerter.
-Pull the Library list down	Pull the Library list down	Træk listen i Bibliotek ned
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Søg. Vælg Søg i Classic-temaerne.
-Swipe down from the top	Swipe down from the top	Stryg ned fra toppen
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Hurtigindstillinger. Hold Afspil/Pause nede der: lydstyrke.
-Push Centre two times	Push Centre two times	Tryk to gange på Midten
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Slukker skærmen. Ét tryk på Afspilles nu.
-Controls → Volume Guard	Controls → Volume Guard	Betjening → Lydstyrkebeskyttelse
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Slå til: et strejf i lommen rører ikke lydstyrken.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tryk på låsen i hurtigindstillingerne
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Slukket skærm: lås knapper, lydstyrke eller begge.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Betjening → Vækning: Dobbelt tryk
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Et stød i lommen tænder ikke skærmen.
-Hold Next or Previous	Hold Next or Previous	Hold Næste eller Forrige nede
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Slukket skærm: spol frem eller tilbage i sangen.
-More Languages…	More Languages…	Flere sprog…
+Shut Down	Shut Down	Sluk
 Automatic Uploads	Automatic Uploads	Automatisk upload
 Update to %s	Update to %s	Opdatér til %s
 Latest firmware installed	Latest firmware installed	Nyeste firmware er installeret
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Opret Wi-Fi-
 Checked just now	Checked just now	Kontrolleret lige nu
 Checked %u min ago	Checked %u min ago	Kontrolleret for %u min siden
 Checked %u h ago	Checked %u h ago	Kontrolleret for %u t siden
+%d update	%d update	%d opdatering
+%d updates	%d updates	%d opdateringer
 Waiting…	Waiting…	Venter…
 Press again to remove	Press again to remove	Tryk igen for at fjerne
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Starter ved opstart. Tryk igen for at installere
 %d app can be updated	%d app can be updated	%d app kan opdateres
 %d apps can be updated	%d apps can be updated	%d apps kan opdateres
 All apps are up to date	All apps are up to date	Alle apps er opdaterede
 The download is not a usable app	The download is not a usable app	Downloaden er ikke en brugbar app
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox er klar. Find den på Hjem
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox-temaer er klare i Rockboxs temaindstillinger
+Appearance	Appearance	Udseende
 %s is ready in %s	%s is ready in %s	%s er klar i %s
 %s is ready	%s is ready	%s er klar
 %s removed	%s removed	%s fjernet
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify-login og -cache slettet
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s installeres også, da %s har brug for det
 Stopped checking for updates	Stopped checking for updates	Søgning efter opdateringer stoppet
+Wait for the one in progress	Wait for the one in progress	Vent på den igangværende
 Install Rockbox first	Install Rockbox first	Installér først Rockbox
 Themes	Themes	Temaer
 Check for Updates	Check for Updates	Søg efter opdateringer
 Update All	Update All	Opdater alle
+Location	Location	Placering
+Unknown	Unknown	Ukendt
 %d of %d	%d of %d	%d af %d
+Now Playing	Now Playing	Afspilles nu
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albummets sangtekster
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB svarer ikke længere
 Cancelled	Cancelled	Annulleret
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Intet at anvende
 Reset to defaults	Reset to defaults	Nulstil til standard
 Enabled	Enabled	Aktiveret
 EQ per Output	EQ per Output	EQ pr. udgang
+Centre	Centre	Midten
+Balance	Balance	Balance
 Preamp	Preamp	Preamp
 Presets	Presets	Forudindstillinger
 Band	Band	Bånd
@@ -963,11 +775,6 @@ Low	Low	Bas
 Mid	Mid	Mellemtone
 High	High	Diskant
 Simple	Simple	Enkel
-No photos	No photos	Ingen fotos
-All Photos	All Photos	Alle fotos
-Photos	Photos	Fotos
-Can't open this photo	Can't open this photo	Fotoet kan ikke åbnes
-%d of %d  %s	%d of %d  %s	%d af %d  %s
 Could not save folder speed	Could not save folder speed	Mappens hastighed kunne ikke gemmes
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	For lang til afspilning på Q2: del den op i dele
 Press again to restart	Press again to restart	Tryk igen for at genstarte
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Fjern fra afspilningsliste
 Search: %s	Search: %s	Søg: %s
 No songs match	No songs match	Ingen matchende sange
 Search for more songs	Search for more songs	Søg efter flere sange
+Too many songs to add	Too many songs to add	For mange sange at tilføje
+Saved as %s	Saved as %s	Gemt som %s
 Delete Playlist?	Delete Playlist?	Slet afspilningsliste?
-Delete	Delete	Slet
 Playlist deleted	Playlist deleted	Afspilningsliste slettet
 Could not delete playlist	Could not delete playlist	Afspilningslisten kunne ikke slettes
 Delete Playlist	Delete Playlist	Slet afspilningsliste
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Vælg afspilningslister…
 Import Playlists	Import Playlists	Importér afspilningslister
 Export	Export	Eksportér
 No other group	No other group	Ingen anden gruppe
-Too many songs to add	Too many songs to add	For mange sange at tilføje
-Saved as %s	Saved as %s	Gemt som %s
+No songs yet	No songs yet	Ingen sange endnu
 Folder not found	Folder not found	Mappen blev ikke fundet
 All Songs	All Songs	Alle sange
 Songs in Album	Songs in Album	Sange i album
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Næste mappe
 Previous Folder	Previous Folder	Forrige mappe
 Wheel: Volume	Wheel: Volume	Hjul: Lydstyrke
 Wheel: Brightness	Wheel: Brightness	Hjul: Lysstyrke
-Could not save Favourites	Could not save Favourites	Favoritter kunne ikke gemmes
-Added to Favourites	Added to Favourites	Føjet til favoritter
-Removed from Favourites	Removed from Favourites	Fjernet fra favoritter
-Stopped	Stopped	Stoppet
-Can't play: %s	Can't play: %s	Kan ikke afspille: %s
-Can't play this station	Can't play this station	Kan ikke afspille denne station
-Connecting…	Connecting…	Opretter forbindelse…
-Search is too long	Search is too long	Søgningen er for lang
-Search stations	Search stations	Søg efter stationer
-Favourites	Favourites	Favoritter
-Featured	Featured	Udvalgte
-Top Stations	Top Stations	Topstationer
-By Country	By Country	Efter land
-By Genre	By Genre	Efter genre
-Countries	Countries	Lande
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Opretter forbindelse til Wi-Fi…
-Directory unavailable	Directory unavailable	Oversigten er ikke tilgængelig
-No Wi-Fi	No Wi-Fi	Intet Wi-Fi
-No stations	No stations	Ingen stationer
-No favourites	No favourites	Ingen favoritter
 Rating not saved	Rating not saved	Vurderingen blev ikke gemt
 Ratings are full	Ratings are full	Vurderingerne er fyldt op
 Favourite not sent to the app	Favourite not sent to the app	Favorit ikke sendt til appen
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Højest vurderede
 Loved	Loved	Elsket
 All Rated	All Rated	Alle vurderede
 Disliked	Disliked	Mislikte
-No songs yet	No songs yet	Ingen sange endnu
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Hold hjertet nede på Afspilles nu for at bedømme
 No rated albums yet	No rated albums yet	Ingen bedømte albummer endnu
 No rated artists yet	No rated artists yet	Ingen bedømte kunstnere endnu
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Kunne ikke ændre .s
 Uploading scrobbles	Uploading scrobbles	Uploader scrobbles
 Already uploading	Already uploading	Uploader allerede
 Upload failed	Upload failed	Upload mislykkedes
+Press Centre to Change Mode	Press Centre to Change Mode	Tryk på Midten for at skifte tilstand
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Tryk på Midten for at slå til eller fra
+Press Centre When Finished	Press Centre When Finished	Tryk på Midten, når du er færdig
+Sleep Timer	Sleep Timer	Sovetimer
+Lock Screen	Lock Screen	Låseskærm
+Accent	Accent	Accentfarve
+Everything	Everything	Alt
+Buttons only	Buttons only	Kun knapper
+Volume only	Volume only	Kun lydstyrke
+Charge Limit (%u%%)	Charge Limit (%u%%)	Opladningsgrænse (%u%%)
+Wake: Single Press	Wake: Single Press	Vækning: Ét tryk
+Wake: Double Press	Wake: Double Press	Vækning: Dobbelt tryk
+Artist View: Grid	Artist View: Grid	Kunstnervisning: Gitter
+Artist View: Cover Flow	Artist View: Cover Flow	Kunstnervisning: Cover Flow
+Artist View: List	Artist View: List	Kunstnervisning: Liste
+Year Order: Newest First	Year Order: Newest First	Årsrækkefølge: Nyeste først
+Year Order: Oldest First	Year Order: Oldest First	Årsrækkefølge: Ældste først
+Artists: Artist	Artists: Artist	Kunstnere: Kunstner
+Artists: Album Artist	Artists: Album Artist	Kunstnere: Albumkunstner
+Resume on Connect	Resume on Connect	Genoptag ved tilslutning
+Clock: Standard	Clock: Standard	Ur: Standard
+Clock: Large	Clock: Large	Ur: Stort
+Artist Album Order: Year	Artist Album Order: Year	Kunstnerens albummer: År
+Artist Album Order: A–Z	Artist Album Order: A–Z	Kunstnerens albummer: A–Å
+Volume Guard	Volume Guard	Lydstyrkebeskyttelse
+Hold Return: Recent	Hold Return: Recent	Hold Tilbage: Senest afspillet
+Hold Return: Home	Hold Return: Home	Hold Tilbage: Hjem
+Standby Limit: Off	Standby Limit: Off	Standbygrænse: Fra
+Standby Limit: %u h	Standby Limit: %u h	Standbygrænse: %u t
+Control Device Volume	Control Device Volume	Styr enhedens lydstyrke
+Refresh Cover Flow	Refresh Cover Flow	Opdatér Cover Flow
+Key Tone	Key Tone	Knaplyd
+In-Vehicle Mode	In-Vehicle Mode	Biltilstand
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Stort albumcover
+Folder Album Cover	Folder Album Cover	Mappens albumcover
+Fast Navigation	Fast Navigation	Hurtig navigation
+Playlist View: List	Playlist View: List	Visning af afspilningslister: Liste
+Playlist View: Cover Flow	Playlist View: Cover Flow	Visning af afspilningslister: Cover Flow
+Scan Song Durations	Scan Song Durations	Scan sangenes længde
+Position Bar	Position Bar	Positionslinje
+Hide Streaming	Hide Streaming	Skjul Streaming
+Hide Folder	Hide Folder	Skjul Mappe
+Update Notifications: Off	Update Notifications: Off	Opdateringsbeskeder: Fra
+Update Notifications: On	Update Notifications: On	Opdateringsbeskeder: Til
+Album View: List	Album View: List	Albumvisning: Liste
+Album View: Grid	Album View: Grid	Albumvisning: Gitter
+Hide Apps	Hide Apps	Skjul Apps
+Hide Games	Hide Games	Skjul Spil
+Hide App Store	Hide App Store	Skjul App Store
+Hide Hi-Res	Hide Hi-Res	Skjul Hi-Res
+Receive Audio	Receive Audio	Modtag lyd
+Log Failed Artwork	Log Failed Artwork	Log mislykkede covers
+Hide Duplicate Albums	Hide Duplicate Albums	Skjul dobbelte albummer
+Hide Duplicate Songs	Hide Duplicate Songs	Skjul dobbelte sange
+Layout: Default	Layout: Default	Opstilling: Standard
+Layout: At a Glance	Layout: At a Glance	Opstilling: Overblik
+Background: Cover Colour	Background: Cover Colour	Baggrund: Coverfarve
+Background: Plain	Background: Plain	Baggrund: Enkel
+Background: Blurred Cover	Background: Blurred Cover	Baggrund: Sløret cover
+Slider: Flat	Slider: Flat	Skyder: Flad
+Slider: Classic	Slider: Classic	Skyder: Klassisk
+Slider: Off	Slider: Off	Skyder: Fra
+Return Unlocks	Return Unlocks	Tilbage låser op
+Wheel Unlocks	Wheel Unlocks	Hjul låser op
+Show Sample Rate	Show Sample Rate	Vis samplingfrekvens
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Fra
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Lav
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mellem
+Crossfeed: High	Crossfeed: High	Crossfeed: Høj
+Split Artists	Split Artists	Opdel kunstnere
+Split Genres	Split Genres	Opdel genrer
+Album Skip	Album Skip	Spring album over
+Disc Headings	Disc Headings	Diskoverskrifter
+24-Hour	24-Hour	24 timer
+Auto Reconnect	Auto Reconnect	Opret forbindelse automatisk
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow genopbygger covers næste gang
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Slå Bluetooth fra og til for at anvende
+Folder Root: %s	Folder Root: %s	Rodmappe: %s
+Folder Root: Card	Folder Root: Card	Rodmappe: Kort
+Library & Folders	Library & Folders	Bibliotek og mapper
+Home: Split	Home: Split	Hjem: Delt
+Home: Full	Home: Full	Hjem: Fuld
+Home: Carousel	Home: Carousel	Hjem: Karrusel
+Battery: Icon	Battery: Icon	Batteri: Ikon
+Battery: Percent	Battery: Percent	Batteri: Procent
+Battery: Icon + Percent	Battery: Icon + Percent	Batteri: Ikon + procent
+Battery: Percent Inside	Battery: Percent Inside	Batteri: Procent i ikon
+Light Mode: Off	Light Mode: Off	Lys tilstand: Fra
+Light Mode: On	Light Mode: On	Lys tilstand: Til
+Light Mode: Auto	Light Mode: Auto	Lys tilstand: Auto
+Accent: Card Theme	Accent: Card Theme	Accentfarve: Korttema
+Battery: Card Theme	Battery: Card Theme	Batteri: Korttema
+Light Mode: Card Theme	Light Mode: Card Theme	Lys tilstand: Korttema
+Accent: %s	Accent: %s	Accentfarve: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Genvej: Ingen
+Shortcut: %s	Shortcut: %s	Genvej: %s
+Rounded Corners	Rounded Corners	Afrundede hjørner
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Afspilles nu centreret
+Click With Headphones	Click With Headphones	Klik med hovedtelefoner
+Single Press Scrub	Single Press Scrub	Spoling med enkelt tryk
+Time in Title	Time in Title	Tid i titel
+Set by the card theme	Set by the card theme	Indstillet af korttemaet
+Restart to apply?	Restart to apply?	Genstart for at anvende?
+Restart	Restart	Genstart
+Controls	Controls	Betjening
+Theme	Theme	Tema
+Hide	Hide	Skjul
+Shortcut	Shortcut	Genvej
+Startup Screen	Startup Screen	Opstartsskærm
+Boot to: %s	Boot to: %s	Start i: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Start i: Q2 Pod
+Could not save boot choice	Could not save boot choice	Startvalget kunne ikke gemmes
+Tips	Tips	Tips
+Spotify Cache: %s	Spotify Cache: %s	Spotify-cache: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal-cache: %s
+Erasing…	Erasing…	Sletter…
+Press again to erase login and cache	Press again to erase login and cache	Tryk igen for at slette login og cache
+Erase Spotify Data	Erase Spotify Data	Slet Spotify-data
+Could not save setting	Could not save setting	Indstillingen kunne ikke gemmes
+Streaming stopped	Streaming stopped	Streaming stoppet
+Stop Streaming Services	Stop Streaming Services	Stop streamingtjenester
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Tak til Shanling, Shanlings softwareteam og Frankie for Q2 og firmwaren og fundamentet, som Q2 Pod er bygget på.
+Code	Code	Kode
+Apps and games	Apps and games	Apps og spil
+Credits	Credits	Medvirkende
+CFW. Version	CFW. Version	CFW-version
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilleformede bjælker og afrundede felter
+Full-width bars in the accent colour	Full-width bars in the accent colour	Bjælker i fuld bredde i accentfarven
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-udseendet: blank bjælke, mindre rækker
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic med flade hurtigindstillinger og dialoger
+Hold Play/Pause	Hold Play/Pause	Hold Afspil/Pause nede
+Options for a song, album or playlist.	Options for a song, album or playlist.	Muligheder for sang, album eller afspilningsliste.
+Hold Return	Hold Return	Hold Tilbage nede
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Åbner Afspilles nu. Hold igen for at gå tilbage.
+Hold the heart	Hold the heart	Hold hjertet nede
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	På Afspilles nu: bedøm sangen, 0 til 5 hjerter.
+Pull the Library list down	Pull the Library list down	Træk listen i Bibliotek ned
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Søg. Vælg Søg i Classic-temaerne.
+Swipe down from the top	Swipe down from the top	Stryg ned fra toppen
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Hurtigindstillinger. Hold Afspil/Pause nede der: lydstyrke.
+Push Centre two times	Push Centre two times	Tryk to gange på Midten
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Slukker skærmen. Ét tryk på Afspilles nu.
+Controls → Volume Guard	Controls → Volume Guard	Betjening → Lydstyrkebeskyttelse
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Slå til: et strejf i lommen rører ikke lydstyrken.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tryk på låsen i hurtigindstillingerne
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Slukket skærm: lås knapper, lydstyrke eller begge.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Betjening → Vækning: Dobbelt tryk
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Et stød i lommen tænder ikke skærmen.
+Hold Next or Previous	Hold Next or Previous	Hold Næste eller Forrige nede
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Slukket skærm: spol frem eller tilbage i sangen.
+Connecting…	Connecting…	Opretter forbindelse…
+More Languages…	More Languages…	Flere sprog…
+Continue	Continue	Fortsæt
+Welcome to Q2 Pod	Welcome to Q2 Pod	Velkommen til Q2 Pod
+Get Started	Get Started	Kom i gang
+Skip	Skip	Spring over
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi er nødvendigt for at downloade flere sprog
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vælg Wi-Fi, opret forbindelse og tryk på Tilbage
 Sleep Timer: %d min	Sleep Timer: %d min	Sovetimer: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Sovetimer: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Opretter forbindelse til Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Opret først Wi-Fi-forbindelse
+Nothing playing	Nothing playing	Intet afspilles
 Waiting for Spotify	Waiting for Spotify	Venter på Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify findes ikke på kortet
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Se Q2 Pod-vejledningen for at tilføje det
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Gå tilbage og prøv igen
 Starting playback	Starting playback	Starter afspilning
 Update Spotify on the card	Update Spotify on the card	Opdatér Spotify på kortet
 See the Q2 Pod guide	See the Q2 Pod guide	Se Q2 Pod-vejledningen
-Nothing playing	Nothing playing	Intet afspilles
 Choose music in Spotify	Choose music in Spotify	Vælg musik i Spotify
 Liked Songs	Liked Songs	Likede sange
 Queue	Queue	Kø
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Ikke nok plads til opstartsanimationen
 Preparing startup animation	Preparing startup animation	Klargør opstartsanimation
 Default	Default	Standard
+Stopped	Stopped	Stoppet
+Can't play: %s	Can't play: %s	Kan ikke afspille: %s
+Can't play this station	Can't play this station	Kan ikke afspille denne station
+EQ	EQ	EQ
+Update Library	Update Library	Opdatér bibliotek
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Opladningsgrænsen gælder ikke, mens Q2 er slukket.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktivér automatisk slukning?
+Accept	Accept	Aktivér
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Standby kan gøre, at Q2 ikke reagerer.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Brug i stedet automatisk slukning. Aktivér standby?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 t
-Accept	Accept	Aktivér
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Startlogoet skal være et JPEG på 320x375
 Could not save boot logo	Could not save boot logo	Startlogoet kunne ikke gemmes
 Accent: Graphite	Accent: Graphite	Accentfarve: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Accentfarve: Blomme
 Accent: Ivory	Accent: Ivory	Accentfarve: Elfenben
 Accent: Green	Accent: Green	Accentfarve: Grøn
 Accent: Pink	Accent: Pink	Accentfarve: Pink
-Favorites	Favorites	Favoritter
 Rated Albums	Rated Albums	Bedømte albummer
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Lydbøger
@@ -1206,8 +1158,6 @@ None	None	Ingen
 Rated Artists	Rated Artists	Bedømte kunstnere
 %s is not on the card	%s is not on the card	%s findes ikke på kortet
 Card Theme	Card Theme	Korttema
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan ikke starte fra kortet
-Groovebox is not on the card	Groovebox is not on the card	Groovebox findes ikke på kortet
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Afspil først et Tidal-album eller en afspilningsliste
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Downloader %u af %u. Tryk for at stoppe
 Download Playing Songs	Download Playing Songs	Download sange i afspilning
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Bibliotek på Hjem
 Row Preview	Row Preview	Rækkeforhåndsvisning
 Row Art	Row Art	Rækkebillede
 Classic Blue	Classic Blue	Klassisk blå
+msg_actionnotsupport	Non-local songs,not currently supported	Ikke-lokale sange understøttes ikke i øjeblikket
+msg_lowarn	Line Out sets max volume,continue?	Line Out indstiller maksimal lydstyrke. Fortsæt?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Lageret er fuldt. Nogle sange kunne ikke tilføjes.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Afspilning er slået fra uden hovedtelefoner. Tilslut hovedtelefoner.
+playset_noplay	Require Output (Beta)	Kræv udgang (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Kabale
+Snake	Snake	Snake
+Paused	Paused	Sat på pause
+Quit	Quit	Afslut
+New best!	New best!	Ny rekord!
+Game over	Game over	Spillet er slut
+Centre: play again	Centre: play again	Midten: spil igen
+Play/Pause: resume	Play/Pause: resume	Afspil/Pause: fortsæt
+New game?	New game?	Nyt spil?
+Centre: yes   Return: no	Centre: yes   Return: no	Midten: ja   Tilbage: nej
+Solved!	Solved!	Løst!
+Play/Pause: new game	Play/Pause: new game	Afspil/Pause: nyt spil
+Score	Score	Point
+Best	Best	Bedste
+Level	Level	Niveau
+You win!	You win!	Du vandt!
+Internet Radio	Internet Radio	Internetradio
+Resume on Connect: Off	Resume on Connect: Off	Genoptag ved tilslutning: Fra
+Resume on Connect: On	Resume on Connect: On	Genoptag ved tilslutning: Til
+Volume Guard: Off	Volume Guard: Off	Lydstyrkebeskyttelse: Fra
+Volume Guard: On	Volume Guard: On	Lydstyrkebeskyttelse: Til
+Classic Slider	Classic Slider	Klassisk skyder
+Shine	Shine	Glans
+Boot to: Rockbox	Boot to: Rockbox	Start i: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox findes ikke på kortet
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Starter ved opstart. Tryk igen for at installere
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox er klar. Find den på Hjem
+No photos	No photos	Ingen fotos
+All Photos	All Photos	Alle fotos
+Photos	Photos	Fotos
+Can't open this photo	Can't open this photo	Fotoet kan ikke åbnes
+%d of %d  %s	%d of %d  %s	%d af %d  %s
+Could not save Favourites	Could not save Favourites	Favoritter kunne ikke gemmes
+Added to Favourites	Added to Favourites	Føjet til favoritter
+Removed from Favourites	Removed from Favourites	Fjernet fra favoritter
+Search stations	Search stations	Søg efter stationer
+Featured	Featured	Udvalgte
+Top Stations	Top Stations	Topstationer
+By Country	By Country	Efter land
+By Genre	By Genre	Efter genre
+Countries	Countries	Lande
+Directory unavailable	Directory unavailable	Oversigten er ikke tilgængelig
+No Wi-Fi	No Wi-Fi	Intet Wi-Fi
+No stations	No stations	Ingen stationer
+No favourites	No favourites	Ingen favoritter
+Favorites	Favorites	Favoritter
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan ikke starte fra kortet
+Groovebox is not on the card	Groovebox is not on the card	Groovebox findes ikke på kortet

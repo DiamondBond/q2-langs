@@ -114,7 +114,6 @@ memplay_location	Location	Konum
 memplay_off	Off	Kapalı
 memplay_track	Track	Parça
 msg_actionnotsupport	Non-local songs, not currently supported	Yerel olmayan şarkılar şu an desteklenmiyor
-msg_actionnotsupport	Non-local songs,not currently supported	Yerel olmayan şarkılar şu an desteklenmiyor
 msg_actionscan	Scan music?	Müzik taransın mı?
 msg_add_task	Please enter the URL of the file you want to download	İndirmek istediğiniz dosyanın URL'sini girin
 msg_addfailed	Adding Failed	Ekleme başarısız
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Tüm ayarlar sıfırlan
 msg_latestfw	Latest Fw. Installed	En son bellenim yüklü
 msg_linkerror	WiFi Connection Error	Wi-Fi bağlantı hatası
 msg_lowarn	Line Out sets max volume, continue?	Line Out sesi en yükseğe ayarlar, devam edilsin mi?
-msg_lowarn	Line Out sets max volume,continue?	Line Out sesi en yükseğe ayarlar, devam edilsin mi?
 msg_lowpower	Low Battery	Pil zayıf
 msg_namenull	The name can't be empty	Ad boş olamaz
 msg_netnameerr	Network Must Be Named	Ağın adı olmalı
 msg_no	Cancel	İptal
 msg_no_storage	Storage is full. Some songs couldn't be added.	Depolama dolu. Bazı şarkılar eklenemedi.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Kulaklık olmadan oynatma kapalı. Lütfen kulaklık takın.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Depolama dolu. Bazı şarkılar eklenemedi.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Kulaklık olmadan oynatma kapalı. Lütfen kulaklık takın.
 msg_nosongs	No songs in this folder	Bu klasörde şarkı yok
 msg_notalbuminfo	This file has no Album data	Bu dosyada albüm bilgisi yok
 msg_notfile	File Not Found	Dosya bulunamadı
@@ -262,7 +258,6 @@ playset_gain	Gain	Kazanç
 playset_gapless	Gapless	Kesintisiz
 playset_maxvol	Max Volume	En yüksek ses
 playset_memplay	Memory Playback	Oynatmayı hatırla
-playset_noplay	Require Output (Beta)	Çıkış gerekli (Beta)
 playset_noplay	Require Output	Çıkış gerekli
 playset_playmode	Play Mode	Oynatma modu
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	İptal
 %s isn't running	%s isn't running	%s çalışmıyor
 %s didn't answer	%s didn't answer	%s yanıt vermedi
 Too long	Too long	Çok uzun
+Search is too long	Search is too long	Arama çok uzun
 %s stopped	%s stopped	%s durduruldu
 %s isn't on the card	%s isn't on the card	%s kartta yok
 Apps	Apps	Uygulamalar
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	%s içe aktarılamadı
 Playlists updated	Playlists updated	Çalma listeleri güncellendi
 No memory card	No memory card	Hafıza kartı yok
-Games	Games	Oyunlar
-No games	No games	Oyun yok
-%d update	%d update	%d güncelleme
-%d updates	%d updates	%d güncelleme
 INSTALL	INSTALL	YÜKLE
 UPDATE	UPDATE	GÜNCELLE
 INSTALLED	INSTALLED	YÜKLÜ
 AM	AM	ÖÖ
 PM	PM	ÖS
-Jan	Jan	Oca
-Feb	Feb	Şub
-Mar	Mar	Mar
-Apr	Apr	Nis
-May	May	May
-Jun	Jun	Haz
-Jul	Jul	Tem
-Aug	Aug	Ağu
-Sep	Sep	Eyl
-Oct	Oct	Eki
-Nov	Nov	Kas
-Dec	Dec	Ara
 The card is in use over USB	The card is in use over USB	Kart USB üzerinden kullanılıyor
 Storage unavailable	Storage unavailable	Depolama kullanılamıyor
 The card is full	The card is full	Kart dolu
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kart
 Card theme file can't be used	Card theme file can't be used	Kart teması dosyası kullanılamıyor
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kart teması kaydedildi. Uygulamak için yeniden başlatın
 Could not save card theme	Could not save card theme	Kart teması kaydedilemedi
+Chapter %d	Chapter %d	Bölüm %d
+Chapters	Chapters	Bölümler
+Could not read chapters	Could not read chapters	Bölümler okunamadı
+No embedded chapters	No embedded chapters	Gömülü bölüm yok
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Q2'de bölümleri okumak için çok uzun
+Loading chapters…	Loading chapters…	Bölümler yükleniyor…
 Done	Done	Bitti
 space	space	boşluk
 New Playlist	New Playlist	Yeni çalma listesi
@@ -481,6 +467,18 @@ Connected	Connected	Bağlandı
 Eject before disconnecting	Eject before disconnecting	Bağlantıyı kesmeden önce çıkarın
 %d:%02d AM	%d:%02d AM	%d:%02d ÖÖ
 %d:%02d PM	%d:%02d PM	%d:%02d ÖS
+Jan	Jan	Oca
+Feb	Feb	Şub
+Mar	Mar	Mar
+Apr	Apr	Nis
+May	May	May
+Jun	Jun	Haz
+Jul	Jul	Tem
+Aug	Aug	Ağu
+Sep	Sep	Eyl
+Oct	Oct	Eki
+Nov	Nov	Kas
+Dec	Dec	Ara
 Save	Save	Kaydet
 Sort: Album	Sort: Album	Sıralama: Albüm
 Sort: Artist	Sort: Artist	Sıralama: Sanatçı
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Sıralama: Yıl
 %u song	%u song	%u şarkı
 %u songs	%u songs	%u şarkı
 Also Appears On…	Also Appears On…	Yer aldığı diğer albümler…
+Favourites	Favourites	Favoriler
 All albums	All albums	Tüm albümler
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Kapaklar hazırlanıyor… %d/%d
 Update Library first	Update Library first	Önce kitaplığı güncelleyin
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Şarkılara devam et: Kapalı
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Otomatik
 Night Shift: Off	Night Shift: Off	Night Shift: Kapalı
-Mono Audio	Mono Audio	Mono ses
 Swap L/R	Swap L/R	Sol/Sağ değiştir
+Mono Audio	Mono Audio	Mono ses
 Crossfade needs Gapless	Crossfade needs Gapless	Çapraz geçiş için Kesintisiz gerekli
 Auto	Auto	Otomatik
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Tekerlek duyarlılığı
 Crossfade	Crossfade	Çapraz geçiş
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Şarkı süreleri ölçülüyor…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitaire
-Snake	Snake	Yılan
-Paused	Paused	Duraklatıldı
-Continue	Continue	Devam
-Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod'a Hoş Geldiniz
-Get Started	Get Started	Başlayın
-Skip	Skip	Atla
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Daha fazla dil indirmek için Wi-Fi gerekir
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi'yi seçin, ağa bağlanıp Geri tuşuna basın
-Tips	Tips	İpuçları
-Quit	Quit	Çık
-New best!	New best!	Yeni rekor!
-Game over	Game over	Oyun bitti
-Centre: play again	Centre: play again	Orta: tekrar oyna
-Play/Pause: resume	Play/Pause: resume	Çal/Duraklat: devam et
-New game?	New game?	Yeni oyun?
-Centre: yes   Return: no	Centre: yes   Return: no	Orta: evet   Geri: hayır
-Solved!	Solved!	Çözüldü!
-Play/Pause: new game	Play/Pause: new game	Çal/Duraklat: yeni oyun
-Score	Score	Skor
-Best	Best	En iyi
-Level	Level	Seviye
-Centre	Centre	Orta
-You win!	You win!	Kazandınız!
+Games	Games	Oyunlar
+No games	No games	Oyun yok
 Shuffle	Shuffle	Karıştır
 Era	Era	Dönem
 Ratings	Ratings	Puanlar
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Uzun şarkılar
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobble'ları gönder
 Tidal Downloads	Tidal Downloads	Tidal indirmeleri
-Internet Radio	Internet Radio	İnternet radyosu
 Configuration	Configuration	Yapılandırma
-Restart to apply?	Restart to apply?	Yeniden başlatılsın mı?
-Restart	Restart	Yeniden başlat
 Couldn't copy the language	Couldn't copy the language	Dil kopyalanamadı
 Could not save to this card	Could not save to this card	Bu karta kaydedilemedi
 This code is no longer valid	This code is no longer valid	Bu kod artık geçerli değil
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Henüz tarihli albüm yok
 No songs over 10 minutes	No songs over 10 minutes	10 dakikadan uzun şarkı yok
 Measuring songs… %d/%d	Measuring songs… %d/%d	Şarkılar ölçülüyor… %d/%d
 Measuring songs…	Measuring songs…	Şarkılar ölçülüyor…
+No albums	No albums	Albüm yok
+No artists	No artists	Sanatçı yok
+No composers	No composers	Besteci yok
+No genres	No genres	Tür yok
+No %s folder on the card	No %s folder on the card	Kartta %s klasörü yok
 Full scan	Full scan	Tam tarama
 Sunday	Sunday	Pazar
 Monday	Monday	Pazartesi
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Kilidi açmak için kaydırın
 Release to search	Release to search	Aramak için bırakın
 Pull to search	Pull to search	Aramak için çekin
-Shut Down	Shut Down	Kapat
-Sleep Timer	Sleep Timer	Uyku zamanlayıcı
-Lock Screen	Lock Screen	Ekran kilidi
-Accent	Accent	Vurgu
-Everything	Everything	Her şey
-Buttons only	Buttons only	Yalnızca tuşlar
-Volume only	Volume only	Yalnızca ses
-Wake: Single Press	Wake: Single Press	Uyandırma: Tek basış
-Wake: Double Press	Wake: Double Press	Uyandırma: Çift basış
-Artist View: Grid	Artist View: Grid	Sanatçı görünümü: Izgara
-Artist View: Cover Flow	Artist View: Cover Flow	Sanatçı görünümü: Cover Flow
-Artist View: List	Artist View: List	Sanatçı görünümü: Liste
-Year Order: Newest First	Year Order: Newest First	Yıl sırası: Yeniden eskiye
-Year Order: Oldest First	Year Order: Oldest First	Yıl sırası: Eskiden yeniye
-Artists: Artist	Artists: Artist	Sanatçılar: Sanatçı
-Artists: Album Artist	Artists: Album Artist	Sanatçılar: Albüm sanatçısı
-Resume on Connect: Off	Resume on Connect: Off	Bağlanınca devam: Kapalı
-Resume on Connect: On	Resume on Connect: On	Bağlanınca devam: Açık
-Clock: Standard	Clock: Standard	Saat: Standart
-Clock: Large	Clock: Large	Saat: Büyük
-Artist Album Order: Year	Artist Album Order: Year	Sanatçı albüm sırası: Yıl
-Artist Album Order: A–Z	Artist Album Order: A–Z	Sanatçı albüm sırası: A–Z
-Volume Guard: Off	Volume Guard: Off	Ses koruması: Kapalı
-Volume Guard: On	Volume Guard: On	Ses koruması: Açık
-Hold Return: Recent	Hold Return: Recent	Geri tuşunu basılı tut: Son çalınanlar
-Hold Return: Home	Hold Return: Home	Geri tuşunu basılı tut: Ana ekran
-Standby Limit: Off	Standby Limit: Off	Bekleme sınırı: Kapalı
-Standby Limit: %u h	Standby Limit: %u h	Bekleme sınırı: %u sa
-Refresh Cover Flow	Refresh Cover Flow	Cover Flow'u yenile
-Playlist View: List	Playlist View: List	Çalma listesi görünümü: Liste
-Playlist View: Cover Flow	Playlist View: Cover Flow	Çalma listesi görünümü: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Güncelleme bildirimleri: Kapalı
-Update Notifications: On	Update Notifications: On	Güncelleme bildirimleri: Açık
-Album View: List	Album View: List	Albüm görünümü: Liste
-Album View: Grid	Album View: Grid	Albüm görünümü: Izgara
-Charge Limit (%u%%)	Charge Limit (%u%%)	Şarj sınırı (%u%%)
-Resume on Connect	Resume on Connect	Bağlanınca devam
-Volume Guard	Volume Guard	Ses koruması
-Control Device Volume	Control Device Volume	Cihaz sesini denetle
-Key Tone	Key Tone	Tuş sesi
-In-Vehicle Mode	In-Vehicle Mode	Araç modu
-Smart Wi-Fi	Smart Wi-Fi	Akıllı Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Büyük albüm kapağı
-Folder Album Cover	Folder Album Cover	Klasör albüm kapağı
-Fast Navigation	Fast Navigation	Hızlı gezinme
-Scan Song Durations	Scan Song Durations	Şarkı sürelerini tara
-Position Bar	Position Bar	Konum çubuğu
-Hide Streaming	Hide Streaming	Akışı gizle
-Hide Folder	Hide Folder	Klasörü gizle
-Hide Apps	Hide Apps	Uygulamaları gizle
-Hide Games	Hide Games	Oyunları gizle
-Hide App Store	Hide App Store	App Store'u gizle
-Hide Hi-Res	Hide Hi-Res	Hi-Res'i gizle
-Receive Audio	Receive Audio	Ses al
-Log Failed Artwork	Log Failed Artwork	Başarısız kapakları kaydet
-Hide Duplicate Albums	Hide Duplicate Albums	Yinelenen albümleri gizle
-Hide Duplicate Songs	Hide Duplicate Songs	Yinelenen şarkıları gizle
-Show Sample Rate	Show Sample Rate	Örnekleme hızı
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Kapalı
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Düşük
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Orta
-Crossfeed: High	Crossfeed: High	Crossfeed: Yüksek
-Split Artists	Split Artists	Sanatçıları ayır
-Split Genres	Split Genres	Türleri ayır
-Album Skip	Album Skip	Albüm atlama
-Disc Headings	Disc Headings	Disk başlıkları
-24-Hour	24-Hour	24 saat
-Auto Reconnect	Auto Reconnect	Otomatik yeniden bağlanma
-Layout: Default	Layout: Default	Düzen: Varsayılan
-Layout: At a Glance	Layout: At a Glance	Düzen: Genel bakış
-Background: Cover Colour	Background: Cover Colour	Arka plan: Kapak rengi
-Background: Plain	Background: Plain	Arka plan: Düz
-Background: Blurred Cover	Background: Blurred Cover	Arka plan: Bulanık kapak
-Slider: Flat	Slider: Flat	Kaydırıcı: Düz
-Slider: Classic	Slider: Classic	Kaydırıcı: Klasik
-Slider: Off	Slider: Off	Kaydırıcı: Kapalı
-Classic Slider	Classic Slider	Klasik kaydırıcı
-Shine	Shine	Parıltı
-Return Unlocks	Return Unlocks	Geri tuşu kilidi açar
-Wheel Unlocks	Wheel Unlocks	Tekerlek kilidi açar
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow kapakları bir sonraki sefer yeniden oluşturur
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Uygulamak için Bluetooth'u kapatıp açın
-Folder Root: %s	Folder Root: %s	Klasör kökü: %s
-Folder Root: Card	Folder Root: Card	Klasör kökü: Kart
-Library & Folders	Library & Folders	Kitaplık ve klasörler
-Press Centre to Change Mode	Press Centre to Change Mode	Modu değiştirmek için Orta tuşuna basın
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Açmak veya kapatmak için Orta tuşuna basın
-Press Centre When Finished	Press Centre When Finished	Bitince Orta tuşuna basın
+Delete	Delete	Sil
 OK to Disconnect	OK to Disconnect	Bağlantıyı kesebilirsiniz
-Now Playing	Now Playing	Şimdi çalıyor
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Kitaplığı güncelle
-Balance	Balance	Denge
-Home: Split	Home: Split	Ana ekran: Bölünmüş
-Home: Full	Home: Full	Ana ekran: Tam
-Home: Carousel	Home: Carousel	Ana ekran: Döner
-Battery: Icon	Battery: Icon	Pil: Simge
-Battery: Percent	Battery: Percent	Pil: Yüzde
-Battery: Icon + Percent	Battery: Icon + Percent	Pil: Simge + yüzde
-Battery: Percent Inside	Battery: Percent Inside	Pil: Simge içinde yüzde
-Light Mode: Off	Light Mode: Off	Aydınlık mod: Kapalı
-Light Mode: On	Light Mode: On	Aydınlık mod: Açık
-Light Mode: Auto	Light Mode: Auto	Aydınlık mod: Otomatik
-Accent: Card Theme	Accent: Card Theme	Vurgu: Kart teması
-Battery: Card Theme	Battery: Card Theme	Pil: Kart teması
-Light Mode: Card Theme	Light Mode: Card Theme	Aydınlık mod: Kart teması
-Accent: %s	Accent: %s	Vurgu: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Kısayol: Yok
-Shortcut: %s	Shortcut: %s	Kısayol: %s
-Rounded Corners	Rounded Corners	Yuvarlak köşeler
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Ortalanmış Şimdi çalıyor
-Click With Headphones	Click With Headphones	Kulaklıkla tık sesi
-Single Press Scrub	Single Press Scrub	Tek basışla ilerletme
-Time in Title	Time in Title	Başlıkta saat
-Set by the card theme	Set by the card theme	Kart temasıyla belirlendi
-Location	Location	Konum
-Unknown	Unknown	Bilinmeyen
-Appearance	Appearance	Görünüm
-Controls	Controls	Denetimler
-Theme	Theme	Tema
-Hide	Hide	Gizle
-Shortcut	Shortcut	Kısayol
-Startup Screen	Startup Screen	Açılış ekranı
-Boot to: %s	Boot to: %s	Açılış: %s
-Boot to: Rockbox	Boot to: Rockbox	Açılış: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Açılış: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox kartta yok
-Could not save boot choice	Could not save boot choice	Açılış seçimi kaydedilemedi
-No albums	No albums	Albüm yok
-No artists	No artists	Sanatçı yok
-No composers	No composers	Besteci yok
-No genres	No genres	Tür yok
-Chapter %d	Chapter %d	Bölüm %d
-Chapters	Chapters	Bölümler
-Could not read chapters	Could not read chapters	Bölümler okunamadı
-No embedded chapters	No embedded chapters	Gömülü bölüm yok
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Q2'de bölümleri okumak için çok uzun
-Loading chapters…	Loading chapters…	Bölümler yükleniyor…
-Spotify Cache: %s	Spotify Cache: %s	Spotify önbelleği: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal önbelleği: %s
-Erasing…	Erasing…	Siliniyor…
-Press again to erase login and cache	Press again to erase login and cache	Girişi ve önbelleği silmek için yeniden basın
-Erase Spotify Data	Erase Spotify Data	Spotify verilerini sil
-Could not save setting	Could not save setting	Ayar kaydedilemedi
-Streaming stopped	Streaming stopped	Akış durduruldu
-Wait for the one in progress	Wait for the one in progress	Devam edeni bekleyin
-Stop Streaming Services	Stop Streaming Services	Akış hizmetlerini durdur
-No %s folder on the card	No %s folder on the card	Kartta %s klasörü yok
-CFW. Version	CFW. Version	CFW sürümü
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Hap biçimli çubuklar ve yuvarlak kutucuklar
-Full-width bars in the accent colour	Full-width bars in the accent colour	Vurgu renginde tam genişlikte çubuklar
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod görünümü: parlak çubuk, küçük satırlar
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, düz Hızlı Ayarlar ve istemlerle
-Hold Play/Pause	Hold Play/Pause	Çal/Duraklat tuşunu basılı tutun
-Options for a song, album or playlist.	Options for a song, album or playlist.	Şarkı, albüm veya çalma listesi seçenekleri.
-Hold Return	Hold Return	Geri tuşunu basılı tutun
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Şimdi çalıyor'u açar. Yine basılı tutunca döner.
-Hold the heart	Hold the heart	Kalbi basılı tutun
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Şimdi çalıyor'da: şarkıyı 0–5 kalple puanlayın.
-Pull the Library list down	Pull the Library list down	Kitaplık listesini aşağı çekin
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Ara. Classic temalarda Ara'yı seçin.
-Swipe down from the top	Swipe down from the top	Ekranın üstünden aşağı kaydırın
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Hızlı Ayarlar. Orada Çal/Duraklat'ı basılı tutun: ses.
-Push Centre two times	Push Centre two times	Orta tuşuna iki kez basın
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Ekranı kapatır. Şimdi çalıyor'da bir kez basın.
-Controls → Volume Guard	Controls → Volume Guard	Denetimler → Ses koruması
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Açın: cepte hafif bir temas sesi değiştirmez.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Hızlı Ayarlar'da kilide dokunun
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Ekran kapalıyken tuşları, sesi veya her ikisini kilitler.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Denetimler → Uyandırma: Çift basış
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Cepte bir çarpma ekranı açmaz.
-Hold Next or Previous	Hold Next or Previous	Sonraki veya Önceki tuşunu basılı tutun
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Ekran kapalıyken şarkıyı ileri veya geri sarar.
-More Languages…	More Languages…	Daha fazla dil…
+Shut Down	Shut Down	Kapat
 Automatic Uploads	Automatic Uploads	Otomatik gönderim
 Update to %s	Update to %s	Güncelle: %s
 Latest firmware installed	Latest firmware installed	En son bellenim yüklü
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Listeyi yük
 Checked just now	Checked just now	Az önce denetlendi
 Checked %u min ago	Checked %u min ago	%u dk önce denetlendi
 Checked %u h ago	Checked %u h ago	%u sa önce denetlendi
+%d update	%d update	%d güncelleme
+%d updates	%d updates	%d güncelleme
 Waiting…	Waiting…	Bekliyor…
 Press again to remove	Press again to remove	Kaldırmak için yeniden basın
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Açılışta başlar. Yüklemek için yeniden basın
 %d app can be updated	%d app can be updated	%d uygulama güncellenebilir
 %d apps can be updated	%d apps can be updated	%d uygulama güncellenebilir
 All apps are up to date	All apps are up to date	Tüm uygulamalar güncel
 The download is not a usable app	The download is not a usable app	İndirilen dosya kullanılabilir bir uygulama değil
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox hazır. Ana ekranda bulun
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox temaları, Rockbox'ın tema ayarlarında hazır
+Appearance	Appearance	Görünüm
 %s is ready in %s	%s is ready in %s	%s hazır: %s
 %s is ready	%s is ready	%s hazır
 %s removed	%s removed	%s kaldırıldı
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify girişi ve önbelleği silindi
 Also installing %s, which %s needs	Also installing %s, which %s needs	Ayrıca %s yükleniyor, çünkü %s buna ihtiyaç duyuyor
 Stopped checking for updates	Stopped checking for updates	Güncelleme denetimi durduruldu
+Wait for the one in progress	Wait for the one in progress	Devam edeni bekleyin
 Install Rockbox first	Install Rockbox first	Önce Rockbox'ı yükleyin
 Themes	Themes	Temalar
 Check for Updates	Check for Updates	Güncellemeleri denetle
 Update All	Update All	Tümünü güncelle
+Location	Location	Konum
+Unknown	Unknown	Bilinmeyen
 %d of %d	%d of %d	%d / %d
+Now Playing	Now Playing	Şimdi çalıyor
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albüm sözleri
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB yanıt vermeyi bıraktı
 Cancelled	Cancelled	İptal edildi
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Uygulanacak bir şey yok
 Reset to defaults	Reset to defaults	Varsayılanlara sıfırla
 Enabled	Enabled	Etkin
 EQ per Output	EQ per Output	Çıkış başına EQ
+Centre	Centre	Orta
+Balance	Balance	Denge
 Preamp	Preamp	Preamp
 Presets	Presets	Hazır ayarlar
 Band	Band	Bant
@@ -963,11 +775,6 @@ Low	Low	Bas
 Mid	Mid	Orta
 High	High	Tiz
 Simple	Simple	Basit
-No photos	No photos	Fotoğraf yok
-All Photos	All Photos	Tüm fotoğraflar
-Photos	Photos	Fotoğraflar
-Can't open this photo	Can't open this photo	Bu fotoğraf açılamıyor
-%d of %d  %s	%d of %d  %s	%d / %d  %s
 Could not save folder speed	Could not save folder speed	Klasör hızı kaydedilemedi
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Q2'de çalmak için çok uzun: parçalara bölün
 Press again to restart	Press again to restart	Baştan başlamak için yeniden basın
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Çalma listesinden kaldır
 Search: %s	Search: %s	Ara: %s
 No songs match	No songs match	Eşleşen şarkı yok
 Search for more songs	Search for more songs	Daha fazla şarkı ara
+Too many songs to add	Too many songs to add	Eklemek için çok fazla şarkı var
+Saved as %s	Saved as %s	%s olarak kaydedildi
 Delete Playlist?	Delete Playlist?	Çalma listesi silinsin mi?
-Delete	Delete	Sil
 Playlist deleted	Playlist deleted	Çalma listesi silindi
 Could not delete playlist	Could not delete playlist	Çalma listesi silinemedi
 Delete Playlist	Delete Playlist	Çalma listesini sil
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Çalma listesi seç…
 Import Playlists	Import Playlists	Çalma listelerini içe aktar
 Export	Export	Dışa aktar
 No other group	No other group	Başka grup yok
-Too many songs to add	Too many songs to add	Eklemek için çok fazla şarkı var
-Saved as %s	Saved as %s	%s olarak kaydedildi
+No songs yet	No songs yet	Henüz şarkı yok
 Folder not found	Folder not found	Klasör bulunamadı
 All Songs	All Songs	Tüm şarkılar
 Songs in Album	Songs in Album	Albümdeki şarkılar
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Sonraki klasör
 Previous Folder	Previous Folder	Önceki klasör
 Wheel: Volume	Wheel: Volume	Tekerlek: Ses
 Wheel: Brightness	Wheel: Brightness	Tekerlek: Parlaklık
-Could not save Favourites	Could not save Favourites	Favoriler kaydedilemedi
-Added to Favourites	Added to Favourites	Favorilere eklendi
-Removed from Favourites	Removed from Favourites	Favorilerden kaldırıldı
-Stopped	Stopped	Durduruldu
-Can't play: %s	Can't play: %s	Çalınamıyor: %s
-Can't play this station	Can't play this station	Bu istasyon çalınamıyor
-Connecting…	Connecting…	Bağlanıyor…
-Search is too long	Search is too long	Arama çok uzun
-Search stations	Search stations	İstasyon ara
-Favourites	Favourites	Favoriler
-Featured	Featured	Öne çıkanlar
-Top Stations	Top Stations	En iyi istasyonlar
-By Country	By Country	Ülkeye göre
-By Genre	By Genre	Türe göre
-Countries	Countries	Ülkeler
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fi'ye bağlanılıyor…
-Directory unavailable	Directory unavailable	Dizin kullanılamıyor
-No Wi-Fi	No Wi-Fi	Wi-Fi yok
-No stations	No stations	İstasyon yok
-No favourites	No favourites	Favori yok
 Rating not saved	Rating not saved	Puan kaydedilmedi
 Ratings are full	Ratings are full	Puan deposu dolu
 Favourite not sent to the app	Favourite not sent to the app	Favori uygulamaya gönderilmedi
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	En yüksek puanlılar
 Loved	Loved	Beğenilenler
 All Rated	All Rated	Tüm puanlılar
 Disliked	Disliked	Beğenilmeyenler
-No songs yet	No songs yet	Henüz şarkı yok
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Puanlamak için Şimdi çalıyor ekranında kalbi basılı tutun
 No rated albums yet	No rated albums yet	Henüz puanlanmış albüm yok
 No rated artists yet	No rated artists yet	Henüz puanlanmış sanatçı yok
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	.scrobble.ini deği�
 Uploading scrobbles	Uploading scrobbles	Scrobble'lar gönderiliyor
 Already uploading	Already uploading	Zaten gönderiliyor
 Upload failed	Upload failed	Gönderilemedi
+Press Centre to Change Mode	Press Centre to Change Mode	Modu değiştirmek için Orta tuşuna basın
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Açmak veya kapatmak için Orta tuşuna basın
+Press Centre When Finished	Press Centre When Finished	Bitince Orta tuşuna basın
+Sleep Timer	Sleep Timer	Uyku zamanlayıcı
+Lock Screen	Lock Screen	Ekran kilidi
+Accent	Accent	Vurgu
+Everything	Everything	Her şey
+Buttons only	Buttons only	Yalnızca tuşlar
+Volume only	Volume only	Yalnızca ses
+Charge Limit (%u%%)	Charge Limit (%u%%)	Şarj sınırı (%u%%)
+Wake: Single Press	Wake: Single Press	Uyandırma: Tek basış
+Wake: Double Press	Wake: Double Press	Uyandırma: Çift basış
+Artist View: Grid	Artist View: Grid	Sanatçı görünümü: Izgara
+Artist View: Cover Flow	Artist View: Cover Flow	Sanatçı görünümü: Cover Flow
+Artist View: List	Artist View: List	Sanatçı görünümü: Liste
+Year Order: Newest First	Year Order: Newest First	Yıl sırası: Yeniden eskiye
+Year Order: Oldest First	Year Order: Oldest First	Yıl sırası: Eskiden yeniye
+Artists: Artist	Artists: Artist	Sanatçılar: Sanatçı
+Artists: Album Artist	Artists: Album Artist	Sanatçılar: Albüm sanatçısı
+Resume on Connect	Resume on Connect	Bağlanınca devam
+Clock: Standard	Clock: Standard	Saat: Standart
+Clock: Large	Clock: Large	Saat: Büyük
+Artist Album Order: Year	Artist Album Order: Year	Sanatçı albüm sırası: Yıl
+Artist Album Order: A–Z	Artist Album Order: A–Z	Sanatçı albüm sırası: A–Z
+Volume Guard	Volume Guard	Ses koruması
+Hold Return: Recent	Hold Return: Recent	Geri tuşunu basılı tut: Son çalınanlar
+Hold Return: Home	Hold Return: Home	Geri tuşunu basılı tut: Ana ekran
+Standby Limit: Off	Standby Limit: Off	Bekleme sınırı: Kapalı
+Standby Limit: %u h	Standby Limit: %u h	Bekleme sınırı: %u sa
+Control Device Volume	Control Device Volume	Cihaz sesini denetle
+Refresh Cover Flow	Refresh Cover Flow	Cover Flow'u yenile
+Key Tone	Key Tone	Tuş sesi
+In-Vehicle Mode	In-Vehicle Mode	Araç modu
+Smart Wi-Fi	Smart Wi-Fi	Akıllı Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Büyük albüm kapağı
+Folder Album Cover	Folder Album Cover	Klasör albüm kapağı
+Fast Navigation	Fast Navigation	Hızlı gezinme
+Playlist View: List	Playlist View: List	Çalma listesi görünümü: Liste
+Playlist View: Cover Flow	Playlist View: Cover Flow	Çalma listesi görünümü: Cover Flow
+Scan Song Durations	Scan Song Durations	Şarkı sürelerini tara
+Position Bar	Position Bar	Konum çubuğu
+Hide Streaming	Hide Streaming	Akışı gizle
+Hide Folder	Hide Folder	Klasörü gizle
+Update Notifications: Off	Update Notifications: Off	Güncelleme bildirimleri: Kapalı
+Update Notifications: On	Update Notifications: On	Güncelleme bildirimleri: Açık
+Album View: List	Album View: List	Albüm görünümü: Liste
+Album View: Grid	Album View: Grid	Albüm görünümü: Izgara
+Hide Apps	Hide Apps	Uygulamaları gizle
+Hide Games	Hide Games	Oyunları gizle
+Hide App Store	Hide App Store	App Store'u gizle
+Hide Hi-Res	Hide Hi-Res	Hi-Res'i gizle
+Receive Audio	Receive Audio	Ses al
+Log Failed Artwork	Log Failed Artwork	Başarısız kapakları kaydet
+Hide Duplicate Albums	Hide Duplicate Albums	Yinelenen albümleri gizle
+Hide Duplicate Songs	Hide Duplicate Songs	Yinelenen şarkıları gizle
+Layout: Default	Layout: Default	Düzen: Varsayılan
+Layout: At a Glance	Layout: At a Glance	Düzen: Genel bakış
+Background: Cover Colour	Background: Cover Colour	Arka plan: Kapak rengi
+Background: Plain	Background: Plain	Arka plan: Düz
+Background: Blurred Cover	Background: Blurred Cover	Arka plan: Bulanık kapak
+Slider: Flat	Slider: Flat	Kaydırıcı: Düz
+Slider: Classic	Slider: Classic	Kaydırıcı: Klasik
+Slider: Off	Slider: Off	Kaydırıcı: Kapalı
+Return Unlocks	Return Unlocks	Geri tuşu kilidi açar
+Wheel Unlocks	Wheel Unlocks	Tekerlek kilidi açar
+Show Sample Rate	Show Sample Rate	Örnekleme hızı
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Kapalı
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Düşük
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Orta
+Crossfeed: High	Crossfeed: High	Crossfeed: Yüksek
+Split Artists	Split Artists	Sanatçıları ayır
+Split Genres	Split Genres	Türleri ayır
+Album Skip	Album Skip	Albüm atlama
+Disc Headings	Disc Headings	Disk başlıkları
+24-Hour	24-Hour	24 saat
+Auto Reconnect	Auto Reconnect	Otomatik yeniden bağlanma
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow kapakları bir sonraki sefer yeniden oluşturur
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Uygulamak için Bluetooth'u kapatıp açın
+Folder Root: %s	Folder Root: %s	Klasör kökü: %s
+Folder Root: Card	Folder Root: Card	Klasör kökü: Kart
+Library & Folders	Library & Folders	Kitaplık ve klasörler
+Home: Split	Home: Split	Ana ekran: Bölünmüş
+Home: Full	Home: Full	Ana ekran: Tam
+Home: Carousel	Home: Carousel	Ana ekran: Döner
+Battery: Icon	Battery: Icon	Pil: Simge
+Battery: Percent	Battery: Percent	Pil: Yüzde
+Battery: Icon + Percent	Battery: Icon + Percent	Pil: Simge + yüzde
+Battery: Percent Inside	Battery: Percent Inside	Pil: Simge içinde yüzde
+Light Mode: Off	Light Mode: Off	Aydınlık mod: Kapalı
+Light Mode: On	Light Mode: On	Aydınlık mod: Açık
+Light Mode: Auto	Light Mode: Auto	Aydınlık mod: Otomatik
+Accent: Card Theme	Accent: Card Theme	Vurgu: Kart teması
+Battery: Card Theme	Battery: Card Theme	Pil: Kart teması
+Light Mode: Card Theme	Light Mode: Card Theme	Aydınlık mod: Kart teması
+Accent: %s	Accent: %s	Vurgu: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Kısayol: Yok
+Shortcut: %s	Shortcut: %s	Kısayol: %s
+Rounded Corners	Rounded Corners	Yuvarlak köşeler
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Ortalanmış Şimdi çalıyor
+Click With Headphones	Click With Headphones	Kulaklıkla tık sesi
+Single Press Scrub	Single Press Scrub	Tek basışla ilerletme
+Time in Title	Time in Title	Başlıkta saat
+Set by the card theme	Set by the card theme	Kart temasıyla belirlendi
+Restart to apply?	Restart to apply?	Yeniden başlatılsın mı?
+Restart	Restart	Yeniden başlat
+Controls	Controls	Denetimler
+Theme	Theme	Tema
+Hide	Hide	Gizle
+Shortcut	Shortcut	Kısayol
+Startup Screen	Startup Screen	Açılış ekranı
+Boot to: %s	Boot to: %s	Açılış: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Açılış: Q2 Pod
+Could not save boot choice	Could not save boot choice	Açılış seçimi kaydedilemedi
+Tips	Tips	İpuçları
+Spotify Cache: %s	Spotify Cache: %s	Spotify önbelleği: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal önbelleği: %s
+Erasing…	Erasing…	Siliniyor…
+Press again to erase login and cache	Press again to erase login and cache	Girişi ve önbelleği silmek için yeniden basın
+Erase Spotify Data	Erase Spotify Data	Spotify verilerini sil
+Could not save setting	Could not save setting	Ayar kaydedilemedi
+Streaming stopped	Streaming stopped	Akış durduruldu
+Stop Streaming Services	Stop Streaming Services	Akış hizmetlerini durdur
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Shanling'e, Shanling'in yazılım ekibine ve Frankie'ye, Q2 için ve Q2 Pod'un üzerine kurulduğu firmware ve temel yapı için teşekkür ederiz.
+Code	Code	Program kodu
+Apps and games	Apps and games	Uygulamalar ve oyunlar
+Credits	Credits	Jenerik
+CFW. Version	CFW. Version	CFW sürümü
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Hap biçimli çubuklar ve yuvarlak kutucuklar
+Full-width bars in the accent colour	Full-width bars in the accent colour	Vurgu renginde tam genişlikte çubuklar
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod görünümü: parlak çubuk, küçük satırlar
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, düz Hızlı Ayarlar ve istemlerle
+Hold Play/Pause	Hold Play/Pause	Çal/Duraklat tuşunu basılı tutun
+Options for a song, album or playlist.	Options for a song, album or playlist.	Şarkı, albüm veya çalma listesi seçenekleri.
+Hold Return	Hold Return	Geri tuşunu basılı tutun
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Şimdi çalıyor'u açar. Yine basılı tutunca döner.
+Hold the heart	Hold the heart	Kalbi basılı tutun
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Şimdi çalıyor'da: şarkıyı 0–5 kalple puanlayın.
+Pull the Library list down	Pull the Library list down	Kitaplık listesini aşağı çekin
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Ara. Classic temalarda Ara'yı seçin.
+Swipe down from the top	Swipe down from the top	Ekranın üstünden aşağı kaydırın
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Hızlı Ayarlar. Orada Çal/Duraklat'ı basılı tutun: ses.
+Push Centre two times	Push Centre two times	Orta tuşuna iki kez basın
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Ekranı kapatır. Şimdi çalıyor'da bir kez basın.
+Controls → Volume Guard	Controls → Volume Guard	Denetimler → Ses koruması
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Açın: cepte hafif bir temas sesi değiştirmez.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Hızlı Ayarlar'da kilide dokunun
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Ekran kapalı: tuşları, sesi veya her ikisini kilitler.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Denetimler → Uyandırma: Çift basış
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Cepte bir çarpma ekranı açmaz.
+Hold Next or Previous	Hold Next or Previous	Sonraki veya Önceki tuşunu basılı tutun
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Ekran kapalı: şarkıyı ileri veya geri sarar.
+Connecting…	Connecting…	Bağlanıyor…
+More Languages…	More Languages…	Daha fazla dil…
+Continue	Continue	Devam
+Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Pod'a Hoş Geldiniz
+Get Started	Get Started	Başlayın
+Skip	Skip	Atla
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Daha fazla dil indirmek için Wi-Fi gerekir
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi'yi seçin, ağa bağlanıp Geri tuşuna basın
 Sleep Timer: %d min	Sleep Timer: %d min	Uyku zamanlayıcı: %d dk
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Uyku zamanlayıcı: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fi'ye bağlanılıyor…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Önce Wi-Fi'ye bağlanın
+Nothing playing	Nothing playing	Çalan bir şey yok
 Waiting for Spotify	Waiting for Spotify	Spotify bekleniyor
 Spotify isn't on the card	Spotify isn't on the card	Spotify kartta yok
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Eklemek için Q2 Pod kılavuzuna bakın
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Geri dönüp yeniden deneyin
 Starting playback	Starting playback	Oynatma başlıyor
 Update Spotify on the card	Update Spotify on the card	Karttaki Spotify'ı güncelleyin
 See the Q2 Pod guide	See the Q2 Pod guide	Q2 Pod kılavuzuna bakın
-Nothing playing	Nothing playing	Çalan bir şey yok
 Choose music in Spotify	Choose music in Spotify	Spotify'da müzik seçin
 Liked Songs	Liked Songs	Beğenilen şarkılar
 Queue	Queue	Sıra
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Açılış animasyonu için yeterli yer yok
 Preparing startup animation	Preparing startup animation	Açılış animasyonu hazırlanıyor
 Default	Default	Varsayılan
+Stopped	Stopped	Durduruldu
+Can't play: %s	Can't play: %s	Çalınamıyor: %s
+Can't play this station	Can't play this station	Bu istasyon çalınamıyor
+EQ	EQ	EQ
+Update Library	Update Library	Kitaplığı güncelle
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2 kapalıyken şarj sınırı uygulanmaz.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Otomatik kapanma açılsın mı?
+Accept	Accept	Kabul et
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Q2, beklemeden sonra yanıt vermeyebilir.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Otomatik kapanmayı tercih edin. Bekleme açılsın mı?
 15min	15min	15 dk
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 dk
 45min	45min	45 dk
 1h	1h	1 sa
-Accept	Accept	Kabul et
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Açılış logosu 320x375 JPEG olmalı
 Could not save boot logo	Could not save boot logo	Açılış logosu kaydedilemedi
 Accent: Graphite	Accent: Graphite	Vurgu: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Vurgu: Erik
 Accent: Ivory	Accent: Ivory	Vurgu: Fildişi
 Accent: Green	Accent: Green	Vurgu: Yeşil
 Accent: Pink	Accent: Pink	Vurgu: Pembe
-Favorites	Favorites	Favoriler
 Rated Albums	Rated Albums	Puanlanan albümler
 Podcasts	Podcasts	Podcast'ler
 Audiobooks	Audiobooks	Sesli kitaplar
@@ -1206,8 +1158,6 @@ None	None	Yok
 Rated Artists	Rated Artists	Puanlanan sanatçılar
 %s is not on the card	%s is not on the card	%s kartta yok
 Card Theme	Card Theme	Kart teması
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox karttan başlatılamıyor
-Groovebox is not on the card	Groovebox is not on the card	Groovebox kartta yok
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Önce bir Tidal albümü veya çalma listesi çalın
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	İndiriliyor: %u / %u. Durdurmak için basın
 Download Playing Songs	Download Playing Songs	Çalan şarkıları indir
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Ana ekranda Kitaplık
 Row Preview	Row Preview	Satır önizlemesi
 Row Art	Row Art	Satır resmi
 Classic Blue	Classic Blue	Klasik mavi
+msg_actionnotsupport	Non-local songs,not currently supported	Yerel olmayan şarkılar şu an desteklenmiyor
+msg_lowarn	Line Out sets max volume,continue?	Line Out sesi en yükseğe ayarlar, devam edilsin mi?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Depolama dolu. Bazı şarkılar eklenemedi.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Kulaklık olmadan oynatma kapalı. Lütfen kulaklık takın.
+playset_noplay	Require Output (Beta)	Çıkış gerekli (Beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitaire
+Snake	Snake	Yılan
+Paused	Paused	Duraklatıldı
+Quit	Quit	Çık
+New best!	New best!	Yeni rekor!
+Game over	Game over	Oyun bitti
+Centre: play again	Centre: play again	Orta: tekrar oyna
+Play/Pause: resume	Play/Pause: resume	Çal/Duraklat: devam et
+New game?	New game?	Yeni oyun?
+Centre: yes   Return: no	Centre: yes   Return: no	Orta: evet   Geri: hayır
+Solved!	Solved!	Çözüldü!
+Play/Pause: new game	Play/Pause: new game	Çal/Duraklat: yeni oyun
+Score	Score	Skor
+Best	Best	En iyi
+Level	Level	Seviye
+You win!	You win!	Kazandınız!
+Internet Radio	Internet Radio	İnternet radyosu
+Resume on Connect: Off	Resume on Connect: Off	Bağlanınca devam: Kapalı
+Resume on Connect: On	Resume on Connect: On	Bağlanınca devam: Açık
+Volume Guard: Off	Volume Guard: Off	Ses koruması: Kapalı
+Volume Guard: On	Volume Guard: On	Ses koruması: Açık
+Classic Slider	Classic Slider	Klasik kaydırıcı
+Shine	Shine	Parıltı
+Boot to: Rockbox	Boot to: Rockbox	Açılış: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox kartta yok
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Açılışta başlar. Yüklemek için yeniden basın
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox hazır. Ana ekranda bulun
+No photos	No photos	Fotoğraf yok
+All Photos	All Photos	Tüm fotoğraflar
+Photos	Photos	Fotoğraflar
+Can't open this photo	Can't open this photo	Bu fotoğraf açılamıyor
+%d of %d  %s	%d of %d  %s	%d / %d  %s
+Could not save Favourites	Could not save Favourites	Favoriler kaydedilemedi
+Added to Favourites	Added to Favourites	Favorilere eklendi
+Removed from Favourites	Removed from Favourites	Favorilerden kaldırıldı
+Search stations	Search stations	İstasyon ara
+Featured	Featured	Öne çıkanlar
+Top Stations	Top Stations	En iyi istasyonlar
+By Country	By Country	Ülkeye göre
+By Genre	By Genre	Türe göre
+Countries	Countries	Ülkeler
+Directory unavailable	Directory unavailable	Dizin kullanılamıyor
+No Wi-Fi	No Wi-Fi	Wi-Fi yok
+No stations	No stations	İstasyon yok
+No favourites	No favourites	Favori yok
+Favorites	Favorites	Favoriler
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox karttan başlatılamıyor
+Groovebox is not on the card	Groovebox is not on the card	Groovebox kartta yok

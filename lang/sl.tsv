@@ -114,7 +114,6 @@ memplay_location	Location	Lokacija
 memplay_off	Off	Izklj.
 memplay_track	Track	Skladba
 msg_actionnotsupport	Non-local songs, not currently supported	Skladbe, ki niso lokalne, še niso podprte
-msg_actionnotsupport	Non-local songs,not currently supported	Skladbe, ki niso lokalne, še niso podprte
 msg_actionscan	Scan music?	Pregledam glasbo?
 msg_add_task	Please enter the URL of the file you want to download	Vnesite URL datoteke za prenos
 msg_addfailed	Adding Failed	Dodajanje ni uspelo
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Vse nastavitve so ponas
 msg_latestfw	Latest Fw. Installed	Nameščena je najnovejša različica
 msg_linkerror	WiFi Connection Error	Napaka povezave Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Linijski izhod nastavi največjo glasnost. Nadaljujem?
-msg_lowarn	Line Out sets max volume,continue?	Linijski izhod nastavi največjo glasnost. Nadaljujem?
 msg_lowpower	Low Battery	Baterija skoraj prazna
 msg_namenull	The name can't be empty	Ime ne sme biti prazno
 msg_netnameerr	Network Must Be Named	Omrežje mora imeti ime
 msg_no	Cancel	Prekliči
 msg_no_storage	Storage is full. Some songs couldn't be added.	Pomnilnik je poln. Nekaterih skladb ni bilo mogoče dodati.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Predvajanje brez slušalk je onemogočeno. Priklopite slušalke.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Pomnilnik je poln. Nekaterih skladb ni bilo mogoče dodati.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Predvajanje brez slušalk je onemogočeno. Priklopite slušalke.
 msg_nosongs	No songs in this folder	V tej mapi ni skladb
 msg_notalbuminfo	This file has no Album data	Ta datoteka nima podatkov o albumu
 msg_notfile	File Not Found	Datoteke ni mogoče najti
@@ -262,7 +258,6 @@ playset_gain	Gain	Ojačenje
 playset_gapless	Gapless	Brez premorov
 playset_maxvol	Max Volume	Najv. glasnost
 playset_memplay	Memory Playback	Pomnjenje predvajanja
-playset_noplay	Require Output (Beta)	Zahtevaj izhod (beta)
 playset_noplay	Require Output	Zahtevaj izhod
 playset_playmode	Play Mode	Način predvajanja
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Prekliči
 %s isn't running	%s isn't running	%s ni zagnan
 %s didn't answer	%s didn't answer	%s ne odgovarja
 Too long	Too long	Predolgo
+Search is too long	Search is too long	Iskanje je predolgo
 %s stopped	%s stopped	%s ustavljen
 %s isn't on the card	%s isn't on the card	%s ni na kartici
 Apps	Apps	Aplikacije
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Uvoz ni uspel: %s
 Playlists updated	Playlists updated	Seznami predvajanja posodobljeni
 No memory card	No memory card	Ni pomnilniške kartice
-Games	Games	Igre
-No games	No games	Ni iger
-%d update	%d update	%d posodobitev
-%d updates	%d updates	Posodobitev: %d
 INSTALL	INSTALL	NAMESTI
 UPDATE	UPDATE	POSODOBI
 INSTALLED	INSTALLED	NAMEŠČENO
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	jan
-Feb	Feb	feb
-Mar	Mar	mar
-Apr	Apr	apr
-May	May	maj
-Jun	Jun	jun
-Jul	Jul	jul
-Aug	Aug	avg
-Sep	Sep	sep
-Oct	Oct	okt
-Nov	Nov	nov
-Dec	Dec	dec
 The card is in use over USB	The card is in use over USB	Kartica je v uporabi prek USB
 Storage unavailable	Storage unavailable	Pomnilnik ni na voljo
 The card is full	The card is full	Kartica je polna
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	Datoteke teme s kartice ni mogoče uporabiti
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema s kartice shranjena. Znova zaženite za uveljavitev
 Could not save card theme	Could not save card theme	Teme s kartice ni bilo mogoče shraniti
+Chapter %d	Chapter %d	Poglavje %d
+Chapters	Chapters	Poglavja
+Could not read chapters	Could not read chapters	Poglavij ni bilo mogoče prebrati
+No embedded chapters	No embedded chapters	Ni vgrajenih poglavij
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Predolgo za branje poglavij na Q2
+Loading chapters…	Loading chapters…	Nalaganje poglavij…
 Done	Done	Končano
 space	space	preslednica
 New Playlist	New Playlist	Nov seznam predvajanja
@@ -481,6 +467,18 @@ Connected	Connected	Povezano
 Eject before disconnecting	Eject before disconnecting	Pred odklopom izvrzite
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	jan
+Feb	Feb	feb
+Mar	Mar	mar
+Apr	Apr	apr
+May	May	maj
+Jun	Jun	jun
+Jul	Jul	jul
+Aug	Aug	avg
+Sep	Sep	sep
+Oct	Oct	okt
+Nov	Nov	nov
+Dec	Dec	dec
 Save	Save	Shrani
 Sort: Album	Sort: Album	Razvrsti: Album
 Sort: Artist	Sort: Artist	Razvrsti: Izvajalec
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Razvrsti: Leto
 %u song	%u song	%u skladba
 %u songs	%u songs	Skladb: %u
 Also Appears On…	Also Appears On…	Pojavlja se tudi na…
+Favourites	Favourites	Priljubljene
 All albums	All albums	Vsi albumi
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Priprava ovitkov… %d/%d
 Update Library first	Update Library first	Najprej posodobite knjižnico
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Nadaljevanje skladb: Izklj.
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Samodejno
 Night Shift: Off	Night Shift: Off	Night Shift: Izklj.
-Mono Audio	Mono Audio	Mono zvok
 Swap L/R	Swap L/R	Zamenjaj L/D
+Mono Audio	Mono Audio	Mono zvok
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade zahteva način Brez premorov
 Auto	Auto	Samodejno
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Občutljivost kolesca
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Plošča %d
 Measuring song lengths…	Measuring song lengths…	Merjenje dolžin skladb…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Pasjansa
-Snake	Snake	Kača
-Paused	Paused	Zaustavljeno
-Continue	Continue	Nadaljuj
-Welcome to Q2 Pod	Welcome to Q2 Pod	Dobrodošli v Q2 Pod
-Get Started	Get Started	Začni
-Skip	Skip	Preskoči
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Za prenos več jezikov je potreben Wi-Fi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Izberite Wi-Fi, povežite se in pritisnite Nazaj
-Tips	Tips	Nasveti
-Quit	Quit	Izhod
-New best!	New best!	Nov rekord!
-Game over	Game over	Konec igre
-Centre: play again	Centre: play again	Sredina: igraj znova
-Play/Pause: resume	Play/Pause: resume	Predvajaj/Premor: nadaljuj
-New game?	New game?	Nova igra?
-Centre: yes   Return: no	Centre: yes   Return: no	Sredina: da   Nazaj: ne
-Solved!	Solved!	Rešeno!
-Play/Pause: new game	Play/Pause: new game	Predvajaj/Premor: nova igra
-Score	Score	Rezultat
-Best	Best	Rekord
-Level	Level	Stopnja
-Centre	Centre	Sredina
-You win!	You win!	Zmagali ste!
+Games	Games	Igre
+No games	No games	Ni iger
 Shuffle	Shuffle	Premešaj
 Era	Era	Desetletja
 Ratings	Ratings	Ocene
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Dolge skladbe
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Pošlji scrobble
 Tidal Downloads	Tidal Downloads	Prenosi Tidal
-Internet Radio	Internet Radio	Internetni radio
 Configuration	Configuration	Konfiguracija
-Restart to apply?	Restart to apply?	Znova zaženem za uveljavitev?
-Restart	Restart	Znova zaženi
 Couldn't copy the language	Couldn't copy the language	Jezika ni bilo mogoče kopirati
 Could not save to this card	Could not save to this card	Na to kartico ni mogoče shraniti
 This code is no longer valid	This code is no longer valid	Ta koda ni več veljavna
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Še ni albumov z datumom
 No songs over 10 minutes	No songs over 10 minutes	Ni skladb, daljših od 10 minut
 Measuring songs… %d/%d	Measuring songs… %d/%d	Merjenje skladb… %d/%d
 Measuring songs…	Measuring songs…	Merjenje skladb…
+No albums	No albums	Ni albumov
+No artists	No artists	Ni izvajalcev
+No composers	No composers	Ni skladateljev
+No genres	No genres	Ni žanrov
+No %s folder on the card	No %s folder on the card	Na kartici ni mape %s
 Full scan	Full scan	Popoln pregled
 Sunday	Sunday	nedelja
 Monday	Monday	ponedeljek
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Povlecite za odklep
 Release to search	Release to search	Spustite za iskanje
 Pull to search	Pull to search	Povlecite za iskanje
-Shut Down	Shut Down	Izklopi
-Sleep Timer	Sleep Timer	Časovnik spanja
-Lock Screen	Lock Screen	Zaklenjen zaslon
-Accent	Accent	Naglasna barva
-Everything	Everything	Vse
-Buttons only	Buttons only	Samo tipke
-Volume only	Volume only	Samo glasnost
-Wake: Single Press	Wake: Single Press	Prebujanje: en pritisk
-Wake: Double Press	Wake: Double Press	Prebujanje: dvojni pritisk
-Artist View: Grid	Artist View: Grid	Pogled izvajalcev: Mreža
-Artist View: Cover Flow	Artist View: Cover Flow	Pogled izvajalcev: Cover Flow
-Artist View: List	Artist View: List	Pogled izvajalcev: Seznam
-Year Order: Newest First	Year Order: Newest First	Vrstni red let: najnovejše prve
-Year Order: Oldest First	Year Order: Oldest First	Vrstni red let: najstarejše prve
-Artists: Artist	Artists: Artist	Izvajalci: Izvajalec
-Artists: Album Artist	Artists: Album Artist	Izvajalci: Izvajalec albuma
-Resume on Connect: Off	Resume on Connect: Off	Nadaljuj ob povezavi: Izklj.
-Resume on Connect: On	Resume on Connect: On	Nadaljuj ob povezavi: Vklj.
-Clock: Standard	Clock: Standard	Ura: Standardna
-Clock: Large	Clock: Large	Ura: Velika
-Artist Album Order: Year	Artist Album Order: Year	Albumi izvajalca: Leto
-Artist Album Order: A–Z	Artist Album Order: A–Z	Albumi izvajalca: A–Ž
-Volume Guard: Off	Volume Guard: Off	Zaščita glasnosti: Izklj.
-Volume Guard: On	Volume Guard: On	Zaščita glasnosti: Vklj.
-Hold Return: Recent	Hold Return: Recent	Držanje Nazaj: Nedavno
-Hold Return: Home	Hold Return: Home	Držanje Nazaj: Domov
-Standby Limit: Off	Standby Limit: Off	Omejitev pripravljenosti: Izklj.
-Standby Limit: %u h	Standby Limit: %u h	Omejitev pripravljenosti: %u h
-Refresh Cover Flow	Refresh Cover Flow	Osveži Cover Flow
-Playlist View: List	Playlist View: List	Pogled seznamov predvajanja: Seznam
-Playlist View: Cover Flow	Playlist View: Cover Flow	Pogled seznamov predvajanja: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Obvestila o posodobitvah: Izklj.
-Update Notifications: On	Update Notifications: On	Obvestila o posodobitvah: Vklj.
-Album View: List	Album View: List	Pogled albumov: Seznam
-Album View: Grid	Album View: Grid	Pogled albumov: Mreža
-Charge Limit (%u%%)	Charge Limit (%u%%)	Omejitev polnjenja (%u%%)
-Resume on Connect	Resume on Connect	Nadaljuj ob povezavi
-Volume Guard	Volume Guard	Zaščita glasnosti
-Control Device Volume	Control Device Volume	Upravljaj glasnost naprave
-Key Tone	Key Tone	Zvok tipk
-In-Vehicle Mode	In-Vehicle Mode	Način za v avto
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Povečan ovitek albuma
-Folder Album Cover	Folder Album Cover	Ovitek mape
-Fast Navigation	Fast Navigation	Hitro pomikanje
-Scan Song Durations	Scan Song Durations	Preglej dolžine skladb
-Position Bar	Position Bar	Vrstica položaja
-Hide Streaming	Hide Streaming	Skrij Pretakanje
-Hide Folder	Hide Folder	Skrij Mapo
-Hide Apps	Hide Apps	Skrij Aplikacije
-Hide Games	Hide Games	Skrij Igre
-Hide App Store	Hide App Store	Skrij App Store
-Hide Hi-Res	Hide Hi-Res	Skrij Hi-Res
-Receive Audio	Receive Audio	Sprejemaj zvok
-Log Failed Artwork	Log Failed Artwork	Beleži napake ovitkov
-Hide Duplicate Albums	Hide Duplicate Albums	Skrij podvojene albume
-Hide Duplicate Songs	Hide Duplicate Songs	Skrij podvojene skladbe
-Show Sample Rate	Show Sample Rate	Vzorčna frekvenca
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Izklj.
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Nizki
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Srednji
-Crossfeed: High	Crossfeed: High	Crossfeed: Visoki
-Split Artists	Split Artists	Razdeli izvajalce
-Split Genres	Split Genres	Razdeli žanre
-Album Skip	Album Skip	Albumi zapored
-Disc Headings	Disc Headings	Naslovi plošč
-24-Hour	24-Hour	24-urni zapis
-Auto Reconnect	Auto Reconnect	Samodejno se znova poveži
-Layout: Default	Layout: Default	Postavitev: Standardna
-Layout: At a Glance	Layout: At a Glance	Postavitev: Pregled
-Background: Cover Colour	Background: Cover Colour	Ozadje: Barva ovitka
-Background: Plain	Background: Plain	Ozadje: Preprosto
-Background: Blurred Cover	Background: Blurred Cover	Ozadje: Zamegljeno
-Slider: Flat	Slider: Flat	Drsnik: Plosk
-Slider: Classic	Slider: Classic	Drsnik: Klasičen
-Slider: Off	Slider: Off	Drsnik: Izklj.
-Classic Slider	Classic Slider	Klasični drsnik
-Shine	Shine	Sijaj
-Return Unlocks	Return Unlocks	Nazaj odklepa
-Wheel Unlocks	Wheel Unlocks	Kolesce odklepa
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bo ovitke naslednjič zgradil znova
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Za uveljavitev izklopite in vklopite Bluetooth
-Folder Root: %s	Folder Root: %s	Koren map: %s
-Folder Root: Card	Folder Root: Card	Koren map: Kartica
-Library & Folders	Library & Folders	Knjižnica in mape
-Press Centre to Change Mode	Press Centre to Change Mode	Pritisnite sredino za spremembo načina
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Pritisnite sredino za vklop ali izklop
-Press Centre When Finished	Press Centre When Finished	Ko končate, pritisnite sredino
+Delete	Delete	Izbriši
 OK to Disconnect	OK to Disconnect	Varno za odklop
-Now Playing	Now Playing	Predvaja se
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	Izenačevalnik
-Update Library	Update Library	Posodobi knjižnico
-Balance	Balance	Ravnovesje
-Home: Split	Home: Split	Domov: Razdeljeno
-Home: Full	Home: Full	Domov: Polno
-Home: Carousel	Home: Carousel	Domov: Vrtiljak
-Battery: Icon	Battery: Icon	Baterija: Ikona
-Battery: Percent	Battery: Percent	Baterija: Odstotek
-Battery: Icon + Percent	Battery: Icon + Percent	Baterija: Ikona + odstotek
-Battery: Percent Inside	Battery: Percent Inside	Baterija: Odstotek znotraj
-Light Mode: Off	Light Mode: Off	Svetli način: Izklj.
-Light Mode: On	Light Mode: On	Svetli način: Vklj.
-Light Mode: Auto	Light Mode: Auto	Svetli način: Samodejno
-Accent: Card Theme	Accent: Card Theme	Naglasna barva: Tema s kartice
-Battery: Card Theme	Battery: Card Theme	Baterija: Tema s kartice
-Light Mode: Card Theme	Light Mode: Card Theme	Svetli način: Tema s kartice
-Accent: %s	Accent: %s	Naglasna barva: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Bližnjica: Brez
-Shortcut: %s	Shortcut: %s	Bližnjica: %s
-Rounded Corners	Rounded Corners	Zaobljeni vogali
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Predvaja se na sredini
-Click With Headphones	Click With Headphones	Klik s slušalkami
-Single Press Scrub	Single Press Scrub	Previjanje z enim pritiskom
-Time in Title	Time in Title	Ura v naslovu
-Set by the card theme	Set by the card theme	Določa tema s kartice
-Location	Location	Lokacija
-Unknown	Unknown	Neznano
-Appearance	Appearance	Videz
-Controls	Controls	Upravljanje
-Theme	Theme	Tema
-Hide	Hide	Skrij
-Shortcut	Shortcut	Bližnjica
-Startup Screen	Startup Screen	Zagonski zaslon
-Boot to: %s	Boot to: %s	Zaženi v: %s
-Boot to: Rockbox	Boot to: Rockbox	Zaženi v: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Zaženi v: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox ni na kartici
-Could not save boot choice	Could not save boot choice	Izbire zagona ni bilo mogoče shraniti
-No albums	No albums	Ni albumov
-No artists	No artists	Ni izvajalcev
-No composers	No composers	Ni skladateljev
-No genres	No genres	Ni žanrov
-Chapter %d	Chapter %d	Poglavje %d
-Chapters	Chapters	Poglavja
-Could not read chapters	Could not read chapters	Poglavij ni bilo mogoče prebrati
-No embedded chapters	No embedded chapters	Ni vgrajenih poglavij
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Predolgo za branje poglavij na Q2
-Loading chapters…	Loading chapters…	Nalaganje poglavij…
-Spotify Cache: %s	Spotify Cache: %s	Predpomnilnik Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Predpomnilnik Tidal: %s
-Erasing…	Erasing…	Brisanje…
-Press again to erase login and cache	Press again to erase login and cache	Znova pritisnite za brisanje prijave in predpomnilnika
-Erase Spotify Data	Erase Spotify Data	Izbriši podatke Spotify
-Could not save setting	Could not save setting	Nastavitve ni bilo mogoče shraniti
-Streaming stopped	Streaming stopped	Pretakanje ustavljeno
-Wait for the one in progress	Wait for the one in progress	Počakajte na tekoče opravilo
-Stop Streaming Services	Stop Streaming Services	Ustavi storitve pretakanja
-No %s folder on the card	No %s folder on the card	Na kartici ni mape %s
-CFW. Version	CFW. Version	Različica CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Vrstice v obliki tablete in zaobljene ploščice
-Full-width bars in the accent colour	Full-width bars in the accent colour	Vrstice čez celotno širino v naglasni barvi
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Videz iPod: sijoč trak, manjše vrstice
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic z ravnimi hitrimi nastavitvami in pozivi
-Hold Play/Pause	Hold Play/Pause	Zadržite Predvajaj/Premor
-Options for a song, album or playlist.	Options for a song, album or playlist.	Možnosti za skladbo, album ali seznam predvajanja.
-Hold Return	Hold Return	Zadržite Nazaj
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Odpre zaslon Predvaja se. Znova zadržite za vrnitev.
-Hold the heart	Hold the heart	Zadržite srce
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Na zaslonu Predvaja se: ocena od 0 do 5 src.
-Pull the Library list down	Pull the Library list down	Povlecite seznam Knjižnice navzdol
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Iskanje. V temah Classic izberite Iskanje.
-Swipe down from the top	Swipe down from the top	Podrsajte navzdol z vrha zaslona
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Hitre nastavitve. Tam zadržite Predvajaj/Premor: glasnost.
-Push Centre two times	Push Centre two times	Dvakrat pritisnite sredino
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Zaslon ugasne. Na zaslonu Predvaja se pritisnite enkrat.
-Controls → Volume Guard	Controls → Volume Guard	Upravljanje → Zaščita glasnosti
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Vklopite: dotik v žepu ne spremeni glasnosti.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tapnite zaklep v hitrih nastavitvah
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Zaslon izklopljen: zaklenite tipke, glasnost ali oboje.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Upravljanje → Prebujanje: dvojni pritisk
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Sunek v žepu ne vklopi zaslona.
-Hold Next or Previous	Hold Next or Previous	Zadržite Naprej ali Prejšnja
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Zaslon izklopljen: previjte naprej ali nazaj.
-More Languages…	More Languages…	Več jezikov…
+Shut Down	Shut Down	Izklopi
 Automatic Uploads	Automatic Uploads	Samodejno pošiljanje
 Update to %s	Update to %s	Posodobi na %s
 Latest firmware installed	Latest firmware installed	Nameščena je najnovejša vdelana programska oprema
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Za nalaganje
 Checked just now	Checked just now	Pravkar preverjeno
 Checked %u min ago	Checked %u min ago	Preverjeno pred %u min
 Checked %u h ago	Checked %u h ago	Preverjeno pred %u h
+%d update	%d update	%d posodobitev
+%d updates	%d updates	Posodobitev: %d
 Waiting…	Waiting…	Čakanje…
 Press again to remove	Press again to remove	Znova pritisnite za odstranitev
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Zažene se ob vklopu. Znova pritisnite za namestitev
 %d app can be updated	%d app can be updated	%d aplikacija za posodobitev
 %d apps can be updated	%d apps can be updated	Aplikacij za posodobitev: %d
 All apps are up to date	All apps are up to date	Vse aplikacije so posodobljene
 The download is not a usable app	The download is not a usable app	Prenos ni uporabna aplikacija
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox je pripravljen. Najdete ga na začetnem zaslonu
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Teme Rockbox so pripravljene v nastavitvah tem Rockbox
+Appearance	Appearance	Videz
 %s is ready in %s	%s is ready in %s	%s je pripravljen v %s
 %s is ready	%s is ready	%s je pripravljen
 %s removed	%s removed	%s odstranjen
 Spotify's login and cache erased	Spotify's login and cache erased	Prijava in predpomnilnik Spotify izbrisana
 Also installing %s, which %s needs	Also installing %s, which %s needs	Nameščanje tudi aplikacije %s, ki jo potrebuje %s
 Stopped checking for updates	Stopped checking for updates	Preverjanje posodobitev ustavljeno
+Wait for the one in progress	Wait for the one in progress	Počakajte na tekoče opravilo
 Install Rockbox first	Install Rockbox first	Najprej namestite Rockbox
 Themes	Themes	Teme
 Check for Updates	Check for Updates	Preveri posodobitve
 Update All	Update All	Posodobi vse
+Location	Location	Lokacija
+Unknown	Unknown	Neznano
 %d of %d	%d of %d	%d od %d
+Now Playing	Now Playing	Predvaja se
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Besedila albuma
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB ne odgovarja več
 Cancelled	Cancelled	Preklicano
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Ni sprememb za uveljavitev
 Reset to defaults	Reset to defaults	Ponastavi na privzeto
 Enabled	Enabled	Omogočeno
 EQ per Output	EQ per Output	Izenačevalnik po izhodih
+Centre	Centre	Sredina
+Balance	Balance	Ravnovesje
 Preamp	Preamp	Predojačenje
 Presets	Presets	Prednastavitve
 Band	Band	Pas
@@ -963,11 +775,6 @@ Low	Low	Nizki
 Mid	Mid	Srednji
 High	High	Visoki
 Simple	Simple	Preprosto
-No photos	No photos	Ni fotografij
-All Photos	All Photos	Vse fotografije
-Photos	Photos	Fotografije
-Can't open this photo	Can't open this photo	Fotografije ni mogoče odpreti
-%d of %d  %s	%d of %d  %s	%d od %d  %s
 Could not save folder speed	Could not save folder speed	Hitrosti mape ni bilo mogoče shraniti
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Predolgo za predvajanje na Q2: razdelite na dele
 Press again to restart	Press again to restart	Znova pritisnite za ponovni zagon
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Odstrani s seznama predvajanja
 Search: %s	Search: %s	Iskanje: %s
 No songs match	No songs match	Ni ujemajočih se skladb
 Search for more songs	Search for more songs	Poišči več skladb
+Too many songs to add	Too many songs to add	Preveč skladb za dodajanje
+Saved as %s	Saved as %s	Shranjeno kot %s
 Delete Playlist?	Delete Playlist?	Izbrišem seznam predvajanja?
-Delete	Delete	Izbriši
 Playlist deleted	Playlist deleted	Seznam predvajanja izbrisan
 Could not delete playlist	Could not delete playlist	Seznama predvajanja ni bilo mogoče izbrisati
 Delete Playlist	Delete Playlist	Izbriši seznam predvajanja
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Izberi sezname predvajanja…
 Import Playlists	Import Playlists	Uvozi sezname predvajanja
 Export	Export	Izvozi
 No other group	No other group	Ni druge skupine
-Too many songs to add	Too many songs to add	Preveč skladb za dodajanje
-Saved as %s	Saved as %s	Shranjeno kot %s
+No songs yet	No songs yet	Še ni skladb
 Folder not found	Folder not found	Mape ni mogoče najti
 All Songs	All Songs	Vse skladbe
 Songs in Album	Songs in Album	Skladbe v albumu
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Naslednja mapa
 Previous Folder	Previous Folder	Prejšnja mapa
 Wheel: Volume	Wheel: Volume	Kolesce: Glasnost
 Wheel: Brightness	Wheel: Brightness	Kolesce: Svetlost
-Could not save Favourites	Could not save Favourites	Priljubljenih ni bilo mogoče shraniti
-Added to Favourites	Added to Favourites	Dodano med priljubljene
-Removed from Favourites	Removed from Favourites	Odstranjeno iz priljubljenih
-Stopped	Stopped	Ustavljeno
-Can't play: %s	Can't play: %s	Ni mogoče predvajati: %s
-Can't play this station	Can't play this station	Te postaje ni mogoče predvajati
-Connecting…	Connecting…	Povezovanje…
-Search is too long	Search is too long	Iskanje je predolgo
-Search stations	Search stations	Išči postaje
-Favourites	Favourites	Priljubljene
-Featured	Featured	Izpostavljeno
-Top Stations	Top Stations	Najboljše postaje
-By Country	By Country	Po državi
-By Genre	By Genre	Po žanru
-Countries	Countries	Države
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Povezovanje z Wi-Fi…
-Directory unavailable	Directory unavailable	Imenik ni na voljo
-No Wi-Fi	No Wi-Fi	Ni Wi-Fi
-No stations	No stations	Ni postaj
-No favourites	No favourites	Ni priljubljenih
 Rating not saved	Rating not saved	Ocena ni shranjena
 Ratings are full	Ratings are full	Seznam ocen je poln
 Favourite not sent to the app	Favourite not sent to the app	Priljubljeno ni poslano aplikaciji
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Najbolje ocenjeno
 Loved	Loved	Najljubše
 All Rated	All Rated	Vse ocenjeno
 Disliked	Disliked	Ni všeč
-No songs yet	No songs yet	Še ni skladb
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Za oceno zadržite srce na zaslonu Predvaja se
 No rated albums yet	No rated albums yet	Še ni ocenjenih albumov
 No rated artists yet	No rated artists yet	Še ni ocenjenih izvajalcev
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Ni mogoče spremenit
 Uploading scrobbles	Uploading scrobbles	Pošiljanje scrobblov
 Already uploading	Already uploading	Pošiljanje že poteka
 Upload failed	Upload failed	Pošiljanje ni uspelo
+Press Centre to Change Mode	Press Centre to Change Mode	Pritisnite sredino za spremembo načina
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Pritisnite sredino za vklop ali izklop
+Press Centre When Finished	Press Centre When Finished	Ko končate, pritisnite sredino
+Sleep Timer	Sleep Timer	Časovnik spanja
+Lock Screen	Lock Screen	Zaklenjen zaslon
+Accent	Accent	Naglasna barva
+Everything	Everything	Vse
+Buttons only	Buttons only	Samo tipke
+Volume only	Volume only	Samo glasnost
+Charge Limit (%u%%)	Charge Limit (%u%%)	Omejitev polnjenja (%u%%)
+Wake: Single Press	Wake: Single Press	Prebujanje: en pritisk
+Wake: Double Press	Wake: Double Press	Prebujanje: dvojni pritisk
+Artist View: Grid	Artist View: Grid	Pogled izvajalcev: Mreža
+Artist View: Cover Flow	Artist View: Cover Flow	Pogled izvajalcev: Cover Flow
+Artist View: List	Artist View: List	Pogled izvajalcev: Seznam
+Year Order: Newest First	Year Order: Newest First	Vrstni red let: najnovejše prve
+Year Order: Oldest First	Year Order: Oldest First	Vrstni red let: najstarejše prve
+Artists: Artist	Artists: Artist	Izvajalci: Izvajalec
+Artists: Album Artist	Artists: Album Artist	Izvajalci: Izvajalec albuma
+Resume on Connect	Resume on Connect	Nadaljuj ob povezavi
+Clock: Standard	Clock: Standard	Ura: Standardna
+Clock: Large	Clock: Large	Ura: Velika
+Artist Album Order: Year	Artist Album Order: Year	Albumi izvajalca: Leto
+Artist Album Order: A–Z	Artist Album Order: A–Z	Albumi izvajalca: A–Ž
+Volume Guard	Volume Guard	Zaščita glasnosti
+Hold Return: Recent	Hold Return: Recent	Držanje Nazaj: Nedavno
+Hold Return: Home	Hold Return: Home	Držanje Nazaj: Domov
+Standby Limit: Off	Standby Limit: Off	Omejitev pripravljenosti: Izklj.
+Standby Limit: %u h	Standby Limit: %u h	Omejitev pripravljenosti: %u h
+Control Device Volume	Control Device Volume	Upravljaj glasnost naprave
+Refresh Cover Flow	Refresh Cover Flow	Osveži Cover Flow
+Key Tone	Key Tone	Zvok tipk
+In-Vehicle Mode	In-Vehicle Mode	Način za v avto
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Povečan ovitek albuma
+Folder Album Cover	Folder Album Cover	Ovitek mape
+Fast Navigation	Fast Navigation	Hitro pomikanje
+Playlist View: List	Playlist View: List	Pogled seznamov predvajanja: Seznam
+Playlist View: Cover Flow	Playlist View: Cover Flow	Pogled seznamov predvajanja: Cover Flow
+Scan Song Durations	Scan Song Durations	Preglej dolžine skladb
+Position Bar	Position Bar	Vrstica položaja
+Hide Streaming	Hide Streaming	Skrij Pretakanje
+Hide Folder	Hide Folder	Skrij Mapo
+Update Notifications: Off	Update Notifications: Off	Obvestila o posodobitvah: Izklj.
+Update Notifications: On	Update Notifications: On	Obvestila o posodobitvah: Vklj.
+Album View: List	Album View: List	Pogled albumov: Seznam
+Album View: Grid	Album View: Grid	Pogled albumov: Mreža
+Hide Apps	Hide Apps	Skrij Aplikacije
+Hide Games	Hide Games	Skrij Igre
+Hide App Store	Hide App Store	Skrij App Store
+Hide Hi-Res	Hide Hi-Res	Skrij Hi-Res
+Receive Audio	Receive Audio	Sprejemaj zvok
+Log Failed Artwork	Log Failed Artwork	Beleži napake ovitkov
+Hide Duplicate Albums	Hide Duplicate Albums	Skrij podvojene albume
+Hide Duplicate Songs	Hide Duplicate Songs	Skrij podvojene skladbe
+Layout: Default	Layout: Default	Postavitev: Standardna
+Layout: At a Glance	Layout: At a Glance	Postavitev: Pregled
+Background: Cover Colour	Background: Cover Colour	Ozadje: Barva ovitka
+Background: Plain	Background: Plain	Ozadje: Preprosto
+Background: Blurred Cover	Background: Blurred Cover	Ozadje: Zamegljeno
+Slider: Flat	Slider: Flat	Drsnik: Plosk
+Slider: Classic	Slider: Classic	Drsnik: Klasičen
+Slider: Off	Slider: Off	Drsnik: Izklj.
+Return Unlocks	Return Unlocks	Nazaj odklepa
+Wheel Unlocks	Wheel Unlocks	Kolesce odklepa
+Show Sample Rate	Show Sample Rate	Vzorčna frekvenca
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Izklj.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Nizki
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Srednji
+Crossfeed: High	Crossfeed: High	Crossfeed: Visoki
+Split Artists	Split Artists	Razdeli izvajalce
+Split Genres	Split Genres	Razdeli žanre
+Album Skip	Album Skip	Albumi zapored
+Disc Headings	Disc Headings	Naslovi plošč
+24-Hour	24-Hour	24-urni zapis
+Auto Reconnect	Auto Reconnect	Samodejno se znova poveži
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bo ovitke naslednjič zgradil znova
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Za uveljavitev izklopite in vklopite Bluetooth
+Folder Root: %s	Folder Root: %s	Koren map: %s
+Folder Root: Card	Folder Root: Card	Koren map: Kartica
+Library & Folders	Library & Folders	Knjižnica in mape
+Home: Split	Home: Split	Domov: Razdeljeno
+Home: Full	Home: Full	Domov: Polno
+Home: Carousel	Home: Carousel	Domov: Vrtiljak
+Battery: Icon	Battery: Icon	Baterija: Ikona
+Battery: Percent	Battery: Percent	Baterija: Odstotek
+Battery: Icon + Percent	Battery: Icon + Percent	Baterija: Ikona + odstotek
+Battery: Percent Inside	Battery: Percent Inside	Baterija: Odstotek znotraj
+Light Mode: Off	Light Mode: Off	Svetli način: Izklj.
+Light Mode: On	Light Mode: On	Svetli način: Vklj.
+Light Mode: Auto	Light Mode: Auto	Svetli način: Samodejno
+Accent: Card Theme	Accent: Card Theme	Naglasna barva: Tema s kartice
+Battery: Card Theme	Battery: Card Theme	Baterija: Tema s kartice
+Light Mode: Card Theme	Light Mode: Card Theme	Svetli način: Tema s kartice
+Accent: %s	Accent: %s	Naglasna barva: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Bližnjica: Brez
+Shortcut: %s	Shortcut: %s	Bližnjica: %s
+Rounded Corners	Rounded Corners	Zaobljeni vogali
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Predvaja se na sredini
+Click With Headphones	Click With Headphones	Klik s slušalkami
+Single Press Scrub	Single Press Scrub	Previjanje z enim pritiskom
+Time in Title	Time in Title	Ura v naslovu
+Set by the card theme	Set by the card theme	Določa tema s kartice
+Restart to apply?	Restart to apply?	Znova zaženem za uveljavitev?
+Restart	Restart	Znova zaženi
+Controls	Controls	Upravljanje
+Theme	Theme	Tema
+Hide	Hide	Skrij
+Shortcut	Shortcut	Bližnjica
+Startup Screen	Startup Screen	Zagonski zaslon
+Boot to: %s	Boot to: %s	Zaženi v: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Zaženi v: Q2 Pod
+Could not save boot choice	Could not save boot choice	Izbire zagona ni bilo mogoče shraniti
+Tips	Tips	Nasveti
+Spotify Cache: %s	Spotify Cache: %s	Predpomnilnik Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Predpomnilnik Tidal: %s
+Erasing…	Erasing…	Brisanje…
+Press again to erase login and cache	Press again to erase login and cache	Znova pritisnite za brisanje prijave in predpomnilnika
+Erase Spotify Data	Erase Spotify Data	Izbriši podatke Spotify
+Could not save setting	Could not save setting	Nastavitve ni bilo mogoče shraniti
+Streaming stopped	Streaming stopped	Pretakanje ustavljeno
+Stop Streaming Services	Stop Streaming Services	Ustavi storitve pretakanja
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Hvala podjetju Shanling, njegovi ekipi za programsko opremo in osebi Frankie za Q2 ter za vdelano programsko opremo in temelje, na katerih stoji Q2 Pod.
+Code	Code	Programska koda
+Apps and games	Apps and games	Aplikacije in igre
+Credits	Credits	Zasluge
+CFW. Version	CFW. Version	Različica CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Vrstice v obliki tablete in zaobljene ploščice
+Full-width bars in the accent colour	Full-width bars in the accent colour	Vrstice čez celotno širino v naglasni barvi
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Videz iPod: sijoč trak, manjše vrstice
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic z ravnimi hitrimi nastavitvami in pozivi
+Hold Play/Pause	Hold Play/Pause	Zadržite Predvajaj/Premor
+Options for a song, album or playlist.	Options for a song, album or playlist.	Možnosti za skladbo, album ali seznam predvajanja.
+Hold Return	Hold Return	Zadržite Nazaj
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Odpre zaslon Predvaja se. Znova zadržite za vrnitev.
+Hold the heart	Hold the heart	Zadržite srce
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Na zaslonu Predvaja se: ocena od 0 do 5 src.
+Pull the Library list down	Pull the Library list down	Povlecite seznam Knjižnice navzdol
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Iskanje. V temah Classic izberite Iskanje.
+Swipe down from the top	Swipe down from the top	Podrsajte navzdol z vrha zaslona
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Hitre nastavitve. Tam zadržite Predvajaj/Premor: glasnost.
+Push Centre two times	Push Centre two times	Dvakrat pritisnite sredino
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Zaslon ugasne. Na zaslonu Predvaja se pritisnite enkrat.
+Controls → Volume Guard	Controls → Volume Guard	Upravljanje → Zaščita glasnosti
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Vklopite: dotik v žepu ne spremeni glasnosti.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tapnite zaklep v hitrih nastavitvah
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Zaslon izklopljen: zaklenite tipke, glasnost ali oboje.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Upravljanje → Prebujanje: dvojni pritisk
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Sunek v žepu ne vklopi zaslona.
+Hold Next or Previous	Hold Next or Previous	Zadržite Naprej ali Prejšnja
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Zaslon izklopljen: previjte naprej ali nazaj.
+Connecting…	Connecting…	Povezovanje…
+More Languages…	More Languages…	Več jezikov…
+Continue	Continue	Nadaljuj
+Welcome to Q2 Pod	Welcome to Q2 Pod	Dobrodošli v Q2 Pod
+Get Started	Get Started	Začni
+Skip	Skip	Preskoči
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Za prenos več jezikov je potreben Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Izberite Wi-Fi, povežite se in pritisnite Nazaj
 Sleep Timer: %d min	Sleep Timer: %d min	Časovnik spanja: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Časovnik spanja: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Povezovanje z Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Najprej se povežite z Wi-Fi
+Nothing playing	Nothing playing	Nič se ne predvaja
 Waiting for Spotify	Waiting for Spotify	Čakanje na Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify ni na kartici
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Kako ga dodate, preberite v priročniku Q2 Pod
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Pojdite nazaj in poskusite znova
 Starting playback	Starting playback	Začenjanje predvajanja
 Update Spotify on the card	Update Spotify on the card	Posodobite Spotify na kartici
 See the Q2 Pod guide	See the Q2 Pod guide	Glejte priročnik Q2 Pod
-Nothing playing	Nothing playing	Nič se ne predvaja
 Choose music in Spotify	Choose music in Spotify	Izberite glasbo v Spotify
 Liked Songs	Liked Songs	Všečne skladbe
 Queue	Queue	Čakalna vrsta
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Ni dovolj prostora za zagonsko animacijo
 Preparing startup animation	Preparing startup animation	Priprava zagonske animacije
 Default	Default	Privzeti
+Stopped	Stopped	Ustavljeno
+Can't play: %s	Can't play: %s	Ni mogoče predvajati: %s
+Can't play this station	Can't play this station	Te postaje ni mogoče predvajati
+EQ	EQ	Izenačevalnik
+Update Library	Update Library	Posodobi knjižnico
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Omejitev polnjenja ne deluje, ko je Q2 izklopljena.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Vklopim samodejni izklop?
+Accept	Accept	Vklopi
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Pripravljenost lahko povzroči, da se Q2 ne odziva.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Raje uporabite samodejni izklop. Vklopim pripravljenost?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Vklopi
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Zagonski logotip mora biti JPEG 320x375
 Could not save boot logo	Could not save boot logo	Zagonskega logotipa ni bilo mogoče shraniti
 Accent: Graphite	Accent: Graphite	Naglasna barva: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Naglasna barva: Sliva
 Accent: Ivory	Accent: Ivory	Naglasna barva: Slonovina
 Accent: Green	Accent: Green	Naglasna barva: Zelena
 Accent: Pink	Accent: Pink	Naglasna barva: Roza
-Favorites	Favorites	Priljubljene
 Rated Albums	Rated Albums	Ocenjeni albumi
 Podcasts	Podcasts	Podkasti
 Audiobooks	Audiobooks	Zvočne knjige
@@ -1206,8 +1158,6 @@ None	None	Brez
 Rated Artists	Rated Artists	Ocenjeni izvajalci
 %s is not on the card	%s is not on the card	%s ni na kartici
 Card Theme	Card Theme	Tema s kartice
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox se ne more zagnati s kartice
-Groovebox is not on the card	Groovebox is not on the card	Groovebox ni na kartici
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Najprej predvajajte album ali seznam predvajanja Tidal
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Prenašanje %u od %u. Pritisnite za ustavitev
 Download Playing Songs	Download Playing Songs	Prenesi predvajane skladbe
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Knjižnica na začetnem zaslonu
 Row Preview	Row Preview	Predogled vrstice
 Row Art	Row Art	Ovitki v vrsticah
 Classic Blue	Classic Blue	Klasična modra
+msg_actionnotsupport	Non-local songs,not currently supported	Skladbe, ki niso lokalne, še niso podprte
+msg_lowarn	Line Out sets max volume,continue?	Linijski izhod nastavi največjo glasnost. Nadaljujem?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Pomnilnik je poln. Nekaterih skladb ni bilo mogoče dodati.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Predvajanje brez slušalk je onemogočeno. Priklopite slušalke.
+playset_noplay	Require Output (Beta)	Zahtevaj izhod (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Pasjansa
+Snake	Snake	Kača
+Paused	Paused	Zaustavljeno
+Quit	Quit	Izhod
+New best!	New best!	Nov rekord!
+Game over	Game over	Konec igre
+Centre: play again	Centre: play again	Sredina: igraj znova
+Play/Pause: resume	Play/Pause: resume	Predvajaj/Premor: nadaljuj
+New game?	New game?	Nova igra?
+Centre: yes   Return: no	Centre: yes   Return: no	Sredina: da   Nazaj: ne
+Solved!	Solved!	Rešeno!
+Play/Pause: new game	Play/Pause: new game	Predvajaj/Premor: nova igra
+Score	Score	Rezultat
+Best	Best	Rekord
+Level	Level	Stopnja
+You win!	You win!	Zmagali ste!
+Internet Radio	Internet Radio	Internetni radio
+Resume on Connect: Off	Resume on Connect: Off	Nadaljuj ob povezavi: Izklj.
+Resume on Connect: On	Resume on Connect: On	Nadaljuj ob povezavi: Vklj.
+Volume Guard: Off	Volume Guard: Off	Zaščita glasnosti: Izklj.
+Volume Guard: On	Volume Guard: On	Zaščita glasnosti: Vklj.
+Classic Slider	Classic Slider	Klasični drsnik
+Shine	Shine	Sijaj
+Boot to: Rockbox	Boot to: Rockbox	Zaženi v: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox ni na kartici
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Zažene se ob vklopu. Znova pritisnite za namestitev
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox je pripravljen. Najdete ga na začetnem zaslonu
+No photos	No photos	Ni fotografij
+All Photos	All Photos	Vse fotografije
+Photos	Photos	Fotografije
+Can't open this photo	Can't open this photo	Fotografije ni mogoče odpreti
+%d of %d  %s	%d of %d  %s	%d od %d  %s
+Could not save Favourites	Could not save Favourites	Priljubljenih ni bilo mogoče shraniti
+Added to Favourites	Added to Favourites	Dodano med priljubljene
+Removed from Favourites	Removed from Favourites	Odstranjeno iz priljubljenih
+Search stations	Search stations	Išči postaje
+Featured	Featured	Izpostavljeno
+Top Stations	Top Stations	Najboljše postaje
+By Country	By Country	Po državi
+By Genre	By Genre	Po žanru
+Countries	Countries	Države
+Directory unavailable	Directory unavailable	Imenik ni na voljo
+No Wi-Fi	No Wi-Fi	Ni Wi-Fi
+No stations	No stations	Ni postaj
+No favourites	No favourites	Ni priljubljenih
+Favorites	Favorites	Priljubljene
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox se ne more zagnati s kartice
+Groovebox is not on the card	Groovebox is not on the card	Groovebox ni na kartici

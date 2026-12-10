@@ -114,7 +114,6 @@ memplay_location	Location	الموقع
 memplay_off	Off	إيقاف
 memplay_track	Track	المقطع
 msg_actionnotsupport	Non-local songs, not currently supported	الأغاني غير المحلية غير مدعومة حاليا
-msg_actionnotsupport	Non-local songs,not currently supported	الأغاني غير المحلية غير مدعومة حاليا
 msg_actionscan	Scan music?	فحص الموسيقى؟
 msg_add_task	Please enter the URL of the file you want to download	أدخل رابط الملف الذي تريد تنزيله
 msg_addfailed	Adding Failed	فشلت الإضافة
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	تمت إعادة ضب�
 msg_latestfw	Latest Fw. Installed	البرنامج الثابت محدث
 msg_linkerror	WiFi Connection Error	خطأ في اتصال Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	خرج Line Out يضبط الصوت على الحد الأقصى. هل تتابع؟
-msg_lowarn	Line Out sets max volume,continue?	خرج Line Out يضبط الصوت على الحد الأقصى. هل تتابع؟
 msg_lowpower	Low Battery	البطارية منخفضة
 msg_namenull	The name can't be empty	لا يمكن ترك الاسم فارغا
 msg_netnameerr	Network Must Be Named	يجب تسمية الشبكة
 msg_no	Cancel	إلغاء
 msg_no_storage	Storage is full. Some songs couldn't be added.	مساحة التخزين ممتلئة. تعذرت إضافة بعض الأغاني.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	التشغيل متوقف دون سماعات. وصل سماعات الرأس.
-msg_no_storage	Storage is full.Some songs couldn't be added.	مساحة التخزين ممتلئة. تعذرت إضافة بعض الأغاني.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	التشغيل متوقف دون سماعات. وصل سماعات الرأس.
 msg_nosongs	No songs in this folder	لا توجد أغان في هذا المجلد
 msg_notalbuminfo	This file has no Album data	لا تتوفر بيانات الألبوم لهذا الملف
 msg_notfile	File Not Found	الملف غير موجود
@@ -262,7 +258,6 @@ playset_gain	Gain	الكسب
 playset_gapless	Gapless	تشغيل متصل
 playset_maxvol	Max Volume	أقصى مستوى للصوت
 playset_memplay	Memory Playback	تذكر التشغيل
-playset_noplay	Require Output (Beta)	يتطلب مخرجا (تجريبي)
 playset_noplay	Require Output	يتطلب مخرجا
 playset_playmode	Play Mode	وضع التشغيل
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	إلغاء
 %s isn't running	%s isn't running	%s لا يعمل
 %s didn't answer	%s didn't answer	%s لم يستجب
 Too long	Too long	طويل جدا
+Search is too long	Search is too long	عبارة البحث طويلة جدا
 %s stopped	%s stopped	توقف %s
 %s isn't on the card	%s isn't on the card	%s غير موجود على البطاقة
 Apps	Apps	التطبيقات
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	تعذر استيراد %s
 Playlists updated	Playlists updated	تم تحديث قوائم التشغيل
 No memory card	No memory card	لا توجد بطاقة ذاكرة
-Games	Games	الألعاب
-No games	No games	لا توجد ألعاب
-%d update	%d update	%d تحديث
-%d updates	%d updates	التحديثات: %d
 INSTALL	INSTALL	تثبيت
 UPDATE	UPDATE	تحديث
 INSTALLED	INSTALLED	مثبت
 AM	AM	ص
 PM	PM	م
-Jan	Jan	يناير
-Feb	Feb	فبراير
-Mar	Mar	مارس
-Apr	Apr	أبريل
-May	May	مايو
-Jun	Jun	يونيو
-Jul	Jul	يوليو
-Aug	Aug	أغسطس
-Sep	Sep	سبتمبر
-Oct	Oct	أكتوبر
-Nov	Nov	نوفمبر
-Dec	Dec	ديسمبر
 The card is in use over USB	The card is in use over USB	البطاقة قيد الاستخدام عبر USB
 Storage unavailable	Storage unavailable	التخزين غير متاح
 The card is full	The card is full	البطاقة ممتلئة
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	تم
 Card theme file can't be used	Card theme file can't be used	لا يمكن استخدام ملف سمة البطاقة
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	تم حفظ سمة البطاقة. أعد التشغيل للتطبيق
 Could not save card theme	Could not save card theme	تعذر حفظ سمة البطاقة
+Chapter %d	Chapter %d	الفصل %d
+Chapters	Chapters	الفصول
+Could not read chapters	Could not read chapters	تعذرت قراءة الفصول
+No embedded chapters	No embedded chapters	لا توجد فصول مضمنة
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	طويل جدا لقراءة الفصول على Q2
+Loading chapters…	Loading chapters…	جار تحميل الفصول…
 Done	Done	تم
 space	space	مسافة
 New Playlist	New Playlist	قائمة تشغيل جديدة
@@ -481,6 +467,18 @@ Connected	Connected	متصل
 Eject before disconnecting	Eject before disconnecting	أخرج الجهاز قبل فصله
 %d:%02d AM	%d:%02d AM	%d:%02d ص
 %d:%02d PM	%d:%02d PM	%d:%02d م
+Jan	Jan	يناير
+Feb	Feb	فبراير
+Mar	Mar	مارس
+Apr	Apr	أبريل
+May	May	مايو
+Jun	Jun	يونيو
+Jul	Jul	يوليو
+Aug	Aug	أغسطس
+Sep	Sep	سبتمبر
+Oct	Oct	أكتوبر
+Nov	Nov	نوفمبر
+Dec	Dec	ديسمبر
 Save	Save	حفظ
 Sort: Album	Sort: Album	الترتيب: الألبوم
 Sort: Artist	Sort: Artist	الترتيب: الفنان
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	الترتيب: السنة
 %u song	%u song	%u أغنية
 %u songs	%u songs	الأغاني: %u
 Also Appears On…	Also Appears On…	يظهر أيضا في…
+Favourites	Favourites	المفضلة
 All albums	All albums	كل الألبومات
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	جار تجهيز الأغلفة… %d/%d
 Update Library first	Update Library first	حدث المكتبة أولا
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	استئناف الأغاني: إيقاف
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: تلقائي
 Night Shift: Off	Night Shift: Off	Night Shift: إيقاف
-Mono Audio	Mono Audio	صوت أحادي
 Swap L/R	Swap L/R	تبديل يمين/يسار
+Mono Audio	Mono Audio	صوت أحادي
 Crossfade needs Gapless	Crossfade needs Gapless	المزج التدريجي يتطلب التشغيل المتصل
 Auto	Auto	تلقائي
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	حساسية العجلة
 Crossfade	Crossfade	المزج التدريجي
 Disc %d	Disc %d	قرص %d
 Measuring song lengths…	Measuring song lengths…	جار قياس مدد الأغاني…
-Sudoku	Sudoku	سودوكو
-Solitaire	Solitaire	سوليتير
-Snake	Snake	الثعبان
-Paused	Paused	متوقف مؤقتا
-Continue	Continue	متابعة
-Welcome to Q2 Pod	Welcome to Q2 Pod	مرحبا بك في Q2 Pod
-Get Started	Get Started	ابدأ
-Skip	Skip	تخطي
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	يلزم Wi-Fi لتنزيل المزيد من اللغات
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	اختر Wi-Fi واتصل بشبكة ثم اضغط رجوع
-Tips	Tips	نصائح
-Quit	Quit	خروج
-New best!	New best!	رقم قياسي جديد!
-Game over	Game over	انتهت اللعبة
-Centre: play again	Centre: play again	المركز: العب مجددا
-Play/Pause: resume	Play/Pause: resume	تشغيل/إيقاف مؤقت: متابعة
-New game?	New game?	لعبة جديدة؟
-Centre: yes   Return: no	Centre: yes   Return: no	المركز: نعم   رجوع: لا
-Solved!	Solved!	تم الحل!
-Play/Pause: new game	Play/Pause: new game	تشغيل/إيقاف مؤقت: لعبة جديدة
-Score	Score	النقاط
-Best	Best	الأفضل
-Level	Level	المستوى
-Centre	Centre	المركز
-You win!	You win!	لقد فزت!
+Games	Games	الألعاب
+No games	No games	لا توجد ألعاب
 Shuffle	Shuffle	عشوائي
 Era	Era	العقد
 Ratings	Ratings	التقييمات
@@ -559,10 +535,7 @@ Long Songs	Long Songs	أغان طويلة
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	رفع Scrobbles
 Tidal Downloads	Tidal Downloads	تنزيلات Tidal
-Internet Radio	Internet Radio	راديو الإنترنت
 Configuration	Configuration	التهيئة
-Restart to apply?	Restart to apply?	إعادة التشغيل للتطبيق؟
-Restart	Restart	إعادة التشغيل
 Couldn't copy the language	Couldn't copy the language	تعذر نسخ اللغة
 Could not save to this card	Could not save to this card	تعذر الحفظ على هذه البطاقة
 This code is no longer valid	This code is no longer valid	انتهت صلاحية هذا الرمز
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	لا توجد ألبومات مؤرخة 
 No songs over 10 minutes	No songs over 10 minutes	لا توجد أغان تتجاوز 10 دقائق
 Measuring songs… %d/%d	Measuring songs… %d/%d	جار قياس الأغاني… %d/%d
 Measuring songs…	Measuring songs…	جار قياس الأغاني…
+No albums	No albums	لا توجد ألبومات
+No artists	No artists	لا يوجد فنانون
+No composers	No composers	لا يوجد ملحنون
+No genres	No genres	لا توجد أنواع
+No %s folder on the card	No %s folder on the card	لا يوجد مجلد %s على البطاقة
 Full scan	Full scan	فحص كامل
 Sunday	Sunday	الأحد
 Monday	Monday	الاثنين
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	اسحب لفتح القفل
 Release to search	Release to search	حرر للبحث
 Pull to search	Pull to search	اسحب للبحث
-Shut Down	Shut Down	إيقاف التشغيل
-Sleep Timer	Sleep Timer	مؤقت النوم
-Lock Screen	Lock Screen	قفل الشاشة
-Accent	Accent	اللون المميز
-Everything	Everything	كل شيء
-Buttons only	Buttons only	الأزرار فقط
-Volume only	Volume only	الصوت فقط
-Wake: Single Press	Wake: Single Press	الإيقاظ: ضغطة واحدة
-Wake: Double Press	Wake: Double Press	الإيقاظ: ضغطتان
-Artist View: Grid	Artist View: Grid	عرض الفنانين: شبكة
-Artist View: Cover Flow	Artist View: Cover Flow	عرض الفنانين: Cover Flow
-Artist View: List	Artist View: List	عرض الفنانين: قائمة
-Year Order: Newest First	Year Order: Newest First	ترتيب السنوات: الأحدث أولا
-Year Order: Oldest First	Year Order: Oldest First	ترتيب السنوات: الأقدم أولا
-Artists: Artist	Artists: Artist	الفنانون: الفنان
-Artists: Album Artist	Artists: Album Artist	الفنانون: فنان الألبوم
-Resume on Connect: Off	Resume on Connect: Off	الاستئناف عند الاتصال: إيقاف
-Resume on Connect: On	Resume on Connect: On	الاستئناف عند الاتصال: تشغيل
-Clock: Standard	Clock: Standard	الساعة: عادية
-Clock: Large	Clock: Large	الساعة: كبيرة
-Artist Album Order: Year	Artist Album Order: Year	ترتيب ألبومات الفنان: السنة
-Artist Album Order: A–Z	Artist Album Order: A–Z	ترتيب ألبومات الفنان: أ–ي
-Volume Guard: Off	Volume Guard: Off	حماية الصوت: إيقاف
-Volume Guard: On	Volume Guard: On	حماية الصوت: تشغيل
-Hold Return: Recent	Hold Return: Recent	الضغط المطول على رجوع: الأخيرة
-Hold Return: Home	Hold Return: Home	الضغط المطول على رجوع: الرئيسية
-Standby Limit: Off	Standby Limit: Off	حد الاستعداد: إيقاف
-Standby Limit: %u h	Standby Limit: %u h	حد الاستعداد: %u س
-Refresh Cover Flow	Refresh Cover Flow	تحديث Cover Flow
-Playlist View: List	Playlist View: List	عرض قوائم التشغيل: قائمة
-Playlist View: Cover Flow	Playlist View: Cover Flow	عرض قوائم التشغيل: Cover Flow
-Update Notifications: Off	Update Notifications: Off	إشعارات التحديث: إيقاف
-Update Notifications: On	Update Notifications: On	إشعارات التحديث: تشغيل
-Album View: List	Album View: List	عرض الألبومات: قائمة
-Album View: Grid	Album View: Grid	عرض الألبومات: شبكة
-Charge Limit (%u%%)	Charge Limit (%u%%)	حد الشحن (%u%%)
-Resume on Connect	Resume on Connect	الاستئناف عند الاتصال
-Volume Guard	Volume Guard	حماية الصوت
-Control Device Volume	Control Device Volume	التحكم في صوت الجهاز
-Key Tone	Key Tone	نغمة الأزرار
-In-Vehicle Mode	In-Vehicle Mode	وضع السيارة
-Smart Wi-Fi	Smart Wi-Fi	Wi-Fi ذكي
-Enlarged Album Art	Enlarged Album Art	غلاف الألبوم الموسع
-Folder Album Cover	Folder Album Cover	غلاف مجلد الألبوم
-Fast Navigation	Fast Navigation	تنقل سريع
-Scan Song Durations	Scan Song Durations	قياس مدد الأغاني
-Position Bar	Position Bar	شريط الموضع
-Hide Streaming	Hide Streaming	إخفاء البث
-Hide Folder	Hide Folder	إخفاء المجلد
-Hide Apps	Hide Apps	إخفاء التطبيقات
-Hide Games	Hide Games	إخفاء الألعاب
-Hide App Store	Hide App Store	إخفاء App Store
-Hide Hi-Res	Hide Hi-Res	إخفاء Hi-Res
-Receive Audio	Receive Audio	استقبال الصوت
-Log Failed Artwork	Log Failed Artwork	تسجيل الأغلفة الفاشلة
-Hide Duplicate Albums	Hide Duplicate Albums	إخفاء الألبومات المكررة
-Hide Duplicate Songs	Hide Duplicate Songs	إخفاء الأغاني المكررة
-Show Sample Rate	Show Sample Rate	إظهار معدل العينة
-Crossfeed: Off	Crossfeed: Off	Crossfeed: إيقاف
-Crossfeed: Low	Crossfeed: Low	Crossfeed: منخفض
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: متوسط
-Crossfeed: High	Crossfeed: High	Crossfeed: مرتفع
-Split Artists	Split Artists	فصل الفنانين
-Split Genres	Split Genres	فصل الأنواع
-Album Skip	Album Skip	تخطي الألبوم
-Disc Headings	Disc Headings	عناوين الأقراص
-24-Hour	24-Hour	24 ساعة
-Auto Reconnect	Auto Reconnect	إعادة الاتصال تلقائيا
-Layout: Default	Layout: Default	التخطيط: عادي
-Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
-Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
-Background: Plain	Background: Plain	الخلفية: سادة
-Background: Blurred Cover	Background: Blurred Cover	الخلفية: غلاف مموه
-Slider: Flat	Slider: Flat	المنزلق: مسطح
-Slider: Classic	Slider: Classic	المنزلق: كلاسيكي
-Slider: Off	Slider: Off	المنزلق: إيقاف
-Classic Slider	Classic Slider	المنزلق الكلاسيكي
-Shine	Shine	لمعان
-Return Unlocks	Return Unlocks	فتح القفل بزر الرجوع
-Wheel Unlocks	Wheel Unlocks	فتح القفل بالعجلة
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	سيعيد Cover Flow بناء الأغلفة في المرة القادمة
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	أوقف Bluetooth ثم شغله للتطبيق
-Folder Root: %s	Folder Root: %s	جذر المجلدات: %s
-Folder Root: Card	Folder Root: Card	جذر المجلدات: البطاقة
-Library & Folders	Library & Folders	المكتبة والمجلدات
-Press Centre to Change Mode	Press Centre to Change Mode	اضغط على المركز لتغيير الوضع
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	اضغط على المركز للتشغيل أو الإيقاف
-Press Centre When Finished	Press Centre When Finished	اضغط على المركز عند الانتهاء
+Delete	Delete	حذف
 OK to Disconnect	OK to Disconnect	يمكنك الفصل الآن
-Now Playing	Now Playing	قيد التشغيل
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	المعادل
-Update Library	Update Library	تحديث المكتبة
-Balance	Balance	التوازن
-Home: Split	Home: Split	الرئيسية: مقسمة
-Home: Full	Home: Full	الرئيسية: كاملة
-Home: Carousel	Home: Carousel	الرئيسية: دوار
-Battery: Icon	Battery: Icon	البطارية: أيقونة
-Battery: Percent	Battery: Percent	البطارية: نسبة مئوية
-Battery: Icon + Percent	Battery: Icon + Percent	البطارية: أيقونة + نسبة
-Battery: Percent Inside	Battery: Percent Inside	البطارية: النسبة بالداخل
-Light Mode: Off	Light Mode: Off	الوضع الفاتح: إيقاف
-Light Mode: On	Light Mode: On	الوضع الفاتح: تشغيل
-Light Mode: Auto	Light Mode: Auto	الوضع الفاتح: تلقائي
-Accent: Card Theme	Accent: Card Theme	اللون المميز: سمة البطاقة
-Battery: Card Theme	Battery: Card Theme	البطارية: سمة البطاقة
-Light Mode: Card Theme	Light Mode: Card Theme	الوضع الفاتح: سمة البطاقة
-Accent: %s	Accent: %s	اللون المميز: %s
-Theme: %s	Theme: %s	السمة: %s
-Shortcut: None	Shortcut: None	الاختصار: بلا
-Shortcut: %s	Shortcut: %s	الاختصار: %s
-Rounded Corners	Rounded Corners	زوايا مستديرة
-Smart Awake	Smart Awake	إبقاء الشاشة ذكيا
-Centred Now Playing	Centred Now Playing	قيد التشغيل بتوسيط
-Click With Headphones	Click With Headphones	النقر مع السماعات
-Single Press Scrub	Single Press Scrub	التقديم بضغطة واحدة
-Time in Title	Time in Title	الوقت في العنوان
-Set by the card theme	Set by the card theme	تحدده سمة البطاقة
-Location	Location	الموقع
-Unknown	Unknown	غير معروف
-Appearance	Appearance	المظهر
-Controls	Controls	عناصر التحكم
-Theme	Theme	السمة
-Hide	Hide	إخفاء
-Shortcut	Shortcut	الاختصار
-Startup Screen	Startup Screen	شاشة بدء التشغيل
-Boot to: %s	Boot to: %s	التشغيل على: %s
-Boot to: Rockbox	Boot to: Rockbox	التشغيل على: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	التشغيل على: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox غير موجود على البطاقة
-Could not save boot choice	Could not save boot choice	تعذر حفظ خيار التشغيل
-No albums	No albums	لا توجد ألبومات
-No artists	No artists	لا يوجد فنانون
-No composers	No composers	لا يوجد ملحنون
-No genres	No genres	لا توجد أنواع
-Chapter %d	Chapter %d	الفصل %d
-Chapters	Chapters	الفصول
-Could not read chapters	Could not read chapters	تعذرت قراءة الفصول
-No embedded chapters	No embedded chapters	لا توجد فصول مضمنة
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	طويل جدا لقراءة الفصول على Q2
-Loading chapters…	Loading chapters…	جار تحميل الفصول…
-Spotify Cache: %s	Spotify Cache: %s	ذاكرة Spotify المؤقتة: %s
-Tidal Cache: %s	Tidal Cache: %s	ذاكرة Tidal المؤقتة: %s
-Erasing…	Erasing…	جار المسح…
-Press again to erase login and cache	Press again to erase login and cache	اضغط مرة أخرى لمسح بيانات الدخول والذاكرة المؤقتة
-Erase Spotify Data	Erase Spotify Data	مسح بيانات Spotify
-Could not save setting	Could not save setting	تعذر حفظ الإعداد
-Streaming stopped	Streaming stopped	توقف البث
-Wait for the one in progress	Wait for the one in progress	انتظر انتهاء العملية الجارية
-Stop Streaming Services	Stop Streaming Services	إيقاف خدمات البث
-No %s folder on the card	No %s folder on the card	لا يوجد مجلد %s على البطاقة
-CFW. Version	CFW. Version	إصدار CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	أشرطة بشكل حبة دواء وبلاطات مستديرة
-Full-width bars in the accent colour	Full-width bars in the accent colour	أشرطة بعرض الشاشة باللون المميز
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	مظهر iPod: شريط لامع وصفوف أصغر
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic مع إعدادات سريعة ومطالبات مسطحة
-Hold Play/Pause	Hold Play/Pause	اضغط مطولا على تشغيل/إيقاف مؤقت
-Options for a song, album or playlist.	Options for a song, album or playlist.	خيارات أغنية أو ألبوم أو قائمة تشغيل.
-Hold Return	Hold Return	اضغط مطولا على رجوع
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	يفتح قيد التشغيل. اضغط مطولا مجددا للعودة.
-Hold the heart	Hold the heart	اضغط مطولا على القلب
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	في قيد التشغيل: قيم الأغنية من 0 إلى 5 قلوب.
-Pull the Library list down	Pull the Library list down	اسحب قائمة المكتبة للأسفل
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	بحث. في سمات Classic، اختر بحث.
-Swipe down from the top	Swipe down from the top	اسحب للأسفل من أعلى الشاشة
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	الإعدادات السريعة. اضغط مطولا هناك على تشغيل/إيقاف مؤقت: الصوت.
-Push Centre two times	Push Centre two times	اضغط على المركز مرتين
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	يطفئ الشاشة. في قيد التشغيل، اضغط مرة واحدة.
-Controls → Volume Guard	Controls → Volume Guard	عناصر التحكم ← حماية الصوت
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	شغلها: لمسة خفيفة في الجيب لا تغير الصوت.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	المس القفل في الإعدادات السريعة
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	عند إطفاء الشاشة: قفل الأزرار أو الصوت أو كليهما.
-Controls → Wake: Double Press	Controls → Wake: Double Press	عناصر التحكم ← الإيقاظ: ضغطتان
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ارتطام في الجيب يبقي الشاشة مطفأة.
-Hold Next or Previous	Hold Next or Previous	اضغط مطولا على التالي أو السابق
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	عند إطفاء الشاشة: تقدم أو تراجع في الأغنية.
-More Languages…	More Languages…	المزيد من اللغات…
+Shut Down	Shut Down	إيقاف التشغيل
 Automatic Uploads	Automatic Uploads	رفع تلقائي
 Update to %s	Update to %s	التحديث إلى %s
 Latest firmware installed	Latest firmware installed	البرنامج الثابت محدث
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	صل بشب�
 Checked just now	Checked just now	تم الفحص للتو
 Checked %u min ago	Checked %u min ago	آخر فحص قبل %u د
 Checked %u h ago	Checked %u h ago	آخر فحص قبل %u س
+%d update	%d update	%d تحديث
+%d updates	%d updates	التحديثات: %d
 Waiting…	Waiting…	في الانتظار…
 Press again to remove	Press again to remove	اضغط مرة أخرى للإزالة
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	يبدأ عند التشغيل. اضغط مرة أخرى للتثبيت
 %d app can be updated	%d app can be updated	يمكن تحديث %d تطبيق
 %d apps can be updated	%d apps can be updated	تطبيقات قابلة للتحديث: %d
 All apps are up to date	All apps are up to date	كل التطبيقات محدثة
 The download is not a usable app	The download is not a usable app	التنزيل ليس تطبيقا صالحا للاستخدام
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox جاهز. ستجده في الرئيسية
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	سمات Rockbox جاهزة في إعدادات السمات داخل Rockbox
+Appearance	Appearance	المظهر
 %s is ready in %s	%s is ready in %s	%s جاهز في %s
 %s is ready	%s is ready	%s جاهز
 %s removed	%s removed	تمت إزالة %s
 Spotify's login and cache erased	Spotify's login and cache erased	تم مسح بيانات دخول Spotify وذاكرته المؤقتة
 Also installing %s, which %s needs	Also installing %s, which %s needs	جار تثبيت %s أيضا لأن %s يحتاج إليه
 Stopped checking for updates	Stopped checking for updates	توقف البحث عن التحديثات
+Wait for the one in progress	Wait for the one in progress	انتظر انتهاء العملية الجارية
 Install Rockbox first	Install Rockbox first	ثبت Rockbox أولا
 Themes	Themes	السمات
 Check for Updates	Check for Updates	البحث عن تحديثات
 Update All	Update All	تحديث الكل
+Location	Location	الموقع
+Unknown	Unknown	غير معروف
 %d of %d	%d of %d	%d من %d
+Now Playing	Now Playing	قيد التشغيل
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	كلمات الألبوم
 LRCLIB stopped answering	LRCLIB stopped answering	توقف LRCLIB عن الاستجابة
 Cancelled	Cancelled	ألغي
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	لا شيء للتطبيق
 Reset to defaults	Reset to defaults	استعادة الافتراضي
 Enabled	Enabled	مفعل
 EQ per Output	EQ per Output	المعادل لكل مخرج
+Centre	Centre	المركز
+Balance	Balance	التوازن
 Preamp	Preamp	المضخم المسبق
 Presets	Presets	الإعدادات المسبقة
 Band	Band	النطاق
@@ -963,11 +775,6 @@ Low	Low	باس
 Mid	Mid	وسط
 High	High	تريبل
 Simple	Simple	بسيط
-No photos	No photos	لا توجد صور
-All Photos	All Photos	كل الصور
-Photos	Photos	الصور
-Can't open this photo	Can't open this photo	تعذر فتح هذه الصورة
-%d of %d  %s	%d of %d  %s	%d من %d  %s
 Could not save folder speed	Could not save folder speed	تعذر حفظ سرعة المجلد
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	طويل جدا للتشغيل على Q2: قسمه إلى أجزاء
 Press again to restart	Press again to restart	اضغط مرة أخرى لإعادة التشغيل
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	إزالة من قائمة التشغ�
 Search: %s	Search: %s	بحث: %s
 No songs match	No songs match	لا توجد أغان مطابقة
 Search for more songs	Search for more songs	البحث عن المزيد من الأغاني
+Too many songs to add	Too many songs to add	عدد الأغاني كبير جدا للإضافة
+Saved as %s	Saved as %s	تم الحفظ باسم %s
 Delete Playlist?	Delete Playlist?	حذف قائمة التشغيل؟
-Delete	Delete	حذف
 Playlist deleted	Playlist deleted	تم حذف قائمة التشغيل
 Could not delete playlist	Could not delete playlist	تعذر حذف قائمة التشغيل
 Delete Playlist	Delete Playlist	حذف قائمة التشغيل
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	تحديد قوائم التشغيل…
 Import Playlists	Import Playlists	استيراد قوائم التشغيل
 Export	Export	تصدير
 No other group	No other group	لا توجد مجموعة أخرى
-Too many songs to add	Too many songs to add	عدد الأغاني كبير جدا للإضافة
-Saved as %s	Saved as %s	تم الحفظ باسم %s
+No songs yet	No songs yet	لا توجد أغان بعد
 Folder not found	Folder not found	المجلد غير موجود
 All Songs	All Songs	كل الأغاني
 Songs in Album	Songs in Album	أغاني الألبوم
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	المجلد التالي
 Previous Folder	Previous Folder	المجلد السابق
 Wheel: Volume	Wheel: Volume	العجلة: الصوت
 Wheel: Brightness	Wheel: Brightness	العجلة: السطوع
-Could not save Favourites	Could not save Favourites	تعذر حفظ المفضلة
-Added to Favourites	Added to Favourites	أضيف إلى المفضلة
-Removed from Favourites	Removed from Favourites	أزيل من المفضلة
-Stopped	Stopped	متوقف
-Can't play: %s	Can't play: %s	تعذر التشغيل: %s
-Can't play this station	Can't play this station	تعذر تشغيل هذه المحطة
-Connecting…	Connecting…	جار الاتصال…
-Search is too long	Search is too long	عبارة البحث طويلة جدا
-Search stations	Search stations	بحث عن محطات
-Favourites	Favourites	المفضلة
-Featured	Featured	مميزة
-Top Stations	Top Stations	أفضل المحطات
-By Country	By Country	حسب البلد
-By Genre	By Genre	حسب النوع
-Countries	Countries	البلدان
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	جار الاتصال بشبكة Wi-Fi…
-Directory unavailable	Directory unavailable	الدليل غير متاح
-No Wi-Fi	No Wi-Fi	لا يوجد Wi-Fi
-No stations	No stations	لا توجد محطات
-No favourites	No favourites	لا توجد مفضلة
 Rating not saved	Rating not saved	لم يحفظ التقييم
 Ratings are full	Ratings are full	قائمة التقييمات ممتلئة
 Favourite not sent to the app	Favourite not sent to the app	لم ترسل المفضلة إلى التطبيق
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	الأعلى تقييما
 Loved	Loved	المحبوبة
 All Rated	All Rated	كل المقيمة
 Disliked	Disliked	غير المحبوبة
-No songs yet	No songs yet	لا توجد أغان بعد
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	اضغط مطولا على القلب في قيد التشغيل للتقييم
 No rated albums yet	No rated albums yet	لا توجد ألبومات مقيمة بعد
 No rated artists yet	No rated artists yet	لا يوجد فنانون مقيمون بعد
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	تعذر تعديل 
 Uploading scrobbles	Uploading scrobbles	جار رفع Scrobbles
 Already uploading	Already uploading	الرفع جار بالفعل
 Upload failed	Upload failed	فشل الرفع
+Press Centre to Change Mode	Press Centre to Change Mode	اضغط على المركز لتغيير الوضع
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	اضغط على المركز للتشغيل أو الإيقاف
+Press Centre When Finished	Press Centre When Finished	اضغط على المركز عند الانتهاء
+Sleep Timer	Sleep Timer	مؤقت النوم
+Lock Screen	Lock Screen	قفل الشاشة
+Accent	Accent	اللون المميز
+Everything	Everything	كل شيء
+Buttons only	Buttons only	الأزرار فقط
+Volume only	Volume only	الصوت فقط
+Charge Limit (%u%%)	Charge Limit (%u%%)	حد الشحن (%u%%)
+Wake: Single Press	Wake: Single Press	الإيقاظ: ضغطة واحدة
+Wake: Double Press	Wake: Double Press	الإيقاظ: ضغطتان
+Artist View: Grid	Artist View: Grid	عرض الفنانين: شبكة
+Artist View: Cover Flow	Artist View: Cover Flow	عرض الفنانين: Cover Flow
+Artist View: List	Artist View: List	عرض الفنانين: قائمة
+Year Order: Newest First	Year Order: Newest First	ترتيب السنوات: الأحدث أولا
+Year Order: Oldest First	Year Order: Oldest First	ترتيب السنوات: الأقدم أولا
+Artists: Artist	Artists: Artist	الفنانون: الفنان
+Artists: Album Artist	Artists: Album Artist	الفنانون: فنان الألبوم
+Resume on Connect	Resume on Connect	الاستئناف عند الاتصال
+Clock: Standard	Clock: Standard	الساعة: عادية
+Clock: Large	Clock: Large	الساعة: كبيرة
+Artist Album Order: Year	Artist Album Order: Year	ترتيب ألبومات الفنان: السنة
+Artist Album Order: A–Z	Artist Album Order: A–Z	ترتيب ألبومات الفنان: أ–ي
+Volume Guard	Volume Guard	حماية الصوت
+Hold Return: Recent	Hold Return: Recent	الضغط المطول على رجوع: الأخيرة
+Hold Return: Home	Hold Return: Home	الضغط المطول على رجوع: الرئيسية
+Standby Limit: Off	Standby Limit: Off	حد الاستعداد: إيقاف
+Standby Limit: %u h	Standby Limit: %u h	حد الاستعداد: %u س
+Control Device Volume	Control Device Volume	التحكم في صوت الجهاز
+Refresh Cover Flow	Refresh Cover Flow	تحديث Cover Flow
+Key Tone	Key Tone	نغمة الأزرار
+In-Vehicle Mode	In-Vehicle Mode	وضع السيارة
+Smart Wi-Fi	Smart Wi-Fi	Wi-Fi ذكي
+Enlarged Album Art	Enlarged Album Art	غلاف الألبوم الموسع
+Folder Album Cover	Folder Album Cover	غلاف مجلد الألبوم
+Fast Navigation	Fast Navigation	تنقل سريع
+Playlist View: List	Playlist View: List	عرض قوائم التشغيل: قائمة
+Playlist View: Cover Flow	Playlist View: Cover Flow	عرض قوائم التشغيل: Cover Flow
+Scan Song Durations	Scan Song Durations	قياس مدد الأغاني
+Position Bar	Position Bar	شريط الموضع
+Hide Streaming	Hide Streaming	إخفاء البث
+Hide Folder	Hide Folder	إخفاء المجلد
+Update Notifications: Off	Update Notifications: Off	إشعارات التحديث: إيقاف
+Update Notifications: On	Update Notifications: On	إشعارات التحديث: تشغيل
+Album View: List	Album View: List	عرض الألبومات: قائمة
+Album View: Grid	Album View: Grid	عرض الألبومات: شبكة
+Hide Apps	Hide Apps	إخفاء التطبيقات
+Hide Games	Hide Games	إخفاء الألعاب
+Hide App Store	Hide App Store	إخفاء App Store
+Hide Hi-Res	Hide Hi-Res	إخفاء Hi-Res
+Receive Audio	Receive Audio	استقبال الصوت
+Log Failed Artwork	Log Failed Artwork	تسجيل الأغلفة الفاشلة
+Hide Duplicate Albums	Hide Duplicate Albums	إخفاء الألبومات المكررة
+Hide Duplicate Songs	Hide Duplicate Songs	إخفاء الأغاني المكررة
+Layout: Default	Layout: Default	التخطيط: عادي
+Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
+Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
+Background: Plain	Background: Plain	الخلفية: سادة
+Background: Blurred Cover	Background: Blurred Cover	الخلفية: غلاف مموه
+Slider: Flat	Slider: Flat	المنزلق: مسطح
+Slider: Classic	Slider: Classic	المنزلق: كلاسيكي
+Slider: Off	Slider: Off	المنزلق: إيقاف
+Return Unlocks	Return Unlocks	فتح القفل بزر الرجوع
+Wheel Unlocks	Wheel Unlocks	فتح القفل بالعجلة
+Show Sample Rate	Show Sample Rate	إظهار معدل العينة
+Crossfeed: Off	Crossfeed: Off	Crossfeed: إيقاف
+Crossfeed: Low	Crossfeed: Low	Crossfeed: منخفض
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: متوسط
+Crossfeed: High	Crossfeed: High	Crossfeed: مرتفع
+Split Artists	Split Artists	فصل الفنانين
+Split Genres	Split Genres	فصل الأنواع
+Album Skip	Album Skip	تخطي الألبوم
+Disc Headings	Disc Headings	عناوين الأقراص
+24-Hour	24-Hour	24 ساعة
+Auto Reconnect	Auto Reconnect	إعادة الاتصال تلقائيا
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	سيعيد Cover Flow بناء الأغلفة في المرة القادمة
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	أوقف Bluetooth ثم شغله للتطبيق
+Folder Root: %s	Folder Root: %s	جذر المجلدات: %s
+Folder Root: Card	Folder Root: Card	جذر المجلدات: البطاقة
+Library & Folders	Library & Folders	المكتبة والمجلدات
+Home: Split	Home: Split	الرئيسية: مقسمة
+Home: Full	Home: Full	الرئيسية: كاملة
+Home: Carousel	Home: Carousel	الرئيسية: دوار
+Battery: Icon	Battery: Icon	البطارية: أيقونة
+Battery: Percent	Battery: Percent	البطارية: نسبة مئوية
+Battery: Icon + Percent	Battery: Icon + Percent	البطارية: أيقونة + نسبة
+Battery: Percent Inside	Battery: Percent Inside	البطارية: النسبة بالداخل
+Light Mode: Off	Light Mode: Off	الوضع الفاتح: إيقاف
+Light Mode: On	Light Mode: On	الوضع الفاتح: تشغيل
+Light Mode: Auto	Light Mode: Auto	الوضع الفاتح: تلقائي
+Accent: Card Theme	Accent: Card Theme	اللون المميز: سمة البطاقة
+Battery: Card Theme	Battery: Card Theme	البطارية: سمة البطاقة
+Light Mode: Card Theme	Light Mode: Card Theme	الوضع الفاتح: سمة البطاقة
+Accent: %s	Accent: %s	اللون المميز: %s
+Theme: %s	Theme: %s	السمة: %s
+Shortcut: None	Shortcut: None	الاختصار: بلا
+Shortcut: %s	Shortcut: %s	الاختصار: %s
+Rounded Corners	Rounded Corners	زوايا مستديرة
+Smart Awake	Smart Awake	إبقاء الشاشة ذكيا
+Centred Now Playing	Centred Now Playing	قيد التشغيل بتوسيط
+Click With Headphones	Click With Headphones	النقر مع السماعات
+Single Press Scrub	Single Press Scrub	التقديم بضغطة واحدة
+Time in Title	Time in Title	الوقت في العنوان
+Set by the card theme	Set by the card theme	تحدده سمة البطاقة
+Restart to apply?	Restart to apply?	إعادة التشغيل للتطبيق؟
+Restart	Restart	إعادة التشغيل
+Controls	Controls	عناصر التحكم
+Theme	Theme	السمة
+Hide	Hide	إخفاء
+Shortcut	Shortcut	الاختصار
+Startup Screen	Startup Screen	شاشة بدء التشغيل
+Boot to: %s	Boot to: %s	التشغيل على: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	التشغيل على: Q2 Pod
+Could not save boot choice	Could not save boot choice	تعذر حفظ خيار التشغيل
+Tips	Tips	نصائح
+Spotify Cache: %s	Spotify Cache: %s	ذاكرة Spotify المؤقتة: %s
+Tidal Cache: %s	Tidal Cache: %s	ذاكرة Tidal المؤقتة: %s
+Erasing…	Erasing…	جار المسح…
+Press again to erase login and cache	Press again to erase login and cache	اضغط مرة أخرى لمسح بيانات الدخول والذاكرة المؤقتة
+Erase Spotify Data	Erase Spotify Data	مسح بيانات Spotify
+Could not save setting	Could not save setting	تعذر حفظ الإعداد
+Streaming stopped	Streaming stopped	توقف البث
+Stop Streaming Services	Stop Streaming Services	إيقاف خدمات البث
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	نتوجه بالشكر إلى شركة Shanling وفريق برمجياتها و Frankie على جهاز Q2 والبرنامج الثابت والأساس الذي يقوم عليه Q2 Pod.
+Code	Code	الشيفرة البرمجية
+Apps and games	Apps and games	التطبيقات والألعاب
+Credits	Credits	الاعتمادات
+CFW. Version	CFW. Version	إصدار CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	أشرطة بشكل حبة دواء وبلاطات مستديرة
+Full-width bars in the accent colour	Full-width bars in the accent colour	أشرطة بعرض الشاشة باللون المميز
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	مظهر iPod: شريط لامع وصفوف أصغر
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic مع إعدادات سريعة ومطالبات مسطحة
+Hold Play/Pause	Hold Play/Pause	اضغط مطولا على تشغيل/إيقاف مؤقت
+Options for a song, album or playlist.	Options for a song, album or playlist.	خيارات أغنية أو ألبوم أو قائمة تشغيل.
+Hold Return	Hold Return	اضغط مطولا على رجوع
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	يفتح قيد التشغيل. اضغط مطولا مجددا للعودة.
+Hold the heart	Hold the heart	اضغط مطولا على القلب
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	في قيد التشغيل: قيم الأغنية من 0 إلى 5 قلوب.
+Pull the Library list down	Pull the Library list down	اسحب قائمة المكتبة للأسفل
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	بحث. في سمات Classic، اختر بحث.
+Swipe down from the top	Swipe down from the top	اسحب للأسفل من أعلى الشاشة
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	الإعدادات السريعة. اضغط مطولا هناك على تشغيل/إيقاف مؤقت: الصوت.
+Push Centre two times	Push Centre two times	اضغط على المركز مرتين
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	يطفئ الشاشة. في قيد التشغيل، اضغط مرة واحدة.
+Controls → Volume Guard	Controls → Volume Guard	عناصر التحكم ← حماية الصوت
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	شغلها: لمسة خفيفة في الجيب لا تغير الصوت.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	المس القفل في الإعدادات السريعة
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	عند إطفاء الشاشة: قفل الأزرار أو الصوت أو كليهما.
+Controls → Wake: Double Press	Controls → Wake: Double Press	عناصر التحكم ← الإيقاظ: ضغطتان
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ارتطام في الجيب يبقي الشاشة مطفأة.
+Hold Next or Previous	Hold Next or Previous	اضغط مطولا على التالي أو السابق
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	عند إطفاء الشاشة: تقدم أو تراجع في الأغنية.
+Connecting…	Connecting…	جار الاتصال…
+More Languages…	More Languages…	المزيد من اللغات…
+Continue	Continue	متابعة
+Welcome to Q2 Pod	Welcome to Q2 Pod	مرحبا بك في Q2 Pod
+Get Started	Get Started	ابدأ
+Skip	Skip	تخطي
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	يلزم Wi-Fi لتنزيل المزيد من اللغات
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	اختر Wi-Fi واتصل بشبكة ثم اضغط رجوع
 Sleep Timer: %d min	Sleep Timer: %d min	مؤقت النوم: %d د
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	مؤقت النوم: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	جار الاتصال بشبكة Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	صل بشبكة Wi-Fi أولا
+Nothing playing	Nothing playing	لا شيء قيد التشغيل
 Waiting for Spotify	Waiting for Spotify	في انتظار Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify غير موجود على البطاقة
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	راجع دليل Q2 Pod لإضافته
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	ارجع وحاول مرة أخرى
 Starting playback	Starting playback	جار بدء التشغيل
 Update Spotify on the card	Update Spotify on the card	حدث Spotify على البطاقة
 See the Q2 Pod guide	See the Q2 Pod guide	راجع دليل Q2 Pod
-Nothing playing	Nothing playing	لا شيء قيد التشغيل
 Choose music in Spotify	Choose music in Spotify	اختر موسيقى في Spotify
 Liked Songs	Liked Songs	الأغاني المعجب بها
 Queue	Queue	قائمة الانتظار
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	مساحة التخزين غير كافية للرسوم المتحركة لبدء التشغيل
 Preparing startup animation	Preparing startup animation	جار تجهيز الرسوم المتحركة لبدء التشغيل
 Default	Default	افتراضي
+Stopped	Stopped	متوقف
+Can't play: %s	Can't play: %s	تعذر التشغيل: %s
+Can't play this station	Can't play this station	تعذر تشغيل هذه المحطة
+EQ	EQ	المعادل
+Update Library	Update Library	تحديث المكتبة
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	لا يسري حد الشحن عندما يكون Q2 مطفأ.
 Enable Auto-shutdown?	Enable Auto-shutdown?	تفعيل الإيقاف التلقائي؟
+Accept	Accept	قبول
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	الاستعداد قد يجعل Q2 غير مستجيب.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	استخدم الإيقاف التلقائي بدلاً منه. تفعيل الاستعداد؟
 15min	15min	15 د
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 د
 45min	45min	45 د
 1h	1h	1 س
-Accept	Accept	قبول
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	يجب أن يكون شعار التشغيل JPEG بحجم 320x375
 Could not save boot logo	Could not save boot logo	تعذر حفظ شعار التشغيل
 Accent: Graphite	Accent: Graphite	اللون المميز: جرافيت
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	اللون المميز: برقوقي
 Accent: Ivory	Accent: Ivory	اللون المميز: عاجي
 Accent: Green	Accent: Green	اللون المميز: أخضر
 Accent: Pink	Accent: Pink	اللون المميز: وردي
-Favorites	Favorites	المفضلة
 Rated Albums	Rated Albums	الألبومات المقيمة
 Podcasts	Podcasts	البودكاست
 Audiobooks	Audiobooks	الكتب الصوتية
@@ -1206,8 +1158,6 @@ None	None	بلا
 Rated Artists	Rated Artists	الفنانون المقيمون
 %s is not on the card	%s is not on the card	%s غير موجود على البطاقة
 Card Theme	Card Theme	سمة البطاقة
-Groovebox can't start from the card	Groovebox can't start from the card	لا يمكن تشغيل Groovebox من البطاقة
-Groovebox is not on the card	Groovebox is not on the card	Groovebox غير موجود على البطاقة
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	شغل ألبوم أو قائمة تشغيل من Tidal أولا
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	جار تنزيل %u من %u. اضغط للإيقاف
 Download Playing Songs	Download Playing Songs	تنزيل الأغاني الجاري تشغيلها
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	المكتبة في الرئيسية
 Row Preview	Row Preview	معاينة الصفوف
 Row Art	Row Art	أغلفة الصفوف
 Classic Blue	Classic Blue	أزرق كلاسيكي
+msg_actionnotsupport	Non-local songs,not currently supported	الأغاني غير المحلية غير مدعومة حاليا
+msg_lowarn	Line Out sets max volume,continue?	خرج Line Out يضبط الصوت على الحد الأقصى. هل تتابع؟
+msg_no_storage	Storage is full.Some songs couldn't be added.	مساحة التخزين ممتلئة. تعذرت إضافة بعض الأغاني.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	التشغيل متوقف دون سماعات. وصل سماعات الرأس.
+playset_noplay	Require Output (Beta)	يتطلب مخرجا (تجريبي)
+Sudoku	Sudoku	سودوكو
+Solitaire	Solitaire	سوليتير
+Snake	Snake	الثعبان
+Paused	Paused	متوقف مؤقتا
+Quit	Quit	خروج
+New best!	New best!	رقم قياسي جديد!
+Game over	Game over	انتهت اللعبة
+Centre: play again	Centre: play again	المركز: العب مجددا
+Play/Pause: resume	Play/Pause: resume	تشغيل/إيقاف مؤقت: متابعة
+New game?	New game?	لعبة جديدة؟
+Centre: yes   Return: no	Centre: yes   Return: no	المركز: نعم   رجوع: لا
+Solved!	Solved!	تم الحل!
+Play/Pause: new game	Play/Pause: new game	تشغيل/إيقاف مؤقت: لعبة جديدة
+Score	Score	النقاط
+Best	Best	الأفضل
+Level	Level	المستوى
+You win!	You win!	لقد فزت!
+Internet Radio	Internet Radio	راديو الإنترنت
+Resume on Connect: Off	Resume on Connect: Off	الاستئناف عند الاتصال: إيقاف
+Resume on Connect: On	Resume on Connect: On	الاستئناف عند الاتصال: تشغيل
+Volume Guard: Off	Volume Guard: Off	حماية الصوت: إيقاف
+Volume Guard: On	Volume Guard: On	حماية الصوت: تشغيل
+Classic Slider	Classic Slider	المنزلق الكلاسيكي
+Shine	Shine	لمعان
+Boot to: Rockbox	Boot to: Rockbox	التشغيل على: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox غير موجود على البطاقة
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	يبدأ عند التشغيل. اضغط مرة أخرى للتثبيت
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox جاهز. ستجده في الرئيسية
+No photos	No photos	لا توجد صور
+All Photos	All Photos	كل الصور
+Photos	Photos	الصور
+Can't open this photo	Can't open this photo	تعذر فتح هذه الصورة
+%d of %d  %s	%d of %d  %s	%d من %d  %s
+Could not save Favourites	Could not save Favourites	تعذر حفظ المفضلة
+Added to Favourites	Added to Favourites	أضيف إلى المفضلة
+Removed from Favourites	Removed from Favourites	أزيل من المفضلة
+Search stations	Search stations	بحث عن محطات
+Featured	Featured	مميزة
+Top Stations	Top Stations	أفضل المحطات
+By Country	By Country	حسب البلد
+By Genre	By Genre	حسب النوع
+Countries	Countries	البلدان
+Directory unavailable	Directory unavailable	الدليل غير متاح
+No Wi-Fi	No Wi-Fi	لا يوجد Wi-Fi
+No stations	No stations	لا توجد محطات
+No favourites	No favourites	لا توجد مفضلة
+Favorites	Favorites	المفضلة
+Groovebox can't start from the card	Groovebox can't start from the card	لا يمكن تشغيل Groovebox من البطاقة
+Groovebox is not on the card	Groovebox is not on the card	Groovebox غير موجود على البطاقة

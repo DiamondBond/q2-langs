@@ -114,7 +114,6 @@ memplay_location	Location	Lokalizacja
 memplay_off	Off	Wył.
 memplay_track	Track	Utwór
 msg_actionnotsupport	Non-local songs, not currently supported	Utwory spoza urządzenia nie są obsługiwane
-msg_actionnotsupport	Non-local songs,not currently supported	Utwory spoza urządzenia nie są obsługiwane
 msg_actionscan	Scan music?	Skanować muzykę?
 msg_add_task	Please enter the URL of the file you want to download	Wpisz adres URL pliku do pobrania
 msg_addfailed	Adding Failed	Nie udało się dodać
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Zainicjowano wszystkie 
 msg_latestfw	Latest Fw. Installed	Masz najnowsze oprogramowanie
 msg_linkerror	WiFi Connection Error	Błąd połączenia Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Wyjście liniowe ustawi maksymalną głośność. Kontynuować?
-msg_lowarn	Line Out sets max volume,continue?	Wyjście liniowe ustawi maksymalną głośność. Kontynuować?
 msg_lowpower	Low Battery	Słaba bateria
 msg_namenull	The name can't be empty	Nazwa nie może być pusta
 msg_netnameerr	Network Must Be Named	Podaj nazwę sieci
 msg_no	Cancel	Anuluj
 msg_no_storage	Storage is full. Some songs couldn't be added.	Brak miejsca. Nie dodano części utworów.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Odtwarzanie jest wyłączone bez słuchawek. Podłącz słuchawki.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Brak miejsca. Nie dodano części utworów.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Odtwarzanie jest wyłączone bez słuchawek. Podłącz słuchawki.
 msg_nosongs	No songs in this folder	Brak utworów w tym folderze
 msg_notalbuminfo	This file has no Album data	Ten plik nie ma danych albumu
 msg_notfile	File Not Found	Nie znaleziono pliku
@@ -262,7 +258,6 @@ playset_gain	Gain	Wzmocnienie
 playset_gapless	Gapless	Bez przerw
 playset_maxvol	Max Volume	Maks. głośność
 playset_memplay	Memory Playback	Zapamiętaj odtwarzanie
-playset_noplay	Require Output (Beta)	Wymagaj wyjścia (beta)
 playset_noplay	Require Output	Wymagaj wyjścia
 playset_playmode	Play Mode	Tryb odtwarzania
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Anuluj
 %s isn't running	%s isn't running	%s nie działa
 %s didn't answer	%s didn't answer	%s nie odpowiada
 Too long	Too long	Za długie
+Search is too long	Search is too long	Wyszukiwanie jest za długie
 %s stopped	%s stopped	%s zatrzymano
 %s isn't on the card	%s isn't on the card	Brak %s na karcie
 Apps	Apps	Aplikacje
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Nie udało się zaimportować: %s
 Playlists updated	Playlists updated	Zaktualizowano playlisty
 No memory card	No memory card	Brak karty pamięci
-Games	Games	Gry
-No games	No games	Brak gier
-%d update	%d update	%d aktualizacja
-%d updates	%d updates	Aktualizacje: %d
 INSTALL	INSTALL	ZAINSTALUJ
 UPDATE	UPDATE	AKTUALIZUJ
 INSTALLED	INSTALLED	ZAINSTALOWANO
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	sty
-Feb	Feb	lut
-Mar	Mar	mar
-Apr	Apr	kwi
-May	May	maj
-Jun	Jun	cze
-Jul	Jul	lip
-Aug	Aug	sie
-Sep	Sep	wrz
-Oct	Oct	paź
-Nov	Nov	lis
-Dec	Dec	gru
 The card is in use over USB	The card is in use over USB	Karta jest używana przez USB
 Storage unavailable	Storage unavailable	Pamięć niedostępna
 The card is full	The card is full	Karta jest pełna
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Usun
 Card theme file can't be used	Card theme file can't be used	Nie można użyć pliku motywu z karty
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Zapisano motyw z karty. Uruchom ponownie, aby zastosować
 Could not save card theme	Could not save card theme	Nie udało się zapisać motywu z karty
+Chapter %d	Chapter %d	Rozdział %d
+Chapters	Chapters	Rozdziały
+Could not read chapters	Could not read chapters	Nie udało się odczytać rozdziałów
+No embedded chapters	No embedded chapters	Brak wbudowanych rozdziałów
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Za długi, by odczytać rozdziały na Q2
+Loading chapters…	Loading chapters…	Wczytywanie rozdziałów…
 Done	Done	Gotowe
 space	space	spacja
 New Playlist	New Playlist	Nowa playlista
@@ -481,6 +467,18 @@ Connected	Connected	Połączono
 Eject before disconnecting	Eject before disconnecting	Wysuń przed odłączeniem
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	sty
+Feb	Feb	lut
+Mar	Mar	mar
+Apr	Apr	kwi
+May	May	maj
+Jun	Jun	cze
+Jul	Jul	lip
+Aug	Aug	sie
+Sep	Sep	wrz
+Oct	Oct	paź
+Nov	Nov	lis
+Dec	Dec	gru
 Save	Save	Zapisz
 Sort: Album	Sort: Album	Sortuj: Album
 Sort: Artist	Sort: Artist	Sortuj: Wykonawca
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Sortuj: Rok
 %u song	%u song	%u utwór
 %u songs	%u songs	Utwory: %u
 Also Appears On…	Also Appears On…	Także występuje na…
+Favourites	Favourites	Ulubione
 All albums	All albums	Wszystkie albumy
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Przygotowywanie okładek… %d/%d
 Update Library first	Update Library first	Najpierw zaktualizuj bibliotekę
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Wznawianie utworów: Wył.
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Wył.
-Mono Audio	Mono Audio	Dźwięk mono
 Swap L/R	Swap L/R	Zamień L/P
+Mono Audio	Mono Audio	Dźwięk mono
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade wymaga odtwarzania bez przerw
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Czułość pokrętła
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Płyta %d
 Measuring song lengths…	Measuring song lengths…	Mierzenie długości utworów…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Pasjans
-Snake	Snake	Wąż
-Paused	Paused	Wstrzymano
-Continue	Continue	Kontynuuj
-Welcome to Q2 Pod	Welcome to Q2 Pod	Witaj w Q2 Pod
-Get Started	Get Started	Rozpocznij
-Skip	Skip	Pomiń
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi jest potrzebne do pobrania kolejnych języków
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wybierz Wi-Fi, połącz się z siecią i naciśnij Wstecz
-Tips	Tips	Wskazówki
-Quit	Quit	Wyjdź
-New best!	New best!	Nowy rekord!
-Game over	Game over	Koniec gry
-Centre: play again	Centre: play again	Środek: zagraj ponownie
-Play/Pause: resume	Play/Pause: resume	Odtwarzanie/Pauza: wznów
-New game?	New game?	Nowa gra?
-Centre: yes   Return: no	Centre: yes   Return: no	Środek: tak   Wstecz: nie
-Solved!	Solved!	Rozwiązane!
-Play/Pause: new game	Play/Pause: new game	Odtwarzanie/Pauza: nowa gra
-Score	Score	Wynik
-Best	Best	Rekord
-Level	Level	Poziom
-Centre	Centre	Środek
-You win!	You win!	Wygrana!
+Games	Games	Gry
+No games	No games	Brak gier
 Shuffle	Shuffle	Losowo
 Era	Era	Dekady
 Ratings	Ratings	Oceny
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Długie utwory
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Wyślij scrobble
 Tidal Downloads	Tidal Downloads	Pobrania z Tidal
-Internet Radio	Internet Radio	Radio internetowe
 Configuration	Configuration	Konfiguracja
-Restart to apply?	Restart to apply?	Uruchomić ponownie, aby zastosować?
-Restart	Restart	Uruchom ponownie
 Couldn't copy the language	Couldn't copy the language	Nie udało się skopiować języka
 Could not save to this card	Could not save to this card	Nie można zapisać na tej karcie
 This code is no longer valid	This code is no longer valid	Ten kod jest już nieważny
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Brak albumów z datą
 No songs over 10 minutes	No songs over 10 minutes	Brak utworów dłuższych niż 10 minut
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mierzenie utworów… %d/%d
 Measuring songs…	Measuring songs…	Mierzenie utworów…
+No albums	No albums	Brak albumów
+No artists	No artists	Brak wykonawców
+No composers	No composers	Brak kompozytorów
+No genres	No genres	Brak gatunków
+No %s folder on the card	No %s folder on the card	Brak folderu %s na karcie
 Full scan	Full scan	Pełne skanowanie
 Sunday	Sunday	niedziela
 Monday	Monday	poniedziałek
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	przesuń, by odblokować
 Release to search	Release to search	Puść, aby szukać
 Pull to search	Pull to search	Pociągnij, aby szukać
-Shut Down	Shut Down	Wyłącz
-Sleep Timer	Sleep Timer	Wyłącznik czasowy
-Lock Screen	Lock Screen	Ekran blokady
-Accent	Accent	Akcent
-Everything	Everything	Wszystko
-Buttons only	Buttons only	Tylko przyciski
-Volume only	Volume only	Tylko głośność
-Wake: Single Press	Wake: Single Press	Wybudzanie: jedno naciśnięcie
-Wake: Double Press	Wake: Double Press	Wybudzanie: dwa naciśnięcia
-Artist View: Grid	Artist View: Grid	Widok wykonawców: Siatka
-Artist View: Cover Flow	Artist View: Cover Flow	Widok wykonawców: Cover Flow
-Artist View: List	Artist View: List	Widok wykonawców: Lista
-Year Order: Newest First	Year Order: Newest First	Kolejność lat: od najnowszych
-Year Order: Oldest First	Year Order: Oldest First	Kolejność lat: od najstarszych
-Artists: Artist	Artists: Artist	Wykonawcy: Wykonawca
-Artists: Album Artist	Artists: Album Artist	Wykonawcy: Wykonawca albumu
-Resume on Connect: Off	Resume on Connect: Off	Wznów po połączeniu: Wył.
-Resume on Connect: On	Resume on Connect: On	Wznów po połączeniu: Wł.
-Clock: Standard	Clock: Standard	Zegar: Standardowy
-Clock: Large	Clock: Large	Zegar: Duży
-Artist Album Order: Year	Artist Album Order: Year	Albumy wykonawcy: Rok
-Artist Album Order: A–Z	Artist Album Order: A–Z	Albumy wykonawcy: A–Z
-Volume Guard: Off	Volume Guard: Off	Ochrona głośności: Wył.
-Volume Guard: On	Volume Guard: On	Ochrona głośności: Wł.
-Hold Return: Recent	Hold Return: Recent	Przytrzymaj Wstecz: Ostatnie
-Hold Return: Home	Hold Return: Home	Przytrzymaj Wstecz: Ekran główny
-Standby Limit: Off	Standby Limit: Off	Limit czuwania: Wył.
-Standby Limit: %u h	Standby Limit: %u h	Limit czuwania: %u godz.
-Refresh Cover Flow	Refresh Cover Flow	Odśwież Cover Flow
-Playlist View: List	Playlist View: List	Widok playlist: Lista
-Playlist View: Cover Flow	Playlist View: Cover Flow	Widok playlist: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Powiadomienia o aktualizacji: Wył.
-Update Notifications: On	Update Notifications: On	Powiadomienia o aktualizacji: Wł.
-Album View: List	Album View: List	Widok albumów: Lista
-Album View: Grid	Album View: Grid	Widok albumów: Siatka
-Charge Limit (%u%%)	Charge Limit (%u%%)	Limit ładowania (%u%%)
-Resume on Connect	Resume on Connect	Wznów po połączeniu
-Volume Guard	Volume Guard	Ochrona głośności
-Control Device Volume	Control Device Volume	Steruj głośnością urządzenia
-Key Tone	Key Tone	Dźwięk przycisków
-In-Vehicle Mode	In-Vehicle Mode	Tryb samochodowy
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Duża okładka
-Folder Album Cover	Folder Album Cover	Okładka folderu
-Fast Navigation	Fast Navigation	Szybka nawigacja
-Scan Song Durations	Scan Song Durations	Skanuj długość utworów
-Position Bar	Position Bar	Pasek pozycji
-Hide Streaming	Hide Streaming	Ukryj Streaming
-Hide Folder	Hide Folder	Ukryj Folder
-Hide Apps	Hide Apps	Ukryj Aplikacje
-Hide Games	Hide Games	Ukryj Gry
-Hide App Store	Hide App Store	Ukryj App Store
-Hide Hi-Res	Hide Hi-Res	Ukryj Hi-Res
-Receive Audio	Receive Audio	Odbieraj dźwięk
-Log Failed Artwork	Log Failed Artwork	Rejestruj błędy okładek
-Hide Duplicate Albums	Hide Duplicate Albums	Ukryj zduplikowane albumy
-Hide Duplicate Songs	Hide Duplicate Songs	Ukryj zduplikowane utwory
-Show Sample Rate	Show Sample Rate	Częstotliwość próbkowania
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Wył.
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Niski
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Średni
-Crossfeed: High	Crossfeed: High	Crossfeed: Wysoki
-Split Artists	Split Artists	Rozdziel wykonawców
-Split Genres	Split Genres	Rozdziel gatunki
-Album Skip	Album Skip	Albumy po kolei
-Disc Headings	Disc Headings	Nagłówki płyt
-24-Hour	24-Hour	24-godzinny
-Auto Reconnect	Auto Reconnect	Automatyczne łączenie
-Layout: Default	Layout: Default	Układ: Standardowy
-Layout: At a Glance	Layout: At a Glance	Układ: Przegląd
-Background: Cover Colour	Background: Cover Colour	Tło: Kolor okładki
-Background: Plain	Background: Plain	Tło: Zwykłe
-Background: Blurred Cover	Background: Blurred Cover	Tło: Rozmyte
-Slider: Flat	Slider: Flat	Suwak: Płaski
-Slider: Classic	Slider: Classic	Suwak: Klasyczny
-Slider: Off	Slider: Off	Suwak: Wył.
-Classic Slider	Classic Slider	Klasyczny suwak
-Shine	Shine	Połysk
-Return Unlocks	Return Unlocks	Wstecz odblokowuje
-Wheel Unlocks	Wheel Unlocks	Pokrętło odblokowuje
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow odbuduje okładki następnym razem
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Wyłącz i włącz Bluetooth, aby zastosować
-Folder Root: %s	Folder Root: %s	Folder główny: %s
-Folder Root: Card	Folder Root: Card	Folder główny: Karta
-Library & Folders	Library & Folders	Biblioteka i foldery
-Press Centre to Change Mode	Press Centre to Change Mode	Naciśnij środek, aby zmienić tryb
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Naciśnij środek, aby włączyć lub wyłączyć
-Press Centre When Finished	Press Centre When Finished	Po zakończeniu naciśnij środek
+Delete	Delete	Usuń
 OK to Disconnect	OK to Disconnect	OK, aby odłączyć
-Now Playing	Now Playing	Odtwarzane
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Aktualizuj bibliotekę
-Balance	Balance	Balans
-Home: Split	Home: Split	Ekran główny: Podział
-Home: Full	Home: Full	Ekran główny: Pełny
-Home: Carousel	Home: Carousel	Ekran główny: Karuzela
-Battery: Icon	Battery: Icon	Bateria: Ikona
-Battery: Percent	Battery: Percent	Bateria: Procent
-Battery: Icon + Percent	Battery: Icon + Percent	Bateria: Ikona + procent
-Battery: Percent Inside	Battery: Percent Inside	Bateria: Procent wewnątrz
-Light Mode: Off	Light Mode: Off	Tryb jasny: Wył.
-Light Mode: On	Light Mode: On	Tryb jasny: Wł.
-Light Mode: Auto	Light Mode: Auto	Tryb jasny: Auto
-Accent: Card Theme	Accent: Card Theme	Akcent: Motyw z karty
-Battery: Card Theme	Battery: Card Theme	Bateria: Motyw z karty
-Light Mode: Card Theme	Light Mode: Card Theme	Tryb jasny: Motyw z karty
-Accent: %s	Accent: %s	Akcent: %s
-Theme: %s	Theme: %s	Motyw: %s
-Shortcut: None	Shortcut: None	Skrót: Brak
-Shortcut: %s	Shortcut: %s	Skrót: %s
-Rounded Corners	Rounded Corners	Zaokrąglone rogi
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Wyśrodkowane Odtwarzane
-Click With Headphones	Click With Headphones	Klik przy słuchawkach
-Single Press Scrub	Single Press Scrub	Przewijanie jednym naciśnięciem
-Time in Title	Time in Title	Godzina w tytule
-Set by the card theme	Set by the card theme	Ustawione przez motyw z karty
-Location	Location	Lokalizacja
-Unknown	Unknown	Nieznane
-Appearance	Appearance	Wygląd
-Controls	Controls	Sterowanie
-Theme	Theme	Motyw
-Hide	Hide	Ukryj
-Shortcut	Shortcut	Skrót
-Startup Screen	Startup Screen	Ekran startowy
-Boot to: %s	Boot to: %s	Start w: %s
-Boot to: Rockbox	Boot to: Rockbox	Start w: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Start w: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox nie jest na karcie
-Could not save boot choice	Could not save boot choice	Nie udało się zapisać wyboru
-No albums	No albums	Brak albumów
-No artists	No artists	Brak wykonawców
-No composers	No composers	Brak kompozytorów
-No genres	No genres	Brak gatunków
-Chapter %d	Chapter %d	Rozdział %d
-Chapters	Chapters	Rozdziały
-Could not read chapters	Could not read chapters	Nie udało się odczytać rozdziałów
-No embedded chapters	No embedded chapters	Brak wbudowanych rozdziałów
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Za długi, by odczytać rozdziały na Q2
-Loading chapters…	Loading chapters…	Wczytywanie rozdziałów…
-Spotify Cache: %s	Spotify Cache: %s	Pamięć podręczna Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Pamięć podręczna Tidal: %s
-Erasing…	Erasing…	Usuwanie…
-Press again to erase login and cache	Press again to erase login and cache	Naciśnij ponownie, aby usunąć logowanie i pamięć
-Erase Spotify Data	Erase Spotify Data	Usuń dane Spotify
-Could not save setting	Could not save setting	Nie udało się zapisać ustawienia
-Streaming stopped	Streaming stopped	Zatrzymano streaming
-Wait for the one in progress	Wait for the one in progress	Poczekaj na bieżącą operację
-Stop Streaming Services	Stop Streaming Services	Zatrzymaj usługi streamingu
-No %s folder on the card	No %s folder on the card	Brak folderu %s na karcie
-CFW. Version	CFW. Version	Wersja CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Paski w kształcie pigułki i zaokrąglone kafelki
-Full-width bars in the accent colour	Full-width bars in the accent colour	Paski na całą szerokość w kolorze akcentu
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Styl iPod: błyszczący pasek, mniejsze wiersze
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – płaskie szybkie ustawienia i pytania
-Hold Play/Pause	Hold Play/Pause	Przytrzymaj Odtwarzanie/Pauza
-Options for a song, album or playlist.	Options for a song, album or playlist.	Opcje utworu, albumu lub playlisty.
-Hold Return	Hold Return	Przytrzymaj Wstecz
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Otwiera Odtwarzane. Przytrzymaj ponownie, aby wrócić.
-Hold the heart	Hold the heart	Przytrzymaj serce
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Na ekranie Odtwarzane: oceń utwór od 0 do 5 serc.
-Pull the Library list down	Pull the Library list down	Pociągnij listę biblioteki w dół
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Szukaj. W motywach Classic wybierz Szukaj.
-Swipe down from the top	Swipe down from the top	Przesuń od góry w dół
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Szybkie ustawienia. Przytrzymaj tam Odtwarzanie/Pauza: głośność.
-Push Centre two times	Push Centre two times	Naciśnij środek dwa razy
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Wyłącza ekran. Na ekranie Odtwarzane naciśnij raz.
-Controls → Volume Guard	Controls → Volume Guard	Sterowanie → Ochrona głośności
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Włącz: muśnięcie w kieszeni nie zmieni głośności.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Dotknij kłódki w szybkich ustawieniach
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Przy wyłączonym ekranie: blokuj przyciski, głośność lub jedno i drugie.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Sterowanie → Wybudzanie: dwa naciśnięcia
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Uderzenie w kieszeni nie włączy ekranu.
-Hold Next or Previous	Hold Next or Previous	Przytrzymaj Dalej lub Poprzedni
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Przy wyłączonym ekranie: przewiń utwór w przód lub w tył.
-More Languages…	More Languages…	Więcej języków…
+Shut Down	Shut Down	Wyłącz
 Automatic Uploads	Automatic Uploads	Wysyłaj automatycznie
 Update to %s	Update to %s	Aktualizuj do %s
 Latest firmware installed	Latest firmware installed	Masz najnowsze oprogramowanie
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Połącz z W
 Checked just now	Checked just now	Sprawdzono przed chwilą
 Checked %u min ago	Checked %u min ago	Sprawdzono %u min temu
 Checked %u h ago	Checked %u h ago	Sprawdzono %u godz. temu
+%d update	%d update	%d aktualizacja
+%d updates	%d updates	Aktualizacje: %d
 Waiting…	Waiting…	Oczekiwanie…
 Press again to remove	Press again to remove	Naciśnij ponownie, aby usunąć
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Uruchamia się z systemem. Naciśnij ponownie, aby zainstalować
 %d app can be updated	%d app can be updated	%d aplikacja do aktualizacji
 %d apps can be updated	%d apps can be updated	Aplikacje do aktualizacji: %d
 All apps are up to date	All apps are up to date	Wszystkie aplikacje są aktualne
 The download is not a usable app	The download is not a usable app	Pobrany plik nie jest działającą aplikacją
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox jest gotowy. Znajdziesz go na ekranie głównym
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Motywy Rockbox są gotowe w ustawieniach motywu Rockbox
+Appearance	Appearance	Wygląd
 %s is ready in %s	%s is ready in %s	%s: gotowe w %s
 %s is ready	%s is ready	%s: gotowe
 %s removed	%s removed	Usunięto: %s
 Spotify's login and cache erased	Spotify's login and cache erased	Usunięto logowanie i pamięć Spotify
 Also installing %s, which %s needs	Also installing %s, which %s needs	Instalowana jest też aplikacja %s, której potrzebuje %s
 Stopped checking for updates	Stopped checking for updates	Zatrzymano sprawdzanie aktualizacji
+Wait for the one in progress	Wait for the one in progress	Poczekaj na bieżącą operację
 Install Rockbox first	Install Rockbox first	Najpierw zainstaluj Rockbox
 Themes	Themes	Motywy
 Check for Updates	Check for Updates	Sprawdź aktualizacje
 Update All	Update All	Aktualizuj wszystkie
+Location	Location	Lokalizacja
+Unknown	Unknown	Nieznane
 %d of %d	%d of %d	%d z %d
+Now Playing	Now Playing	Odtwarzane
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Teksty albumu
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB przestał odpowiadać
 Cancelled	Cancelled	Anulowano
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Brak zmian do zastosowania
 Reset to defaults	Reset to defaults	Przywróć domyślne
 Enabled	Enabled	Włączone
 EQ per Output	EQ per Output	EQ dla każdego wyjścia
+Centre	Centre	Środek
+Balance	Balance	Balans
 Preamp	Preamp	Przedwzmocnienie
 Presets	Presets	Presety
 Band	Band	Pasmo
@@ -963,11 +775,6 @@ Low	Low	Niskie
 Mid	Mid	Średnie
 High	High	Wysokie
 Simple	Simple	Proste
-No photos	No photos	Brak zdjęć
-All Photos	All Photos	Wszystkie zdjęcia
-Photos	Photos	Zdjęcia
-Can't open this photo	Can't open this photo	Nie można otworzyć zdjęcia
-%d of %d  %s	%d of %d  %s	%d z %d  %s
 Could not save folder speed	Could not save folder speed	Nie udało się zapisać prędkości folderu
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Za długie do odtworzenia na Q2: podziel na części
 Press again to restart	Press again to restart	Naciśnij ponownie, aby uruchomić ponownie
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Usuń z playlisty
 Search: %s	Search: %s	Szukaj: %s
 No songs match	No songs match	Brak pasujących utworów
 Search for more songs	Search for more songs	Szukaj więcej utworów
+Too many songs to add	Too many songs to add	Za dużo utworów do dodania
+Saved as %s	Saved as %s	Zapisano jako %s
 Delete Playlist?	Delete Playlist?	Usunąć playlistę?
-Delete	Delete	Usuń
 Playlist deleted	Playlist deleted	Usunięto playlistę
 Could not delete playlist	Could not delete playlist	Nie udało się usunąć playlisty
 Delete Playlist	Delete Playlist	Usuń playlistę
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Wybierz playlisty…
 Import Playlists	Import Playlists	Importuj playlisty
 Export	Export	Eksportuj
 No other group	No other group	Brak innej grupy
-Too many songs to add	Too many songs to add	Za dużo utworów do dodania
-Saved as %s	Saved as %s	Zapisano jako %s
+No songs yet	No songs yet	Brak utworów
 Folder not found	Folder not found	Nie znaleziono folderu
 All Songs	All Songs	Wszystkie utwory
 Songs in Album	Songs in Album	Utwory w albumie
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Następny folder
 Previous Folder	Previous Folder	Poprzedni folder
 Wheel: Volume	Wheel: Volume	Pokrętło: Głośność
 Wheel: Brightness	Wheel: Brightness	Pokrętło: Jasność
-Could not save Favourites	Could not save Favourites	Nie udało się zapisać ulubionych
-Added to Favourites	Added to Favourites	Dodano do ulubionych
-Removed from Favourites	Removed from Favourites	Usunięto z ulubionych
-Stopped	Stopped	Zatrzymano
-Can't play: %s	Can't play: %s	Nie można odtworzyć: %s
-Can't play this station	Can't play this station	Nie można odtworzyć tej stacji
-Connecting…	Connecting…	Łączenie…
-Search is too long	Search is too long	Wyszukiwanie jest za długie
-Search stations	Search stations	Szukaj stacji
-Favourites	Favourites	Ulubione
-Featured	Featured	Polecane
-Top Stations	Top Stations	Najpopularniejsze stacje
-By Country	By Country	Wg kraju
-By Genre	By Genre	Wg gatunku
-Countries	Countries	Kraje
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Łączenie z Wi-Fi…
-Directory unavailable	Directory unavailable	Katalog niedostępny
-No Wi-Fi	No Wi-Fi	Brak Wi-Fi
-No stations	No stations	Brak stacji
-No favourites	No favourites	Brak ulubionych
 Rating not saved	Rating not saved	Nie zapisano oceny
 Ratings are full	Ratings are full	Lista ocen jest pełna
 Favourite not sent to the app	Favourite not sent to the app	Ulubionego nie wysłano do aplikacji
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Najwyżej oceniane
 Loved	Loved	Uwielbiane
 All Rated	All Rated	Wszystkie ocenione
 Disliked	Disliked	Nielubiane
-No songs yet	No songs yet	Brak utworów
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Przytrzymaj serce na ekranie Odtwarzane, aby ocenić
 No rated albums yet	No rated albums yet	Brak ocenionych albumów
 No rated artists yet	No rated artists yet	Brak ocenionych wykonawców
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nie można zmienić 
 Uploading scrobbles	Uploading scrobbles	Wysyłanie scrobbli
 Already uploading	Already uploading	Wysyłanie już trwa
 Upload failed	Upload failed	Wysyłanie nie powiodło się
+Press Centre to Change Mode	Press Centre to Change Mode	Naciśnij środek, aby zmienić tryb
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Naciśnij środek, aby włączyć lub wyłączyć
+Press Centre When Finished	Press Centre When Finished	Po zakończeniu naciśnij środek
+Sleep Timer	Sleep Timer	Wyłącznik czasowy
+Lock Screen	Lock Screen	Ekran blokady
+Accent	Accent	Akcent
+Everything	Everything	Wszystko
+Buttons only	Buttons only	Tylko przyciski
+Volume only	Volume only	Tylko głośność
+Charge Limit (%u%%)	Charge Limit (%u%%)	Limit ładowania (%u%%)
+Wake: Single Press	Wake: Single Press	Wybudzanie: jedno naciśnięcie
+Wake: Double Press	Wake: Double Press	Wybudzanie: dwa naciśnięcia
+Artist View: Grid	Artist View: Grid	Widok wykonawców: Siatka
+Artist View: Cover Flow	Artist View: Cover Flow	Widok wykonawców: Cover Flow
+Artist View: List	Artist View: List	Widok wykonawców: Lista
+Year Order: Newest First	Year Order: Newest First	Kolejność lat: od najnowszych
+Year Order: Oldest First	Year Order: Oldest First	Kolejność lat: od najstarszych
+Artists: Artist	Artists: Artist	Wykonawcy: Wykonawca
+Artists: Album Artist	Artists: Album Artist	Wykonawcy: Wykonawca albumu
+Resume on Connect	Resume on Connect	Wznów po połączeniu
+Clock: Standard	Clock: Standard	Zegar: Standardowy
+Clock: Large	Clock: Large	Zegar: Duży
+Artist Album Order: Year	Artist Album Order: Year	Albumy wykonawcy: Rok
+Artist Album Order: A–Z	Artist Album Order: A–Z	Albumy wykonawcy: A–Z
+Volume Guard	Volume Guard	Ochrona głośności
+Hold Return: Recent	Hold Return: Recent	Przytrzymaj Wstecz: Ostatnie
+Hold Return: Home	Hold Return: Home	Przytrzymaj Wstecz: Ekran główny
+Standby Limit: Off	Standby Limit: Off	Limit czuwania: Wył.
+Standby Limit: %u h	Standby Limit: %u h	Limit czuwania: %u godz.
+Control Device Volume	Control Device Volume	Steruj głośnością urządzenia
+Refresh Cover Flow	Refresh Cover Flow	Odśwież Cover Flow
+Key Tone	Key Tone	Dźwięk przycisków
+In-Vehicle Mode	In-Vehicle Mode	Tryb samochodowy
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Duża okładka
+Folder Album Cover	Folder Album Cover	Okładka folderu
+Fast Navigation	Fast Navigation	Szybka nawigacja
+Playlist View: List	Playlist View: List	Widok playlist: Lista
+Playlist View: Cover Flow	Playlist View: Cover Flow	Widok playlist: Cover Flow
+Scan Song Durations	Scan Song Durations	Skanuj długość utworów
+Position Bar	Position Bar	Pasek pozycji
+Hide Streaming	Hide Streaming	Ukryj Streaming
+Hide Folder	Hide Folder	Ukryj Folder
+Update Notifications: Off	Update Notifications: Off	Powiadomienia o aktualizacji: Wył.
+Update Notifications: On	Update Notifications: On	Powiadomienia o aktualizacji: Wł.
+Album View: List	Album View: List	Widok albumów: Lista
+Album View: Grid	Album View: Grid	Widok albumów: Siatka
+Hide Apps	Hide Apps	Ukryj Aplikacje
+Hide Games	Hide Games	Ukryj Gry
+Hide App Store	Hide App Store	Ukryj App Store
+Hide Hi-Res	Hide Hi-Res	Ukryj Hi-Res
+Receive Audio	Receive Audio	Odbieraj dźwięk
+Log Failed Artwork	Log Failed Artwork	Rejestruj błędy okładek
+Hide Duplicate Albums	Hide Duplicate Albums	Ukryj zduplikowane albumy
+Hide Duplicate Songs	Hide Duplicate Songs	Ukryj zduplikowane utwory
+Layout: Default	Layout: Default	Układ: Standardowy
+Layout: At a Glance	Layout: At a Glance	Układ: Przegląd
+Background: Cover Colour	Background: Cover Colour	Tło: Kolor okładki
+Background: Plain	Background: Plain	Tło: Zwykłe
+Background: Blurred Cover	Background: Blurred Cover	Tło: Rozmyte
+Slider: Flat	Slider: Flat	Suwak: Płaski
+Slider: Classic	Slider: Classic	Suwak: Klasyczny
+Slider: Off	Slider: Off	Suwak: Wył.
+Return Unlocks	Return Unlocks	Wstecz odblokowuje
+Wheel Unlocks	Wheel Unlocks	Pokrętło odblokowuje
+Show Sample Rate	Show Sample Rate	Częstotliwość próbkowania
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Wył.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Niski
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Średni
+Crossfeed: High	Crossfeed: High	Crossfeed: Wysoki
+Split Artists	Split Artists	Rozdziel wykonawców
+Split Genres	Split Genres	Rozdziel gatunki
+Album Skip	Album Skip	Albumy po kolei
+Disc Headings	Disc Headings	Nagłówki płyt
+24-Hour	24-Hour	24-godzinny
+Auto Reconnect	Auto Reconnect	Automatyczne łączenie
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow odbuduje okładki następnym razem
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Wyłącz i włącz Bluetooth, aby zastosować
+Folder Root: %s	Folder Root: %s	Folder główny: %s
+Folder Root: Card	Folder Root: Card	Folder główny: Karta
+Library & Folders	Library & Folders	Biblioteka i foldery
+Home: Split	Home: Split	Ekran główny: Podział
+Home: Full	Home: Full	Ekran główny: Pełny
+Home: Carousel	Home: Carousel	Ekran główny: Karuzela
+Battery: Icon	Battery: Icon	Bateria: Ikona
+Battery: Percent	Battery: Percent	Bateria: Procent
+Battery: Icon + Percent	Battery: Icon + Percent	Bateria: Ikona + procent
+Battery: Percent Inside	Battery: Percent Inside	Bateria: Procent wewnątrz
+Light Mode: Off	Light Mode: Off	Tryb jasny: Wył.
+Light Mode: On	Light Mode: On	Tryb jasny: Wł.
+Light Mode: Auto	Light Mode: Auto	Tryb jasny: Auto
+Accent: Card Theme	Accent: Card Theme	Akcent: Motyw z karty
+Battery: Card Theme	Battery: Card Theme	Bateria: Motyw z karty
+Light Mode: Card Theme	Light Mode: Card Theme	Tryb jasny: Motyw z karty
+Accent: %s	Accent: %s	Akcent: %s
+Theme: %s	Theme: %s	Motyw: %s
+Shortcut: None	Shortcut: None	Skrót: Brak
+Shortcut: %s	Shortcut: %s	Skrót: %s
+Rounded Corners	Rounded Corners	Zaokrąglone rogi
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Wyśrodkowane Odtwarzane
+Click With Headphones	Click With Headphones	Klik przy słuchawkach
+Single Press Scrub	Single Press Scrub	Przewijanie jednym naciśnięciem
+Time in Title	Time in Title	Godzina w tytule
+Set by the card theme	Set by the card theme	Ustawione przez motyw z karty
+Restart to apply?	Restart to apply?	Uruchomić ponownie, aby zastosować?
+Restart	Restart	Uruchom ponownie
+Controls	Controls	Sterowanie
+Theme	Theme	Motyw
+Hide	Hide	Ukryj
+Shortcut	Shortcut	Skrót
+Startup Screen	Startup Screen	Ekran startowy
+Boot to: %s	Boot to: %s	Start w: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Start w: Q2 Pod
+Could not save boot choice	Could not save boot choice	Nie udało się zapisać wyboru
+Tips	Tips	Wskazówki
+Spotify Cache: %s	Spotify Cache: %s	Pamięć podręczna Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Pamięć podręczna Tidal: %s
+Erasing…	Erasing…	Usuwanie…
+Press again to erase login and cache	Press again to erase login and cache	Naciśnij ponownie, aby usunąć logowanie i pamięć
+Erase Spotify Data	Erase Spotify Data	Usuń dane Spotify
+Could not save setting	Could not save setting	Nie udało się zapisać ustawienia
+Streaming stopped	Streaming stopped	Zatrzymano streaming
+Stop Streaming Services	Stop Streaming Services	Zatrzymaj usługi streamingu
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Dziękujemy firmie Shanling, zespołowi oprogramowania Shanling i Frankie za Q2 oraz za oprogramowanie sprzętowe i fundament, na których zbudowano Q2 Pod.
+Code	Code	Kod programu
+Apps and games	Apps and games	Aplikacje i gry
+Credits	Credits	Autorzy
+CFW. Version	CFW. Version	Wersja CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Paski w kształcie pigułki i zaokrąglone kafelki
+Full-width bars in the accent colour	Full-width bars in the accent colour	Paski na całą szerokość w kolorze akcentu
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Styl iPod: błyszczący pasek, mniejsze wiersze
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – płaskie szybkie ustawienia i pytania
+Hold Play/Pause	Hold Play/Pause	Przytrzymaj Odtwarzanie/Pauza
+Options for a song, album or playlist.	Options for a song, album or playlist.	Opcje utworu, albumu lub playlisty.
+Hold Return	Hold Return	Przytrzymaj Wstecz
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Otwiera Odtwarzane. Przytrzymaj ponownie, aby wrócić.
+Hold the heart	Hold the heart	Przytrzymaj serce
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Na ekranie Odtwarzane: oceń utwór od 0 do 5 serc.
+Pull the Library list down	Pull the Library list down	Pociągnij listę biblioteki w dół
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Szukaj. W motywach Classic wybierz Szukaj.
+Swipe down from the top	Swipe down from the top	Przesuń od góry w dół
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Szybkie ustawienia. Przytrzymaj tam Odtwarzanie/Pauza: głośność.
+Push Centre two times	Push Centre two times	Naciśnij środek dwa razy
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Wyłącza ekran. Na ekranie Odtwarzane naciśnij raz.
+Controls → Volume Guard	Controls → Volume Guard	Sterowanie → Ochrona głośności
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Włącz: muśnięcie w kieszeni nie zmieni głośności.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Dotknij kłódki w szybkich ustawieniach
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Przy wyłączonym ekranie: blokuj przyciski, głośność lub jedno i drugie.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Sterowanie → Wybudzanie: dwa naciśnięcia
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Uderzenie w kieszeni nie włączy ekranu.
+Hold Next or Previous	Hold Next or Previous	Przytrzymaj Dalej lub Poprzedni
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Przy wyłączonym ekranie: przewiń utwór w przód lub w tył.
+Connecting…	Connecting…	Łączenie…
+More Languages…	More Languages…	Więcej języków…
+Continue	Continue	Kontynuuj
+Welcome to Q2 Pod	Welcome to Q2 Pod	Witaj w Q2 Pod
+Get Started	Get Started	Rozpocznij
+Skip	Skip	Pomiń
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi jest potrzebne do pobrania kolejnych języków
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wybierz Wi-Fi, połącz się z siecią i naciśnij Wstecz
 Sleep Timer: %d min	Sleep Timer: %d min	Wyłącznik czasowy: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Wyłącznik czasowy: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Łączenie z Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Najpierw połącz z Wi-Fi
+Nothing playing	Nothing playing	Nic nie gra
 Waiting for Spotify	Waiting for Spotify	Oczekiwanie na Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify nie jest na karcie
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Zobacz poradnik Q2 Pod, aby go dodać
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Wróć i spróbuj ponownie
 Starting playback	Starting playback	Rozpoczynanie odtwarzania
 Update Spotify on the card	Update Spotify on the card	Zaktualizuj Spotify na karcie
 See the Q2 Pod guide	See the Q2 Pod guide	Zobacz poradnik Q2 Pod
-Nothing playing	Nothing playing	Nic nie gra
 Choose music in Spotify	Choose music in Spotify	Wybierz muzykę w Spotify
 Liked Songs	Liked Songs	Polubione utwory
 Queue	Queue	Kolejka
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Za mało miejsca na animację startową
 Preparing startup animation	Preparing startup animation	Przygotowywanie animacji startowej
 Default	Default	Domyślny
+Stopped	Stopped	Zatrzymano
+Can't play: %s	Can't play: %s	Nie można odtworzyć: %s
+Can't play this station	Can't play this station	Nie można odtworzyć tej stacji
+EQ	EQ	EQ
+Update Library	Update Library	Aktualizuj bibliotekę
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Limit ładowania nie działa, gdy Q2 jest wyłączone.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Włączyć Auto-wyłączanie?
+Accept	Accept	Włącz
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Czuwanie może sprawić, że Q2 przestanie reagować.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Użyj raczej Auto-wyłączania. Włączyć czuwanie?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 godz.
-Accept	Accept	Włącz
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo startowe musi być JPEG 320x375
 Could not save boot logo	Could not save boot logo	Nie udało się zapisać logo startowego
 Accent: Graphite	Accent: Graphite	Akcent: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Akcent: Śliwka
 Accent: Ivory	Accent: Ivory	Akcent: Kość słoniowa
 Accent: Green	Accent: Green	Akcent: Zielony
 Accent: Pink	Accent: Pink	Akcent: Różowy
-Favorites	Favorites	Ulubione
 Rated Albums	Rated Albums	Ocenione albumy
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audiobooki
@@ -1206,8 +1158,6 @@ None	None	Brak
 Rated Artists	Rated Artists	Ocenieni wykonawcy
 %s is not on the card	%s is not on the card	%s nie jest na karcie
 Card Theme	Card Theme	Motyw z karty
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nie może uruchomić się z karty
-Groovebox is not on the card	Groovebox is not on the card	Groovebox nie jest na karcie
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Najpierw odtwórz album lub playlistę Tidal
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Pobieranie %u z %u. Naciśnij, aby zatrzymać
 Download Playing Songs	Download Playing Songs	Pobierz odtwarzane utwory
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Biblioteka na ekranie głównym
 Row Preview	Row Preview	Podgląd wiersza
 Row Art	Row Art	Okładki w wierszach
 Classic Blue	Classic Blue	Klasyczny niebieski
+msg_actionnotsupport	Non-local songs,not currently supported	Utwory spoza urządzenia nie są obsługiwane
+msg_lowarn	Line Out sets max volume,continue?	Wyjście liniowe ustawi maksymalną głośność. Kontynuować?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Brak miejsca. Nie dodano części utworów.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Odtwarzanie jest wyłączone bez słuchawek. Podłącz słuchawki.
+playset_noplay	Require Output (Beta)	Wymagaj wyjścia (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Pasjans
+Snake	Snake	Wąż
+Paused	Paused	Wstrzymano
+Quit	Quit	Wyjdź
+New best!	New best!	Nowy rekord!
+Game over	Game over	Koniec gry
+Centre: play again	Centre: play again	Środek: zagraj ponownie
+Play/Pause: resume	Play/Pause: resume	Odtwarzanie/Pauza: wznów
+New game?	New game?	Nowa gra?
+Centre: yes   Return: no	Centre: yes   Return: no	Środek: tak   Wstecz: nie
+Solved!	Solved!	Rozwiązane!
+Play/Pause: new game	Play/Pause: new game	Odtwarzanie/Pauza: nowa gra
+Score	Score	Wynik
+Best	Best	Rekord
+Level	Level	Poziom
+You win!	You win!	Wygrana!
+Internet Radio	Internet Radio	Radio internetowe
+Resume on Connect: Off	Resume on Connect: Off	Wznów po połączeniu: Wył.
+Resume on Connect: On	Resume on Connect: On	Wznów po połączeniu: Wł.
+Volume Guard: Off	Volume Guard: Off	Ochrona głośności: Wył.
+Volume Guard: On	Volume Guard: On	Ochrona głośności: Wł.
+Classic Slider	Classic Slider	Klasyczny suwak
+Shine	Shine	Połysk
+Boot to: Rockbox	Boot to: Rockbox	Start w: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox nie jest na karcie
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Uruchamia się z systemem. Naciśnij ponownie, aby zainstalować
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox jest gotowy. Znajdziesz go na ekranie głównym
+No photos	No photos	Brak zdjęć
+All Photos	All Photos	Wszystkie zdjęcia
+Photos	Photos	Zdjęcia
+Can't open this photo	Can't open this photo	Nie można otworzyć zdjęcia
+%d of %d  %s	%d of %d  %s	%d z %d  %s
+Could not save Favourites	Could not save Favourites	Nie udało się zapisać ulubionych
+Added to Favourites	Added to Favourites	Dodano do ulubionych
+Removed from Favourites	Removed from Favourites	Usunięto z ulubionych
+Search stations	Search stations	Szukaj stacji
+Featured	Featured	Polecane
+Top Stations	Top Stations	Najpopularniejsze stacje
+By Country	By Country	Wg kraju
+By Genre	By Genre	Wg gatunku
+Countries	Countries	Kraje
+Directory unavailable	Directory unavailable	Katalog niedostępny
+No Wi-Fi	No Wi-Fi	Brak Wi-Fi
+No stations	No stations	Brak stacji
+No favourites	No favourites	Brak ulubionych
+Favorites	Favorites	Ulubione
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nie może uruchomić się z karty
+Groovebox is not on the card	Groovebox is not on the card	Groovebox nie jest na karcie

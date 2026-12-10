@@ -114,7 +114,6 @@ memplay_location	Location	Ubicació
 memplay_off	Off	Desactivat
 memplay_track	Track	Pista
 msg_actionnotsupport	Non-local songs, not currently supported	No s'admeten cançons no locals
-msg_actionnotsupport	Non-local songs,not currently supported	No s'admeten cançons no locals
 msg_actionscan	Scan music?	Escanejar la música?
 msg_add_task	Please enter the URL of the file you want to download	Introduïx l'URL de l'arxiu que vols descarregar
 msg_addfailed	Adding Failed	No s'ha pogut afegir
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	La configuració s'ha r
 msg_latestfw	Latest Fw. Installed	Firmware actualitzat
 msg_linkerror	WiFi Connection Error	Error de connexió Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	L'eixida de línia fixa el volum al màxim. Continuar?
-msg_lowarn	Line Out sets max volume,continue?	L'eixida de línia fixa el volum al màxim. Continuar?
 msg_lowpower	Low Battery	Bateria baixa
 msg_namenull	The name can't be empty	El nom no pot estar buit
 msg_netnameerr	Network Must Be Named	La xarxa necessita un nom
 msg_no	Cancel	Cancel·la
 msg_no_storage	Storage is full. Some songs couldn't be added.	Emmagatzematge ple. No s'han pogut afegir algunes cançons.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	La reproducció està desactivada sense auriculars. Connecta uns auriculars.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Emmagatzematge ple. No s'han pogut afegir algunes cançons.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	La reproducció està desactivada sense auriculars. Connecta uns auriculars.
 msg_nosongs	No songs in this folder	No hi ha cançons en esta carpeta
 msg_notalbuminfo	This file has no Album data	Este arxiu no té dades d'àlbum
 msg_notfile	File Not Found	Arxiu no trobat
@@ -262,7 +258,6 @@ playset_gain	Gain	Guany
 playset_gapless	Gapless	Sense pauses
 playset_maxvol	Max Volume	Volum màxim
 playset_memplay	Memory Playback	Recorda la reproducció
-playset_noplay	Require Output (Beta)	Exigix eixida (beta)
 playset_noplay	Require Output	Exigix eixida
 playset_playmode	Play Mode	Mode de reproducció
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Cancel·la
 %s isn't running	%s isn't running	%s no s'està executant
 %s didn't answer	%s didn't answer	%s no ha respost
 Too long	Too long	Massa llarg
+Search is too long	Search is too long	La cerca és massa llarga
 %s stopped	%s stopped	%s s'ha aturat
 %s isn't on the card	%s isn't on the card	%s no està en la targeta
 Apps	Apps	Apps
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	No s'ha pogut importar %s
 Playlists updated	Playlists updated	Llistes actualitzades
 No memory card	No memory card	No hi ha targeta de memòria
-Games	Games	Jocs
-No games	No games	No hi ha jocs
-%d update	%d update	%d actualització
-%d updates	%d updates	%d actualitzacions
 INSTALL	INSTALL	INSTAL·LA
 UPDATE	UPDATE	ACTUALITZA
 INSTALLED	INSTALLED	INSTAL·LAT
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	gen
-Feb	Feb	feb
-Mar	Mar	mar
-Apr	Apr	abr
-May	May	maig
-Jun	Jun	jun
-Jul	Jul	jul
-Aug	Aug	ag
-Sep	Sep	set
-Oct	Oct	oct
-Nov	Nov	nov
-Dec	Dec	des
 The card is in use over USB	The card is in use over USB	La targeta s'està usant per USB
 Storage unavailable	Storage unavailable	Emmagatzematge no disponible
 The card is full	The card is full	La targeta està plena
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	No es pot usar l'arxiu del tema de la targeta
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema de la targeta guardat. Reinicia per a aplicar-lo
 Could not save card theme	Could not save card theme	No s'ha pogut guardar el tema de la targeta
+Chapter %d	Chapter %d	Capítol %d
+Chapters	Chapters	Capítols
+Could not read chapters	Could not read chapters	No s'han pogut llegir els capítols
+No embedded chapters	No embedded chapters	No hi ha capítols incrustats
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Massa llarg per a llegir capítols en la Q2
+Loading chapters…	Loading chapters…	Carregant capítols…
 Done	Done	Fet
 space	space	espai
 New Playlist	New Playlist	Llista nova
@@ -481,6 +467,18 @@ Connected	Connected	Connectat
 Eject before disconnecting	Eject before disconnecting	Expulsa abans de desconnectar
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	gen
+Feb	Feb	feb
+Mar	Mar	mar
+Apr	Apr	abr
+May	May	maig
+Jun	Jun	jun
+Jul	Jul	jul
+Aug	Aug	ag
+Sep	Sep	set
+Oct	Oct	oct
+Nov	Nov	nov
+Dec	Dec	des
 Save	Save	Guarda
 Sort: Album	Sort: Album	Ordre: Àlbum
 Sort: Artist	Sort: Artist	Ordre: Artista
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Ordre: Any
 %u song	%u song	%u cançó
 %u songs	%u songs	%u cançons
 Also Appears On…	Also Appears On…	També apareix en…
+Favourites	Favourites	Favorits
 All albums	All albums	Tots els àlbums
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Preparant portades… %d/%d
 Update Library first	Update Library first	Actualitza primer la biblioteca
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Reprén cançons: Desactivat
 Night Shift: %dK	Night Shift: %dK	Llum nocturna: %dK
 Night Shift: Auto	Night Shift: Auto	Llum nocturna: Auto
 Night Shift: Off	Night Shift: Off	Llum nocturna: Desactivada
-Mono Audio	Mono Audio	Àudio mono
 Swap L/R	Swap L/R	Inverteix E/D
+Mono Audio	Mono Audio	Àudio mono
 Crossfade needs Gapless	Crossfade needs Gapless	Activa Sense pauses per a la fosa
 Auto	Auto	Auto
 Night Shift	Night Shift	Llum nocturna
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Sensibilitat de la roda
 Crossfade	Crossfade	Fosa creuada
 Disc %d	Disc %d	Disc %d
 Measuring song lengths…	Measuring song lengths…	Mesurant la durada de les cançons…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitari
-Snake	Snake	Snake
-Paused	Paused	En pausa
-Continue	Continue	Continua
-Welcome to Q2 Pod	Welcome to Q2 Pod	Et donem la benvinguda a Q2 Pod
-Get Started	Get Started	Comença
-Skip	Skip	Omet
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cal Wi-Fi per a descarregar més idiomes
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Tria Wi-Fi, connecta't a una xarxa i prem Arrere
-Tips	Tips	Consells
-Quit	Quit	Ix
-New best!	New best!	Nou rècord!
-Game over	Game over	Fi del joc
-Centre: play again	Centre: play again	Centre: torna a jugar
-Play/Pause: resume	Play/Pause: resume	Reproducció/Pausa: reprén
-New game?	New game?	Partida nova?
-Centre: yes   Return: no	Centre: yes   Return: no	Centre: sí   Arrere: no
-Solved!	Solved!	Resolt!
-Play/Pause: new game	Play/Pause: new game	Reproducció/Pausa: partida nova
-Score	Score	Punts
-Best	Best	Rècord
-Level	Level	Nivell
-Centre	Centre	Centre
-You win!	You win!	Has guanyat!
+Games	Games	Jocs
+No games	No games	No hi ha jocs
 Shuffle	Shuffle	Aleatori
 Era	Era	Dècada
 Ratings	Ratings	Valoracions
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Cançons llargues
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Envia els scrobbles
 Tidal Downloads	Tidal Downloads	Descàrregues de Tidal
-Internet Radio	Internet Radio	Ràdio per Internet
 Configuration	Configuration	Configuració
-Restart to apply?	Restart to apply?	Reiniciar per a aplicar-ho?
-Restart	Restart	Reinicia
 Couldn't copy the language	Couldn't copy the language	No s'ha pogut copiar l'idioma
 Could not save to this card	Could not save to this card	No s'ha pogut guardar en esta targeta
 This code is no longer valid	This code is no longer valid	Este codi ja no és vàlid
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Encara no hi ha àlbums amb any
 No songs over 10 minutes	No songs over 10 minutes	No hi ha cançons de més de 10 minuts
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mesurant cançons… %d/%d
 Measuring songs…	Measuring songs…	Mesurant cançons…
+No albums	No albums	No hi ha àlbums
+No artists	No artists	No hi ha artistes
+No composers	No composers	No hi ha compositors
+No genres	No genres	No hi ha gèneres
+No %s folder on the card	No %s folder on the card	No hi ha carpeta %s en la targeta
 Full scan	Full scan	Escaneig complet
 Sunday	Sunday	diumenge
 Monday	Monday	dilluns
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	llisca per desbloquejar
 Release to search	Release to search	Solta per a buscar
 Pull to search	Pull to search	Arrossega per a buscar
-Shut Down	Shut Down	Apaga
-Sleep Timer	Sleep Timer	Temporitzador d'apagat
-Lock Screen	Lock Screen	Pantalla de bloqueig
-Accent	Accent	Accent
-Everything	Everything	Tot
-Buttons only	Buttons only	Només botons
-Volume only	Volume only	Només volum
-Wake: Single Press	Wake: Single Press	Despertar: Una pulsació
-Wake: Double Press	Wake: Double Press	Despertar: Pulsació doble
-Artist View: Grid	Artist View: Grid	Vista d'artistes: Quadrícula
-Artist View: Cover Flow	Artist View: Cover Flow	Vista d'artistes: Cover Flow
-Artist View: List	Artist View: List	Vista d'artistes: Llista
-Year Order: Newest First	Year Order: Newest First	Ordre per any: Més recents primer
-Year Order: Oldest First	Year Order: Oldest First	Ordre per any: Més antics primer
-Artists: Artist	Artists: Artist	Artistes: Artista
-Artists: Album Artist	Artists: Album Artist	Artistes: Artista de l'àlbum
-Resume on Connect: Off	Resume on Connect: Off	Reprén en connectar: Desactivat
-Resume on Connect: On	Resume on Connect: On	Reprén en connectar: Activat
-Clock: Standard	Clock: Standard	Rellotge: Estàndard
-Clock: Large	Clock: Large	Rellotge: Gran
-Artist Album Order: Year	Artist Album Order: Year	Ordre d'àlbums: Any
-Artist Album Order: A–Z	Artist Album Order: A–Z	Ordre d'àlbums: A–Z
-Volume Guard: Off	Volume Guard: Off	Protecció de volum: Desactivada
-Volume Guard: On	Volume Guard: On	Protecció de volum: Activada
-Hold Return: Recent	Hold Return: Recent	Mantín Arrere: Recents
-Hold Return: Home	Hold Return: Home	Mantín Arrere: Inici
-Standby Limit: Off	Standby Limit: Off	Límit en espera: Desactivat
-Standby Limit: %u h	Standby Limit: %u h	Límit en espera: %u h
-Refresh Cover Flow	Refresh Cover Flow	Actualitza Cover Flow
-Playlist View: List	Playlist View: List	Vista de llistes: Llista
-Playlist View: Cover Flow	Playlist View: Cover Flow	Vista de llistes: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Avisos d'actualització: Desactivats
-Update Notifications: On	Update Notifications: On	Avisos d'actualització: Activats
-Album View: List	Album View: List	Vista d'àlbums: Llista
-Album View: Grid	Album View: Grid	Vista d'àlbums: Quadrícula
-Charge Limit (%u%%)	Charge Limit (%u%%)	Límit de càrrega (%u%%)
-Resume on Connect	Resume on Connect	Reprén en connectar
-Volume Guard	Volume Guard	Protecció de volum
-Control Device Volume	Control Device Volume	Controla el volum del dispositiu
-Key Tone	Key Tone	So de les tecles
-In-Vehicle Mode	In-Vehicle Mode	Mode cotxe
-Smart Wi-Fi	Smart Wi-Fi	Wi-Fi intel·ligent
-Enlarged Album Art	Enlarged Album Art	Portada ampliada
-Folder Album Cover	Folder Album Cover	Portada de carpeta
-Fast Navigation	Fast Navigation	Navegació ràpida
-Scan Song Durations	Scan Song Durations	Mesura la durada de les cançons
-Position Bar	Position Bar	Barra de posició
-Hide Streaming	Hide Streaming	Amaga Streaming
-Hide Folder	Hide Folder	Amaga Carpetes
-Hide Apps	Hide Apps	Amaga Apps
-Hide Games	Hide Games	Amaga Jocs
-Hide App Store	Hide App Store	Amaga App Store
-Hide Hi-Res	Hide Hi-Res	Amaga Hi-Res
-Receive Audio	Receive Audio	Rep àudio
-Log Failed Artwork	Log Failed Artwork	Registra les portades fallides
-Hide Duplicate Albums	Hide Duplicate Albums	Amaga els àlbums duplicats
-Hide Duplicate Songs	Hide Duplicate Songs	Amaga les cançons duplicades
-Show Sample Rate	Show Sample Rate	Taxa de mostreig
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Desactivat
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Baix
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mitjà
-Crossfeed: High	Crossfeed: High	Crossfeed: Alt
-Split Artists	Split Artists	Separa els artistes
-Split Genres	Split Genres	Separa els gèneres
-Album Skip	Album Skip	Salt d'àlbum
-Disc Headings	Disc Headings	Capçaleres de disc
-24-Hour	24-Hour	24 hores
-Auto Reconnect	Auto Reconnect	Reconnexió automàtica
-Layout: Default	Layout: Default	Disposició: Estàndard
-Layout: At a Glance	Layout: At a Glance	Disposició: D'un cop d'ull
-Background: Cover Colour	Background: Cover Colour	Fons: Color de portada
-Background: Plain	Background: Plain	Fons: Pla
-Background: Blurred Cover	Background: Blurred Cover	Fons: Desenfocat
-Slider: Flat	Slider: Flat	Lliscador: Pla
-Slider: Classic	Slider: Classic	Lliscador: Clàssic
-Slider: Off	Slider: Off	Lliscador: Desactivat
-Classic Slider	Classic Slider	Lliscador clàssic
-Shine	Shine	Reflex
-Return Unlocks	Return Unlocks	Arrere desbloqueja
-Wheel Unlocks	Wheel Unlocks	Roda desbloqueja
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow tornarà a fer les portades la pròxima vegada
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Apaga i encén Bluetooth per a aplicar-ho
-Folder Root: %s	Folder Root: %s	Carpeta arrel: %s
-Folder Root: Card	Folder Root: Card	Carpeta arrel: Targeta
-Library & Folders	Library & Folders	Biblioteca i carpetes
-Press Centre to Change Mode	Press Centre to Change Mode	Prem Centre per a canviar de mode
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Prem Centre per a activar o desactivar
-Press Centre When Finished	Press Centre When Finished	Prem Centre en acabar
+Delete	Delete	Elimina
 OK to Disconnect	OK to Disconnect	Ja pots desconnectar
-Now Playing	Now Playing	Reproduint
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Actualitza la biblioteca
-Balance	Balance	Balanç
-Home: Split	Home: Split	Inici: Dividit
-Home: Full	Home: Full	Inici: Complet
-Home: Carousel	Home: Carousel	Inici: Carrusel
-Battery: Icon	Battery: Icon	Bateria: Icona
-Battery: Percent	Battery: Percent	Bateria: Percentatge
-Battery: Icon + Percent	Battery: Icon + Percent	Bateria: Icona + percentatge
-Battery: Percent Inside	Battery: Percent Inside	Bateria: Percentatge dins
-Light Mode: Off	Light Mode: Off	Mode clar: Desactivat
-Light Mode: On	Light Mode: On	Mode clar: Activat
-Light Mode: Auto	Light Mode: Auto	Mode clar: Auto
-Accent: Card Theme	Accent: Card Theme	Accent: Tema de la targeta
-Battery: Card Theme	Battery: Card Theme	Bateria: Tema de la targeta
-Light Mode: Card Theme	Light Mode: Card Theme	Mode clar: Tema de la targeta
-Accent: %s	Accent: %s	Accent: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Drecera: Cap
-Shortcut: %s	Shortcut: %s	Drecera: %s
-Rounded Corners	Rounded Corners	Cantonades arredonides
-Smart Awake	Smart Awake	Pantalla activa
-Centred Now Playing	Centred Now Playing	Reproduint centrat
-Click With Headphones	Click With Headphones	Clic amb auriculars
-Single Press Scrub	Single Press Scrub	Avançar amb una pulsació
-Time in Title	Time in Title	Hora en el títol
-Set by the card theme	Set by the card theme	Definit pel tema de la targeta
-Location	Location	Ubicació
-Unknown	Unknown	Desconegut
-Appearance	Appearance	Aparença
-Controls	Controls	Controls
-Theme	Theme	Tema
-Hide	Hide	Amaga
-Shortcut	Shortcut	Drecera
-Startup Screen	Startup Screen	Pantalla d'arrancada
-Boot to: %s	Boot to: %s	Arrancar en: %s
-Boot to: Rockbox	Boot to: Rockbox	Arrancar en: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Arrancar en: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox no està en la targeta
-Could not save boot choice	Could not save boot choice	No s'ha pogut guardar l'opció d'arrancada
-No albums	No albums	No hi ha àlbums
-No artists	No artists	No hi ha artistes
-No composers	No composers	No hi ha compositors
-No genres	No genres	No hi ha gèneres
-Chapter %d	Chapter %d	Capítol %d
-Chapters	Chapters	Capítols
-Could not read chapters	Could not read chapters	No s'han pogut llegir els capítols
-No embedded chapters	No embedded chapters	No hi ha capítols incrustats
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Massa llarg per a llegir capítols en la Q2
-Loading chapters…	Loading chapters…	Carregant capítols…
-Spotify Cache: %s	Spotify Cache: %s	Memòria cau de Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Memòria cau de Tidal: %s
-Erasing…	Erasing…	Esborrant…
-Press again to erase login and cache	Press again to erase login and cache	Prem una altra vegada per a esborrar l'accés i la caché
-Erase Spotify Data	Erase Spotify Data	Esborra les dades de Spotify
-Could not save setting	Could not save setting	No s'ha pogut guardar el valor
-Streaming stopped	Streaming stopped	Streaming detingut
-Wait for the one in progress	Wait for the one in progress	Espera que acabe el que està en curs
-Stop Streaming Services	Stop Streaming Services	Atura els servicis de streaming
-No %s folder on the card	No %s folder on the card	No hi ha carpeta %s en la targeta
-CFW. Version	CFW. Version	Versió CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Barres de píndola i mosaics arredonits
-Full-width bars in the accent colour	Full-width bars in the accent colour	Barres a tota l'amplària amb el color d'accent
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Estil iPod: barra brillant, files menudes
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic amb Configuració ràpida i avisos plans
-Hold Play/Pause	Hold Play/Pause	Mantín premut Reproducció/Pausa
-Options for a song, album or playlist.	Options for a song, album or playlist.	Opcions d'una cançó, un àlbum o una llista.
-Hold Return	Hold Return	Mantín premut Arrere
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Obri Reproduint. Repetix-ho per a tornar.
-Hold the heart	Hold the heart	Mantín premut el cor
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	En Reproduint: valora la cançó, de 0 a 5 cors.
-Pull the Library list down	Pull the Library list down	Arrossega cap avall la Biblioteca
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Busca. En els temes Classic, selecciona Busca.
-Swipe down from the top	Swipe down from the top	Llisca cap avall des de dalt
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Configuració ràpida. Mantín-hi Reproducció/Pausa: volum.
-Push Centre two times	Push Centre two times	Prem Centre dues vegades
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Apaga la pantalla. En Reproduint, prem una vegada.
-Controls → Volume Guard	Controls → Volume Guard	Controls → Protecció de volum
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Activa-la: un frec en la butxaca no canvia el volum.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Toca el cadenat en Configuració ràpida
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Pantalla apagada: bloqueja botons, volum o ambdós.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Controls → Despertar: Pulsació doble
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Un colp en la butxaca no encén la pantalla.
-Hold Next or Previous	Hold Next or Previous	Mantín premut Següent o Anterior
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Pantalla apagada: avança o recula en la cançó.
-More Languages…	More Languages…	Més idiomes…
+Shut Down	Shut Down	Apaga
 Automatic Uploads	Automatic Uploads	Enviaments automàtics
 Update to %s	Update to %s	Actualitza a %s
 Latest firmware installed	Latest firmware installed	Ja tens l'últim firmware
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Connecta't a
 Checked just now	Checked just now	Comprovat ara mateix
 Checked %u min ago	Checked %u min ago	Comprovat fa %u min
 Checked %u h ago	Checked %u h ago	Comprovat fa %u h
+%d update	%d update	%d actualització
+%d updates	%d updates	%d actualitzacions
 Waiting…	Waiting…	Esperant…
 Press again to remove	Press again to remove	Prem una altra vegada per a eliminar
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	S'inicia en encendre. Prem una altra vegada per a instal·lar
 %d app can be updated	%d app can be updated	Es pot actualitzar %d app
 %d apps can be updated	%d apps can be updated	Es poden actualitzar %d apps
 All apps are up to date	All apps are up to date	Totes les apps estan al dia
 The download is not a usable app	The download is not a usable app	La descàrrega no és una app utilitzable
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox està llest. Busca'l a Inici
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Els temes de Rockbox estan llestos en la seua configuració de temes
+Appearance	Appearance	Aparença
 %s is ready in %s	%s is ready in %s	%s està llest en %s
 %s is ready	%s is ready	%s està llest
 %s removed	%s removed	%s eliminat
 Spotify's login and cache erased	Spotify's login and cache erased	S'han esborrat l'accés i la caché de Spotify
 Also installing %s, which %s needs	Also installing %s, which %s needs	També s'instal·la %s, que %s necessita
 Stopped checking for updates	Stopped checking for updates	Comprovació d'actualitzacions detinguda
+Wait for the one in progress	Wait for the one in progress	Espera que acabe el que està en curs
 Install Rockbox first	Install Rockbox first	Instal·la primer Rockbox
 Themes	Themes	Temes
 Check for Updates	Check for Updates	Busca actualitzacions
 Update All	Update All	Actualitza-ho tot
+Location	Location	Ubicació
+Unknown	Unknown	Desconegut
 %d of %d	%d of %d	%d de %d
+Now Playing	Now Playing	Reproduint
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Lletres de l'àlbum
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB ha deixat de respondre
 Cancelled	Cancelled	Cancel·lat
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Res per a aplicar
 Reset to defaults	Reset to defaults	Restablix els valors
 Enabled	Enabled	Activat
 EQ per Output	EQ per Output	EQ per eixida
+Centre	Centre	Centre
+Balance	Balance	Balanç
 Preamp	Preamp	Preamp
 Presets	Presets	Predefinits
 Band	Band	Banda
@@ -963,11 +775,6 @@ Low	Low	Greus
 Mid	Mid	Mitjans
 High	High	Aguts
 Simple	Simple	Simple
-No photos	No photos	No hi ha fotos
-All Photos	All Photos	Totes les fotos
-Photos	Photos	Fotos
-Can't open this photo	Can't open this photo	No es pot obrir esta foto
-%d of %d  %s	%d of %d  %s	%d de %d  %s
 Could not save folder speed	Could not save folder speed	No s'ha pogut guardar la velocitat de carpeta
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Massa llarg per a reproduir-lo en la Q2: divideix-lo en parts
 Press again to restart	Press again to restart	Prem una altra vegada per a reiniciar
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Elimina de la llista
 Search: %s	Search: %s	Cerca: %s
 No songs match	No songs match	No hi ha cançons coincidents
 Search for more songs	Search for more songs	Busca més cançons
+Too many songs to add	Too many songs to add	Massa cançons per a afegir
+Saved as %s	Saved as %s	Guardat com a %s
 Delete Playlist?	Delete Playlist?	Eliminar la llista?
-Delete	Delete	Elimina
 Playlist deleted	Playlist deleted	Llista eliminada
 Could not delete playlist	Could not delete playlist	No s'ha pogut eliminar la llista
 Delete Playlist	Delete Playlist	Elimina la llista
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Selecciona llistes…
 Import Playlists	Import Playlists	Importa llistes
 Export	Export	Exporta
 No other group	No other group	No hi ha cap altre grup
-Too many songs to add	Too many songs to add	Massa cançons per a afegir
-Saved as %s	Saved as %s	Guardat com a %s
+No songs yet	No songs yet	Encara no hi ha cançons
 Folder not found	Folder not found	Carpeta no trobada
 All Songs	All Songs	Totes les cançons
 Songs in Album	Songs in Album	Cançons de l'àlbum
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Carpeta següent
 Previous Folder	Previous Folder	Carpeta anterior
 Wheel: Volume	Wheel: Volume	Roda: Volum
 Wheel: Brightness	Wheel: Brightness	Roda: Brillantor
-Could not save Favourites	Could not save Favourites	No s'han pogut guardar els favorits
-Added to Favourites	Added to Favourites	Afegit a favorits
-Removed from Favourites	Removed from Favourites	Eliminat de favorits
-Stopped	Stopped	Detingut
-Can't play: %s	Can't play: %s	No es pot reproduir: %s
-Can't play this station	Can't play this station	No es pot reproduir esta emissora
-Connecting…	Connecting…	Connectant…
-Search is too long	Search is too long	La cerca és massa llarga
-Search stations	Search stations	Busca emissores
-Favourites	Favourites	Favorits
-Featured	Featured	Destacades
-Top Stations	Top Stations	Emissores populars
-By Country	By Country	Per país
-By Genre	By Genre	Per gènere
-Countries	Countries	Països
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Connectant al Wi-Fi…
-Directory unavailable	Directory unavailable	Directori no disponible
-No Wi-Fi	No Wi-Fi	Sense Wi-Fi
-No stations	No stations	No hi ha emissores
-No favourites	No favourites	No hi ha favorits
 Rating not saved	Rating not saved	No s'ha guardat la valoració
 Ratings are full	Ratings are full	Les valoracions estan plenes
 Favourite not sent to the app	Favourite not sent to the app	Favorit no enviat a l'app
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Millor valorades
 Loved	Loved	Me n'encanten
 All Rated	All Rated	Totes les valorades
 Disliked	Disliked	No m'agraden
-No songs yet	No songs yet	Encara no hi ha cançons
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Mantín premut el cor en Reproduint per a valorar
 No rated albums yet	No rated albums yet	Encara no hi ha àlbums valorats
 No rated artists yet	No rated artists yet	Encara no hi ha artistes valorats
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	No s'ha pogut modifi
 Uploading scrobbles	Uploading scrobbles	Enviant scrobbles
 Already uploading	Already uploading	Ja s'està enviant
 Upload failed	Upload failed	Error en enviar
+Press Centre to Change Mode	Press Centre to Change Mode	Prem Centre per a canviar de mode
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Prem Centre per a activar o desactivar
+Press Centre When Finished	Press Centre When Finished	Prem Centre en acabar
+Sleep Timer	Sleep Timer	Temporitzador d'apagat
+Lock Screen	Lock Screen	Pantalla de bloqueig
+Accent	Accent	Accent
+Everything	Everything	Tot
+Buttons only	Buttons only	Només botons
+Volume only	Volume only	Només volum
+Charge Limit (%u%%)	Charge Limit (%u%%)	Límit de càrrega (%u%%)
+Wake: Single Press	Wake: Single Press	Despertar: Una pulsació
+Wake: Double Press	Wake: Double Press	Despertar: Pulsació doble
+Artist View: Grid	Artist View: Grid	Vista d'artistes: Quadrícula
+Artist View: Cover Flow	Artist View: Cover Flow	Vista d'artistes: Cover Flow
+Artist View: List	Artist View: List	Vista d'artistes: Llista
+Year Order: Newest First	Year Order: Newest First	Ordre per any: Més recents primer
+Year Order: Oldest First	Year Order: Oldest First	Ordre per any: Més antics primer
+Artists: Artist	Artists: Artist	Artistes: Artista
+Artists: Album Artist	Artists: Album Artist	Artistes: Artista de l'àlbum
+Resume on Connect	Resume on Connect	Reprén en connectar
+Clock: Standard	Clock: Standard	Rellotge: Estàndard
+Clock: Large	Clock: Large	Rellotge: Gran
+Artist Album Order: Year	Artist Album Order: Year	Ordre d'àlbums: Any
+Artist Album Order: A–Z	Artist Album Order: A–Z	Ordre d'àlbums: A–Z
+Volume Guard	Volume Guard	Protecció de volum
+Hold Return: Recent	Hold Return: Recent	Mantín Arrere: Recents
+Hold Return: Home	Hold Return: Home	Mantín Arrere: Inici
+Standby Limit: Off	Standby Limit: Off	Límit en espera: Desactivat
+Standby Limit: %u h	Standby Limit: %u h	Límit en espera: %u h
+Control Device Volume	Control Device Volume	Controla el volum del dispositiu
+Refresh Cover Flow	Refresh Cover Flow	Actualitza Cover Flow
+Key Tone	Key Tone	So de les tecles
+In-Vehicle Mode	In-Vehicle Mode	Mode cotxe
+Smart Wi-Fi	Smart Wi-Fi	Wi-Fi intel·ligent
+Enlarged Album Art	Enlarged Album Art	Portada ampliada
+Folder Album Cover	Folder Album Cover	Portada de carpeta
+Fast Navigation	Fast Navigation	Navegació ràpida
+Playlist View: List	Playlist View: List	Vista de llistes: Llista
+Playlist View: Cover Flow	Playlist View: Cover Flow	Vista de llistes: Cover Flow
+Scan Song Durations	Scan Song Durations	Mesura la durada de les cançons
+Position Bar	Position Bar	Barra de posició
+Hide Streaming	Hide Streaming	Amaga Streaming
+Hide Folder	Hide Folder	Amaga Carpetes
+Update Notifications: Off	Update Notifications: Off	Avisos d'actualització: Desactivats
+Update Notifications: On	Update Notifications: On	Avisos d'actualització: Activats
+Album View: List	Album View: List	Vista d'àlbums: Llista
+Album View: Grid	Album View: Grid	Vista d'àlbums: Quadrícula
+Hide Apps	Hide Apps	Amaga Apps
+Hide Games	Hide Games	Amaga Jocs
+Hide App Store	Hide App Store	Amaga App Store
+Hide Hi-Res	Hide Hi-Res	Amaga Hi-Res
+Receive Audio	Receive Audio	Rep àudio
+Log Failed Artwork	Log Failed Artwork	Registra les portades fallides
+Hide Duplicate Albums	Hide Duplicate Albums	Amaga els àlbums duplicats
+Hide Duplicate Songs	Hide Duplicate Songs	Amaga les cançons duplicades
+Layout: Default	Layout: Default	Disposició: Estàndard
+Layout: At a Glance	Layout: At a Glance	Disposició: D'un cop d'ull
+Background: Cover Colour	Background: Cover Colour	Fons: Color de portada
+Background: Plain	Background: Plain	Fons: Pla
+Background: Blurred Cover	Background: Blurred Cover	Fons: Desenfocat
+Slider: Flat	Slider: Flat	Lliscador: Pla
+Slider: Classic	Slider: Classic	Lliscador: Clàssic
+Slider: Off	Slider: Off	Lliscador: Desactivat
+Return Unlocks	Return Unlocks	Arrere desbloqueja
+Wheel Unlocks	Wheel Unlocks	Roda desbloqueja
+Show Sample Rate	Show Sample Rate	Taxa de mostreig
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Desactivat
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Baix
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mitjà
+Crossfeed: High	Crossfeed: High	Crossfeed: Alt
+Split Artists	Split Artists	Separa els artistes
+Split Genres	Split Genres	Separa els gèneres
+Album Skip	Album Skip	Salt d'àlbum
+Disc Headings	Disc Headings	Capçaleres de disc
+24-Hour	24-Hour	24 hores
+Auto Reconnect	Auto Reconnect	Reconnexió automàtica
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow tornarà a fer les portades la pròxima vegada
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Apaga i encén Bluetooth per a aplicar-ho
+Folder Root: %s	Folder Root: %s	Carpeta arrel: %s
+Folder Root: Card	Folder Root: Card	Carpeta arrel: Targeta
+Library & Folders	Library & Folders	Biblioteca i carpetes
+Home: Split	Home: Split	Inici: Dividit
+Home: Full	Home: Full	Inici: Complet
+Home: Carousel	Home: Carousel	Inici: Carrusel
+Battery: Icon	Battery: Icon	Bateria: Icona
+Battery: Percent	Battery: Percent	Bateria: Percentatge
+Battery: Icon + Percent	Battery: Icon + Percent	Bateria: Icona + percentatge
+Battery: Percent Inside	Battery: Percent Inside	Bateria: Percentatge dins
+Light Mode: Off	Light Mode: Off	Mode clar: Desactivat
+Light Mode: On	Light Mode: On	Mode clar: Activat
+Light Mode: Auto	Light Mode: Auto	Mode clar: Auto
+Accent: Card Theme	Accent: Card Theme	Accent: Tema de la targeta
+Battery: Card Theme	Battery: Card Theme	Bateria: Tema de la targeta
+Light Mode: Card Theme	Light Mode: Card Theme	Mode clar: Tema de la targeta
+Accent: %s	Accent: %s	Accent: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Drecera: Cap
+Shortcut: %s	Shortcut: %s	Drecera: %s
+Rounded Corners	Rounded Corners	Cantonades arredonides
+Smart Awake	Smart Awake	Pantalla activa
+Centred Now Playing	Centred Now Playing	Reproduint centrat
+Click With Headphones	Click With Headphones	Clic amb auriculars
+Single Press Scrub	Single Press Scrub	Avançar amb una pulsació
+Time in Title	Time in Title	Hora en el títol
+Set by the card theme	Set by the card theme	Definit pel tema de la targeta
+Restart to apply?	Restart to apply?	Reiniciar per a aplicar-ho?
+Restart	Restart	Reinicia
+Controls	Controls	Controls
+Theme	Theme	Tema
+Hide	Hide	Amaga
+Shortcut	Shortcut	Drecera
+Startup Screen	Startup Screen	Pantalla d'arrancada
+Boot to: %s	Boot to: %s	Arrancar en: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Arrancar en: Q2 Pod
+Could not save boot choice	Could not save boot choice	No s'ha pogut guardar l'opció d'arrancada
+Tips	Tips	Consells
+Spotify Cache: %s	Spotify Cache: %s	Memòria cau de Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Memòria cau de Tidal: %s
+Erasing…	Erasing…	Esborrant…
+Press again to erase login and cache	Press again to erase login and cache	Prem una altra vegada per a esborrar l'accés i la caché
+Erase Spotify Data	Erase Spotify Data	Esborra les dades de Spotify
+Could not save setting	Could not save setting	No s'ha pogut guardar el valor
+Streaming stopped	Streaming stopped	Streaming detingut
+Stop Streaming Services	Stop Streaming Services	Atura els servicis de streaming
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Gràcies a Shanling, a l'equip de programari de Shanling i a Frankie, pel Q2 i pel firmware i la base sobre la qual es construïx Q2 Pod.
+Code	Code	Codi
+Apps and games	Apps and games	Apps i jocs
+Credits	Credits	Crèdits
+CFW. Version	CFW. Version	Versió CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Barres de píndola i mosaics arredonits
+Full-width bars in the accent colour	Full-width bars in the accent colour	Barres a tota l'amplària amb el color d'accent
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Estil iPod: barra brillant, files menudes
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic amb Configuració ràpida i avisos plans
+Hold Play/Pause	Hold Play/Pause	Mantín premut Reproducció/Pausa
+Options for a song, album or playlist.	Options for a song, album or playlist.	Opcions d'una cançó, un àlbum o una llista.
+Hold Return	Hold Return	Mantín premut Arrere
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Obri Reproduint. Repetix-ho per a tornar.
+Hold the heart	Hold the heart	Mantín premut el cor
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	En Reproduint: valora la cançó, de 0 a 5 cors.
+Pull the Library list down	Pull the Library list down	Arrossega cap avall la Biblioteca
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Busca. En els temes Classic, selecciona Busca.
+Swipe down from the top	Swipe down from the top	Llisca cap avall des de dalt
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Configuració ràpida. Mantín-hi Reproducció/Pausa: volum.
+Push Centre two times	Push Centre two times	Prem Centre dues vegades
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Apaga la pantalla. En Reproduint, prem una vegada.
+Controls → Volume Guard	Controls → Volume Guard	Controls → Protecció de volum
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Activa-la: un frec en la butxaca no canvia el volum.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Toca el cadenat en Configuració ràpida
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Pantalla apagada: bloqueja botons, volum o ambdós.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Controls → Despertar: Pulsació doble
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Un colp en la butxaca no encén la pantalla.
+Hold Next or Previous	Hold Next or Previous	Mantín premut Següent o Anterior
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Pantalla apagada: avança o recula en la cançó.
+Connecting…	Connecting…	Connectant…
+More Languages…	More Languages…	Més idiomes…
+Continue	Continue	Continua
+Welcome to Q2 Pod	Welcome to Q2 Pod	Et donem la benvinguda a Q2 Pod
+Get Started	Get Started	Comença
+Skip	Skip	Omet
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cal Wi-Fi per a descarregar més idiomes
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Tria Wi-Fi, connecta't a una xarxa i prem Arrere
 Sleep Timer: %d min	Sleep Timer: %d min	Temporitzador d'apagat: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Temporitzador d'apagat: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Connectant al Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Connecta't primer al Wi-Fi
+Nothing playing	Nothing playing	Res en reproducció
 Waiting for Spotify	Waiting for Spotify	Esperant Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify no està en la targeta
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Consulta la guia de Q2 Pod per a afegir-lo
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Torna arrere i prova-ho de nou
 Starting playback	Starting playback	Iniciant la reproducció
 Update Spotify on the card	Update Spotify on the card	Actualitza Spotify en la targeta
 See the Q2 Pod guide	See the Q2 Pod guide	Consulta la guia de Q2 Pod
-Nothing playing	Nothing playing	Res en reproducció
 Choose music in Spotify	Choose music in Spotify	Tria música en Spotify
 Liked Songs	Liked Songs	Cançons que t'agraden
 Queue	Queue	Cua
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	No hi ha prou espai per a l'animació d'arrancada
 Preparing startup animation	Preparing startup animation	Preparant l'animació d'arrancada
 Default	Default	Estàndard
+Stopped	Stopped	Detingut
+Can't play: %s	Can't play: %s	No es pot reproduir: %s
+Can't play this station	Can't play this station	No es pot reproduir esta emissora
+EQ	EQ	EQ
+Update Library	Update Library	Actualitza la biblioteca
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	El límit de càrrega no s'aplica mentre la Q2 està apagada.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Activar l'apagat automàtic?
+Accept	Accept	Accepta
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	El mode d'espera pot deixar la Q2 sense resposta.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Millor usa l'apagat automàtic. Activar el mode d'espera?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Accepta
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	El logo d'arrancada ha de ser un JPEG de 320x375
 Could not save boot logo	Could not save boot logo	No s'ha pogut guardar el logo d'arrancada
 Accent: Graphite	Accent: Graphite	Accent: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Accent: Pruna
 Accent: Ivory	Accent: Ivory	Accent: Ivori
 Accent: Green	Accent: Green	Accent: Verd
 Accent: Pink	Accent: Pink	Accent: Rosa
-Favorites	Favorites	Favorits
 Rated Albums	Rated Albums	Àlbums valorats
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Audiollibres
@@ -1206,8 +1158,6 @@ None	None	Cap
 Rated Artists	Rated Artists	Artistes valorats
 %s is not on the card	%s is not on the card	%s no està en la targeta
 Card Theme	Card Theme	Tema de la targeta
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox no pot iniciar-se des de la targeta
-Groovebox is not on the card	Groovebox is not on the card	Groovebox no està en la targeta
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Primer reprodueix un àlbum o llista de Tidal
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Descarregant %u de %u. Prem per a detindre
 Download Playing Songs	Download Playing Songs	Descarrega les cançons en reproducció
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Biblioteca en Inici
 Row Preview	Row Preview	Vista prèvia de files
 Row Art	Row Art	Portades en files
 Classic Blue	Classic Blue	Blau clàssic
+msg_actionnotsupport	Non-local songs,not currently supported	No s'admeten cançons no locals
+msg_lowarn	Line Out sets max volume,continue?	L'eixida de línia fixa el volum al màxim. Continuar?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Emmagatzematge ple. No s'han pogut afegir algunes cançons.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	La reproducció està desactivada sense auriculars. Connecta uns auriculars.
+playset_noplay	Require Output (Beta)	Exigix eixida (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitari
+Snake	Snake	Snake
+Paused	Paused	En pausa
+Quit	Quit	Ix
+New best!	New best!	Nou rècord!
+Game over	Game over	Fi del joc
+Centre: play again	Centre: play again	Centre: torna a jugar
+Play/Pause: resume	Play/Pause: resume	Reproducció/Pausa: reprén
+New game?	New game?	Partida nova?
+Centre: yes   Return: no	Centre: yes   Return: no	Centre: sí   Arrere: no
+Solved!	Solved!	Resolt!
+Play/Pause: new game	Play/Pause: new game	Reproducció/Pausa: partida nova
+Score	Score	Punts
+Best	Best	Rècord
+Level	Level	Nivell
+You win!	You win!	Has guanyat!
+Internet Radio	Internet Radio	Ràdio per Internet
+Resume on Connect: Off	Resume on Connect: Off	Reprén en connectar: Desactivat
+Resume on Connect: On	Resume on Connect: On	Reprén en connectar: Activat
+Volume Guard: Off	Volume Guard: Off	Protecció de volum: Desactivada
+Volume Guard: On	Volume Guard: On	Protecció de volum: Activada
+Classic Slider	Classic Slider	Lliscador clàssic
+Shine	Shine	Reflex
+Boot to: Rockbox	Boot to: Rockbox	Arrancar en: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox no està en la targeta
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	S'inicia en encendre. Prem una altra vegada per a instal·lar
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox està llest. Busca'l a Inici
+No photos	No photos	No hi ha fotos
+All Photos	All Photos	Totes les fotos
+Photos	Photos	Fotos
+Can't open this photo	Can't open this photo	No es pot obrir esta foto
+%d of %d  %s	%d of %d  %s	%d de %d  %s
+Could not save Favourites	Could not save Favourites	No s'han pogut guardar els favorits
+Added to Favourites	Added to Favourites	Afegit a favorits
+Removed from Favourites	Removed from Favourites	Eliminat de favorits
+Search stations	Search stations	Busca emissores
+Featured	Featured	Destacades
+Top Stations	Top Stations	Emissores populars
+By Country	By Country	Per país
+By Genre	By Genre	Per gènere
+Countries	Countries	Països
+Directory unavailable	Directory unavailable	Directori no disponible
+No Wi-Fi	No Wi-Fi	Sense Wi-Fi
+No stations	No stations	No hi ha emissores
+No favourites	No favourites	No hi ha favorits
+Favorites	Favorites	Favorits
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox no pot iniciar-se des de la targeta
+Groovebox is not on the card	Groovebox is not on the card	Groovebox no està en la targeta

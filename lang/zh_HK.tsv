@@ -114,7 +114,6 @@ memplay_location	Location	位置
 memplay_off	Off	關閉
 memplay_track	Track	曲目
 msg_actionnotsupport	Non-local songs, not currently supported	非本地歌曲，不支持此操作
-msg_actionnotsupport	Non-local songs,not currently supported	非本地歌曲，不支持此操作
 msg_actionscan	Scan music?	是否掃描音樂？
 msg_add_task	Please enter the URL of the file you want to download	請輸入要下載的文件網址
 msg_addfailed	Adding Failed	添加失敗
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	所有設置已初始�
 msg_latestfw	Latest Fw. Installed	已是最新固件
 msg_linkerror	WiFi Connection Error	Wi-Fi 連接失敗
 msg_lowarn	Line Out sets max volume, continue?	Line Out 輸出將設為最大音量，是否繼續？
-msg_lowarn	Line Out sets max volume,continue?	Line Out 輸出將設為最大音量，是否繼續？
 msg_lowpower	Low Battery	電量過低
 msg_namenull	The name can't be empty	名稱不能為空
 msg_netnameerr	Network Must Be Named	網絡名稱不能為空
 msg_no	Cancel	取消
 msg_no_storage	Storage is full. Some songs couldn't be added.	存儲空間不足，部分歌曲未能添加
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	未插耳機時禁止播放，請插入耳機
-msg_no_storage	Storage is full.Some songs couldn't be added.	存儲空間不足，部分歌曲未能添加
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	未插耳機時禁止播放，請插入耳機
 msg_nosongs	No songs in this folder	此文件夾中沒有歌曲
 msg_notalbuminfo	This file has no Album data	此歌曲沒有專輯信息
 msg_notfile	File Not Found	找不到文件
@@ -262,7 +258,6 @@ playset_gain	Gain	增益
 playset_gapless	Gapless	無縫播放
 playset_maxvol	Max Volume	音量限制
 playset_memplay	Memory Playback	記憶播放
-playset_noplay	Require Output (Beta)	需接輸出設備 (Beta)
 playset_noplay	Require Output	需接輸出設備
 playset_playmode	Play Mode	播放模式
 playset_replaygain	ReplayGain	回放增益
@@ -411,6 +406,7 @@ Cancel	Cancel	取消
 %s isn't running	%s isn't running	%s 未運行
 %s didn't answer	%s didn't answer	%s 沒有回應
 Too long	Too long	太長
+Search is too long	Search is too long	搜索內容過長
 %s stopped	%s stopped	%s 已停止
 %s isn't on the card	%s isn't on the card	%s 不在存儲卡中
 Apps	Apps	應用
@@ -430,27 +426,11 @@ PIN	PIN	PIN 碼
 Couldn't import %s	Couldn't import %s	無法導入 %s
 Playlists updated	Playlists updated	歌單已更新
 No memory card	No memory card	沒有存儲卡
-Games	Games	遊戲
-No games	No games	沒有遊戲
-%d update	%d update	%d 個更新
-%d updates	%d updates	%d 個更新
 INSTALL	INSTALL	安裝
 UPDATE	UPDATE	更新
 INSTALLED	INSTALLED	已安裝
 AM	AM	上午
 PM	PM	下午
-Jan	Jan	1月
-Feb	Feb	2月
-Mar	Mar	3月
-Apr	Apr	4月
-May	May	5月
-Jun	Jun	6月
-Jul	Jul	7月
-Aug	Aug	8月
-Sep	Sep	9月
-Oct	Oct	10月
-Nov	Nov	11月
-Dec	Dec	12月
 The card is in use over USB	The card is in use over USB	存儲卡正被 USB 使用
 Storage unavailable	Storage unavailable	存儲空間無法使用
 The card is full	The card is full	存儲卡已滿
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	已�
 Card theme file can't be used	Card theme file can't be used	無法使用存儲卡主題文件
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	已儲存存儲卡主題，重啟以套用
 Could not save card theme	Could not save card theme	無法儲存存儲卡主題
+Chapter %d	Chapter %d	第 %d 章
+Chapters	Chapters	章節
+Could not read chapters	Could not read chapters	無法讀取章節
+No embedded chapters	No embedded chapters	沒有內嵌章節
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	太長，Q2 無法讀取章節
+Loading chapters…	Loading chapters…	正在載入章節…
 Done	Done	完成
 space	space	空格
 New Playlist	New Playlist	新建歌單
@@ -481,6 +467,18 @@ Connected	Connected	已連接
 Eject before disconnecting	Eject before disconnecting	斷開前請先彈出
 %d:%02d AM	%d:%02d AM	上午 %d:%02d
 %d:%02d PM	%d:%02d PM	下午 %d:%02d
+Jan	Jan	1月
+Feb	Feb	2月
+Mar	Mar	3月
+Apr	Apr	4月
+May	May	5月
+Jun	Jun	6月
+Jul	Jul	7月
+Aug	Aug	8月
+Sep	Sep	9月
+Oct	Oct	10月
+Nov	Nov	11月
+Dec	Dec	12月
 Save	Save	儲存
 Sort: Album	Sort: Album	排序: 專輯
 Sort: Artist	Sort: Artist	排序: 歌手
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	排序: 年份
 %u song	%u song	%u 首歌曲
 %u songs	%u songs	%u 首歌曲
 Also Appears On…	Also Appears On…	其他參與專輯…
+Favourites	Favourites	我的最愛
 All albums	All albums	所有專輯
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	正在準備封面… %d/%d
 Update Library first	Update Library first	請先更新曲庫
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	續播歌曲: 關閉
 Night Shift: %dK	Night Shift: %dK	夜覽: %dK
 Night Shift: Auto	Night Shift: Auto	夜覽: 自動
 Night Shift: Off	Night Shift: Off	夜覽: 關閉
-Mono Audio	Mono Audio	單聲道音頻
 Swap L/R	Swap L/R	左右互換
+Mono Audio	Mono Audio	單聲道音頻
 Crossfade needs Gapless	Crossfade needs Gapless	淡入淡出需要無縫播放
 Auto	Auto	自動
 Night Shift	Night Shift	夜覽
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	轉盤靈敏度
 Crossfade	Crossfade	淡入淡出
 Disc %d	Disc %d	光碟 %d
 Measuring song lengths…	Measuring song lengths…	正在測量歌曲長度…
-Sudoku	Sudoku	數獨
-Solitaire	Solitaire	紙牌接龍
-Snake	Snake	貪食蛇
-Paused	Paused	已暫停
-Continue	Continue	繼續
-Welcome to Q2 Pod	Welcome to Q2 Pod	歡迎使用 Q2 Pod
-Get Started	Get Started	開始使用
-Skip	Skip	略過
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	下載更多語言需要連接 Wi-Fi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	選擇 Wi-Fi，連接網絡後按返回
-Tips	Tips	提示
-Quit	Quit	退出
-New best!	New best!	新紀錄！
-Game over	Game over	遊戲結束
-Centre: play again	Centre: play again	中鍵: 再玩一次
-Play/Pause: resume	Play/Pause: resume	播放/暫停: 繼續
-New game?	New game?	新遊戲？
-Centre: yes   Return: no	Centre: yes   Return: no	中鍵: 是   返回: 否
-Solved!	Solved!	已完成！
-Play/Pause: new game	Play/Pause: new game	播放/暫停: 新遊戲
-Score	Score	分數
-Best	Best	最高
-Level	Level	等級
-Centre	Centre	中鍵
-You win!	You win!	你贏了！
+Games	Games	遊戲
+No games	No games	沒有遊戲
 Shuffle	Shuffle	隨機播放
 Era	Era	年代
 Ratings	Ratings	評分
@@ -559,10 +535,7 @@ Long Songs	Long Songs	長歌曲
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	上傳 Scrobble 記錄
 Tidal Downloads	Tidal Downloads	Tidal 下載
-Internet Radio	Internet Radio	網絡電台
 Configuration	Configuration	流媒體設置
-Restart to apply?	Restart to apply?	是否重啟以套用？
-Restart	Restart	重啟
 Couldn't copy the language	Couldn't copy the language	無法複製語言
 Could not save to this card	Could not save to this card	無法儲存到此存儲卡
 This code is no longer valid	This code is no longer valid	此二維碼已失效
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	尚無標有年份的專輯
 No songs over 10 minutes	No songs over 10 minutes	沒有超過 10 分鐘的歌曲
 Measuring songs… %d/%d	Measuring songs… %d/%d	正在測量歌曲… %d/%d
 Measuring songs…	Measuring songs…	正在測量歌曲…
+No albums	No albums	沒有專輯
+No artists	No artists	沒有歌手
+No composers	No composers	沒有作曲者
+No genres	No genres	沒有風格
+No %s folder on the card	No %s folder on the card	存儲卡中沒有 %s 文件夾
 Full scan	Full scan	完整掃描
 Sunday	Sunday	星期日
 Monday	Monday	星期一
@@ -619,183 +597,9 @@ MD	MD	MD
 slide to unlock	slide to unlock	滑動來解鎖
 Release to search	Release to search	放開即可搜索
 Pull to search	Pull to search	下拉搜索
-Shut Down	Shut Down	關機
-Sleep Timer	Sleep Timer	睡眠定時
-Lock Screen	Lock Screen	鎖屏
-Accent	Accent	強調色
-Everything	Everything	全部
-Buttons only	Buttons only	僅按鍵
-Volume only	Volume only	僅音量
-Wake: Single Press	Wake: Single Press	喚醒: 單按
-Wake: Double Press	Wake: Double Press	喚醒: 雙按
-Artist View: Grid	Artist View: Grid	歌手視圖: 網格
-Artist View: Cover Flow	Artist View: Cover Flow	歌手視圖: Cover Flow
-Artist View: List	Artist View: List	歌手視圖: 列表
-Year Order: Newest First	Year Order: Newest First	年份排序: 最新優先
-Year Order: Oldest First	Year Order: Oldest First	年份排序: 最舊優先
-Artists: Artist	Artists: Artist	歌手列表: 歌手
-Artists: Album Artist	Artists: Album Artist	歌手列表: 專輯歌手
-Resume on Connect: Off	Resume on Connect: Off	連接時續播: 關閉
-Resume on Connect: On	Resume on Connect: On	連接時續播: 開啟
-Clock: Standard	Clock: Standard	時鐘: 標準
-Clock: Large	Clock: Large	時鐘: 大
-Artist Album Order: Year	Artist Album Order: Year	歌手專輯排序: 年份
-Artist Album Order: A–Z	Artist Album Order: A–Z	歌手專輯排序: A-Z
-Volume Guard: Off	Volume Guard: Off	音量保護: 關閉
-Volume Guard: On	Volume Guard: On	音量保護: 開啟
-Hold Return: Recent	Hold Return: Recent	長按返回: 最近播放
-Hold Return: Home	Hold Return: Home	長按返回: 主頁
-Standby Limit: Off	Standby Limit: Off	待機限時: 關閉
-Standby Limit: %u h	Standby Limit: %u h	待機限時: %u 小時
-Refresh Cover Flow	Refresh Cover Flow	刷新 Cover Flow
-Playlist View: List	Playlist View: List	歌單視圖: 列表
-Playlist View: Cover Flow	Playlist View: Cover Flow	歌單視圖: Cover Flow
-Update Notifications: Off	Update Notifications: Off	更新通知: 關閉
-Update Notifications: On	Update Notifications: On	更新通知: 開啟
-Album View: List	Album View: List	專輯視圖: 列表
-Album View: Grid	Album View: Grid	專輯視圖: 網格
-Charge Limit (%u%%)	Charge Limit (%u%%)	充電上限 (%u%%)
-Resume on Connect	Resume on Connect	連接時續播
-Volume Guard	Volume Guard	音量保護
-Control Device Volume	Control Device Volume	控制設備音量
-Key Tone	Key Tone	按鍵音
-In-Vehicle Mode	In-Vehicle Mode	車載模式
-Smart Wi-Fi	Smart Wi-Fi	智能 Wi-Fi
-Enlarged Album Art	Enlarged Album Art	放大專輯封面
-Folder Album Cover	Folder Album Cover	文件夾專輯封面
-Fast Navigation	Fast Navigation	快速導航
-Scan Song Durations	Scan Song Durations	掃描歌曲時長
-Position Bar	Position Bar	位置條
-Hide Streaming	Hide Streaming	隱藏流媒體
-Hide Folder	Hide Folder	隱藏文件夾
-Hide Apps	Hide Apps	隱藏應用
-Hide Games	Hide Games	隱藏遊戲
-Hide App Store	Hide App Store	隱藏 App Store
-Hide Hi-Res	Hide Hi-Res	隱藏高解析度
-Receive Audio	Receive Audio	接收音頻
-Log Failed Artwork	Log Failed Artwork	記錄生成失敗的封面
-Hide Duplicate Albums	Hide Duplicate Albums	隱藏重複專輯
-Hide Duplicate Songs	Hide Duplicate Songs	隱藏重複歌曲
-Show Sample Rate	Show Sample Rate	顯示採樣率
-Crossfeed: Off	Crossfeed: Off	交叉饋送: 關閉
-Crossfeed: Low	Crossfeed: Low	交叉饋送: 低
-Crossfeed: Medium	Crossfeed: Medium	交叉饋送: 中
-Crossfeed: High	Crossfeed: High	交叉饋送: 高
-Split Artists	Split Artists	拆分歌手
-Split Genres	Split Genres	拆分風格
-Album Skip	Album Skip	自動跳下一張專輯
-Disc Headings	Disc Headings	光碟標題
-24-Hour	24-Hour	24 小時制
-Auto Reconnect	Auto Reconnect	自動重新連接
-Layout: Default	Layout: Default	佈局: 標準
-Layout: At a Glance	Layout: At a Glance	佈局: 概覽
-Background: Cover Colour	Background: Cover Colour	背景: 封面顏色
-Background: Plain	Background: Plain	背景: 普通
-Background: Blurred Cover	Background: Blurred Cover	背景: 模糊封面
-Slider: Flat	Slider: Flat	滑桿: 扁平
-Slider: Classic	Slider: Classic	滑桿: 經典
-Slider: Off	Slider: Off	滑桿: 關閉
-Classic Slider	Classic Slider	經典滑桿
-Shine	Shine	流光
-Return Unlocks	Return Unlocks	返回鍵解鎖
-Wheel Unlocks	Wheel Unlocks	轉盤解鎖
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow 下次將重建封面
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	請關閉再開啟藍牙以套用
-Folder Root: %s	Folder Root: %s	文件夾根目錄: %s
-Folder Root: Card	Folder Root: Card	文件夾根目錄: 存儲卡
-Library & Folders	Library & Folders	曲庫與文件夾
-Press Centre to Change Mode	Press Centre to Change Mode	按中鍵切換模式
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	按中鍵開啟或關閉
-Press Centre When Finished	Press Centre When Finished	完成後按中鍵
+Delete	Delete	刪除
 OK to Disconnect	OK to Disconnect	確定以斷開
-Now Playing	Now Playing	正在播放
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	更新曲庫
-Balance	Balance	平衡
-Home: Split	Home: Split	主頁: 分屏
-Home: Full	Home: Full	主頁: 全屏
-Home: Carousel	Home: Carousel	主頁: 輪播
-Battery: Icon	Battery: Icon	電池: 圖標
-Battery: Percent	Battery: Percent	電池: 百分比
-Battery: Icon + Percent	Battery: Icon + Percent	電池: 圖標 + 百分比
-Battery: Percent Inside	Battery: Percent Inside	電池: 百分比置內
-Light Mode: Off	Light Mode: Off	淺色模式: 關閉
-Light Mode: On	Light Mode: On	淺色模式: 開啟
-Light Mode: Auto	Light Mode: Auto	淺色模式: 自動
-Accent: Card Theme	Accent: Card Theme	強調色: 存儲卡主題
-Battery: Card Theme	Battery: Card Theme	電池: 存儲卡主題
-Light Mode: Card Theme	Light Mode: Card Theme	淺色模式: 存儲卡主題
-Accent: %s	Accent: %s	強調色: %s
-Theme: %s	Theme: %s	主題: %s
-Shortcut: None	Shortcut: None	快捷鍵: 無
-Shortcut: %s	Shortcut: %s	快捷鍵: %s
-Rounded Corners	Rounded Corners	圓角
-Smart Awake	Smart Awake	智能常亮
-Centred Now Playing	Centred Now Playing	居中播放頁
-Click With Headphones	Click With Headphones	插耳機時按鍵音
-Single Press Scrub	Single Press Scrub	單按調整進度
-Time in Title	Time in Title	標題顯示時間
-Set by the card theme	Set by the card theme	由存儲卡主題設置
-Location	Location	位置
-Unknown	Unknown	未知
-Appearance	Appearance	外觀
-Controls	Controls	操作
-Theme	Theme	主題
-Hide	Hide	隱藏
-Shortcut	Shortcut	快捷鍵
-Startup Screen	Startup Screen	開機畫面
-Boot to: %s	Boot to: %s	預設啟動: %s
-Boot to: Rockbox	Boot to: Rockbox	預設啟動: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	預設啟動: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	存儲卡中沒有 Rockbox
-Could not save boot choice	Could not save boot choice	無法儲存開機選擇
-No albums	No albums	沒有專輯
-No artists	No artists	沒有歌手
-No composers	No composers	沒有作曲者
-No genres	No genres	沒有風格
-Chapter %d	Chapter %d	第 %d 章
-Chapters	Chapters	章節
-Could not read chapters	Could not read chapters	無法讀取章節
-No embedded chapters	No embedded chapters	沒有內嵌章節
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	太長，Q2 無法讀取章節
-Loading chapters…	Loading chapters…	正在載入章節…
-Spotify Cache: %s	Spotify Cache: %s	Spotify 緩存: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal 緩存: %s
-Erasing…	Erasing…	正在清除…
-Press again to erase login and cache	Press again to erase login and cache	再按一次以清除登錄與緩存
-Erase Spotify Data	Erase Spotify Data	清除 Spotify 數據
-Could not save setting	Could not save setting	無法儲存設置
-Streaming stopped	Streaming stopped	流媒體已停止
-Wait for the one in progress	Wait for the one in progress	請等待進行中的操作
-Stop Streaming Services	Stop Streaming Services	停止流媒體服務
-No %s folder on the card	No %s folder on the card	存儲卡中沒有 %s 文件夾
-CFW. Version	CFW. Version	自製固件版本
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	膠囊形選擇條和圓角方塊
-Full-width bars in the accent colour	Full-width bars in the accent colour	強調色的全寬選擇條
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 外觀: 光澤選擇條，行較小
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic 搭配扁平的快速設置和提示框
-Hold Play/Pause	Hold Play/Pause	長按播放/暫停
-Options for a song, album or playlist.	Options for a song, album or playlist.	歌曲、專輯或歌單的選項。
-Hold Return	Hold Return	長按返回
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	開啟正在播放頁。再次長按回到原頁。
-Hold the heart	Hold the heart	長按愛心
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	在正在播放頁為歌曲評分，0 至 5 顆心。
-Pull the Library list down	Pull the Library list down	下拉曲庫列表
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	搜索。在 Classic 主題中，選取「搜索」。
-Swipe down from the top	Swipe down from the top	從頂部向下滑
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	快速設置。在此長按播放/暫停可調音量。
-Push Centre two times	Push Centre two times	雙按中鍵
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	熄屏。在正在播放頁按一下即可。
-Controls → Volume Guard	Controls → Volume Guard	操作 → 音量保護
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	開啟後，口袋中誤觸也不會改變音量。
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	輕觸快速設置中的鎖頭
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	熄屏時鎖定按鍵、音量或兩者。
-Controls → Wake: Double Press	Controls → Wake: Double Press	操作 → 喚醒: 雙按
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	在口袋中誤碰按鍵也不會亮屏。
-Hold Next or Previous	Hold Next or Previous	長按「下一步」或「上一步」
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	熄屏時在歌曲中快進或快退。
-More Languages…	More Languages…	更多語言…
+Shut Down	Shut Down	關機
 Automatic Uploads	Automatic Uploads	自動上傳
 Update to %s	Update to %s	更新至 %s
 Latest firmware installed	Latest firmware installed	已是最新固件
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	請連接 Wi
 Checked just now	Checked just now	剛剛檢查過
 Checked %u min ago	Checked %u min ago	%u 分鐘前檢查
 Checked %u h ago	Checked %u h ago	%u 小時前檢查
+%d update	%d update	%d 個更新
+%d updates	%d updates	%d 個更新
 Waiting…	Waiting…	等待中…
 Press again to remove	Press again to remove	再按一次以移除
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	開機時啟動。再按一次以安裝
 %d app can be updated	%d app can be updated	%d 個應用可更新
 %d apps can be updated	%d apps can be updated	%d 個應用可更新
 All apps are up to date	All apps are up to date	所有應用已是最新版本
 The download is not a usable app	The download is not a usable app	下載內容不是可用的應用
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox 已就緒，可在主頁找到
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox 主題已就緒，可在 Rockbox 的主題設置中選用
+Appearance	Appearance	外觀
 %s is ready in %s	%s is ready in %s	%s 已就緒，可在 %s 中開啟
 %s is ready	%s is ready	%s 已就緒
 %s removed	%s removed	已移除 %s
 Spotify's login and cache erased	Spotify's login and cache erased	已清除 Spotify 的登錄與緩存
 Also installing %s, which %s needs	Also installing %s, which %s needs	同時安裝 %s，因為 %s 需要它
 Stopped checking for updates	Stopped checking for updates	已停止檢查更新
+Wait for the one in progress	Wait for the one in progress	請等待進行中的操作
 Install Rockbox first	Install Rockbox first	請先安裝 Rockbox
 Themes	Themes	主題
 Check for Updates	Check for Updates	檢查更新
 Update All	Update All	全部更新
+Location	Location	位置
+Unknown	Unknown	未知
 %d of %d	%d of %d	%d / %d
+Now Playing	Now Playing	正在播放
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	專輯歌詞
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB 沒有回應
 Cancelled	Cancelled	已取消
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	沒有可套用的變更
 Reset to defaults	Reset to defaults	重置為預設值
 Enabled	Enabled	已啟用
 EQ per Output	EQ per Output	按輸出設備設定 EQ
+Centre	Centre	中鍵
+Balance	Balance	平衡
 Preamp	Preamp	前級增益
 Presets	Presets	預設
 Band	Band	頻段
@@ -963,11 +775,6 @@ Low	Low	低頻
 Mid	Mid	中頻
 High	High	高頻
 Simple	Simple	簡易
-No photos	No photos	沒有照片
-All Photos	All Photos	所有照片
-Photos	Photos	照片
-Can't open this photo	Can't open this photo	無法打開此照片
-%d of %d  %s	%d of %d  %s	%d / %d  %s
 Could not save folder speed	Could not save folder speed	無法儲存文件夾速度
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	太長，無法在 Q2 上播放: 請分割成多個部分
 Press again to restart	Press again to restart	再按一次以重新開始
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	從歌單移除
 Search: %s	Search: %s	搜索: %s
 No songs match	No songs match	沒有符合的歌曲
 Search for more songs	Search for more songs	搜索更多歌曲
+Too many songs to add	Too many songs to add	要添加的歌曲太多
+Saved as %s	Saved as %s	已儲存為 %s
 Delete Playlist?	Delete Playlist?	刪除歌單？
-Delete	Delete	刪除
 Playlist deleted	Playlist deleted	歌單已刪除
 Could not delete playlist	Could not delete playlist	無法刪除歌單
 Delete Playlist	Delete Playlist	刪除歌單
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	選擇歌單…
 Import Playlists	Import Playlists	導入歌單
 Export	Export	導出
 No other group	No other group	沒有其他分組
-Too many songs to add	Too many songs to add	要添加的歌曲太多
-Saved as %s	Saved as %s	已儲存為 %s
+No songs yet	No songs yet	尚無歌曲
 Folder not found	Folder not found	找不到文件夾
 All Songs	All Songs	所有歌曲
 Songs in Album	Songs in Album	專輯內歌曲
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	下一個文件夾
 Previous Folder	Previous Folder	上一個文件夾
 Wheel: Volume	Wheel: Volume	轉盤: 音量
 Wheel: Brightness	Wheel: Brightness	轉盤: 亮度
-Could not save Favourites	Could not save Favourites	無法儲存我的最愛
-Added to Favourites	Added to Favourites	已添加到我的最愛
-Removed from Favourites	Removed from Favourites	已從我的最愛移除
-Stopped	Stopped	已停止
-Can't play: %s	Can't play: %s	無法播放: %s
-Can't play this station	Can't play this station	無法播放此電台
-Connecting…	Connecting…	正在連接…
-Search is too long	Search is too long	搜索內容過長
-Search stations	Search stations	搜索電台
-Favourites	Favourites	我的最愛
-Featured	Featured	精選
-Top Stations	Top Stations	熱門電台
-By Country	By Country	按國家/地區
-By Genre	By Genre	按風格
-Countries	Countries	國家/地區
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	正在連接 Wi-Fi…
-Directory unavailable	Directory unavailable	電台目錄無法使用
-No Wi-Fi	No Wi-Fi	沒有 Wi-Fi
-No stations	No stations	沒有電台
-No favourites	No favourites	沒有最愛
 Rating not saved	Rating not saved	評分未儲存
 Ratings are full	Ratings are full	評分已滿
 Favourite not sent to the app	Favourite not sent to the app	最愛未傳送給應用
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	最高評分
 Loved	Loved	喜愛
 All Rated	All Rated	全部已評分
 Disliked	Disliked	不喜歡
-No songs yet	No songs yet	尚無歌曲
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	在正在播放頁長按愛心以評分
 No rated albums yet	No rated albums yet	尚無已評分專輯
 No rated artists yet	No rated artists yet	尚無已評分歌手
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	無法更改 .scrobb
 Uploading scrobbles	Uploading scrobbles	正在上傳 Scrobble
 Already uploading	Already uploading	已在上傳中
 Upload failed	Upload failed	上傳失敗
+Press Centre to Change Mode	Press Centre to Change Mode	按中鍵切換模式
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	按中鍵開啟或關閉
+Press Centre When Finished	Press Centre When Finished	完成後按中鍵
+Sleep Timer	Sleep Timer	睡眠定時
+Lock Screen	Lock Screen	鎖屏
+Accent	Accent	強調色
+Everything	Everything	全部
+Buttons only	Buttons only	僅按鍵
+Volume only	Volume only	僅音量
+Charge Limit (%u%%)	Charge Limit (%u%%)	充電上限 (%u%%)
+Wake: Single Press	Wake: Single Press	喚醒: 單按
+Wake: Double Press	Wake: Double Press	喚醒: 雙按
+Artist View: Grid	Artist View: Grid	歌手視圖: 網格
+Artist View: Cover Flow	Artist View: Cover Flow	歌手視圖: Cover Flow
+Artist View: List	Artist View: List	歌手視圖: 列表
+Year Order: Newest First	Year Order: Newest First	年份排序: 最新優先
+Year Order: Oldest First	Year Order: Oldest First	年份排序: 最舊優先
+Artists: Artist	Artists: Artist	歌手列表: 歌手
+Artists: Album Artist	Artists: Album Artist	歌手列表: 專輯歌手
+Resume on Connect	Resume on Connect	連接時續播
+Clock: Standard	Clock: Standard	時鐘: 標準
+Clock: Large	Clock: Large	時鐘: 大
+Artist Album Order: Year	Artist Album Order: Year	歌手專輯排序: 年份
+Artist Album Order: A–Z	Artist Album Order: A–Z	歌手專輯排序: A-Z
+Volume Guard	Volume Guard	音量保護
+Hold Return: Recent	Hold Return: Recent	長按返回: 最近播放
+Hold Return: Home	Hold Return: Home	長按返回: 主頁
+Standby Limit: Off	Standby Limit: Off	待機限時: 關閉
+Standby Limit: %u h	Standby Limit: %u h	待機限時: %u 小時
+Control Device Volume	Control Device Volume	控制設備音量
+Refresh Cover Flow	Refresh Cover Flow	刷新 Cover Flow
+Key Tone	Key Tone	按鍵音
+In-Vehicle Mode	In-Vehicle Mode	車載模式
+Smart Wi-Fi	Smart Wi-Fi	智能 Wi-Fi
+Enlarged Album Art	Enlarged Album Art	放大專輯封面
+Folder Album Cover	Folder Album Cover	文件夾專輯封面
+Fast Navigation	Fast Navigation	快速導航
+Playlist View: List	Playlist View: List	歌單視圖: 列表
+Playlist View: Cover Flow	Playlist View: Cover Flow	歌單視圖: Cover Flow
+Scan Song Durations	Scan Song Durations	掃描歌曲時長
+Position Bar	Position Bar	位置條
+Hide Streaming	Hide Streaming	隱藏流媒體
+Hide Folder	Hide Folder	隱藏文件夾
+Update Notifications: Off	Update Notifications: Off	更新通知: 關閉
+Update Notifications: On	Update Notifications: On	更新通知: 開啟
+Album View: List	Album View: List	專輯視圖: 列表
+Album View: Grid	Album View: Grid	專輯視圖: 網格
+Hide Apps	Hide Apps	隱藏應用
+Hide Games	Hide Games	隱藏遊戲
+Hide App Store	Hide App Store	隱藏 App Store
+Hide Hi-Res	Hide Hi-Res	隱藏高解析度
+Receive Audio	Receive Audio	接收音頻
+Log Failed Artwork	Log Failed Artwork	記錄生成失敗的封面
+Hide Duplicate Albums	Hide Duplicate Albums	隱藏重複專輯
+Hide Duplicate Songs	Hide Duplicate Songs	隱藏重複歌曲
+Layout: Default	Layout: Default	佈局: 標準
+Layout: At a Glance	Layout: At a Glance	佈局: 概覽
+Background: Cover Colour	Background: Cover Colour	背景: 封面顏色
+Background: Plain	Background: Plain	背景: 普通
+Background: Blurred Cover	Background: Blurred Cover	背景: 模糊封面
+Slider: Flat	Slider: Flat	滑桿: 扁平
+Slider: Classic	Slider: Classic	滑桿: 經典
+Slider: Off	Slider: Off	滑桿: 關閉
+Return Unlocks	Return Unlocks	返回鍵解鎖
+Wheel Unlocks	Wheel Unlocks	轉盤解鎖
+Show Sample Rate	Show Sample Rate	顯示採樣率
+Crossfeed: Off	Crossfeed: Off	交叉饋送: 關閉
+Crossfeed: Low	Crossfeed: Low	交叉饋送: 低
+Crossfeed: Medium	Crossfeed: Medium	交叉饋送: 中
+Crossfeed: High	Crossfeed: High	交叉饋送: 高
+Split Artists	Split Artists	拆分歌手
+Split Genres	Split Genres	拆分風格
+Album Skip	Album Skip	自動跳下一張專輯
+Disc Headings	Disc Headings	光碟標題
+24-Hour	24-Hour	24 小時制
+Auto Reconnect	Auto Reconnect	自動重新連接
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow 下次將重建封面
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	請關閉再開啟藍牙以套用
+Folder Root: %s	Folder Root: %s	文件夾根目錄: %s
+Folder Root: Card	Folder Root: Card	文件夾根目錄: 存儲卡
+Library & Folders	Library & Folders	曲庫與文件夾
+Home: Split	Home: Split	主頁: 分屏
+Home: Full	Home: Full	主頁: 全屏
+Home: Carousel	Home: Carousel	主頁: 輪播
+Battery: Icon	Battery: Icon	電池: 圖標
+Battery: Percent	Battery: Percent	電池: 百分比
+Battery: Icon + Percent	Battery: Icon + Percent	電池: 圖標 + 百分比
+Battery: Percent Inside	Battery: Percent Inside	電池: 百分比置內
+Light Mode: Off	Light Mode: Off	淺色模式: 關閉
+Light Mode: On	Light Mode: On	淺色模式: 開啟
+Light Mode: Auto	Light Mode: Auto	淺色模式: 自動
+Accent: Card Theme	Accent: Card Theme	強調色: 存儲卡主題
+Battery: Card Theme	Battery: Card Theme	電池: 存儲卡主題
+Light Mode: Card Theme	Light Mode: Card Theme	淺色模式: 存儲卡主題
+Accent: %s	Accent: %s	強調色: %s
+Theme: %s	Theme: %s	主題: %s
+Shortcut: None	Shortcut: None	快捷鍵: 無
+Shortcut: %s	Shortcut: %s	快捷鍵: %s
+Rounded Corners	Rounded Corners	圓角
+Smart Awake	Smart Awake	智能常亮
+Centred Now Playing	Centred Now Playing	居中播放頁
+Click With Headphones	Click With Headphones	插耳機時按鍵音
+Single Press Scrub	Single Press Scrub	單按調整進度
+Time in Title	Time in Title	標題顯示時間
+Set by the card theme	Set by the card theme	由存儲卡主題設置
+Restart to apply?	Restart to apply?	是否重啟以套用？
+Restart	Restart	重啟
+Controls	Controls	操作
+Theme	Theme	主題
+Hide	Hide	隱藏
+Shortcut	Shortcut	快捷鍵
+Startup Screen	Startup Screen	開機畫面
+Boot to: %s	Boot to: %s	預設啟動: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	預設啟動: Q2 Pod
+Could not save boot choice	Could not save boot choice	無法儲存開機選擇
+Tips	Tips	提示
+Spotify Cache: %s	Spotify Cache: %s	Spotify 緩存: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal 緩存: %s
+Erasing…	Erasing…	正在清除…
+Press again to erase login and cache	Press again to erase login and cache	再按一次以清除登錄與緩存
+Erase Spotify Data	Erase Spotify Data	清除 Spotify 數據
+Could not save setting	Could not save setting	無法儲存設置
+Streaming stopped	Streaming stopped	流媒體已停止
+Stop Streaming Services	Stop Streaming Services	停止流媒體服務
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	感謝 Shanling、Shanling 的技術團隊和 Frankie 製作了 Q2，還有 Q2 Pod 所運行的固件和系統。
+Code	Code	代碼
+Apps and games	Apps and games	應用和遊戲
+Credits	Credits	製作名單
+CFW. Version	CFW. Version	自製固件版本
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	膠囊形選擇條和圓角方塊
+Full-width bars in the accent colour	Full-width bars in the accent colour	強調色的全寬選擇條
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod 外觀: 光澤選擇條，行較小
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic 搭配扁平的快速設置和提示框
+Hold Play/Pause	Hold Play/Pause	長按播放/暫停
+Options for a song, album or playlist.	Options for a song, album or playlist.	歌曲、專輯或歌單的選項。
+Hold Return	Hold Return	長按返回
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	開啟正在播放頁。再次長按回到原頁。
+Hold the heart	Hold the heart	長按愛心
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	在正在播放頁為歌曲評分，0 至 5 顆心。
+Pull the Library list down	Pull the Library list down	下拉曲庫列表
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	搜索。在 Classic 主題中，選取「搜索」。
+Swipe down from the top	Swipe down from the top	從頂部向下滑
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	快速設置。在此長按播放/暫停可調音量。
+Push Centre two times	Push Centre two times	雙按中鍵
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	熄屏。在正在播放頁按一下即可。
+Controls → Volume Guard	Controls → Volume Guard	操作 → 音量保護
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	開啟後，口袋中誤觸也不會改變音量。
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	輕觸快速設置中的鎖頭
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	熄屏: 鎖定按鍵、音量或兩者。
+Controls → Wake: Double Press	Controls → Wake: Double Press	操作 → 喚醒: 雙按
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	在口袋中誤碰按鍵也不會亮屏。
+Hold Next or Previous	Hold Next or Previous	長按「下一步」或「上一步」
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	熄屏: 在歌曲中快進或快退。
+Connecting…	Connecting…	正在連接…
+More Languages…	More Languages…	更多語言…
+Continue	Continue	繼續
+Welcome to Q2 Pod	Welcome to Q2 Pod	歡迎使用 Q2 Pod
+Get Started	Get Started	開始使用
+Skip	Skip	略過
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	下載更多語言需要連接 Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	選擇 Wi-Fi，連接網絡後按返回
 Sleep Timer: %d min	Sleep Timer: %d min	睡眠定時: %d 分鐘
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	睡眠定時: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	正在連接 Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	請先連接 Wi-Fi
+Nothing playing	Nothing playing	沒有播放內容
 Waiting for Spotify	Waiting for Spotify	等待 Spotify
 Spotify isn't on the card	Spotify isn't on the card	存儲卡中沒有 Spotify
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	請參閱 Q2 Pod 指南了解如何添加
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	請返回重試
 Starting playback	Starting playback	正在開始播放
 Update Spotify on the card	Update Spotify on the card	請更新存儲卡上的 Spotify
 See the Q2 Pod guide	See the Q2 Pod guide	請參閱 Q2 Pod 指南
-Nothing playing	Nothing playing	沒有播放內容
 Choose music in Spotify	Choose music in Spotify	請在 Spotify 中選擇音樂
 Liked Songs	Liked Songs	已按讚的歌曲
 Queue	Queue	播放列表
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	空間不足，無法儲存開機動畫
 Preparing startup animation	Preparing startup animation	正在準備開機動畫
 Default	Default	預設
+Stopped	Stopped	已停止
+Can't play: %s	Can't play: %s	無法播放: %s
+Can't play this station	Can't play this station	無法播放此電台
+EQ	EQ	EQ
+Update Library	Update Library	更新曲庫
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2 關機時充電上限不會生效。
 Enable Auto-shutdown?	Enable Auto-shutdown?	是否啟用自動關機？
+Accept	Accept	啟用
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	待機可能令 Q2 失去反應。
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	改用自動關機。仍啟用待機？
 15min	15min	15分鐘
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30分鐘
 45min	45min	45分鐘
 1h	1h	1 小時
-Accept	Accept	啟用
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	開機畫面必須是 320x375 的 JPEG
 Could not save boot logo	Could not save boot logo	無法儲存開機畫面
 Accent: Graphite	Accent: Graphite	強調色: 石墨
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	強調色: 李紫
 Accent: Ivory	Accent: Ivory	強調色: 象牙白
 Accent: Green	Accent: Green	強調色: 綠色
 Accent: Pink	Accent: Pink	強調色: 粉紅色
-Favorites	Favorites	我的最愛
 Rated Albums	Rated Albums	已評分專輯
 Podcasts	Podcasts	播客
 Audiobooks	Audiobooks	有聲書
@@ -1206,8 +1158,6 @@ None	None	無
 Rated Artists	Rated Artists	已評分歌手
 %s is not on the card	%s is not on the card	存儲卡中沒有 %s
 Card Theme	Card Theme	存儲卡主題
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox 無法從存儲卡啟動
-Groovebox is not on the card	Groovebox is not on the card	存儲卡中沒有 Groovebox
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	請先播放 Tidal 專輯或歌單
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	正在下載 %u / %u，按下停止
 Download Playing Songs	Download Playing Songs	下載正在播放的歌曲
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	主頁顯示曲庫
 Row Preview	Row Preview	列表預覽
 Row Art	Row Art	列表封面
 Classic Blue	Classic Blue	經典藍
+msg_actionnotsupport	Non-local songs,not currently supported	非本地歌曲，不支持此操作
+msg_lowarn	Line Out sets max volume,continue?	Line Out 輸出將設為最大音量，是否繼續？
+msg_no_storage	Storage is full.Some songs couldn't be added.	存儲空間不足，部分歌曲未能添加
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	未插耳機時禁止播放，請插入耳機
+playset_noplay	Require Output (Beta)	需接輸出設備 (Beta)
+Sudoku	Sudoku	數獨
+Solitaire	Solitaire	紙牌接龍
+Snake	Snake	貪食蛇
+Paused	Paused	已暫停
+Quit	Quit	退出
+New best!	New best!	新紀錄！
+Game over	Game over	遊戲結束
+Centre: play again	Centre: play again	中鍵: 再玩一次
+Play/Pause: resume	Play/Pause: resume	播放/暫停: 繼續
+New game?	New game?	新遊戲？
+Centre: yes   Return: no	Centre: yes   Return: no	中鍵: 是   返回: 否
+Solved!	Solved!	已完成！
+Play/Pause: new game	Play/Pause: new game	播放/暫停: 新遊戲
+Score	Score	分數
+Best	Best	最高
+Level	Level	等級
+You win!	You win!	你贏了！
+Internet Radio	Internet Radio	網絡電台
+Resume on Connect: Off	Resume on Connect: Off	連接時續播: 關閉
+Resume on Connect: On	Resume on Connect: On	連接時續播: 開啟
+Volume Guard: Off	Volume Guard: Off	音量保護: 關閉
+Volume Guard: On	Volume Guard: On	音量保護: 開啟
+Classic Slider	Classic Slider	經典滑桿
+Shine	Shine	流光
+Boot to: Rockbox	Boot to: Rockbox	預設啟動: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	存儲卡中沒有 Rockbox
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	開機時啟動。再按一次以安裝
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox 已就緒，可在主頁找到
+No photos	No photos	沒有照片
+All Photos	All Photos	所有照片
+Photos	Photos	照片
+Can't open this photo	Can't open this photo	無法打開此照片
+%d of %d  %s	%d of %d  %s	%d / %d  %s
+Could not save Favourites	Could not save Favourites	無法儲存我的最愛
+Added to Favourites	Added to Favourites	已添加到我的最愛
+Removed from Favourites	Removed from Favourites	已從我的最愛移除
+Search stations	Search stations	搜索電台
+Featured	Featured	精選
+Top Stations	Top Stations	熱門電台
+By Country	By Country	按國家/地區
+By Genre	By Genre	按風格
+Countries	Countries	國家/地區
+Directory unavailable	Directory unavailable	電台目錄無法使用
+No Wi-Fi	No Wi-Fi	沒有 Wi-Fi
+No stations	No stations	沒有電台
+No favourites	No favourites	沒有最愛
+Favorites	Favorites	我的最愛
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox 無法從存儲卡啟動
+Groovebox is not on the card	Groovebox is not on the card	存儲卡中沒有 Groovebox

@@ -114,7 +114,6 @@ memplay_location	Location	Lokasi
 memplay_off	Off	Mati
 memplay_track	Track	Lagu
 msg_actionnotsupport	Non-local songs, not currently supported	Lagu non-lokal belum didukung
-msg_actionnotsupport	Non-local songs,not currently supported	Lagu non-lokal belum didukung
 msg_actionscan	Scan music?	Pindai musik?
 msg_add_task	Please enter the URL of the file you want to download	Masukkan URL file yang akan diunduh
 msg_addfailed	Adding Failed	Gagal menambahkan
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Semua pengaturan direse
 msg_latestfw	Latest Fw. Installed	Firmware terbaru terpasang
 msg_linkerror	WiFi Connection Error	Kesalahan koneksi Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Line Out mengatur volume maksimum. Lanjutkan?
-msg_lowarn	Line Out sets max volume,continue?	Line Out mengatur volume maksimum. Lanjutkan?
 msg_lowpower	Low Battery	Baterai lemah
 msg_namenull	The name can't be empty	Nama tidak boleh kosong
 msg_netnameerr	Network Must Be Named	Jaringan harus diberi nama
 msg_no	Cancel	Batal
 msg_no_storage	Storage is full. Some songs couldn't be added.	Penyimpanan penuh. Beberapa lagu tidak dapat ditambahkan.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Pemutaran dinonaktifkan tanpa headphone. Pasang headphone.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Penyimpanan penuh. Beberapa lagu tidak dapat ditambahkan.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Pemutaran dinonaktifkan tanpa headphone. Pasang headphone.
 msg_nosongs	No songs in this folder	Tidak ada lagu di folder ini
 msg_notalbuminfo	This file has no Album data	File ini tidak memiliki data album
 msg_notfile	File Not Found	File tidak ditemukan
@@ -262,7 +258,6 @@ playset_gain	Gain	Gain
 playset_gapless	Gapless	Tanpa jeda
 playset_maxvol	Max Volume	Volume maks.
 playset_memplay	Memory Playback	Ingat pemutaran
-playset_noplay	Require Output (Beta)	Wajib ada output (Beta)
 playset_noplay	Require Output	Wajib ada output
 playset_playmode	Play Mode	Mode putar
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Batal
 %s isn't running	%s isn't running	%s tidak berjalan
 %s didn't answer	%s didn't answer	%s tidak menjawab
 Too long	Too long	Terlalu panjang
+Search is too long	Search is too long	Pencarian terlalu panjang
 %s stopped	%s stopped	%s dihentikan
 %s isn't on the card	%s isn't on the card	%s tidak ada di kartu
 Apps	Apps	Aplikasi
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Tidak dapat mengimpor %s
 Playlists updated	Playlists updated	Playlist diperbarui
 No memory card	No memory card	Tidak ada kartu memori
-Games	Games	Game
-No games	No games	Tidak ada game
-%d update	%d update	%d pembaruan
-%d updates	%d updates	%d pembaruan
 INSTALL	INSTALL	PASANG
 UPDATE	UPDATE	PERBARUI
 INSTALLED	INSTALLED	TERPASANG
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	Jan
-Feb	Feb	Feb
-Mar	Mar	Mar
-Apr	Apr	Apr
-May	May	Mei
-Jun	Jun	Jun
-Jul	Jul	Jul
-Aug	Aug	Agu
-Sep	Sep	Sep
-Oct	Oct	Okt
-Nov	Nov	Nov
-Dec	Dec	Des
 The card is in use over USB	The card is in use over USB	Kartu sedang dipakai lewat USB
 Storage unavailable	Storage unavailable	Penyimpanan tidak tersedia
 The card is full	The card is full	Kartu penuh
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	File tema kartu tidak dapat dipakai
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema kartu disimpan. Mulai ulang untuk menerapkan
 Could not save card theme	Could not save card theme	Tidak dapat menyimpan tema kartu
+Chapter %d	Chapter %d	Bab %d
+Chapters	Chapters	Bab
+Could not read chapters	Could not read chapters	Tidak dapat membaca bab
+No embedded chapters	No embedded chapters	Tidak ada bab tertanam
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Terlalu panjang untuk membaca bab di Q2
+Loading chapters…	Loading chapters…	Memuat bab…
 Done	Done	Selesai
 space	space	spasi
 New Playlist	New Playlist	Playlist baru
@@ -481,6 +467,18 @@ Connected	Connected	Tersambung
 Eject before disconnecting	Eject before disconnecting	Keluarkan sebelum dicabut
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	Jan
+Feb	Feb	Feb
+Mar	Mar	Mar
+Apr	Apr	Apr
+May	May	Mei
+Jun	Jun	Jun
+Jul	Jul	Jul
+Aug	Aug	Agu
+Sep	Sep	Sep
+Oct	Oct	Okt
+Nov	Nov	Nov
+Dec	Dec	Des
 Save	Save	Simpan
 Sort: Album	Sort: Album	Urut: Album
 Sort: Artist	Sort: Artist	Urut: Artis
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Urut: Tahun
 %u song	%u song	%u lagu
 %u songs	%u songs	%u lagu
 Also Appears On…	Also Appears On…	Juga muncul di…
+Favourites	Favourites	Favorit
 All albums	All albums	Semua album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Menyiapkan sampul… %d/%d
 Update Library first	Update Library first	Perbarui pustaka dulu
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Lanjutkan lagu: Mati
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Otomatis
 Night Shift: Off	Night Shift: Off	Night Shift: Mati
-Mono Audio	Mono Audio	Audio mono
 Swap L/R	Swap L/R	Tukar K/R
+Mono Audio	Mono Audio	Audio mono
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade butuh Tanpa jeda
 Auto	Auto	Otomatis
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Sensitivitas roda
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Mengukur durasi lagu…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitaire
-Snake	Snake	Snake
-Paused	Paused	Dijeda
-Continue	Continue	Lanjutkan
-Welcome to Q2 Pod	Welcome to Q2 Pod	Selamat datang di Q2 Pod
-Get Started	Get Started	Mulai
-Skip	Skip	Lewati
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi diperlukan untuk mengunduh bahasa lainnya
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pilih Wi-Fi, sambungkan, lalu tekan Kembali
-Tips	Tips	Tips
-Quit	Quit	Keluar
-New best!	New best!	Rekor baru!
-Game over	Game over	Permainan selesai
-Centre: play again	Centre: play again	Tengah: main lagi
-Play/Pause: resume	Play/Pause: resume	Putar/Jeda: lanjutkan
-New game?	New game?	Permainan baru?
-Centre: yes   Return: no	Centre: yes   Return: no	Tengah: ya   Kembali: tidak
-Solved!	Solved!	Selesai!
-Play/Pause: new game	Play/Pause: new game	Putar/Jeda: permainan baru
-Score	Score	Skor
-Best	Best	Terbaik
-Level	Level	Level
-Centre	Centre	Tengah
-You win!	You win!	Anda menang!
+Games	Games	Game
+No games	No games	Tidak ada game
 Shuffle	Shuffle	Acak
 Era	Era	Dekade
 Ratings	Ratings	Peringkat
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Lagu panjang
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Unggah scrobble
 Tidal Downloads	Tidal Downloads	Unduhan Tidal
-Internet Radio	Internet Radio	Radio internet
 Configuration	Configuration	Konfigurasi
-Restart to apply?	Restart to apply?	Mulai ulang untuk menerapkan?
-Restart	Restart	Mulai ulang
 Couldn't copy the language	Couldn't copy the language	Tidak dapat menyalin bahasa
 Could not save to this card	Could not save to this card	Tidak dapat menyimpan ke kartu ini
 This code is no longer valid	This code is no longer valid	Kode ini sudah tidak berlaku
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Belum ada album bertanggal
 No songs over 10 minutes	No songs over 10 minutes	Tidak ada lagu di atas 10 menit
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mengukur lagu… %d/%d
 Measuring songs…	Measuring songs…	Mengukur lagu…
+No albums	No albums	Tidak ada album
+No artists	No artists	Tidak ada artis
+No composers	No composers	Tidak ada komposer
+No genres	No genres	Tidak ada genre
+No %s folder on the card	No %s folder on the card	Tidak ada folder %s di kartu
 Full scan	Full scan	Pindai penuh
 Sunday	Sunday	Minggu
 Monday	Monday	Senin
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Geser untuk buka kunci
 Release to search	Release to search	Lepas untuk mencari
 Pull to search	Pull to search	Tarik untuk mencari
-Shut Down	Shut Down	Matikan
-Sleep Timer	Sleep Timer	Timer tidur
-Lock Screen	Lock Screen	Kunci layar
-Accent	Accent	Aksen
-Everything	Everything	Semua
-Buttons only	Buttons only	Tombol saja
-Volume only	Volume only	Volume saja
-Wake: Single Press	Wake: Single Press	Bangun: Tekan sekali
-Wake: Double Press	Wake: Double Press	Bangun: Tekan dua kali
-Artist View: Grid	Artist View: Grid	Tampilan artis: Kisi
-Artist View: Cover Flow	Artist View: Cover Flow	Tampilan artis: Cover Flow
-Artist View: List	Artist View: List	Tampilan artis: Daftar
-Year Order: Newest First	Year Order: Newest First	Urutan tahun: Terbaru dulu
-Year Order: Oldest First	Year Order: Oldest First	Urutan tahun: Terlama dulu
-Artists: Artist	Artists: Artist	Artis: Artis
-Artists: Album Artist	Artists: Album Artist	Artis: Artis album
-Resume on Connect: Off	Resume on Connect: Off	Lanjut saat tersambung: Mati
-Resume on Connect: On	Resume on Connect: On	Lanjut saat tersambung: Nyala
-Clock: Standard	Clock: Standard	Jam: Standar
-Clock: Large	Clock: Large	Jam: Besar
-Artist Album Order: Year	Artist Album Order: Year	Urutan album artis: Tahun
-Artist Album Order: A–Z	Artist Album Order: A–Z	Urutan album artis: A–Z
-Volume Guard: Off	Volume Guard: Off	Pelindung volume: Mati
-Volume Guard: On	Volume Guard: On	Pelindung volume: Nyala
-Hold Return: Recent	Hold Return: Recent	Tahan Kembali: Terbaru
-Hold Return: Home	Hold Return: Home	Tahan Kembali: Beranda
-Standby Limit: Off	Standby Limit: Off	Batas siaga: Mati
-Standby Limit: %u h	Standby Limit: %u h	Batas siaga: %u jam
-Refresh Cover Flow	Refresh Cover Flow	Segarkan Cover Flow
-Playlist View: List	Playlist View: List	Tampilan playlist: Daftar
-Playlist View: Cover Flow	Playlist View: Cover Flow	Tampilan playlist: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Notifikasi pembaruan: Mati
-Update Notifications: On	Update Notifications: On	Notifikasi pembaruan: Nyala
-Album View: List	Album View: List	Tampilan album: Daftar
-Album View: Grid	Album View: Grid	Tampilan album: Kisi
-Charge Limit (%u%%)	Charge Limit (%u%%)	Batas pengisian (%u%%)
-Resume on Connect	Resume on Connect	Lanjut saat tersambung
-Volume Guard	Volume Guard	Pelindung volume
-Control Device Volume	Control Device Volume	Kontrol volume perangkat
-Key Tone	Key Tone	Nada tombol
-In-Vehicle Mode	In-Vehicle Mode	Mode kendaraan
-Smart Wi-Fi	Smart Wi-Fi	Wi-Fi pintar
-Enlarged Album Art	Enlarged Album Art	Sampul album besar
-Folder Album Cover	Folder Album Cover	Sampul album folder
-Fast Navigation	Fast Navigation	Navigasi cepat
-Scan Song Durations	Scan Song Durations	Pindai durasi lagu
-Position Bar	Position Bar	Bilah posisi
-Hide Streaming	Hide Streaming	Sembunyikan Streaming
-Hide Folder	Hide Folder	Sembunyikan Folder
-Hide Apps	Hide Apps	Sembunyikan Aplikasi
-Hide Games	Hide Games	Sembunyikan Game
-Hide App Store	Hide App Store	Sembunyikan App Store
-Hide Hi-Res	Hide Hi-Res	Sembunyikan Hi-Res
-Receive Audio	Receive Audio	Terima audio
-Log Failed Artwork	Log Failed Artwork	Catat sampul gagal
-Hide Duplicate Albums	Hide Duplicate Albums	Sembunyikan album duplikat
-Hide Duplicate Songs	Hide Duplicate Songs	Sembunyikan lagu duplikat
-Show Sample Rate	Show Sample Rate	Tampilkan sample rate
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Mati
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Rendah
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Sedang
-Crossfeed: High	Crossfeed: High	Crossfeed: Tinggi
-Split Artists	Split Artists	Pisahkan artis
-Split Genres	Split Genres	Pisahkan genre
-Album Skip	Album Skip	Lompat album
-Disc Headings	Disc Headings	Judul disk
-24-Hour	24-Hour	24 jam
-Auto Reconnect	Auto Reconnect	Sambung ulang otomatis
-Layout: Default	Layout: Default	Tata letak: Standar
-Layout: At a Glance	Layout: At a Glance	Tata letak: Sekilas
-Background: Cover Colour	Background: Cover Colour	Latar: Warna sampul
-Background: Plain	Background: Plain	Latar: Polos
-Background: Blurred Cover	Background: Blurred Cover	Latar: Sampul buram
-Slider: Flat	Slider: Flat	Penggeser: Datar
-Slider: Classic	Slider: Classic	Penggeser: Classic
-Slider: Off	Slider: Off	Penggeser: Mati
-Classic Slider	Classic Slider	Penggeser Classic
-Shine	Shine	Kilau
-Return Unlocks	Return Unlocks	Tombol Kembali buka kunci
-Wheel Unlocks	Wheel Unlocks	Roda buka kunci
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow akan membuat ulang sampul lain kali
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Matikan lalu nyalakan Bluetooth untuk menerapkan
-Folder Root: %s	Folder Root: %s	Folder utama: %s
-Folder Root: Card	Folder Root: Card	Folder utama: Kartu
-Library & Folders	Library & Folders	Pustaka & folder
-Press Centre to Change Mode	Press Centre to Change Mode	Tekan Tengah untuk mengubah mode
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Tekan Tengah untuk menyalakan atau mematikan
-Press Centre When Finished	Press Centre When Finished	Tekan Tengah setelah selesai
+Delete	Delete	Hapus
 OK to Disconnect	OK to Disconnect	Aman untuk dicabut
-Now Playing	Now Playing	Sedang diputar
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Perbarui pustaka
-Balance	Balance	Balans
-Home: Split	Home: Split	Beranda: Terbagi
-Home: Full	Home: Full	Beranda: Penuh
-Home: Carousel	Home: Carousel	Beranda: Karusel
-Battery: Icon	Battery: Icon	Baterai: Ikon
-Battery: Percent	Battery: Percent	Baterai: Persen
-Battery: Icon + Percent	Battery: Icon + Percent	Baterai: Ikon + persen
-Battery: Percent Inside	Battery: Percent Inside	Baterai: Persen di dalam
-Light Mode: Off	Light Mode: Off	Mode terang: Mati
-Light Mode: On	Light Mode: On	Mode terang: Nyala
-Light Mode: Auto	Light Mode: Auto	Mode terang: Otomatis
-Accent: Card Theme	Accent: Card Theme	Aksen: Tema kartu
-Battery: Card Theme	Battery: Card Theme	Baterai: Tema kartu
-Light Mode: Card Theme	Light Mode: Card Theme	Mode terang: Tema kartu
-Accent: %s	Accent: %s	Aksen: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Pintasan: Tidak ada
-Shortcut: %s	Shortcut: %s	Pintasan: %s
-Rounded Corners	Rounded Corners	Sudut membulat
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Sedang diputar di tengah
-Click With Headphones	Click With Headphones	Klik dengan headphone
-Single Press Scrub	Single Press Scrub	Geser dengan sekali tekan
-Time in Title	Time in Title	Jam di judul
-Set by the card theme	Set by the card theme	Diatur oleh tema kartu
-Location	Location	Lokasi
-Unknown	Unknown	Tidak diketahui
-Appearance	Appearance	Tampilan
-Controls	Controls	Kontrol
-Theme	Theme	Tema
-Hide	Hide	Sembunyikan
-Shortcut	Shortcut	Pintasan
-Startup Screen	Startup Screen	Layar boot
-Boot to: %s	Boot to: %s	Boot ke: %s
-Boot to: Rockbox	Boot to: Rockbox	Boot ke: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Boot ke: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox tidak ada di kartu
-Could not save boot choice	Could not save boot choice	Tidak dapat menyimpan pilihan boot
-No albums	No albums	Tidak ada album
-No artists	No artists	Tidak ada artis
-No composers	No composers	Tidak ada komposer
-No genres	No genres	Tidak ada genre
-Chapter %d	Chapter %d	Bab %d
-Chapters	Chapters	Bab
-Could not read chapters	Could not read chapters	Tidak dapat membaca bab
-No embedded chapters	No embedded chapters	Tidak ada bab tertanam
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Terlalu panjang untuk membaca bab di Q2
-Loading chapters…	Loading chapters…	Memuat bab…
-Spotify Cache: %s	Spotify Cache: %s	Cache Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Cache Tidal: %s
-Erasing…	Erasing…	Menghapus…
-Press again to erase login and cache	Press again to erase login and cache	Tekan lagi untuk menghapus login dan cache
-Erase Spotify Data	Erase Spotify Data	Hapus data Spotify
-Could not save setting	Could not save setting	Tidak dapat menyimpan pengaturan
-Streaming stopped	Streaming stopped	Streaming dihentikan
-Wait for the one in progress	Wait for the one in progress	Tunggu yang sedang berjalan
-Stop Streaming Services	Stop Streaming Services	Hentikan layanan streaming
-No %s folder on the card	No %s folder on the card	Tidak ada folder %s di kartu
-CFW. Version	CFW. Version	Versi CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Bilah berbentuk pil dan ubin membulat
-Full-width bars in the accent colour	Full-width bars in the accent colour	Bilah selebar layar dengan warna aksen
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Tampilan iPod: bilah mengilap, baris lebih kecil
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, Pengaturan Cepat dan prompt datar
-Hold Play/Pause	Hold Play/Pause	Tahan Putar/Jeda
-Options for a song, album or playlist.	Options for a song, album or playlist.	Opsi untuk lagu, album, atau playlist.
-Hold Return	Hold Return	Tahan Kembali
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Ke Sedang diputar. Tahan lagi untuk kembali.
-Hold the heart	Hold the heart	Tahan hati
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Di Sedang diputar: beri lagu 0 sampai 5 hati.
-Pull the Library list down	Pull the Library list down	Tarik daftar Pustaka ke bawah
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Cari. Di tema Classic, pilih Cari.
-Swipe down from the top	Swipe down from the top	Geser ke bawah dari tepi atas
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Pengaturan Cepat. Di situ tahan Putar/Jeda: volume.
-Push Centre two times	Push Centre two times	Tekan Tengah dua kali
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Layar mati. Di Sedang diputar, tekan sekali.
-Controls → Volume Guard	Controls → Volume Guard	Kontrol → Pelindung volume
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Nyalakan: volume aman dari sentuhan di saku.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Ketuk gembok di Pengaturan Cepat
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Saat layar mati: kunci tombol, volume, atau keduanya.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Kontrol → Bangun: Tekan dua kali
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Benturan di saku tidak menyalakan layar.
-Hold Next or Previous	Hold Next or Previous	Tahan Berikutnya atau Sebelumnya
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Saat layar mati: maju atau mundur dalam lagu.
-More Languages…	More Languages…	Bahasa Lainnya…
+Shut Down	Shut Down	Matikan
 Automatic Uploads	Automatic Uploads	Unggah otomatis
 Update to %s	Update to %s	Perbarui ke %s
 Latest firmware installed	Latest firmware installed	Firmware terbaru terpasang
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Sambungkan k
 Checked just now	Checked just now	Baru saja diperiksa
 Checked %u min ago	Checked %u min ago	Diperiksa %u mnt lalu
 Checked %u h ago	Checked %u h ago	Diperiksa %u jam lalu
+%d update	%d update	%d pembaruan
+%d updates	%d updates	%d pembaruan
 Waiting…	Waiting…	Menunggu…
 Press again to remove	Press again to remove	Tekan lagi untuk menghapus
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Mulai saat perangkat dinyalakan. Tekan lagi untuk memasang
 %d app can be updated	%d app can be updated	%d aplikasi dapat diperbarui
 %d apps can be updated	%d apps can be updated	%d aplikasi dapat diperbarui
 All apps are up to date	All apps are up to date	Semua aplikasi sudah terbaru
 The download is not a usable app	The download is not a usable app	Unduhan bukan aplikasi yang dapat dipakai
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox siap. Temukan di Beranda
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Tema Rockbox siap di Pengaturan tema Rockbox
+Appearance	Appearance	Tampilan
 %s is ready in %s	%s is ready in %s	%s siap di %s
 %s is ready	%s is ready	%s siap
 %s removed	%s removed	%s dihapus
 Spotify's login and cache erased	Spotify's login and cache erased	Login dan cache Spotify dihapus
 Also installing %s, which %s needs	Also installing %s, which %s needs	Juga memasang %s, yang dibutuhkan %s
 Stopped checking for updates	Stopped checking for updates	Pemeriksaan pembaruan dihentikan
+Wait for the one in progress	Wait for the one in progress	Tunggu yang sedang berjalan
 Install Rockbox first	Install Rockbox first	Pasang Rockbox dulu
 Themes	Themes	Tema
 Check for Updates	Check for Updates	Periksa pembaruan
 Update All	Update All	Perbarui semua
+Location	Location	Lokasi
+Unknown	Unknown	Tidak diketahui
 %d of %d	%d of %d	%d dari %d
+Now Playing	Now Playing	Sedang diputar
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Lirik album
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB berhenti menjawab
 Cancelled	Cancelled	Dibatalkan
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Tidak ada yang diterapkan
 Reset to defaults	Reset to defaults	Kembalikan ke default
 Enabled	Enabled	Aktif
 EQ per Output	EQ per Output	EQ per output
+Centre	Centre	Tengah
+Balance	Balance	Balans
 Preamp	Preamp	Preamp
 Presets	Presets	Preset
 Band	Band	Band
@@ -963,11 +775,6 @@ Low	Low	Bass
 Mid	Mid	Mid
 High	High	Treble
 Simple	Simple	Sederhana
-No photos	No photos	Tidak ada foto
-All Photos	All Photos	Semua foto
-Photos	Photos	Foto
-Can't open this photo	Can't open this photo	Tidak dapat membuka foto ini
-%d of %d  %s	%d of %d  %s	%d dari %d  %s
 Could not save folder speed	Could not save folder speed	Tidak dapat menyimpan kecepatan folder
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Terlalu panjang untuk diputar di Q2: bagi menjadi beberapa bagian
 Press again to restart	Press again to restart	Tekan lagi untuk memulai ulang
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Hapus dari playlist
 Search: %s	Search: %s	Cari: %s
 No songs match	No songs match	Tidak ada lagu yang cocok
 Search for more songs	Search for more songs	Cari lagu lainnya
+Too many songs to add	Too many songs to add	Terlalu banyak lagu untuk ditambahkan
+Saved as %s	Saved as %s	Disimpan sebagai %s
 Delete Playlist?	Delete Playlist?	Hapus playlist?
-Delete	Delete	Hapus
 Playlist deleted	Playlist deleted	Playlist dihapus
 Could not delete playlist	Could not delete playlist	Tidak dapat menghapus playlist
 Delete Playlist	Delete Playlist	Hapus playlist
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Pilih playlist…
 Import Playlists	Import Playlists	Impor playlist
 Export	Export	Ekspor
 No other group	No other group	Tidak ada grup lain
-Too many songs to add	Too many songs to add	Terlalu banyak lagu untuk ditambahkan
-Saved as %s	Saved as %s	Disimpan sebagai %s
+No songs yet	No songs yet	Belum ada lagu
 Folder not found	Folder not found	Folder tidak ditemukan
 All Songs	All Songs	Semua lagu
 Songs in Album	Songs in Album	Lagu di album
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Folder berikutnya
 Previous Folder	Previous Folder	Folder sebelumnya
 Wheel: Volume	Wheel: Volume	Roda: Volume
 Wheel: Brightness	Wheel: Brightness	Roda: Kecerahan
-Could not save Favourites	Could not save Favourites	Tidak dapat menyimpan favorit
-Added to Favourites	Added to Favourites	Ditambahkan ke favorit
-Removed from Favourites	Removed from Favourites	Dihapus dari favorit
-Stopped	Stopped	Dihentikan
-Can't play: %s	Can't play: %s	Tidak dapat memutar: %s
-Can't play this station	Can't play this station	Tidak dapat memutar stasiun ini
-Connecting…	Connecting…	Menyambung…
-Search is too long	Search is too long	Pencarian terlalu panjang
-Search stations	Search stations	Cari stasiun
-Favourites	Favourites	Favorit
-Featured	Featured	Pilihan
-Top Stations	Top Stations	Stasiun teratas
-By Country	By Country	Menurut negara
-By Genre	By Genre	Menurut genre
-Countries	Countries	Negara
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Menyambung ke Wi-Fi…
-Directory unavailable	Directory unavailable	Direktori tidak tersedia
-No Wi-Fi	No Wi-Fi	Tidak ada Wi-Fi
-No stations	No stations	Tidak ada stasiun
-No favourites	No favourites	Tidak ada favorit
 Rating not saved	Rating not saved	Peringkat tidak disimpan
 Ratings are full	Ratings are full	Penyimpanan peringkat penuh
 Favourite not sent to the app	Favourite not sent to the app	Favorit tidak dikirim ke aplikasi
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Peringkat teratas
 Loved	Loved	Disukai
 All Rated	All Rated	Semua peringkat
 Disliked	Disliked	Tidak disukai
-No songs yet	No songs yet	Belum ada lagu
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Tahan hati di Sedang diputar untuk memberi peringkat
 No rated albums yet	No rated albums yet	Belum ada album berperingkat
 No rated artists yet	No rated artists yet	Belum ada artis berperingkat
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Tidak dapat mengubah
 Uploading scrobbles	Uploading scrobbles	Mengunggah scrobble
 Already uploading	Already uploading	Sedang mengunggah
 Upload failed	Upload failed	Unggahan gagal
+Press Centre to Change Mode	Press Centre to Change Mode	Tekan Tengah untuk mengubah mode
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Tekan Tengah untuk menyalakan atau mematikan
+Press Centre When Finished	Press Centre When Finished	Tekan Tengah setelah selesai
+Sleep Timer	Sleep Timer	Timer tidur
+Lock Screen	Lock Screen	Kunci layar
+Accent	Accent	Aksen
+Everything	Everything	Semua
+Buttons only	Buttons only	Tombol saja
+Volume only	Volume only	Volume saja
+Charge Limit (%u%%)	Charge Limit (%u%%)	Batas pengisian (%u%%)
+Wake: Single Press	Wake: Single Press	Bangun: Tekan sekali
+Wake: Double Press	Wake: Double Press	Bangun: Tekan dua kali
+Artist View: Grid	Artist View: Grid	Tampilan artis: Kisi
+Artist View: Cover Flow	Artist View: Cover Flow	Tampilan artis: Cover Flow
+Artist View: List	Artist View: List	Tampilan artis: Daftar
+Year Order: Newest First	Year Order: Newest First	Urutan tahun: Terbaru dulu
+Year Order: Oldest First	Year Order: Oldest First	Urutan tahun: Terlama dulu
+Artists: Artist	Artists: Artist	Artis: Artis
+Artists: Album Artist	Artists: Album Artist	Artis: Artis album
+Resume on Connect	Resume on Connect	Lanjut saat tersambung
+Clock: Standard	Clock: Standard	Jam: Standar
+Clock: Large	Clock: Large	Jam: Besar
+Artist Album Order: Year	Artist Album Order: Year	Urutan album artis: Tahun
+Artist Album Order: A–Z	Artist Album Order: A–Z	Urutan album artis: A–Z
+Volume Guard	Volume Guard	Pelindung volume
+Hold Return: Recent	Hold Return: Recent	Tahan Kembali: Terbaru
+Hold Return: Home	Hold Return: Home	Tahan Kembali: Beranda
+Standby Limit: Off	Standby Limit: Off	Batas siaga: Mati
+Standby Limit: %u h	Standby Limit: %u h	Batas siaga: %u jam
+Control Device Volume	Control Device Volume	Kontrol volume perangkat
+Refresh Cover Flow	Refresh Cover Flow	Segarkan Cover Flow
+Key Tone	Key Tone	Nada tombol
+In-Vehicle Mode	In-Vehicle Mode	Mode kendaraan
+Smart Wi-Fi	Smart Wi-Fi	Wi-Fi pintar
+Enlarged Album Art	Enlarged Album Art	Sampul album besar
+Folder Album Cover	Folder Album Cover	Sampul album folder
+Fast Navigation	Fast Navigation	Navigasi cepat
+Playlist View: List	Playlist View: List	Tampilan playlist: Daftar
+Playlist View: Cover Flow	Playlist View: Cover Flow	Tampilan playlist: Cover Flow
+Scan Song Durations	Scan Song Durations	Pindai durasi lagu
+Position Bar	Position Bar	Bilah posisi
+Hide Streaming	Hide Streaming	Sembunyikan Streaming
+Hide Folder	Hide Folder	Sembunyikan Folder
+Update Notifications: Off	Update Notifications: Off	Notifikasi pembaruan: Mati
+Update Notifications: On	Update Notifications: On	Notifikasi pembaruan: Nyala
+Album View: List	Album View: List	Tampilan album: Daftar
+Album View: Grid	Album View: Grid	Tampilan album: Kisi
+Hide Apps	Hide Apps	Sembunyikan Aplikasi
+Hide Games	Hide Games	Sembunyikan Game
+Hide App Store	Hide App Store	Sembunyikan App Store
+Hide Hi-Res	Hide Hi-Res	Sembunyikan Hi-Res
+Receive Audio	Receive Audio	Terima audio
+Log Failed Artwork	Log Failed Artwork	Catat sampul gagal
+Hide Duplicate Albums	Hide Duplicate Albums	Sembunyikan album duplikat
+Hide Duplicate Songs	Hide Duplicate Songs	Sembunyikan lagu duplikat
+Layout: Default	Layout: Default	Tata letak: Standar
+Layout: At a Glance	Layout: At a Glance	Tata letak: Sekilas
+Background: Cover Colour	Background: Cover Colour	Latar: Warna sampul
+Background: Plain	Background: Plain	Latar: Polos
+Background: Blurred Cover	Background: Blurred Cover	Latar: Sampul buram
+Slider: Flat	Slider: Flat	Penggeser: Datar
+Slider: Classic	Slider: Classic	Penggeser: Classic
+Slider: Off	Slider: Off	Penggeser: Mati
+Return Unlocks	Return Unlocks	Tombol Kembali buka kunci
+Wheel Unlocks	Wheel Unlocks	Roda buka kunci
+Show Sample Rate	Show Sample Rate	Tampilkan sample rate
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Mati
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Rendah
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Sedang
+Crossfeed: High	Crossfeed: High	Crossfeed: Tinggi
+Split Artists	Split Artists	Pisahkan artis
+Split Genres	Split Genres	Pisahkan genre
+Album Skip	Album Skip	Lompat album
+Disc Headings	Disc Headings	Judul disk
+24-Hour	24-Hour	24 jam
+Auto Reconnect	Auto Reconnect	Sambung ulang otomatis
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow akan membuat ulang sampul lain kali
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Matikan lalu nyalakan Bluetooth untuk menerapkan
+Folder Root: %s	Folder Root: %s	Folder utama: %s
+Folder Root: Card	Folder Root: Card	Folder utama: Kartu
+Library & Folders	Library & Folders	Pustaka & folder
+Home: Split	Home: Split	Beranda: Terbagi
+Home: Full	Home: Full	Beranda: Penuh
+Home: Carousel	Home: Carousel	Beranda: Karusel
+Battery: Icon	Battery: Icon	Baterai: Ikon
+Battery: Percent	Battery: Percent	Baterai: Persen
+Battery: Icon + Percent	Battery: Icon + Percent	Baterai: Ikon + persen
+Battery: Percent Inside	Battery: Percent Inside	Baterai: Persen di dalam
+Light Mode: Off	Light Mode: Off	Mode terang: Mati
+Light Mode: On	Light Mode: On	Mode terang: Nyala
+Light Mode: Auto	Light Mode: Auto	Mode terang: Otomatis
+Accent: Card Theme	Accent: Card Theme	Aksen: Tema kartu
+Battery: Card Theme	Battery: Card Theme	Baterai: Tema kartu
+Light Mode: Card Theme	Light Mode: Card Theme	Mode terang: Tema kartu
+Accent: %s	Accent: %s	Aksen: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Pintasan: Tidak ada
+Shortcut: %s	Shortcut: %s	Pintasan: %s
+Rounded Corners	Rounded Corners	Sudut membulat
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Sedang diputar di tengah
+Click With Headphones	Click With Headphones	Klik dengan headphone
+Single Press Scrub	Single Press Scrub	Geser dengan sekali tekan
+Time in Title	Time in Title	Jam di judul
+Set by the card theme	Set by the card theme	Diatur oleh tema kartu
+Restart to apply?	Restart to apply?	Mulai ulang untuk menerapkan?
+Restart	Restart	Mulai ulang
+Controls	Controls	Kontrol
+Theme	Theme	Tema
+Hide	Hide	Sembunyikan
+Shortcut	Shortcut	Pintasan
+Startup Screen	Startup Screen	Layar boot
+Boot to: %s	Boot to: %s	Boot ke: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Boot ke: Q2 Pod
+Could not save boot choice	Could not save boot choice	Tidak dapat menyimpan pilihan boot
+Tips	Tips	Tips
+Spotify Cache: %s	Spotify Cache: %s	Cache Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Cache Tidal: %s
+Erasing…	Erasing…	Menghapus…
+Press again to erase login and cache	Press again to erase login and cache	Tekan lagi untuk menghapus login dan cache
+Erase Spotify Data	Erase Spotify Data	Hapus data Spotify
+Could not save setting	Could not save setting	Tidak dapat menyimpan pengaturan
+Streaming stopped	Streaming stopped	Streaming dihentikan
+Stop Streaming Services	Stop Streaming Services	Hentikan layanan streaming
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Terima kasih kepada Shanling, tim perangkat lunak Shanling, dan Frankie, atas Q2 serta firmware dan fondasi tempat Q2 Pod dibangun.
+Code	Code	Kode program
+Apps and games	Apps and games	Aplikasi dan game
+Credits	Credits	Kredit
+CFW. Version	CFW. Version	Versi CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Bilah berbentuk pil dan ubin membulat
+Full-width bars in the accent colour	Full-width bars in the accent colour	Bilah selebar layar dengan warna aksen
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Tampilan iPod: bilah mengilap, baris lebih kecil
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic, Pengaturan Cepat dan prompt datar
+Hold Play/Pause	Hold Play/Pause	Tahan Putar/Jeda
+Options for a song, album or playlist.	Options for a song, album or playlist.	Opsi untuk lagu, album, atau playlist.
+Hold Return	Hold Return	Tahan Kembali
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Ke Sedang diputar. Tahan lagi untuk kembali.
+Hold the heart	Hold the heart	Tahan hati
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Di Sedang diputar: beri lagu 0 sampai 5 hati.
+Pull the Library list down	Pull the Library list down	Tarik daftar Pustaka ke bawah
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Cari. Di tema Classic, pilih Cari.
+Swipe down from the top	Swipe down from the top	Geser ke bawah dari tepi atas
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Pengaturan Cepat. Di situ tahan Putar/Jeda: volume.
+Push Centre two times	Push Centre two times	Tekan Tengah dua kali
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Layar mati. Di Sedang diputar, tekan sekali.
+Controls → Volume Guard	Controls → Volume Guard	Kontrol → Pelindung volume
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Nyalakan: volume aman dari sentuhan di saku.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Ketuk gembok di Pengaturan Cepat
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Saat layar mati: kunci tombol, volume, atau keduanya.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Kontrol → Bangun: Tekan dua kali
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Benturan di saku tidak menyalakan layar.
+Hold Next or Previous	Hold Next or Previous	Tahan Berikutnya atau Sebelumnya
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Saat layar mati: maju atau mundur dalam lagu.
+Connecting…	Connecting…	Menyambung…
+More Languages…	More Languages…	Bahasa Lainnya…
+Continue	Continue	Lanjutkan
+Welcome to Q2 Pod	Welcome to Q2 Pod	Selamat datang di Q2 Pod
+Get Started	Get Started	Mulai
+Skip	Skip	Lewati
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi diperlukan untuk mengunduh bahasa lainnya
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pilih Wi-Fi, sambungkan, lalu tekan Kembali
 Sleep Timer: %d min	Sleep Timer: %d min	Timer tidur: %d mnt
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Timer tidur: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Menyambung ke Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Sambungkan ke Wi-Fi dulu
+Nothing playing	Nothing playing	Tidak ada yang diputar
 Waiting for Spotify	Waiting for Spotify	Menunggu Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify tidak ada di kartu
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Lihat panduan Q2 Pod untuk menambahkannya
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Kembali dan coba lagi
 Starting playback	Starting playback	Memulai pemutaran
 Update Spotify on the card	Update Spotify on the card	Perbarui Spotify di kartu
 See the Q2 Pod guide	See the Q2 Pod guide	Lihat panduan Q2 Pod
-Nothing playing	Nothing playing	Tidak ada yang diputar
 Choose music in Spotify	Choose music in Spotify	Pilih musik di Spotify
 Liked Songs	Liked Songs	Lagu disukai
 Queue	Queue	Antrean
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Ruang tidak cukup untuk animasi boot
 Preparing startup animation	Preparing startup animation	Menyiapkan animasi boot
 Default	Default	Standar
+Stopped	Stopped	Dihentikan
+Can't play: %s	Can't play: %s	Tidak dapat memutar: %s
+Can't play this station	Can't play this station	Tidak dapat memutar stasiun ini
+EQ	EQ	EQ
+Update Library	Update Library	Perbarui pustaka
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Batas pengisian tidak berlaku saat Q2 mati.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Aktifkan Mati otomatis?
+Accept	Accept	Terima
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Siaga dapat membuat Q2 tidak merespons.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Gunakan Mati otomatis saja. Tetap aktifkan Siaga?
 15min	15min	15 mnt
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 mnt
 45min	45min	45 mnt
 1h	1h	1 jam
-Accept	Accept	Terima
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo boot harus JPEG 320x375
 Could not save boot logo	Could not save boot logo	Tidak dapat menyimpan logo boot
 Accent: Graphite	Accent: Graphite	Aksen: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Aksen: Ungu plum
 Accent: Ivory	Accent: Ivory	Aksen: Gading
 Accent: Green	Accent: Green	Aksen: Hijau
 Accent: Pink	Accent: Pink	Aksen: Merah muda
-Favorites	Favorites	Favorit
 Rated Albums	Rated Albums	Album berperingkat
 Podcasts	Podcasts	Podcast
 Audiobooks	Audiobooks	Buku audio
@@ -1206,8 +1158,6 @@ None	None	Tidak ada
 Rated Artists	Rated Artists	Artis berperingkat
 %s is not on the card	%s is not on the card	%s tidak ada di kartu
 Card Theme	Card Theme	Tema kartu
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox tidak dapat dimulai dari kartu
-Groovebox is not on the card	Groovebox is not on the card	Groovebox tidak ada di kartu
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Putar album atau playlist Tidal dulu
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Mengunduh %u dari %u. Tekan untuk berhenti
 Download Playing Songs	Download Playing Songs	Unduh lagu yang diputar
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Pustaka di Beranda
 Row Preview	Row Preview	Pratinjau baris
 Row Art	Row Art	Gambar baris
 Classic Blue	Classic Blue	Biru Classic
+msg_actionnotsupport	Non-local songs,not currently supported	Lagu non-lokal belum didukung
+msg_lowarn	Line Out sets max volume,continue?	Line Out mengatur volume maksimum. Lanjutkan?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Penyimpanan penuh. Beberapa lagu tidak dapat ditambahkan.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Pemutaran dinonaktifkan tanpa headphone. Pasang headphone.
+playset_noplay	Require Output (Beta)	Wajib ada output (Beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitaire
+Snake	Snake	Snake
+Paused	Paused	Dijeda
+Quit	Quit	Keluar
+New best!	New best!	Rekor baru!
+Game over	Game over	Permainan selesai
+Centre: play again	Centre: play again	Tengah: main lagi
+Play/Pause: resume	Play/Pause: resume	Putar/Jeda: lanjutkan
+New game?	New game?	Permainan baru?
+Centre: yes   Return: no	Centre: yes   Return: no	Tengah: ya   Kembali: tidak
+Solved!	Solved!	Selesai!
+Play/Pause: new game	Play/Pause: new game	Putar/Jeda: permainan baru
+Score	Score	Skor
+Best	Best	Terbaik
+Level	Level	Level
+You win!	You win!	Anda menang!
+Internet Radio	Internet Radio	Radio internet
+Resume on Connect: Off	Resume on Connect: Off	Lanjut saat tersambung: Mati
+Resume on Connect: On	Resume on Connect: On	Lanjut saat tersambung: Nyala
+Volume Guard: Off	Volume Guard: Off	Pelindung volume: Mati
+Volume Guard: On	Volume Guard: On	Pelindung volume: Nyala
+Classic Slider	Classic Slider	Penggeser Classic
+Shine	Shine	Kilau
+Boot to: Rockbox	Boot to: Rockbox	Boot ke: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox tidak ada di kartu
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Mulai saat perangkat dinyalakan. Tekan lagi untuk memasang
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox siap. Temukan di Beranda
+No photos	No photos	Tidak ada foto
+All Photos	All Photos	Semua foto
+Photos	Photos	Foto
+Can't open this photo	Can't open this photo	Tidak dapat membuka foto ini
+%d of %d  %s	%d of %d  %s	%d dari %d  %s
+Could not save Favourites	Could not save Favourites	Tidak dapat menyimpan favorit
+Added to Favourites	Added to Favourites	Ditambahkan ke favorit
+Removed from Favourites	Removed from Favourites	Dihapus dari favorit
+Search stations	Search stations	Cari stasiun
+Featured	Featured	Pilihan
+Top Stations	Top Stations	Stasiun teratas
+By Country	By Country	Menurut negara
+By Genre	By Genre	Menurut genre
+Countries	Countries	Negara
+Directory unavailable	Directory unavailable	Direktori tidak tersedia
+No Wi-Fi	No Wi-Fi	Tidak ada Wi-Fi
+No stations	No stations	Tidak ada stasiun
+No favourites	No favourites	Tidak ada favorit
+Favorites	Favorites	Favorit
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox tidak dapat dimulai dari kartu
+Groovebox is not on the card	Groovebox is not on the card	Groovebox tidak ada di kartu

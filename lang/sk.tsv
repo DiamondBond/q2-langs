@@ -114,7 +114,6 @@ memplay_location	Location	Umiestnenie
 memplay_off	Off	Vyp.
 memplay_track	Track	Skladba
 msg_actionnotsupport	Non-local songs, not currently supported	Skladby mimo zariadenia momentálne nie sú podporované
-msg_actionnotsupport	Non-local songs,not currently supported	Skladby mimo zariadenia momentálne nie sú podporované
 msg_actionscan	Scan music?	Skenovať hudbu?
 msg_add_task	Please enter the URL of the file you want to download	Zadajte adresu URL súboru, ktorý chcete stiahnuť
 msg_addfailed	Adding Failed	Pridanie zlyhalo
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Všetky nastavenia boli
 msg_latestfw	Latest Fw. Installed	Máte najnovší firmvér
 msg_linkerror	WiFi Connection Error	Chyba pripojenia Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Line Out nastaví maximálnu hlasitosť. Pokračovať?
-msg_lowarn	Line Out sets max volume,continue?	Line Out nastaví maximálnu hlasitosť. Pokračovať?
 msg_lowpower	Low Battery	Slabá batéria
 msg_namenull	The name can't be empty	Názov nesmie byť prázdny
 msg_netnameerr	Network Must Be Named	Sieť musí mať názov
 msg_no	Cancel	Zrušiť
 msg_no_storage	Storage is full. Some songs couldn't be added.	Úložisko je plné. Niektoré skladby sa nepodarilo pridať.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Bez slúchadiel je prehrávanie vypnuté. Pripojte slúchadlá.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Úložisko je plné. Niektoré skladby sa nepodarilo pridať.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Bez slúchadiel je prehrávanie vypnuté. Pripojte slúchadlá.
 msg_nosongs	No songs in this folder	V tomto priečinku nie sú žiadne skladby
 msg_notalbuminfo	This file has no Album data	Tento súbor nemá údaje o albume
 msg_notfile	File Not Found	Súbor sa nenašiel
@@ -262,7 +258,6 @@ playset_gain	Gain	Zosilnenie
 playset_gapless	Gapless	Bez medzier
 playset_maxvol	Max Volume	Max. hlasitosť
 playset_memplay	Memory Playback	Zapamätať prehrávanie
-playset_noplay	Require Output (Beta)	Vyžadovať výstup (beta)
 playset_noplay	Require Output	Vyžadovať výstup
 playset_playmode	Play Mode	Režim prehrávania
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Zrušiť
 %s isn't running	%s isn't running	%s nebeží
 %s didn't answer	%s didn't answer	%s neodpovedá
 Too long	Too long	Príliš dlhé
+Search is too long	Search is too long	Hľadaný výraz je príliš dlhý
 %s stopped	%s stopped	%s zastavené
 %s isn't on the card	%s isn't on the card	%s nie je na karte
 Apps	Apps	Aplikácie
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Nepodarilo sa importovať: %s
 Playlists updated	Playlists updated	Playlisty boli aktualizované
 No memory card	No memory card	Žiadna pamäťová karta
-Games	Games	Hry
-No games	No games	Žiadne hry
-%d update	%d update	%d aktualizácia
-%d updates	%d updates	Aktualizácie: %d
 INSTALL	INSTALL	NAINŠTALOVAŤ
 UPDATE	UPDATE	AKTUALIZOVAŤ
 INSTALLED	INSTALLED	NAINŠTALOVANÉ
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	jan
-Feb	Feb	feb
-Mar	Mar	mar
-Apr	Apr	apr
-May	May	máj
-Jun	Jun	jún
-Jul	Jul	júl
-Aug	Aug	aug
-Sep	Sep	sep
-Oct	Oct	okt
-Nov	Nov	nov
-Dec	Dec	dec
 The card is in use over USB	The card is in use over USB	Karta sa používa cez USB
 Storage unavailable	Storage unavailable	Úložisko nie je dostupné
 The card is full	The card is full	Karta je plná
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tém
 Card theme file can't be used	Card theme file can't be used	Súbor témy z karty sa nedá použiť
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Téma z karty bola uložená. Použite reštartom
 Could not save card theme	Could not save card theme	Tému z karty sa nepodarilo uložiť
+Chapter %d	Chapter %d	Kapitola %d
+Chapters	Chapters	Kapitoly
+Could not read chapters	Could not read chapters	Kapitoly sa nepodarilo prečítať
+No embedded chapters	No embedded chapters	Žiadne vložené kapitoly
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Príliš dlhé na čítanie kapitol v Q2
+Loading chapters…	Loading chapters…	Načítavajú sa kapitoly…
 Done	Done	Hotovo
 space	space	medzera
 New Playlist	New Playlist	Nový playlist
@@ -481,6 +467,18 @@ Connected	Connected	Pripojené
 Eject before disconnecting	Eject before disconnecting	Pred odpojením vysuňte
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	jan
+Feb	Feb	feb
+Mar	Mar	mar
+Apr	Apr	apr
+May	May	máj
+Jun	Jun	jún
+Jul	Jul	júl
+Aug	Aug	aug
+Sep	Sep	sep
+Oct	Oct	okt
+Nov	Nov	nov
+Dec	Dec	dec
 Save	Save	Uložiť
 Sort: Album	Sort: Album	Zoradiť: Album
 Sort: Artist	Sort: Artist	Zoradiť: Interpret
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Zoradiť: Rok
 %u song	%u song	%u skladba
 %u songs	%u songs	Skladby: %u
 Also Appears On…	Also Appears On…	Objavuje sa aj na…
+Favourites	Favourites	Obľúbené
 All albums	All albums	Všetky albumy
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Pripravujú sa obaly… %d/%d
 Update Library first	Update Library first	Najprv aktualizujte knižnicu
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Pokračovanie skladieb: Vyp.
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Vyp.
-Mono Audio	Mono Audio	Zvuk mono
 Swap L/R	Swap L/R	Vymeniť L/P
+Mono Audio	Mono Audio	Zvuk mono
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade vyžaduje prehrávanie bez medzier
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Citlivosť kolieska
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Meria sa dĺžka skladieb…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitér
-Snake	Snake	Had
-Paused	Paused	Pozastavené
-Continue	Continue	Pokračovať
-Welcome to Q2 Pod	Welcome to Q2 Pod	Víta vás Q2 Pod
-Get Started	Get Started	Začať
-Skip	Skip	Preskočiť
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Na stiahnutie ďalších jazykov je potrebná Wi-Fi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, pripojte sa k sieti a stlačte Späť
-Tips	Tips	Tipy
-Quit	Quit	Skončiť
-New best!	New best!	Nový rekord!
-Game over	Game over	Koniec hry
-Centre: play again	Centre: play again	Stred: hrať znova
-Play/Pause: resume	Play/Pause: resume	Prehrať/Pauza: pokračovať
-New game?	New game?	Nová hra?
-Centre: yes   Return: no	Centre: yes   Return: no	Stred: áno   Späť: nie
-Solved!	Solved!	Vyriešené!
-Play/Pause: new game	Play/Pause: new game	Prehrať/Pauza: nová hra
-Score	Score	Skóre
-Best	Best	Rekord
-Level	Level	Úroveň
-Centre	Centre	Stred
-You win!	You win!	Vyhrali ste!
+Games	Games	Hry
+No games	No games	Žiadne hry
 Shuffle	Shuffle	Náhodne
 Era	Era	Dekády
 Ratings	Ratings	Hodnotenia
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Dlhé skladby
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Odoslať scrobbly
 Tidal Downloads	Tidal Downloads	Stiahnuté z Tidal
-Internet Radio	Internet Radio	Internetové rádio
 Configuration	Configuration	Konfigurácia
-Restart to apply?	Restart to apply?	Reštartovať a použiť?
-Restart	Restart	Reštartovať
 Couldn't copy the language	Couldn't copy the language	Jazyk sa nepodarilo skopírovať
 Could not save to this card	Could not save to this card	Na túto kartu sa nedá uložiť
 This code is no longer valid	This code is no longer valid	Tento kód už nie je platný
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Zatiaľ žiadne albumy s dátumom
 No songs over 10 minutes	No songs over 10 minutes	Žiadne skladby dlhšie ako 10 minút
 Measuring songs… %d/%d	Measuring songs… %d/%d	Meria sa… %d/%d
 Measuring songs…	Measuring songs…	Meria sa…
+No albums	No albums	Žiadne albumy
+No artists	No artists	Žiadni interpreti
+No composers	No composers	Žiadni skladatelia
+No genres	No genres	Žiadne žánre
+No %s folder on the card	No %s folder on the card	Na karte nie je priečinok %s
 Full scan	Full scan	Úplné skenovanie
 Sunday	Sunday	nedeľa
 Monday	Monday	pondelok
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Posunutím odomknete
 Release to search	Release to search	Pustite a hľadajte
 Pull to search	Pull to search	Potiahnite a hľadajte
-Shut Down	Shut Down	Vypnúť
-Sleep Timer	Sleep Timer	Časovač vypnutia
-Lock Screen	Lock Screen	Zamknutá obrazovka
-Accent	Accent	Akcent
-Everything	Everything	Všetko
-Buttons only	Buttons only	Len tlačidlá
-Volume only	Volume only	Len hlasitosť
-Wake: Single Press	Wake: Single Press	Prebudenie: jedno stlačenie
-Wake: Double Press	Wake: Double Press	Prebudenie: dvojité stlačenie
-Artist View: Grid	Artist View: Grid	Zobrazenie interpretov: Mriežka
-Artist View: Cover Flow	Artist View: Cover Flow	Zobrazenie interpretov: Cover Flow
-Artist View: List	Artist View: List	Zobrazenie interpretov: Zoznam
-Year Order: Newest First	Year Order: Newest First	Poradie rokov: Najnovšie prvé
-Year Order: Oldest First	Year Order: Oldest First	Poradie rokov: Najstaršie prvé
-Artists: Artist	Artists: Artist	Interpreti: Interpret
-Artists: Album Artist	Artists: Album Artist	Interpreti: Interpret albumu
-Resume on Connect: Off	Resume on Connect: Off	Pokračovať po pripojení: Vyp.
-Resume on Connect: On	Resume on Connect: On	Pokračovať po pripojení: Zap.
-Clock: Standard	Clock: Standard	Hodiny: Štandardné
-Clock: Large	Clock: Large	Hodiny: Veľké
-Artist Album Order: Year	Artist Album Order: Year	Poradie albumov interpreta: Rok
-Artist Album Order: A–Z	Artist Album Order: A–Z	Poradie albumov interpreta: A–Z
-Volume Guard: Off	Volume Guard: Off	Ochrana hlasitosti: Vyp.
-Volume Guard: On	Volume Guard: On	Ochrana hlasitosti: Zap.
-Hold Return: Recent	Hold Return: Recent	Podržanie Späť: Nedávne
-Hold Return: Home	Hold Return: Home	Podržanie Späť: Domov
-Standby Limit: Off	Standby Limit: Off	Limit pohotovosti: Vyp.
-Standby Limit: %u h	Standby Limit: %u h	Limit pohotovosti: %u h
-Refresh Cover Flow	Refresh Cover Flow	Obnoviť Cover Flow
-Playlist View: List	Playlist View: List	Zobrazenie playlistov: Zoznam
-Playlist View: Cover Flow	Playlist View: Cover Flow	Zobrazenie playlistov: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Oznámenia o aktualizácii: Vyp.
-Update Notifications: On	Update Notifications: On	Oznámenia o aktualizácii: Zap.
-Album View: List	Album View: List	Zobrazenie albumov: Zoznam
-Album View: Grid	Album View: Grid	Zobrazenie albumov: Mriežka
-Charge Limit (%u%%)	Charge Limit (%u%%)	Limit nabíjania (%u%%)
-Resume on Connect	Resume on Connect	Pokračovať po pripojení
-Volume Guard	Volume Guard	Ochrana hlasitosti
-Control Device Volume	Control Device Volume	Ovládanie hlasitosti zariadenia
-Key Tone	Key Tone	Zvuk tlačidiel
-In-Vehicle Mode	In-Vehicle Mode	Režim do auta
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Veľký obal albumu
-Folder Album Cover	Folder Album Cover	Obal albumu z priečinka
-Fast Navigation	Fast Navigation	Rýchla navigácia
-Scan Song Durations	Scan Song Durations	Skenovať dĺžku skladieb
-Position Bar	Position Bar	Lišta pozície
-Hide Streaming	Hide Streaming	Skryť streamovanie
-Hide Folder	Hide Folder	Skryť priečinok
-Hide Apps	Hide Apps	Skryť aplikácie
-Hide Games	Hide Games	Skryť hry
-Hide App Store	Hide App Store	Skryť App Store
-Hide Hi-Res	Hide Hi-Res	Skryť Hi-Res
-Receive Audio	Receive Audio	Prijímať zvuk
-Log Failed Artwork	Log Failed Artwork	Zaznamenávať chyby obalov
-Hide Duplicate Albums	Hide Duplicate Albums	Skryť duplicitné albumy
-Hide Duplicate Songs	Hide Duplicate Songs	Skryť duplicitné skladby
-Show Sample Rate	Show Sample Rate	Vzorkovacia frekvencia
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Vyp.
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Nízky
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Stredný
-Crossfeed: High	Crossfeed: High	Crossfeed: Vysoký
-Split Artists	Split Artists	Rozdeliť interpretov
-Split Genres	Split Genres	Rozdeliť žánre
-Album Skip	Album Skip	Prejsť na ďalší album
-Disc Headings	Disc Headings	Nadpisy diskov
-24-Hour	24-Hour	24-hodinový
-Auto Reconnect	Auto Reconnect	Automaticky znova pripájať
-Layout: Default	Layout: Default	Rozloženie: Štandardné
-Layout: At a Glance	Layout: At a Glance	Rozloženie: Prehľad
-Background: Cover Colour	Background: Cover Colour	Pozadie: Farba obalu
-Background: Plain	Background: Plain	Pozadie: Jednoduché
-Background: Blurred Cover	Background: Blurred Cover	Pozadie: Rozmazané
-Slider: Flat	Slider: Flat	Posúvač: Plochý
-Slider: Classic	Slider: Classic	Posúvač: Klasický
-Slider: Off	Slider: Off	Posúvač: Vyp.
-Classic Slider	Classic Slider	Klasický posúvač
-Shine	Shine	Lesk
-Return Unlocks	Return Unlocks	Späť odomyká
-Wheel Unlocks	Wheel Unlocks	Koliesko odomyká
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow nabudúce obnoví obaly
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Použite vypnutím a zapnutím Bluetooth
-Folder Root: %s	Folder Root: %s	Koreňový priečinok: %s
-Folder Root: Card	Folder Root: Card	Koreňový priečinok: Karta
-Library & Folders	Library & Folders	Knižnica a priečinky
-Press Centre to Change Mode	Press Centre to Change Mode	Režim zmeníte stlačením stredu
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Zapnete alebo vypnete stlačením stredu
-Press Centre When Finished	Press Centre When Finished	Po dokončení stlačte stred
+Delete	Delete	Odstrániť
 OK to Disconnect	OK to Disconnect	Môžete odpojiť
-Now Playing	Now Playing	Práve hrá
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Aktualizovať knižnicu
-Balance	Balance	Vyváženie
-Home: Split	Home: Split	Domov: Rozdelený
-Home: Full	Home: Full	Domov: Celý
-Home: Carousel	Home: Carousel	Domov: Kolotoč
-Battery: Icon	Battery: Icon	Batéria: Ikona
-Battery: Percent	Battery: Percent	Batéria: Percentá
-Battery: Icon + Percent	Battery: Icon + Percent	Batéria: Ikona + percentá
-Battery: Percent Inside	Battery: Percent Inside	Batéria: Percentá vnútri
-Light Mode: Off	Light Mode: Off	Svetlý režim: Vyp.
-Light Mode: On	Light Mode: On	Svetlý režim: Zap.
-Light Mode: Auto	Light Mode: Auto	Svetlý režim: Auto
-Accent: Card Theme	Accent: Card Theme	Akcent: Téma z karty
-Battery: Card Theme	Battery: Card Theme	Batéria: Téma z karty
-Light Mode: Card Theme	Light Mode: Card Theme	Svetlý režim: Téma z karty
-Accent: %s	Accent: %s	Akcent: %s
-Theme: %s	Theme: %s	Téma: %s
-Shortcut: None	Shortcut: None	Skratka: Žiadna
-Shortcut: %s	Shortcut: %s	Skratka: %s
-Rounded Corners	Rounded Corners	Zaoblené rohy
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Vycentrované Práve hrá
-Click With Headphones	Click With Headphones	Klik so slúchadlami
-Single Press Scrub	Single Press Scrub	Pretáčanie jedným stlačením
-Time in Title	Time in Title	Čas v nadpise
-Set by the card theme	Set by the card theme	Nastavené témou z karty
-Location	Location	Umiestnenie
-Unknown	Unknown	Neznáme
-Appearance	Appearance	Vzhľad
-Controls	Controls	Ovládanie
-Theme	Theme	Téma
-Hide	Hide	Skryť
-Shortcut	Shortcut	Skratka
-Startup Screen	Startup Screen	Úvodná obrazovka
-Boot to: %s	Boot to: %s	Spustiť: %s
-Boot to: Rockbox	Boot to: Rockbox	Spustiť: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Spustiť: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox nie je na karte
-Could not save boot choice	Could not save boot choice	Voľbu spustenia sa nepodarilo uložiť
-No albums	No albums	Žiadne albumy
-No artists	No artists	Žiadni interpreti
-No composers	No composers	Žiadni skladatelia
-No genres	No genres	Žiadne žánre
-Chapter %d	Chapter %d	Kapitola %d
-Chapters	Chapters	Kapitoly
-Could not read chapters	Could not read chapters	Kapitoly sa nepodarilo prečítať
-No embedded chapters	No embedded chapters	Žiadne vložené kapitoly
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Príliš dlhé na čítanie kapitol v Q2
-Loading chapters…	Loading chapters…	Načítavajú sa kapitoly…
-Spotify Cache: %s	Spotify Cache: %s	Vyrovnávacia pamäť Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Vyrovnávacia pamäť Tidal: %s
-Erasing…	Erasing…	Odstraňuje sa…
-Press again to erase login and cache	Press again to erase login and cache	Stlačte znova a odstránite prihlásenie a vyrovnávaciu pamäť
-Erase Spotify Data	Erase Spotify Data	Odstrániť údaje Spotify
-Could not save setting	Could not save setting	Nastavenie sa nepodarilo uložiť
-Streaming stopped	Streaming stopped	Streamovanie zastavené
-Wait for the one in progress	Wait for the one in progress	Počkajte na prebiehajúcu operáciu
-Stop Streaming Services	Stop Streaming Services	Zastaviť služby streamovania
-No %s folder on the card	No %s folder on the card	Na karte nie je priečinok %s
-CFW. Version	CFW. Version	Verzia CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Lišty v tvare piluliek a zaoblené dlaždice
-Full-width bars in the accent colour	Full-width bars in the accent colour	Lišty na celú šírku vo farbe akcentu
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Vzhľad iPod: lesklá lišta, menšie riadky
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – ploché rýchle nastavenia a výzvy
-Hold Play/Pause	Hold Play/Pause	Podržte Prehrať/Pauza
-Options for a song, album or playlist.	Options for a song, album or playlist.	Možnosti skladby, albumu alebo playlistu.
-Hold Return	Hold Return	Podržte Späť
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Otvorí Práve hrá. Opakovaním sa vrátite.
-Hold the heart	Hold the heart	Podržte srdce
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	V Práve hrá: hodnoťte skladbu 0 až 5 srdcami.
-Pull the Library list down	Pull the Library list down	Potiahnite zoznam Knižnice nadol
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Hľadať. V témach Classic vyberte Hľadať.
-Swipe down from the top	Swipe down from the top	Potiahnite zhora nadol
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Rýchle nastavenia. Podržte tam Prehrať/Pauza: hlasitosť.
-Push Centre two times	Push Centre two times	Dvakrát stlačte stred
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Vypne displej. V Práve hrá stlačte raz.
-Controls → Volume Guard	Controls → Volume Guard	Ovládanie → Ochrana hlasitosti
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Zapnite: dotyk vo vrecku nezmení hlasitosť.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Ťuknite na zámok rýchlych nastavení
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Vypnutý displej: zamkne tlačidlá, hlasitosť či oboje.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Ovládanie → Prebudenie: dvojité stlačenie
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Náraz vo vrecku displej nezapne.
-Hold Next or Previous	Hold Next or Previous	Podržte Ďalej alebo Predchádzajúca
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Vypnutý displej: pretáča skladbu vpred či vzad.
-More Languages…	More Languages…	Ďalšie jazyky…
+Shut Down	Shut Down	Vypnúť
 Automatic Uploads	Automatic Uploads	Odosielať automaticky
 Update to %s	Update to %s	Aktualizovať na %s
 Latest firmware installed	Latest firmware installed	Máte najnovší firmvér
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Zoznam nač�
 Checked just now	Checked just now	Práve skontrolované
 Checked %u min ago	Checked %u min ago	Skontrolované pred %u min
 Checked %u h ago	Checked %u h ago	Skontrolované pred %u h
+%d update	%d update	%d aktualizácia
+%d updates	%d updates	Aktualizácie: %d
 Waiting…	Waiting…	Čaká sa…
 Press again to remove	Press again to remove	Odstránite opätovným stlačením
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Spúšťa sa so zapnutím. Nainštalujete opätovným stlačením
 %d app can be updated	%d app can be updated	%d aplikácia na aktualizáciu
 %d apps can be updated	%d apps can be updated	Aplikácie na aktualizáciu: %d
 All apps are up to date	All apps are up to date	Všetky aplikácie sú aktuálne
 The download is not a usable app	The download is not a usable app	Stiahnutý súbor nie je použiteľná aplikácia
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox je pripravený. Nájdete ho na domovskej obrazovke
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Témy Rockbox sú pripravené v nastaveniach tém Rockbox
+Appearance	Appearance	Vzhľad
 %s is ready in %s	%s is ready in %s	%s je pripravené v %s
 %s is ready	%s is ready	%s je pripravené
 %s removed	%s removed	%s odstránené
 Spotify's login and cache erased	Spotify's login and cache erased	Prihlásenie a vyrovnávacia pamäť Spotify boli odstránené
 Also installing %s, which %s needs	Also installing %s, which %s needs	Inštaluje sa aj aplikácia %s, ktorú potrebuje %s
 Stopped checking for updates	Stopped checking for updates	Kontrola aktualizácií zastavená
+Wait for the one in progress	Wait for the one in progress	Počkajte na prebiehajúcu operáciu
 Install Rockbox first	Install Rockbox first	Najprv nainštalujte Rockbox
 Themes	Themes	Témy
 Check for Updates	Check for Updates	Skontrolovať aktualizácie
 Update All	Update All	Aktualizovať všetko
+Location	Location	Umiestnenie
+Unknown	Unknown	Neznáme
 %d of %d	%d of %d	%d z %d
+Now Playing	Now Playing	Práve hrá
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Texty albumu
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB prestal odpovedať
 Cancelled	Cancelled	Zrušené
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Nič na použitie
 Reset to defaults	Reset to defaults	Obnoviť predvolené
 Enabled	Enabled	Zapnuté
 EQ per Output	EQ per Output	EQ pre každý výstup
+Centre	Centre	Stred
+Balance	Balance	Vyváženie
 Preamp	Preamp	Predzosilnenie
 Presets	Presets	Predvoľby
 Band	Band	Pásmo
@@ -963,11 +775,6 @@ Low	Low	Basy
 Mid	Mid	Stredy
 High	High	Výšky
 Simple	Simple	Jednoduché
-No photos	No photos	Žiadne fotky
-All Photos	All Photos	Všetky fotky
-Photos	Photos	Fotky
-Can't open this photo	Can't open this photo	Fotku sa nedá otvoriť
-%d of %d  %s	%d of %d  %s	%d z %d  %s
 Could not save folder speed	Could not save folder speed	Rýchlosť priečinka sa nepodarilo uložiť
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Príliš dlhé na prehratie v Q2: rozdeľte na časti
 Press again to restart	Press again to restart	Stlačte znova pre reštart
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Odstrániť z playlistu
 Search: %s	Search: %s	Hľadať: %s
 No songs match	No songs match	Žiadne zodpovedajúce skladby
 Search for more songs	Search for more songs	Hľadať ďalšie skladby
+Too many songs to add	Too many songs to add	Príliš veľa skladieb na pridanie
+Saved as %s	Saved as %s	Uložené ako %s
 Delete Playlist?	Delete Playlist?	Odstrániť playlist?
-Delete	Delete	Odstrániť
 Playlist deleted	Playlist deleted	Playlist bol odstránený
 Could not delete playlist	Could not delete playlist	Playlist sa nepodarilo odstrániť
 Delete Playlist	Delete Playlist	Odstrániť playlist
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Vybrať playlisty…
 Import Playlists	Import Playlists	Importovať playlisty
 Export	Export	Exportovať
 No other group	No other group	Žiadna iná skupina
-Too many songs to add	Too many songs to add	Príliš veľa skladieb na pridanie
-Saved as %s	Saved as %s	Uložené ako %s
+No songs yet	No songs yet	Zatiaľ žiadne skladby
 Folder not found	Folder not found	Priečinok sa nenašiel
 All Songs	All Songs	Všetky skladby
 Songs in Album	Songs in Album	Skladby v albume
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Ďalší priečinok
 Previous Folder	Previous Folder	Predchádzajúci priečinok
 Wheel: Volume	Wheel: Volume	Koliesko: Hlasitosť
 Wheel: Brightness	Wheel: Brightness	Koliesko: Jas
-Could not save Favourites	Could not save Favourites	Obľúbené sa nepodarilo uložiť
-Added to Favourites	Added to Favourites	Pridané do obľúbených
-Removed from Favourites	Removed from Favourites	Odstránené z obľúbených
-Stopped	Stopped	Zastavené
-Can't play: %s	Can't play: %s	Nedá sa prehrať: %s
-Can't play this station	Can't play this station	Túto stanicu sa nedá prehrať
-Connecting…	Connecting…	Pripája sa…
-Search is too long	Search is too long	Hľadaný výraz je príliš dlhý
-Search stations	Search stations	Hľadať stanice
-Favourites	Favourites	Obľúbené
-Featured	Featured	Odporúčané
-Top Stations	Top Stations	Top stanice
-By Country	By Country	Podľa krajiny
-By Genre	By Genre	Podľa žánru
-Countries	Countries	Krajiny
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Pripája sa k Wi-Fi…
-Directory unavailable	Directory unavailable	Adresár nie je dostupný
-No Wi-Fi	No Wi-Fi	Žiadna Wi-Fi
-No stations	No stations	Žiadne stanice
-No favourites	No favourites	Žiadne obľúbené
 Rating not saved	Rating not saved	Hodnotenie sa neuložilo
 Ratings are full	Ratings are full	Zoznam hodnotení je plný
 Favourite not sent to the app	Favourite not sent to the app	Obľúbená položka sa neodoslala do aplikácie
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Najlepšie hodnotené
 Loved	Loved	Milované
 All Rated	All Rated	Všetky hodnotené
 Disliked	Disliked	Neobľúbené
-No songs yet	No songs yet	Zatiaľ žiadne skladby
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Hodnotiť môžete podržaním srdca v Práve hrá
 No rated albums yet	No rated albums yet	Zatiaľ žiadne hodnotené albumy
 No rated artists yet	No rated artists yet	Zatiaľ žiadni hodnotení interpreti
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nepodarilo sa zmeni�
 Uploading scrobbles	Uploading scrobbles	Odosielajú sa scrobbly
 Already uploading	Already uploading	Odosielanie už prebieha
 Upload failed	Upload failed	Odoslanie zlyhalo
+Press Centre to Change Mode	Press Centre to Change Mode	Režim zmeníte stlačením stredu
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Zapnete alebo vypnete stlačením stredu
+Press Centre When Finished	Press Centre When Finished	Po dokončení stlačte stred
+Sleep Timer	Sleep Timer	Časovač vypnutia
+Lock Screen	Lock Screen	Zamknutá obrazovka
+Accent	Accent	Akcent
+Everything	Everything	Všetko
+Buttons only	Buttons only	Len tlačidlá
+Volume only	Volume only	Len hlasitosť
+Charge Limit (%u%%)	Charge Limit (%u%%)	Limit nabíjania (%u%%)
+Wake: Single Press	Wake: Single Press	Prebudenie: jedno stlačenie
+Wake: Double Press	Wake: Double Press	Prebudenie: dvojité stlačenie
+Artist View: Grid	Artist View: Grid	Zobrazenie interpretov: Mriežka
+Artist View: Cover Flow	Artist View: Cover Flow	Zobrazenie interpretov: Cover Flow
+Artist View: List	Artist View: List	Zobrazenie interpretov: Zoznam
+Year Order: Newest First	Year Order: Newest First	Poradie rokov: Najnovšie prvé
+Year Order: Oldest First	Year Order: Oldest First	Poradie rokov: Najstaršie prvé
+Artists: Artist	Artists: Artist	Interpreti: Interpret
+Artists: Album Artist	Artists: Album Artist	Interpreti: Interpret albumu
+Resume on Connect	Resume on Connect	Pokračovať po pripojení
+Clock: Standard	Clock: Standard	Hodiny: Štandardné
+Clock: Large	Clock: Large	Hodiny: Veľké
+Artist Album Order: Year	Artist Album Order: Year	Poradie albumov interpreta: Rok
+Artist Album Order: A–Z	Artist Album Order: A–Z	Poradie albumov interpreta: A–Z
+Volume Guard	Volume Guard	Ochrana hlasitosti
+Hold Return: Recent	Hold Return: Recent	Podržanie Späť: Nedávne
+Hold Return: Home	Hold Return: Home	Podržanie Späť: Domov
+Standby Limit: Off	Standby Limit: Off	Limit pohotovosti: Vyp.
+Standby Limit: %u h	Standby Limit: %u h	Limit pohotovosti: %u h
+Control Device Volume	Control Device Volume	Ovládanie hlasitosti zariadenia
+Refresh Cover Flow	Refresh Cover Flow	Obnoviť Cover Flow
+Key Tone	Key Tone	Zvuk tlačidiel
+In-Vehicle Mode	In-Vehicle Mode	Režim do auta
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Veľký obal albumu
+Folder Album Cover	Folder Album Cover	Obal albumu z priečinka
+Fast Navigation	Fast Navigation	Rýchla navigácia
+Playlist View: List	Playlist View: List	Zobrazenie playlistov: Zoznam
+Playlist View: Cover Flow	Playlist View: Cover Flow	Zobrazenie playlistov: Cover Flow
+Scan Song Durations	Scan Song Durations	Skenovať dĺžku skladieb
+Position Bar	Position Bar	Lišta pozície
+Hide Streaming	Hide Streaming	Skryť streamovanie
+Hide Folder	Hide Folder	Skryť priečinok
+Update Notifications: Off	Update Notifications: Off	Oznámenia o aktualizácii: Vyp.
+Update Notifications: On	Update Notifications: On	Oznámenia o aktualizácii: Zap.
+Album View: List	Album View: List	Zobrazenie albumov: Zoznam
+Album View: Grid	Album View: Grid	Zobrazenie albumov: Mriežka
+Hide Apps	Hide Apps	Skryť aplikácie
+Hide Games	Hide Games	Skryť hry
+Hide App Store	Hide App Store	Skryť App Store
+Hide Hi-Res	Hide Hi-Res	Skryť Hi-Res
+Receive Audio	Receive Audio	Prijímať zvuk
+Log Failed Artwork	Log Failed Artwork	Zaznamenávať chyby obalov
+Hide Duplicate Albums	Hide Duplicate Albums	Skryť duplicitné albumy
+Hide Duplicate Songs	Hide Duplicate Songs	Skryť duplicitné skladby
+Layout: Default	Layout: Default	Rozloženie: Štandardné
+Layout: At a Glance	Layout: At a Glance	Rozloženie: Prehľad
+Background: Cover Colour	Background: Cover Colour	Pozadie: Farba obalu
+Background: Plain	Background: Plain	Pozadie: Jednoduché
+Background: Blurred Cover	Background: Blurred Cover	Pozadie: Rozmazané
+Slider: Flat	Slider: Flat	Posúvač: Plochý
+Slider: Classic	Slider: Classic	Posúvač: Klasický
+Slider: Off	Slider: Off	Posúvač: Vyp.
+Return Unlocks	Return Unlocks	Späť odomyká
+Wheel Unlocks	Wheel Unlocks	Koliesko odomyká
+Show Sample Rate	Show Sample Rate	Vzorkovacia frekvencia
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Vyp.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Nízky
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Stredný
+Crossfeed: High	Crossfeed: High	Crossfeed: Vysoký
+Split Artists	Split Artists	Rozdeliť interpretov
+Split Genres	Split Genres	Rozdeliť žánre
+Album Skip	Album Skip	Prejsť na ďalší album
+Disc Headings	Disc Headings	Nadpisy diskov
+24-Hour	24-Hour	24-hodinový
+Auto Reconnect	Auto Reconnect	Automaticky znova pripájať
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow nabudúce obnoví obaly
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Použite vypnutím a zapnutím Bluetooth
+Folder Root: %s	Folder Root: %s	Koreňový priečinok: %s
+Folder Root: Card	Folder Root: Card	Koreňový priečinok: Karta
+Library & Folders	Library & Folders	Knižnica a priečinky
+Home: Split	Home: Split	Domov: Rozdelený
+Home: Full	Home: Full	Domov: Celý
+Home: Carousel	Home: Carousel	Domov: Kolotoč
+Battery: Icon	Battery: Icon	Batéria: Ikona
+Battery: Percent	Battery: Percent	Batéria: Percentá
+Battery: Icon + Percent	Battery: Icon + Percent	Batéria: Ikona + percentá
+Battery: Percent Inside	Battery: Percent Inside	Batéria: Percentá vnútri
+Light Mode: Off	Light Mode: Off	Svetlý režim: Vyp.
+Light Mode: On	Light Mode: On	Svetlý režim: Zap.
+Light Mode: Auto	Light Mode: Auto	Svetlý režim: Auto
+Accent: Card Theme	Accent: Card Theme	Akcent: Téma z karty
+Battery: Card Theme	Battery: Card Theme	Batéria: Téma z karty
+Light Mode: Card Theme	Light Mode: Card Theme	Svetlý režim: Téma z karty
+Accent: %s	Accent: %s	Akcent: %s
+Theme: %s	Theme: %s	Téma: %s
+Shortcut: None	Shortcut: None	Skratka: Žiadna
+Shortcut: %s	Shortcut: %s	Skratka: %s
+Rounded Corners	Rounded Corners	Zaoblené rohy
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Vycentrované Práve hrá
+Click With Headphones	Click With Headphones	Klik so slúchadlami
+Single Press Scrub	Single Press Scrub	Pretáčanie jedným stlačením
+Time in Title	Time in Title	Čas v nadpise
+Set by the card theme	Set by the card theme	Nastavené témou z karty
+Restart to apply?	Restart to apply?	Reštartovať a použiť?
+Restart	Restart	Reštartovať
+Controls	Controls	Ovládanie
+Theme	Theme	Téma
+Hide	Hide	Skryť
+Shortcut	Shortcut	Skratka
+Startup Screen	Startup Screen	Úvodná obrazovka
+Boot to: %s	Boot to: %s	Spustiť: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Spustiť: Q2 Pod
+Could not save boot choice	Could not save boot choice	Voľbu spustenia sa nepodarilo uložiť
+Tips	Tips	Tipy
+Spotify Cache: %s	Spotify Cache: %s	Vyrovnávacia pamäť Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Vyrovnávacia pamäť Tidal: %s
+Erasing…	Erasing…	Odstraňuje sa…
+Press again to erase login and cache	Press again to erase login and cache	Stlačte znova a odstránite prihlásenie a vyrovnávaciu pamäť
+Erase Spotify Data	Erase Spotify Data	Odstrániť údaje Spotify
+Could not save setting	Could not save setting	Nastavenie sa nepodarilo uložiť
+Streaming stopped	Streaming stopped	Streamovanie zastavené
+Stop Streaming Services	Stop Streaming Services	Zastaviť služby streamovania
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Ďakujeme spoločnosti Shanling, jej softvérovému tímu a Frankie za Q2 a za firmvér a základ, na ktorých stojí Q2 Pod.
+Code	Code	Programový kód
+Apps and games	Apps and games	Aplikácie a hry
+Credits	Credits	Záverečné titulky
+CFW. Version	CFW. Version	Verzia CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Lišty v tvare piluliek a zaoblené dlaždice
+Full-width bars in the accent colour	Full-width bars in the accent colour	Lišty na celú šírku vo farbe akcentu
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Vzhľad iPod: lesklá lišta, menšie riadky
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – ploché rýchle nastavenia a výzvy
+Hold Play/Pause	Hold Play/Pause	Podržte Prehrať/Pauza
+Options for a song, album or playlist.	Options for a song, album or playlist.	Možnosti skladby, albumu alebo playlistu.
+Hold Return	Hold Return	Podržte Späť
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Otvorí Práve hrá. Opakovaním sa vrátite.
+Hold the heart	Hold the heart	Podržte srdce
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	V Práve hrá: hodnoťte skladbu 0 až 5 srdcami.
+Pull the Library list down	Pull the Library list down	Potiahnite zoznam Knižnice nadol
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Hľadať. V témach Classic vyberte Hľadať.
+Swipe down from the top	Swipe down from the top	Potiahnite zhora nadol
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Rýchle nastavenia. Podržte tam Prehrať/Pauza: hlasitosť.
+Push Centre two times	Push Centre two times	Dvakrát stlačte stred
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Vypne displej. V Práve hrá stlačte raz.
+Controls → Volume Guard	Controls → Volume Guard	Ovládanie → Ochrana hlasitosti
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Zapnite: dotyk vo vrecku nezmení hlasitosť.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Ťuknite na zámok rýchlych nastavení
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Vypnutý displej: zamkne tlačidlá, hlasitosť či oboje.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Ovládanie → Prebudenie: dvojité stlačenie
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Náraz vo vrecku displej nezapne.
+Hold Next or Previous	Hold Next or Previous	Podržte Ďalej alebo Predchádzajúca
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Vypnutý displej: pretáča skladbu vpred či vzad.
+Connecting…	Connecting…	Pripája sa…
+More Languages…	More Languages…	Ďalšie jazyky…
+Continue	Continue	Pokračovať
+Welcome to Q2 Pod	Welcome to Q2 Pod	Víta vás Q2 Pod
+Get Started	Get Started	Začať
+Skip	Skip	Preskočiť
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Na stiahnutie ďalších jazykov je potrebná Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, pripojte sa k sieti a stlačte Späť
 Sleep Timer: %d min	Sleep Timer: %d min	Časovač vypnutia: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Časovač vypnutia: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Pripája sa k Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Najprv sa pripojte k Wi-Fi
+Nothing playing	Nothing playing	Nič nehrá
 Waiting for Spotify	Waiting for Spotify	Čaká sa na Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify nie je na karte
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Pridáte ho podľa príručky Q2 Pod
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Vráťte sa a skúste znova
 Starting playback	Starting playback	Spúšťa sa prehrávanie
 Update Spotify on the card	Update Spotify on the card	Aktualizujte Spotify na karte
 See the Q2 Pod guide	See the Q2 Pod guide	Pozrite príručku Q2 Pod
-Nothing playing	Nothing playing	Nič nehrá
 Choose music in Spotify	Choose music in Spotify	Vyberte hudbu v Spotify
 Liked Songs	Liked Songs	Obľúbené skladby
 Queue	Queue	Poradie
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Na úvodnú animáciu nie je dosť miesta
 Preparing startup animation	Preparing startup animation	Pripravuje sa úvodná animácia
 Default	Default	Predvolená
+Stopped	Stopped	Zastavené
+Can't play: %s	Can't play: %s	Nedá sa prehrať: %s
+Can't play this station	Can't play this station	Túto stanicu sa nedá prehrať
+EQ	EQ	EQ
+Update Library	Update Library	Aktualizovať knižnicu
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Limit nabíjania nefunguje, keď je Q2 vypnuté.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Zapnúť Auto-vypnutie?
+Accept	Accept	Zapnúť
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Pohotovosť môže spôsobiť, že Q2 prestane reagovať.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Radšej použite Auto-vypnutie. Zapnúť pohotovosť?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Zapnúť
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Úvodné logo musí byť JPEG 320x375
 Could not save boot logo	Could not save boot logo	Úvodné logo sa nepodarilo uložiť
 Accent: Graphite	Accent: Graphite	Akcent: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Akcent: Slivka
 Accent: Ivory	Accent: Ivory	Akcent: Slonovina
 Accent: Green	Accent: Green	Akcent: Zelená
 Accent: Pink	Accent: Pink	Akcent: Ružová
-Favorites	Favorites	Obľúbené
 Rated Albums	Rated Albums	Hodnotené albumy
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audioknihy
@@ -1206,8 +1158,6 @@ None	None	Žiadna
 Rated Artists	Rated Artists	Hodnotení interpreti
 %s is not on the card	%s is not on the card	%s nie je na karte
 Card Theme	Card Theme	Téma z karty
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox sa nedá spustiť z karty
-Groovebox is not on the card	Groovebox is not on the card	Groovebox nie je na karte
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Najprv prehrajte album alebo playlist z Tidal
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Sťahuje sa %u z %u. Zastavíte stlačením
 Download Playing Songs	Download Playing Songs	Stiahnuť prehrávané skladby
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Knižnica na domovskej obrazovke
 Row Preview	Row Preview	Náhľad riadka
 Row Art	Row Art	Obrázky v riadkoch
 Classic Blue	Classic Blue	Klasická modrá
+msg_actionnotsupport	Non-local songs,not currently supported	Skladby mimo zariadenia momentálne nie sú podporované
+msg_lowarn	Line Out sets max volume,continue?	Line Out nastaví maximálnu hlasitosť. Pokračovať?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Úložisko je plné. Niektoré skladby sa nepodarilo pridať.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Bez slúchadiel je prehrávanie vypnuté. Pripojte slúchadlá.
+playset_noplay	Require Output (Beta)	Vyžadovať výstup (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitér
+Snake	Snake	Had
+Paused	Paused	Pozastavené
+Quit	Quit	Skončiť
+New best!	New best!	Nový rekord!
+Game over	Game over	Koniec hry
+Centre: play again	Centre: play again	Stred: hrať znova
+Play/Pause: resume	Play/Pause: resume	Prehrať/Pauza: pokračovať
+New game?	New game?	Nová hra?
+Centre: yes   Return: no	Centre: yes   Return: no	Stred: áno   Späť: nie
+Solved!	Solved!	Vyriešené!
+Play/Pause: new game	Play/Pause: new game	Prehrať/Pauza: nová hra
+Score	Score	Skóre
+Best	Best	Rekord
+Level	Level	Úroveň
+You win!	You win!	Vyhrali ste!
+Internet Radio	Internet Radio	Internetové rádio
+Resume on Connect: Off	Resume on Connect: Off	Pokračovať po pripojení: Vyp.
+Resume on Connect: On	Resume on Connect: On	Pokračovať po pripojení: Zap.
+Volume Guard: Off	Volume Guard: Off	Ochrana hlasitosti: Vyp.
+Volume Guard: On	Volume Guard: On	Ochrana hlasitosti: Zap.
+Classic Slider	Classic Slider	Klasický posúvač
+Shine	Shine	Lesk
+Boot to: Rockbox	Boot to: Rockbox	Spustiť: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox nie je na karte
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Spúšťa sa so zapnutím. Nainštalujete opätovným stlačením
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox je pripravený. Nájdete ho na domovskej obrazovke
+No photos	No photos	Žiadne fotky
+All Photos	All Photos	Všetky fotky
+Photos	Photos	Fotky
+Can't open this photo	Can't open this photo	Fotku sa nedá otvoriť
+%d of %d  %s	%d of %d  %s	%d z %d  %s
+Could not save Favourites	Could not save Favourites	Obľúbené sa nepodarilo uložiť
+Added to Favourites	Added to Favourites	Pridané do obľúbených
+Removed from Favourites	Removed from Favourites	Odstránené z obľúbených
+Search stations	Search stations	Hľadať stanice
+Featured	Featured	Odporúčané
+Top Stations	Top Stations	Top stanice
+By Country	By Country	Podľa krajiny
+By Genre	By Genre	Podľa žánru
+Countries	Countries	Krajiny
+Directory unavailable	Directory unavailable	Adresár nie je dostupný
+No Wi-Fi	No Wi-Fi	Žiadna Wi-Fi
+No stations	No stations	Žiadne stanice
+No favourites	No favourites	Žiadne obľúbené
+Favorites	Favorites	Obľúbené
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox sa nedá spustiť z karty
+Groovebox is not on the card	Groovebox is not on the card	Groovebox nie je na karte

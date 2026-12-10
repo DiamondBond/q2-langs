@@ -113,7 +113,6 @@ memplay_location	Location	stock
 memplay_off	Off	stock
 memplay_track	Track	stock
 msg_actionnotsupport	Non-local songs, not currently supported	stock
-msg_actionnotsupport	Non-local songs,not currently supported	stock
 msg_actionscan	Scan music?	stock
 msg_add_task	Please enter the URL of the file you want to download	stock
 msg_addfailed	Adding Failed	stock
@@ -166,15 +165,12 @@ msg_initsetsuccess	All settings initialized successfully	stock
 msg_latestfw	Latest Fw. Installed	stock
 msg_linkerror	WiFi Connection Error	stock
 msg_lowarn	Line Out sets max volume, continue?	stock
-msg_lowarn	Line Out sets max volume,continue?	stock
 msg_lowpower	Low Battery	stock
 msg_namenull	The name can't be empty	stock
 msg_netnameerr	Network Must Be Named	stock
 msg_no	Cancel	stock
 msg_no_storage	Storage is full. Some songs couldn't be added.	stock
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	stock
-msg_no_storage	Storage is full.Some songs couldn't be added.	stock
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	stock
 msg_nosongs	No songs in this folder	stock
 msg_notalbuminfo	This file has no Album data	stock
 msg_notfile	File Not Found	stock
@@ -261,7 +257,6 @@ playset_gain	Gain	stock
 playset_gapless	Gapless	stock
 playset_maxvol	Max Volume	stock
 playset_memplay	Memory Playback	stock
-playset_noplay	Require Output (Beta)	stock
 playset_noplay	Require Output	stock
 playset_playmode	Play Mode	stock
 playset_replaygain	ReplayGain	stock
@@ -410,6 +405,7 @@ Cancel	Cancel	addon.c
 %s isn't running	%s isn't running	addon.c
 %s didn't answer	%s didn't answer	addon.c
 Too long	Too long	addon.c
+Search is too long	Search is too long	addon.c
 %s stopped	%s stopped	addon.c
 %s isn't on the card	%s isn't on the card	addon.c
 Apps	Apps	addon.c
@@ -429,27 +425,11 @@ PIN	PIN	addon.c
 Couldn't import %s	Couldn't import %s	addon_library.c
 Playlists updated	Playlists updated	addon_library.c
 No memory card	No memory card	addon_library.c
-Games	Games	games.c
-No games	No games	games.c
-%d update	%d update	netupdate.c
-%d updates	%d updates	netupdate.c
 INSTALL	INSTALL	app_store.c
 UPDATE	UPDATE	app_store.c
 INSTALLED	INSTALLED	app_store.c
 AM	AM	battery.c
 PM	PM	battery.c
-Jan	Jan	clock.c
-Feb	Feb	clock.c
-Mar	Mar	clock.c
-Apr	Apr	clock.c
-May	May	clock.c
-Jun	Jun	clock.c
-Jul	Jul	clock.c
-Aug	Aug	clock.c
-Sep	Sep	clock.c
-Oct	Oct	clock.c
-Nov	Nov	clock.c
-Dec	Dec	clock.c
 The card is in use over USB	The card is in use over USB	battery.c
 Storage unavailable	Storage unavailable	battery.c
 The card is full	The card is full	battery.c
@@ -463,6 +443,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	card
 Card theme file can't be used	Card theme file can't be used	card_theme.c
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	card_theme.c
 Could not save card theme	Could not save card theme	card_theme.c
+Chapter %d	Chapter %d	chapters_page.c
+Chapters	Chapters	chapters_page.c
+Could not read chapters	Could not read chapters	chapters_page.c
+No embedded chapters	No embedded chapters	chapters_page.c
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	chapters_page.c
+Loading chapters…	Loading chapters…	chapters_page.c
 Done	Done	classic_pages.c
 space	space	classic_pages.c
 New Playlist	New Playlist	classic_pages.c
@@ -480,6 +466,18 @@ Connected	Connected	classic_pages.c
 Eject before disconnecting	Eject before disconnecting	classic_pages.c
 %d:%02d AM	%d:%02d AM	clock.c
 %d:%02d PM	%d:%02d PM	clock.c
+Jan	Jan	clock.c
+Feb	Feb	clock.c
+Mar	Mar	clock.c
+Apr	Apr	clock.c
+May	May	clock.c
+Jun	Jun	clock.c
+Jul	Jul	clock.c
+Aug	Aug	clock.c
+Sep	Sep	clock.c
+Oct	Oct	clock.c
+Nov	Nov	clock.c
+Dec	Dec	clock.c
 Save	Save	clock.c
 Sort: Album	Sort: Album	coverflow.c
 Sort: Artist	Sort: Artist	coverflow.c
@@ -491,6 +489,7 @@ Sort: Year	Sort: Year	coverflow.c
 %u song	%u song	coverflow.c
 %u songs	%u songs	coverflow.c
 Also Appears On…	Also Appears On…	coverflow.c
+Favourites	Favourites	coverflow.c
 All albums	All albums	coverflow.c
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	coverflow.c
 Update Library first	Update Library first	coverflow.c
@@ -515,8 +514,8 @@ Resume Songs: Off	Resume Songs: Off	crossfade.c
 Night Shift: %dK	Night Shift: %dK	crossfade.c
 Night Shift: Auto	Night Shift: Auto	crossfade.c
 Night Shift: Off	Night Shift: Off	crossfade.c
-Mono Audio	Mono Audio	crossfade.c
 Swap L/R	Swap L/R	crossfade.c
+Mono Audio	Mono Audio	crossfade.c
 Crossfade needs Gapless	Crossfade needs Gapless	crossfade.c
 Auto	Auto	crossfade.c
 Night Shift	Night Shift	crossfade.c
@@ -525,31 +524,8 @@ Wheel Sensitivity	Wheel Sensitivity	crossfade.c
 Crossfade	Crossfade	crossfade.c
 Disc %d	Disc %d	discs.c
 Measuring song lengths…	Measuring song lengths…	durations.c
-Sudoku	Sudoku	games.c
-Solitaire	Solitaire	games.c
-Snake	Snake	games.c
-Paused	Paused	games.c
-Continue	Continue	setup.c
-Welcome to Q2 Pod	Welcome to Q2 Pod	setup.c
-Get Started	Get Started	setup.c
-Skip	Skip	setup.c
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	setup.c
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	setup.c
-Tips	Tips	settings.c
-Quit	Quit	games.c
-New best!	New best!	games.c
-Game over	Game over	games.c
-Centre: play again	Centre: play again	games.c
-Play/Pause: resume	Play/Pause: resume	games.c
-New game?	New game?	games.c
-Centre: yes   Return: no	Centre: yes   Return: no	games.c
-Solved!	Solved!	games.c
-Play/Pause: new game	Play/Pause: new game	games.c
-Score	Score	games.c
-Best	Best	games.c
-Level	Level	games.c
-Centre	Centre	peq_ui.c
-You win!	You win!	games.c
+Games	Games	games.c
+No games	No games	games.c
 Shuffle	Shuffle	home.c
 Era	Era	home.c
 Ratings	Ratings	home.c
@@ -558,10 +534,7 @@ Long Songs	Long Songs	home.c
 App Store	App Store	home.c
 Upload Scrobbles	Upload Scrobbles	home.c
 Tidal Downloads	Tidal Downloads	home.c
-Internet Radio	Internet Radio	home.c
 Configuration	Configuration	home.c
-Restart to apply?	Restart to apply?	settings.c
-Restart	Restart	settings.c
 Couldn't copy the language	Couldn't copy the language	language.c
 Could not save to this card	Could not save to this card	lastfm_link.c
 This code is no longer valid	This code is no longer valid	lastfm_link.c
@@ -605,6 +578,11 @@ No dated albums yet	No dated albums yet	library_lists.c
 No songs over 10 minutes	No songs over 10 minutes	library_lists.c
 Measuring songs… %d/%d	Measuring songs… %d/%d	library_lists.c
 Measuring songs…	Measuring songs…	library_lists.c
+No albums	No albums	library_pages.c
+No artists	No artists	library_pages.c
+No composers	No composers	library_pages.c
+No genres	No genres	library_pages.c
+No %s folder on the card	No %s folder on the card	library_pages.c
 Full scan	Full scan	library_scan.c
 Sunday	Sunday	lock_glance.c
 Monday	Monday	lock_glance.c
@@ -618,183 +596,9 @@ MD	MD	lock_glance.c
 slide to unlock	slide to unlock	lock_glance.c
 Release to search	Release to search	navigation.c
 Pull to search	Pull to search	navigation.c
-Shut Down	Shut Down	navigation.c
-Sleep Timer	Sleep Timer	settings.c
-Lock Screen	Lock Screen	settings.c
-Accent	Accent	settings.c
-Everything	Everything	settings.c
-Buttons only	Buttons only	settings.c
-Volume only	Volume only	settings.c
-Wake: Single Press	Wake: Single Press	settings.c
-Wake: Double Press	Wake: Double Press	settings.c
-Artist View: Grid	Artist View: Grid	settings.c
-Artist View: Cover Flow	Artist View: Cover Flow	settings.c
-Artist View: List	Artist View: List	settings.c
-Year Order: Newest First	Year Order: Newest First	settings.c
-Year Order: Oldest First	Year Order: Oldest First	settings.c
-Artists: Artist	Artists: Artist	settings.c
-Artists: Album Artist	Artists: Album Artist	settings.c
-Resume on Connect: Off	Resume on Connect: Off	navigation.c
-Resume on Connect: On	Resume on Connect: On	navigation.c
-Clock: Standard	Clock: Standard	settings.c
-Clock: Large	Clock: Large	settings.c
-Artist Album Order: Year	Artist Album Order: Year	settings.c
-Artist Album Order: A–Z	Artist Album Order: A–Z	settings.c
-Volume Guard: Off	Volume Guard: Off	navigation.c
-Volume Guard: On	Volume Guard: On	navigation.c
-Hold Return: Recent	Hold Return: Recent	settings.c
-Hold Return: Home	Hold Return: Home	settings.c
-Standby Limit: Off	Standby Limit: Off	settings.c
-Standby Limit: %u h	Standby Limit: %u h	settings.c
-Refresh Cover Flow	Refresh Cover Flow	settings.c
-Playlist View: List	Playlist View: List	settings.c
-Playlist View: Cover Flow	Playlist View: Cover Flow	settings.c
-Update Notifications: Off	Update Notifications: Off	settings.c
-Update Notifications: On	Update Notifications: On	settings.c
-Album View: List	Album View: List	settings.c
-Album View: Grid	Album View: Grid	settings.c
-Charge Limit (%u%%)	Charge Limit (%u%%)	settings.c
-Resume on Connect	Resume on Connect	settings.c
-Volume Guard	Volume Guard	settings.c
-Control Device Volume	Control Device Volume	settings.c
-Key Tone	Key Tone	settings.c
-In-Vehicle Mode	In-Vehicle Mode	settings.c
-Smart Wi-Fi	Smart Wi-Fi	settings.c
-Enlarged Album Art	Enlarged Album Art	settings.c
-Folder Album Cover	Folder Album Cover	settings.c
-Fast Navigation	Fast Navigation	settings.c
-Scan Song Durations	Scan Song Durations	settings.c
-Position Bar	Position Bar	settings.c
-Hide Streaming	Hide Streaming	settings.c
-Hide Folder	Hide Folder	settings.c
-Hide Apps	Hide Apps	settings.c
-Hide Games	Hide Games	settings.c
-Hide App Store	Hide App Store	settings.c
-Hide Hi-Res	Hide Hi-Res	settings.c
-Receive Audio	Receive Audio	settings.c
-Log Failed Artwork	Log Failed Artwork	settings.c
-Hide Duplicate Albums	Hide Duplicate Albums	settings.c
-Hide Duplicate Songs	Hide Duplicate Songs	settings.c
-Show Sample Rate	Show Sample Rate	settings.c
-Crossfeed: Off	Crossfeed: Off	settings.c
-Crossfeed: Low	Crossfeed: Low	settings.c
-Crossfeed: Medium	Crossfeed: Medium	settings.c
-Crossfeed: High	Crossfeed: High	settings.c
-Split Artists	Split Artists	settings.c
-Split Genres	Split Genres	settings.c
-Album Skip	Album Skip	settings.c
-Disc Headings	Disc Headings	settings.c
-24-Hour	24-Hour	settings.c
-Auto Reconnect	Auto Reconnect	settings.c
-Layout: Default	Layout: Default	settings.c
-Layout: At a Glance	Layout: At a Glance	settings.c
-Background: Cover Colour	Background: Cover Colour	settings.c
-Background: Plain	Background: Plain	settings.c
-Background: Blurred Cover	Background: Blurred Cover	settings.c
-Slider: Flat	Slider: Flat	settings.c
-Slider: Classic	Slider: Classic	settings.c
-Slider: Off	Slider: Off	settings.c
-Classic Slider	Classic Slider	navigation.c
-Shine	Shine	navigation.c
-Return Unlocks	Return Unlocks	settings.c
-Wheel Unlocks	Wheel Unlocks	settings.c
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	settings.c
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	settings.c
-Folder Root: %s	Folder Root: %s	settings.c
-Folder Root: Card	Folder Root: Card	settings.c
-Library & Folders	Library & Folders	settings.c
-Press Centre to Change Mode	Press Centre to Change Mode	setting_edit.c
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	setting_edit.c
-Press Centre When Finished	Press Centre When Finished	setting_edit.c
+Delete	Delete	navigation.c
 OK to Disconnect	OK to Disconnect	navigation.c
-Now Playing	Now Playing	np_bar.c
-Cover Flow	Cover Flow	np_bar.c
-EQ	EQ	status_bar.c
-Update Library	Update Library	status_bar.c
-Balance	Balance	peq_ui.c
-Home: Split	Home: Split	settings.c
-Home: Full	Home: Full	settings.c
-Home: Carousel	Home: Carousel	settings.c
-Battery: Icon	Battery: Icon	settings.c
-Battery: Percent	Battery: Percent	settings.c
-Battery: Icon + Percent	Battery: Icon + Percent	settings.c
-Battery: Percent Inside	Battery: Percent Inside	settings.c
-Light Mode: Off	Light Mode: Off	settings.c
-Light Mode: On	Light Mode: On	settings.c
-Light Mode: Auto	Light Mode: Auto	settings.c
-Accent: Card Theme	Accent: Card Theme	settings.c
-Battery: Card Theme	Battery: Card Theme	settings.c
-Light Mode: Card Theme	Light Mode: Card Theme	settings.c
-Accent: %s	Accent: %s	settings.c
-Theme: %s	Theme: %s	settings.c
-Shortcut: None	Shortcut: None	settings.c
-Shortcut: %s	Shortcut: %s	settings.c
-Rounded Corners	Rounded Corners	settings.c
-Smart Awake	Smart Awake	settings.c
-Centred Now Playing	Centred Now Playing	settings.c
-Click With Headphones	Click With Headphones	settings.c
-Single Press Scrub	Single Press Scrub	settings.c
-Time in Title	Time in Title	settings.c
-Set by the card theme	Set by the card theme	settings.c
-Location	Location	now_playing.c
-Unknown	Unknown	now_playing.c
-Appearance	Appearance	netupdate.c
-Controls	Controls	settings.c
-Theme	Theme	settings.c
-Hide	Hide	settings.c
-Shortcut	Shortcut	settings.c
-Startup Screen	Startup Screen	settings.c
-Boot to: %s	Boot to: %s	settings.c
-Boot to: Rockbox	Boot to: Rockbox	navigation.c
-Boot to: Q2 Pod	Boot to: Q2 Pod	settings.c
-Rockbox is not on the card	Rockbox is not on the card	navigation.c
-Could not save boot choice	Could not save boot choice	settings.c
-No albums	No albums	library_pages.c
-No artists	No artists	library_pages.c
-No composers	No composers	library_pages.c
-No genres	No genres	library_pages.c
-Chapter %d	Chapter %d	chapters_page.c
-Chapters	Chapters	chapters_page.c
-Could not read chapters	Could not read chapters	chapters_page.c
-No embedded chapters	No embedded chapters	chapters_page.c
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	chapters_page.c
-Loading chapters…	Loading chapters…	chapters_page.c
-Spotify Cache: %s	Spotify Cache: %s	settings.c
-Tidal Cache: %s	Tidal Cache: %s	settings.c
-Erasing…	Erasing…	settings.c
-Press again to erase login and cache	Press again to erase login and cache	settings.c
-Erase Spotify Data	Erase Spotify Data	settings.c
-Could not save setting	Could not save setting	settings.c
-Streaming stopped	Streaming stopped	settings.c
-Wait for the one in progress	Wait for the one in progress	netupdate.c
-Stop Streaming Services	Stop Streaming Services	settings.c
-No %s folder on the card	No %s folder on the card	library_pages.c
-CFW. Version	CFW. Version	settings.c
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	setup.c
-Full-width bars in the accent colour	Full-width bars in the accent colour	setup.c
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	setup.c
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	setup.c
-Hold Play/Pause	Hold Play/Pause	setup.c
-Options for a song, album or playlist.	Options for a song, album or playlist.	setup.c
-Hold Return	Hold Return	setup.c
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	setup.c
-Hold the heart	Hold the heart	setup.c
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	setup.c
-Pull the Library list down	Pull the Library list down	setup.c
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	setup.c
-Swipe down from the top	Swipe down from the top	setup.c
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	setup.c
-Push Centre two times	Push Centre two times	setup.c
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	setup.c
-Controls → Volume Guard	Controls → Volume Guard	setup.c
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	setup.c
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	setup.c
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	setup.c
-Controls → Wake: Double Press	Controls → Wake: Double Press	setup.c
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	setup.c
-Hold Next or Previous	Hold Next or Previous	setup.c
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	setup.c
-More Languages…	More Languages…	setup.c
+Shut Down	Shut Down	navigation.c
 Automatic Uploads	Automatic Uploads	netservice.c
 Update to %s	Update to %s	netupdate.c
 Latest firmware installed	Latest firmware installed	netupdate.c
@@ -823,26 +627,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	netupdate.c
 Checked just now	Checked just now	netupdate.c
 Checked %u min ago	Checked %u min ago	netupdate.c
 Checked %u h ago	Checked %u h ago	netupdate.c
+%d update	%d update	netupdate.c
+%d updates	%d updates	netupdate.c
 Waiting…	Waiting…	netupdate.c
 Press again to remove	Press again to remove	netupdate.c
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	netupdate.c
 %d app can be updated	%d app can be updated	netupdate.c
 %d apps can be updated	%d apps can be updated	netupdate.c
 All apps are up to date	All apps are up to date	netupdate.c
 The download is not a usable app	The download is not a usable app	netupdate.c
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	netupdate.c
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	netupdate.c
+Appearance	Appearance	netupdate.c
 %s is ready in %s	%s is ready in %s	netupdate.c
 %s is ready	%s is ready	netupdate.c
 %s removed	%s removed	netupdate.c
 Spotify's login and cache erased	Spotify's login and cache erased	netupdate.c
 Also installing %s, which %s needs	Also installing %s, which %s needs	netupdate.c
 Stopped checking for updates	Stopped checking for updates	netupdate.c
+Wait for the one in progress	Wait for the one in progress	netupdate.c
 Install Rockbox first	Install Rockbox first	netupdate.c
 Themes	Themes	netupdate.c
 Check for Updates	Check for Updates	netupdate.c
 Update All	Update All	netupdate.c
+Location	Location	now_playing.c
+Unknown	Unknown	now_playing.c
 %d of %d	%d of %d	np_bar.c
+Now Playing	Now Playing	np_bar.c
+Cover Flow	Cover Flow	np_bar.c
 Album lyrics	Album lyrics	onlinematch.c
 LRCLIB stopped answering	LRCLIB stopped answering	onlinematch.c
 Cancelled	Cancelled	onlinematch.c
@@ -921,6 +731,8 @@ Nothing to apply	Nothing to apply	peq_ui.c
 Reset to defaults	Reset to defaults	peq_ui.c
 Enabled	Enabled	peq_ui.c
 EQ per Output	EQ per Output	peq_ui.c
+Centre	Centre	peq_ui.c
+Balance	Balance	peq_ui.c
 Preamp	Preamp	peq_ui.c
 Presets	Presets	peq_ui.c
 Band	Band	peq_ui.c
@@ -962,11 +774,6 @@ Low	Low	peq_ui.c
 Mid	Mid	peq_ui.c
 High	High	peq_ui.c
 Simple	Simple	peq_ui.c
-No photos	No photos	photos.c
-All Photos	All Photos	photos.c
-Photos	Photos	photos.c
-Can't open this photo	Can't open this photo	photos.c
-%d of %d  %s	%d of %d  %s	photos.c
 Could not save folder speed	Could not save folder speed	playback.c
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	playback.c
 Press again to restart	Press again to restart	playback.c
@@ -990,8 +797,9 @@ Remove from Playlist	Remove from Playlist	playlists.c
 Search: %s	Search: %s	playlists.c
 No songs match	No songs match	playlists.c
 Search for more songs	Search for more songs	playlists.c
+Too many songs to add	Too many songs to add	playlists.c
+Saved as %s	Saved as %s	playlists.c
 Delete Playlist?	Delete Playlist?	playlists.c
-Delete	Delete	navigation.c
 Playlist deleted	Playlist deleted	playlists.c
 Could not delete playlist	Could not delete playlist	playlists.c
 Delete Playlist	Delete Playlist	playlists.c
@@ -1012,8 +820,7 @@ Select Playlists…	Select Playlists…	playlists.c
 Import Playlists	Import Playlists	playlists.c
 Export	Export	playlists.c
 No other group	No other group	queue_menu.c
-Too many songs to add	Too many songs to add	playlists.c
-Saved as %s	Saved as %s	playlists.c
+No songs yet	No songs yet	queue_menu.c
 Folder not found	Folder not found	queue_menu.c
 All Songs	All Songs	queue_menu.c
 Songs in Album	Songs in Album	queue_menu.c
@@ -1055,26 +862,6 @@ Next Folder	Next Folder	queue_menu.c
 Previous Folder	Previous Folder	queue_menu.c
 Wheel: Volume	Wheel: Volume	quick_settings.c
 Wheel: Brightness	Wheel: Brightness	quick_settings.c
-Could not save Favourites	Could not save Favourites	radio.c
-Added to Favourites	Added to Favourites	radio.c
-Removed from Favourites	Removed from Favourites	radio.c
-Stopped	Stopped	radio.c
-Can't play: %s	Can't play: %s	radio.c
-Can't play this station	Can't play this station	radio.c
-Connecting…	Connecting…	radio.c
-Search is too long	Search is too long	addon.c
-Search stations	Search stations	radio.c
-Favourites	Favourites	radio.c
-Featured	Featured	radio.c
-Top Stations	Top Stations	radio.c
-By Country	By Country	radio.c
-By Genre	By Genre	radio.c
-Countries	Countries	radio.c
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	radio.c
-Directory unavailable	Directory unavailable	radio.c
-No Wi-Fi	No Wi-Fi	radio.c
-No stations	No stations	radio.c
-No favourites	No favourites	radio.c
 Rating not saved	Rating not saved	ratings.c
 Ratings are full	Ratings are full	ratings.c
 Favourite not sent to the app	Favourite not sent to the app	ratings.c
@@ -1090,7 +877,6 @@ Top Rated	Top Rated	ratings.c
 Loved	Loved	ratings.c
 All Rated	All Rated	ratings.c
 Disliked	Disliked	ratings.c
-No songs yet	No songs yet	queue_menu.c
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	ratings.c
 No rated albums yet	No rated albums yet	ratings.c
 No rated artists yet	No rated artists yet	ratings.c
@@ -1106,9 +892,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	scrobble_ui.c
 Uploading scrobbles	Uploading scrobbles	scrobble_ui.c
 Already uploading	Already uploading	scrobble_ui.c
 Upload failed	Upload failed	scrobble_ui.c
+Press Centre to Change Mode	Press Centre to Change Mode	setting_edit.c
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	setting_edit.c
+Press Centre When Finished	Press Centre When Finished	setting_edit.c
+Sleep Timer	Sleep Timer	settings.c
+Lock Screen	Lock Screen	settings.c
+Accent	Accent	settings.c
+Everything	Everything	settings.c
+Buttons only	Buttons only	settings.c
+Volume only	Volume only	settings.c
+Charge Limit (%u%%)	Charge Limit (%u%%)	settings.c
+Wake: Single Press	Wake: Single Press	settings.c
+Wake: Double Press	Wake: Double Press	settings.c
+Artist View: Grid	Artist View: Grid	settings.c
+Artist View: Cover Flow	Artist View: Cover Flow	settings.c
+Artist View: List	Artist View: List	settings.c
+Year Order: Newest First	Year Order: Newest First	settings.c
+Year Order: Oldest First	Year Order: Oldest First	settings.c
+Artists: Artist	Artists: Artist	settings.c
+Artists: Album Artist	Artists: Album Artist	settings.c
+Resume on Connect	Resume on Connect	settings.c
+Clock: Standard	Clock: Standard	settings.c
+Clock: Large	Clock: Large	settings.c
+Artist Album Order: Year	Artist Album Order: Year	settings.c
+Artist Album Order: A–Z	Artist Album Order: A–Z	settings.c
+Volume Guard	Volume Guard	settings.c
+Hold Return: Recent	Hold Return: Recent	settings.c
+Hold Return: Home	Hold Return: Home	settings.c
+Standby Limit: Off	Standby Limit: Off	settings.c
+Standby Limit: %u h	Standby Limit: %u h	settings.c
+Control Device Volume	Control Device Volume	settings.c
+Refresh Cover Flow	Refresh Cover Flow	settings.c
+Key Tone	Key Tone	settings.c
+In-Vehicle Mode	In-Vehicle Mode	settings.c
+Smart Wi-Fi	Smart Wi-Fi	settings.c
+Enlarged Album Art	Enlarged Album Art	settings.c
+Folder Album Cover	Folder Album Cover	settings.c
+Fast Navigation	Fast Navigation	settings.c
+Playlist View: List	Playlist View: List	settings.c
+Playlist View: Cover Flow	Playlist View: Cover Flow	settings.c
+Scan Song Durations	Scan Song Durations	settings.c
+Position Bar	Position Bar	settings.c
+Hide Streaming	Hide Streaming	settings.c
+Hide Folder	Hide Folder	settings.c
+Update Notifications: Off	Update Notifications: Off	settings.c
+Update Notifications: On	Update Notifications: On	settings.c
+Album View: List	Album View: List	settings.c
+Album View: Grid	Album View: Grid	settings.c
+Hide Apps	Hide Apps	settings.c
+Hide Games	Hide Games	settings.c
+Hide App Store	Hide App Store	settings.c
+Hide Hi-Res	Hide Hi-Res	settings.c
+Receive Audio	Receive Audio	settings.c
+Log Failed Artwork	Log Failed Artwork	settings.c
+Hide Duplicate Albums	Hide Duplicate Albums	settings.c
+Hide Duplicate Songs	Hide Duplicate Songs	settings.c
+Layout: Default	Layout: Default	settings.c
+Layout: At a Glance	Layout: At a Glance	settings.c
+Background: Cover Colour	Background: Cover Colour	settings.c
+Background: Plain	Background: Plain	settings.c
+Background: Blurred Cover	Background: Blurred Cover	settings.c
+Slider: Flat	Slider: Flat	settings.c
+Slider: Classic	Slider: Classic	settings.c
+Slider: Off	Slider: Off	settings.c
+Return Unlocks	Return Unlocks	settings.c
+Wheel Unlocks	Wheel Unlocks	settings.c
+Show Sample Rate	Show Sample Rate	settings.c
+Crossfeed: Off	Crossfeed: Off	settings.c
+Crossfeed: Low	Crossfeed: Low	settings.c
+Crossfeed: Medium	Crossfeed: Medium	settings.c
+Crossfeed: High	Crossfeed: High	settings.c
+Split Artists	Split Artists	settings.c
+Split Genres	Split Genres	settings.c
+Album Skip	Album Skip	settings.c
+Disc Headings	Disc Headings	settings.c
+24-Hour	24-Hour	settings.c
+Auto Reconnect	Auto Reconnect	settings.c
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	settings.c
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	settings.c
+Folder Root: %s	Folder Root: %s	settings.c
+Folder Root: Card	Folder Root: Card	settings.c
+Library & Folders	Library & Folders	settings.c
+Home: Split	Home: Split	settings.c
+Home: Full	Home: Full	settings.c
+Home: Carousel	Home: Carousel	settings.c
+Battery: Icon	Battery: Icon	settings.c
+Battery: Percent	Battery: Percent	settings.c
+Battery: Icon + Percent	Battery: Icon + Percent	settings.c
+Battery: Percent Inside	Battery: Percent Inside	settings.c
+Light Mode: Off	Light Mode: Off	settings.c
+Light Mode: On	Light Mode: On	settings.c
+Light Mode: Auto	Light Mode: Auto	settings.c
+Accent: Card Theme	Accent: Card Theme	settings.c
+Battery: Card Theme	Battery: Card Theme	settings.c
+Light Mode: Card Theme	Light Mode: Card Theme	settings.c
+Accent: %s	Accent: %s	settings.c
+Theme: %s	Theme: %s	settings.c
+Shortcut: None	Shortcut: None	settings.c
+Shortcut: %s	Shortcut: %s	settings.c
+Rounded Corners	Rounded Corners	settings.c
+Smart Awake	Smart Awake	settings.c
+Centred Now Playing	Centred Now Playing	settings.c
+Click With Headphones	Click With Headphones	settings.c
+Single Press Scrub	Single Press Scrub	settings.c
+Time in Title	Time in Title	settings.c
+Set by the card theme	Set by the card theme	settings.c
+Restart to apply?	Restart to apply?	settings.c
+Restart	Restart	settings.c
+Controls	Controls	settings.c
+Theme	Theme	settings.c
+Hide	Hide	settings.c
+Shortcut	Shortcut	settings.c
+Startup Screen	Startup Screen	settings.c
+Boot to: %s	Boot to: %s	settings.c
+Boot to: Q2 Pod	Boot to: Q2 Pod	settings.c
+Could not save boot choice	Could not save boot choice	settings.c
+Tips	Tips	settings.c
+Spotify Cache: %s	Spotify Cache: %s	settings.c
+Tidal Cache: %s	Tidal Cache: %s	settings.c
+Erasing…	Erasing…	settings.c
+Press again to erase login and cache	Press again to erase login and cache	settings.c
+Erase Spotify Data	Erase Spotify Data	settings.c
+Could not save setting	Could not save setting	settings.c
+Streaming stopped	Streaming stopped	settings.c
+Stop Streaming Services	Stop Streaming Services	settings.c
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	settings.c
+Code	Code	settings.c
+Apps and games	Apps and games	settings.c
+Credits	Credits	settings.c
+CFW. Version	CFW. Version	settings.c
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	setup.c
+Full-width bars in the accent colour	Full-width bars in the accent colour	setup.c
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	setup.c
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	setup.c
+Hold Play/Pause	Hold Play/Pause	setup.c
+Options for a song, album or playlist.	Options for a song, album or playlist.	setup.c
+Hold Return	Hold Return	setup.c
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	setup.c
+Hold the heart	Hold the heart	setup.c
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	setup.c
+Pull the Library list down	Pull the Library list down	setup.c
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	setup.c
+Swipe down from the top	Swipe down from the top	setup.c
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	setup.c
+Push Centre two times	Push Centre two times	setup.c
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	setup.c
+Controls → Volume Guard	Controls → Volume Guard	setup.c
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	setup.c
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	setup.c
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	setup.c
+Controls → Wake: Double Press	Controls → Wake: Double Press	setup.c
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	setup.c
+Hold Next or Previous	Hold Next or Previous	setup.c
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	setup.c
+Connecting…	Connecting…	setup.c
+More Languages…	More Languages…	setup.c
+Continue	Continue	setup.c
+Welcome to Q2 Pod	Welcome to Q2 Pod	setup.c
+Get Started	Get Started	setup.c
+Skip	Skip	setup.c
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	setup.c
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	setup.c
 Sleep Timer: %d min	Sleep Timer: %d min	sleep_row.c
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	sleep_row.c
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	smart_wifi.c
 Connect to Wi-Fi first	Connect to Wi-Fi first	smart_wifi.c
+Nothing playing	Nothing playing	source.c
 Waiting for Spotify	Waiting for Spotify	spotify.c
 Spotify isn't on the card	Spotify isn't on the card	spotify.c
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	spotify.c
@@ -1121,7 +1070,6 @@ Go back and try again	Go back and try again	spotify.c
 Starting playback	Starting playback	spotify.c
 Update Spotify on the card	Update Spotify on the card	spotify.c
 See the Q2 Pod guide	See the Q2 Pod guide	spotify.c
-Nothing playing	Nothing playing	spotify.c
 Choose music in Spotify	Choose music in Spotify	spotify.c
 Liked Songs	Liked Songs	spotify.c
 Queue	Queue	spotify.c
@@ -1174,8 +1122,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	startup_pick.c
 Preparing startup animation	Preparing startup animation	startup_pick.c
 Default	Default	startup_pick.c
+Stopped	Stopped	station.c
+Can't play: %s	Can't play: %s	station.c
+Can't play this station	Can't play this station	station.c
+EQ	EQ	status_bar.c
+Update Library	Update Library	status_bar.c
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	system.c
 Enable Auto-shutdown?	Enable Auto-shutdown?	system.c
+Accept	Accept	system.c
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	system.c
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	system.c
 15min	15min	system.c
@@ -1184,7 +1138,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	system.c
 45min	45min	system.c
 1h	1h	system.c
-Accept	Accept	system.c
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	system.c
 Could not save boot logo	Could not save boot logo	system.c
 Accent: Graphite	Accent: Graphite	theme_engine.c
@@ -1197,7 +1150,6 @@ Accent: Plum	Accent: Plum	theme_engine.c
 Accent: Ivory	Accent: Ivory	theme_engine.c
 Accent: Green	Accent: Green	theme_engine.c
 Accent: Pink	Accent: Pink	theme_engine.c
-Favorites	Favorites	theme_engine.c
 Rated Albums	Rated Albums	theme_engine.c
 Podcasts	Podcasts	theme_engine.c
 Audiobooks	Audiobooks	theme_engine.c
@@ -1205,8 +1157,6 @@ None	None	theme_engine.c
 Rated Artists	Rated Artists	theme_engine.c
 %s is not on the card	%s is not on the card	theme_engine.c
 Card Theme	Card Theme	theme_pick.c
-Groovebox can't start from the card	Groovebox can't start from the card	theme_engine.c
-Groovebox is not on the card	Groovebox is not on the card	theme_engine.c
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	tidal.c
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	tidal.c
 Download Playing Songs	Download Playing Songs	tidal.c
@@ -1331,3 +1281,57 @@ Library on Home	Library on Home	assets
 Row Preview	Row Preview	assets
 Row Art	Row Art	assets
 Classic Blue	Classic Blue	assets
+msg_actionnotsupport	Non-local songs,not currently supported	stock
+msg_lowarn	Line Out sets max volume,continue?	stock
+msg_no_storage	Storage is full.Some songs couldn't be added.	stock
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	stock
+playset_noplay	Require Output (Beta)	stock
+Sudoku	Sudoku	games.c
+Solitaire	Solitaire	games.c
+Snake	Snake	games.c
+Paused	Paused	games.c
+Quit	Quit	games.c
+New best!	New best!	games.c
+Game over	Game over	games.c
+Centre: play again	Centre: play again	games.c
+Play/Pause: resume	Play/Pause: resume	games.c
+New game?	New game?	games.c
+Centre: yes   Return: no	Centre: yes   Return: no	games.c
+Solved!	Solved!	games.c
+Play/Pause: new game	Play/Pause: new game	games.c
+Score	Score	games.c
+Best	Best	games.c
+Level	Level	games.c
+You win!	You win!	games.c
+Internet Radio	Internet Radio	home.c
+Resume on Connect: Off	Resume on Connect: Off	navigation.c
+Resume on Connect: On	Resume on Connect: On	navigation.c
+Volume Guard: Off	Volume Guard: Off	navigation.c
+Volume Guard: On	Volume Guard: On	navigation.c
+Classic Slider	Classic Slider	navigation.c
+Shine	Shine	navigation.c
+Boot to: Rockbox	Boot to: Rockbox	navigation.c
+Rockbox is not on the card	Rockbox is not on the card	navigation.c
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	netupdate.c
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	netupdate.c
+No photos	No photos	photos.c
+All Photos	All Photos	photos.c
+Photos	Photos	photos.c
+Can't open this photo	Can't open this photo	photos.c
+%d of %d  %s	%d of %d  %s	photos.c
+Could not save Favourites	Could not save Favourites	radio.c
+Added to Favourites	Added to Favourites	radio.c
+Removed from Favourites	Removed from Favourites	radio.c
+Search stations	Search stations	radio.c
+Featured	Featured	radio.c
+Top Stations	Top Stations	radio.c
+By Country	By Country	radio.c
+By Genre	By Genre	radio.c
+Countries	Countries	radio.c
+Directory unavailable	Directory unavailable	radio.c
+No Wi-Fi	No Wi-Fi	radio.c
+No stations	No stations	radio.c
+No favourites	No favourites	radio.c
+Favorites	Favorites	theme_engine.c
+Groovebox can't start from the card	Groovebox can't start from the card	theme_engine.c
+Groovebox is not on the card	Groovebox is not on the card	theme_engine.c

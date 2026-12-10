@@ -114,7 +114,6 @@ memplay_location	Location	ตำแหน่ง
 memplay_off	Off	ปิด
 memplay_track	Track	เพลง
 msg_actionnotsupport	Non-local songs, not currently supported	ไม่ใช่เพลงในเครื่อง ยังไม่รองรับ
-msg_actionnotsupport	Non-local songs,not currently supported	ไม่ใช่เพลงในเครื่อง ยังไม่รองรับ
 msg_actionscan	Scan music?	สแกนเพลงหรือไม่
 msg_add_task	Please enter the URL of the file you want to download	กรุณาป้อน URL ของไฟล์ที่ต้องการดาวน์โหลด
 msg_addfailed	Adding Failed	เพิ่มไม่สำเร็จ
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	รีเซ็ตก�
 msg_latestfw	Latest Fw. Installed	ติดตั้งเฟิร์มแวร์ล่าสุดแล้ว
 msg_linkerror	WiFi Connection Error	เชื่อมต่อ Wi-Fi ไม่สำเร็จ
 msg_lowarn	Line Out sets max volume, continue?	Line Out จะตั้งระดับเสียงสูงสุด ดำเนินการต่อหรือไม่
-msg_lowarn	Line Out sets max volume,continue?	Line Out จะตั้งระดับเสียงสูงสุด ดำเนินการต่อหรือไม่
 msg_lowpower	Low Battery	แบตเตอรี่ต่ำ
 msg_namenull	The name can't be empty	ชื่อต้องไม่ว่างเปล่า
 msg_netnameerr	Network Must Be Named	ต้องตั้งชื่อเครือข่าย
 msg_no	Cancel	ยกเลิก
 msg_no_storage	Storage is full. Some songs couldn't be added.	พื้นที่เก็บข้อมูลเต็ม เพิ่มเพลงไม่ครบทั้งหมด
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	ไม่สามารถเล่นได้หากไม่มีหูฟัง กรุณาเสียบหูฟัง
-msg_no_storage	Storage is full.Some songs couldn't be added.	พื้นที่เก็บข้อมูลเต็ม เพิ่มเพลงไม่ครบทั้งหมด
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	ไม่สามารถเล่นได้หากไม่มีหูฟัง กรุณาเสียบหูฟัง
 msg_nosongs	No songs in this folder	ไม่มีเพลงในโฟลเดอร์นี้
 msg_notalbuminfo	This file has no Album data	ไฟล์นี้ไม่มีข้อมูลอัลบั้ม
 msg_notfile	File Not Found	ไม่พบไฟล์
@@ -262,7 +258,6 @@ playset_gain	Gain	เกน
 playset_gapless	Gapless	เล่นไร้รอยต่อ
 playset_maxvol	Max Volume	ระดับเสียงสูงสุด
 playset_memplay	Memory Playback	จำตำแหน่งเล่น
-playset_noplay	Require Output (Beta)	ต้องมีเอาต์พุต (เบต้า)
 playset_noplay	Require Output	ต้องมีเอาต์พุต
 playset_playmode	Play Mode	โหมดการเล่น
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	ยกเลิก
 %s isn't running	%s isn't running	%s ไม่ได้ทำงานอยู่
 %s didn't answer	%s didn't answer	%s ไม่ตอบสนอง
 Too long	Too long	ยาวเกินไป
+Search is too long	Search is too long	คำค้นหายาวเกินไป
 %s stopped	%s stopped	%s หยุดทำงานแล้ว
 %s isn't on the card	%s isn't on the card	ไม่มี %s ในการ์ด
 Apps	Apps	แอป
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	นำเข้า %s ไม่ได้
 Playlists updated	Playlists updated	อัปเดตเพลย์ลิสต์แล้ว
 No memory card	No memory card	ไม่มีการ์ดหน่วยความจำ
-Games	Games	เกม
-No games	No games	ไม่มีเกม
-%d update	%d update	อัปเดต %d รายการ
-%d updates	%d updates	อัปเดต %d รายการ
 INSTALL	INSTALL	ติดตั้ง
 UPDATE	UPDATE	อัปเดต
 INSTALLED	INSTALLED	ติดตั้งแล้ว
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	ม.ค.
-Feb	Feb	ก.พ.
-Mar	Mar	มี.ค.
-Apr	Apr	เม.ย.
-May	May	พ.ค.
-Jun	Jun	มิ.ย.
-Jul	Jul	ก.ค.
-Aug	Aug	ส.ค.
-Sep	Sep	ก.ย.
-Oct	Oct	ต.ค.
-Nov	Nov	พ.ย.
-Dec	Dec	ธ.ค.
 The card is in use over USB	The card is in use over USB	การ์ดกำลังใช้งานผ่าน USB
 Storage unavailable	Storage unavailable	ใช้พื้นที่เก็บข้อมูลไม่ได้
 The card is full	The card is full	การ์ดเต็ม
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	ล�
 Card theme file can't be used	Card theme file can't be used	ใช้ไฟล์ธีมจากการ์ดไม่ได้
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	บันทึกธีมจากการ์ดแล้ว รีสตาร์ตเพื่อใช้งาน
 Could not save card theme	Could not save card theme	บันทึกธีมจากการ์ดไม่ได้
+Chapter %d	Chapter %d	บทที่ %d
+Chapters	Chapters	บท
+Could not read chapters	Could not read chapters	อ่านบทไม่ได้
+No embedded chapters	No embedded chapters	ไม่มีบทในไฟล์
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	ยาวเกินกว่า Q2 จะอ่านบทได้
+Loading chapters…	Loading chapters…	กำลังโหลดบท…
 Done	Done	เสร็จ
 space	space	เว้นวรรค
 New Playlist	New Playlist	เพลย์ลิสต์ใหม่
@@ -481,6 +467,18 @@ Connected	Connected	เชื่อมต่อแล้ว
 Eject before disconnecting	Eject before disconnecting	นำออกก่อนถอดสาย
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	ม.ค.
+Feb	Feb	ก.พ.
+Mar	Mar	มี.ค.
+Apr	Apr	เม.ย.
+May	May	พ.ค.
+Jun	Jun	มิ.ย.
+Jul	Jul	ก.ค.
+Aug	Aug	ส.ค.
+Sep	Sep	ก.ย.
+Oct	Oct	ต.ค.
+Nov	Nov	พ.ย.
+Dec	Dec	ธ.ค.
 Save	Save	บันทึก
 Sort: Album	Sort: Album	เรียง: อัลบั้ม
 Sort: Artist	Sort: Artist	เรียง: ศิลปิน
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	เรียง: ปี
 %u song	%u song	%u เพลง
 %u songs	%u songs	%u เพลง
 Also Appears On…	Also Appears On…	ปรากฏในอัลบั้มอื่น…
+Favourites	Favourites	รายการโปรด
 All albums	All albums	อัลบั้มทั้งหมด
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	กำลังเตรียมภาพปก… %d/%d
 Update Library first	Update Library first	อัปเดตคลังเพลงก่อน
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	เล่นเพลงต่อ: ปิด
 Night Shift: %dK	Night Shift: %dK	ไนต์ชิฟต์: %dK
 Night Shift: Auto	Night Shift: Auto	ไนต์ชิฟต์: อัตโนมัติ
 Night Shift: Off	Night Shift: Off	ไนต์ชิฟต์: ปิด
-Mono Audio	Mono Audio	เสียงโมโน
 Swap L/R	Swap L/R	สลับ ซ้าย/ขวา
+Mono Audio	Mono Audio	เสียงโมโน
 Crossfade needs Gapless	Crossfade needs Gapless	ครอสเฟดต้องเปิดเล่นไร้รอยต่อ
 Auto	Auto	อัตโนมัติ
 Night Shift	Night Shift	ไนต์ชิฟต์
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	ความไววงล้อ
 Crossfade	Crossfade	ครอสเฟด
 Disc %d	Disc %d	แผ่นที่ %d
 Measuring song lengths…	Measuring song lengths…	กำลังวัดความยาวเพลง…
-Sudoku	Sudoku	ซูโดกุ
-Solitaire	Solitaire	ไพ่คนเดียว
-Snake	Snake	งู
-Paused	Paused	หยุดชั่วคราว
-Continue	Continue	เล่นต่อ
-Welcome to Q2 Pod	Welcome to Q2 Pod	ยินดีต้อนรับสู่ Q2 Pod
-Get Started	Get Started	เริ่มต้นใช้งาน
-Skip	Skip	ข้าม
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	ต้องใช้ Wi-Fi เพื่อดาวน์โหลดภาษาเพิ่มเติม
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	เลือก Wi-Fi เชื่อมต่อเครือข่าย แล้วกดกลับ
-Tips	Tips	เคล็ดลับ
-Quit	Quit	ออก
-New best!	New best!	สถิติใหม่!
-Game over	Game over	จบเกม
-Centre: play again	Centre: play again	ปุ่มกลาง: เล่นอีกครั้ง
-Play/Pause: resume	Play/Pause: resume	เล่น/หยุด: เล่นต่อ
-New game?	New game?	เริ่มเกมใหม่หรือไม่
-Centre: yes   Return: no	Centre: yes   Return: no	ปุ่มกลาง: ใช่   กลับ: ไม่
-Solved!	Solved!	ไขได้แล้ว!
-Play/Pause: new game	Play/Pause: new game	เล่น/หยุด: เกมใหม่
-Score	Score	คะแนน
-Best	Best	ดีที่สุด
-Level	Level	ระดับ
-Centre	Centre	ปุ่มกลาง
-You win!	You win!	คุณชนะ!
+Games	Games	เกม
+No games	No games	ไม่มีเกม
 Shuffle	Shuffle	สุ่มเพลง
 Era	Era	ยุค
 Ratings	Ratings	การให้คะแนน
@@ -559,10 +535,7 @@ Long Songs	Long Songs	เพลงยาว
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	อัปโหลด Scrobble
 Tidal Downloads	Tidal Downloads	ดาวน์โหลด Tidal
-Internet Radio	Internet Radio	วิทยุอินเทอร์เน็ต
 Configuration	Configuration	การกำหนดค่า
-Restart to apply?	Restart to apply?	รีสตาร์ตเพื่อใช้งานหรือไม่
-Restart	Restart	รีสตาร์ต
 Couldn't copy the language	Couldn't copy the language	คัดลอกภาษาไม่ได้
 Could not save to this card	Could not save to this card	บันทึกลงการ์ดนี้ไม่ได้
 This code is no longer valid	This code is no longer valid	รหัสนี้หมดอายุแล้ว
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	ยังไม่มีอัลบั�
 No songs over 10 minutes	No songs over 10 minutes	ไม่มีเพลงที่ยาวเกิน 10 นาที
 Measuring songs… %d/%d	Measuring songs… %d/%d	กำลังวัดเพลง… %d/%d
 Measuring songs…	Measuring songs…	กำลังวัดเพลง…
+No albums	No albums	ไม่มีอัลบั้ม
+No artists	No artists	ไม่มีศิลปิน
+No composers	No composers	ไม่มีนักแต่งเพลง
+No genres	No genres	ไม่มีแนวเพลง
+No %s folder on the card	No %s folder on the card	ไม่มีโฟลเดอร์ %s ในการ์ด
 Full scan	Full scan	สแกนทั้งหมด
 Sunday	Sunday	วันอาทิตย์
 Monday	Monday	วันจันทร์
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	เลื่อนเพื่อปลดล็อก
 Release to search	Release to search	ปล่อยเพื่อค้นหา
 Pull to search	Pull to search	ดึงเพื่อค้นหา
-Shut Down	Shut Down	ปิดเครื่อง
-Sleep Timer	Sleep Timer	ตั้งเวลาปิด
-Lock Screen	Lock Screen	ล็อกหน้าจอ
-Accent	Accent	สีเน้น
-Everything	Everything	ทั้งหมด
-Buttons only	Buttons only	เฉพาะปุ่ม
-Volume only	Volume only	เฉพาะระดับเสียง
-Wake: Single Press	Wake: Single Press	ปลุก: กดครั้งเดียว
-Wake: Double Press	Wake: Double Press	ปลุก: กดสองครั้ง
-Artist View: Grid	Artist View: Grid	มุมมองศิลปิน: ตาราง
-Artist View: Cover Flow	Artist View: Cover Flow	มุมมองศิลปิน: Cover Flow
-Artist View: List	Artist View: List	มุมมองศิลปิน: รายการ
-Year Order: Newest First	Year Order: Newest First	เรียงปี: ใหม่สุดก่อน
-Year Order: Oldest First	Year Order: Oldest First	เรียงปี: เก่าสุดก่อน
-Artists: Artist	Artists: Artist	ศิลปิน: ศิลปินเพลง
-Artists: Album Artist	Artists: Album Artist	ศิลปิน: ศิลปินอัลบั้ม
-Resume on Connect: Off	Resume on Connect: Off	เล่นต่อเมื่อเชื่อมต่อ: ปิด
-Resume on Connect: On	Resume on Connect: On	เล่นต่อเมื่อเชื่อมต่อ: เปิด
-Clock: Standard	Clock: Standard	นาฬิกา: มาตรฐาน
-Clock: Large	Clock: Large	นาฬิกา: ใหญ่
-Artist Album Order: Year	Artist Album Order: Year	เรียงอัลบั้มของศิลปิน: ปี
-Artist Album Order: A–Z	Artist Album Order: A–Z	เรียงอัลบั้มของศิลปิน: A–Z
-Volume Guard: Off	Volume Guard: Off	ป้องกันเสียงดัง: ปิด
-Volume Guard: On	Volume Guard: On	ป้องกันเสียงดัง: เปิด
-Hold Return: Recent	Hold Return: Recent	กดค้างกลับ: ล่าสุด
-Hold Return: Home	Hold Return: Home	กดค้างกลับ: หน้าหลัก
-Standby Limit: Off	Standby Limit: Off	จำกัดสแตนด์บาย: ปิด
-Standby Limit: %u h	Standby Limit: %u h	จำกัดสแตนด์บาย: %u ชม.
-Refresh Cover Flow	Refresh Cover Flow	รีเฟรช Cover Flow
-Playlist View: List	Playlist View: List	มุมมองเพลย์ลิสต์: รายการ
-Playlist View: Cover Flow	Playlist View: Cover Flow	มุมมองเพลย์ลิสต์: Cover Flow
-Update Notifications: Off	Update Notifications: Off	แจ้งเตือนอัปเดต: ปิด
-Update Notifications: On	Update Notifications: On	แจ้งเตือนอัปเดต: เปิด
-Album View: List	Album View: List	มุมมองอัลบั้ม: รายการ
-Album View: Grid	Album View: Grid	มุมมองอัลบั้ม: ตาราง
-Charge Limit (%u%%)	Charge Limit (%u%%)	จำกัดการชาร์จ (%u%%)
-Resume on Connect	Resume on Connect	เล่นต่อเมื่อเชื่อมต่อ
-Volume Guard	Volume Guard	ป้องกันเสียงดัง
-Control Device Volume	Control Device Volume	ควบคุมระดับเสียงอุปกรณ์
-Key Tone	Key Tone	เสียงปุ่ม
-In-Vehicle Mode	In-Vehicle Mode	โหมดในรถยนต์
-Smart Wi-Fi	Smart Wi-Fi	Wi-Fi อัจฉริยะ
-Enlarged Album Art	Enlarged Album Art	ขยายปกอัลบั้ม
-Folder Album Cover	Folder Album Cover	ปกอัลบั้มโฟลเดอร์
-Fast Navigation	Fast Navigation	นำทางเร็ว
-Scan Song Durations	Scan Song Durations	สแกนความยาวเพลง
-Position Bar	Position Bar	แถบตำแหน่ง
-Hide Streaming	Hide Streaming	ซ่อนสตรีมมิง
-Hide Folder	Hide Folder	ซ่อนโฟลเดอร์
-Hide Apps	Hide Apps	ซ่อนแอป
-Hide Games	Hide Games	ซ่อนเกม
-Hide App Store	Hide App Store	ซ่อน App Store
-Hide Hi-Res	Hide Hi-Res	ซ่อน Hi-Res
-Receive Audio	Receive Audio	รับเสียง
-Log Failed Artwork	Log Failed Artwork	เก็บบันทึกภาพปกที่ล้มเหลว
-Hide Duplicate Albums	Hide Duplicate Albums	ซ่อนอัลบั้มที่ซ้ำ
-Hide Duplicate Songs	Hide Duplicate Songs	ซ่อนเพลงที่ซ้ำ
-Show Sample Rate	Show Sample Rate	แสดงแซมเปิลเรต
-Crossfeed: Off	Crossfeed: Off	Crossfeed: ปิด
-Crossfeed: Low	Crossfeed: Low	Crossfeed: ต่ำ
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: ปานกลาง
-Crossfeed: High	Crossfeed: High	Crossfeed: สูง
-Split Artists	Split Artists	แยกศิลปิน
-Split Genres	Split Genres	แยกแนวเพลง
-Album Skip	Album Skip	ข้ามอัลบั้ม
-Disc Headings	Disc Headings	หัวข้อแผ่น
-24-Hour	24-Hour	24 ชั่วโมง
-Auto Reconnect	Auto Reconnect	เชื่อมต่อใหม่อัตโนมัติ
-Layout: Default	Layout: Default	การจัดวาง: มาตรฐาน
-Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพรวม
-Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
-Background: Plain	Background: Plain	พื้นหลัง: ธรรมดา
-Background: Blurred Cover	Background: Blurred Cover	พื้นหลัง: ปกเบลอ
-Slider: Flat	Slider: Flat	ตัวเลื่อน: เรียบ
-Slider: Classic	Slider: Classic	ตัวเลื่อน: คลาสสิก
-Slider: Off	Slider: Off	ตัวเลื่อน: ปิด
-Classic Slider	Classic Slider	ตัวเลื่อนคลาสสิก
-Shine	Shine	ประกายแสง
-Return Unlocks	Return Unlocks	ปุ่มกลับปลดล็อก
-Wheel Unlocks	Wheel Unlocks	วงล้อปลดล็อก
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow จะสร้างภาพปกใหม่ครั้งถัดไป
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	ปิดแล้วเปิด Bluetooth ใหม่เพื่อใช้งาน
-Folder Root: %s	Folder Root: %s	โฟลเดอร์ราก: %s
-Folder Root: Card	Folder Root: Card	โฟลเดอร์ราก: การ์ด
-Library & Folders	Library & Folders	คลังเพลงและโฟลเดอร์
-Press Centre to Change Mode	Press Centre to Change Mode	กดปุ่มกลางเพื่อเปลี่ยนโหมด
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	กดปุ่มกลางเพื่อเปิดหรือปิด
-Press Centre When Finished	Press Centre When Finished	กดปุ่มกลางเมื่อเสร็จ
+Delete	Delete	ลบ
 OK to Disconnect	OK to Disconnect	ถอดสายได้
-Now Playing	Now Playing	กำลังเล่น
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	อัปเดตคลังเพลง
-Balance	Balance	บาลานซ์
-Home: Split	Home: Split	หน้าหลัก: แยกจอ
-Home: Full	Home: Full	หน้าหลัก: เต็มจอ
-Home: Carousel	Home: Carousel	หน้าหลัก: หมุนวน
-Battery: Icon	Battery: Icon	แบตเตอรี่: ไอคอน
-Battery: Percent	Battery: Percent	แบตเตอรี่: เปอร์เซ็นต์
-Battery: Icon + Percent	Battery: Icon + Percent	แบตเตอรี่: ไอคอน + เปอร์เซ็นต์
-Battery: Percent Inside	Battery: Percent Inside	แบตเตอรี่: เปอร์เซ็นต์ในไอคอน
-Light Mode: Off	Light Mode: Off	โหมดสว่าง: ปิด
-Light Mode: On	Light Mode: On	โหมดสว่าง: เปิด
-Light Mode: Auto	Light Mode: Auto	โหมดสว่าง: อัตโนมัติ
-Accent: Card Theme	Accent: Card Theme	สีเน้น: ธีมจากการ์ด
-Battery: Card Theme	Battery: Card Theme	แบตเตอรี่: ธีมจากการ์ด
-Light Mode: Card Theme	Light Mode: Card Theme	โหมดสว่าง: ธีมจากการ์ด
-Accent: %s	Accent: %s	สีเน้น: %s
-Theme: %s	Theme: %s	ธีม: %s
-Shortcut: None	Shortcut: None	ทางลัด: ไม่มี
-Shortcut: %s	Shortcut: %s	ทางลัด: %s
-Rounded Corners	Rounded Corners	มุมโค้งมน
-Smart Awake	Smart Awake	ตื่นอัจฉริยะ
-Centred Now Playing	Centred Now Playing	กำลังเล่นแบบกึ่งกลาง
-Click With Headphones	Click With Headphones	เสียงปุ่มแม้ใช้หูฟัง
-Single Press Scrub	Single Press Scrub	กรอด้วยการกดครั้งเดียว
-Time in Title	Time in Title	เวลาในชื่อเรื่อง
-Set by the card theme	Set by the card theme	ตั้งค่าโดยธีมจากการ์ด
-Location	Location	ตำแหน่ง
-Unknown	Unknown	ไม่ทราบ
-Appearance	Appearance	รูปลักษณ์
-Controls	Controls	การควบคุม
-Theme	Theme	ธีม
-Hide	Hide	ซ่อน
-Shortcut	Shortcut	ทางลัด
-Startup Screen	Startup Screen	หน้าจอตอนเปิดเครื่อง
-Boot to: %s	Boot to: %s	เปิดเครื่องไปที่: %s
-Boot to: Rockbox	Boot to: Rockbox	เปิดเครื่องไปที่: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	เปิดเครื่องไปที่: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	ไม่มี Rockbox ในการ์ด
-Could not save boot choice	Could not save boot choice	บันทึกตัวเลือกการเปิดเครื่องไม่ได้
-No albums	No albums	ไม่มีอัลบั้ม
-No artists	No artists	ไม่มีศิลปิน
-No composers	No composers	ไม่มีนักแต่งเพลง
-No genres	No genres	ไม่มีแนวเพลง
-Chapter %d	Chapter %d	บทที่ %d
-Chapters	Chapters	บท
-Could not read chapters	Could not read chapters	อ่านบทไม่ได้
-No embedded chapters	No embedded chapters	ไม่มีบทในไฟล์
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	ยาวเกินกว่า Q2 จะอ่านบทได้
-Loading chapters…	Loading chapters…	กำลังโหลดบท…
-Spotify Cache: %s	Spotify Cache: %s	แคช Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	แคช Tidal: %s
-Erasing…	Erasing…	กำลังลบ…
-Press again to erase login and cache	Press again to erase login and cache	กดอีกครั้งเพื่อลบการเข้าสู่ระบบและแคช
-Erase Spotify Data	Erase Spotify Data	ลบข้อมูล Spotify
-Could not save setting	Could not save setting	บันทึกการตั้งค่าไม่ได้
-Streaming stopped	Streaming stopped	หยุดสตรีมมิงแล้ว
-Wait for the one in progress	Wait for the one in progress	รอรายการที่กำลังทำอยู่
-Stop Streaming Services	Stop Streaming Services	หยุดบริการสตรีมมิง
-No %s folder on the card	No %s folder on the card	ไม่มีโฟลเดอร์ %s ในการ์ด
-CFW. Version	CFW. Version	เวอร์ชัน CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	แถบทรงเม็ดยาและไทล์มุมมน
-Full-width bars in the accent colour	Full-width bars in the accent colour	แถบเต็มความกว้างสีเน้น
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	ดีไซน์แบบ iPod แถบเงา แถวเล็กลง
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic พร้อมการตั้งค่าด่วนและพรอมต์แบบเรียบ
-Hold Play/Pause	Hold Play/Pause	กดค้างเล่น/หยุด
-Options for a song, album or playlist.	Options for a song, album or playlist.	ตัวเลือกของเพลง อัลบั้ม หรือเพลย์ลิสต์
-Hold Return	Hold Return	กดค้างกลับ
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	เปิดหน้ากำลังเล่น กดค้างอีกครั้งเพื่อกลับไปหน้าเดิม
-Hold the heart	Hold the heart	กดหัวใจค้าง
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	ในหน้ากำลังเล่น: ให้คะแนนเพลง 0 ถึง 5 หัวใจ
-Pull the Library list down	Pull the Library list down	ดึงรายการในคลังเพลงลง
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	ค้นหา ในธีม Classic ให้เลือกค้นหา
-Swipe down from the top	Swipe down from the top	ปัดลงจากขอบบน
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	การตั้งค่าด่วน กดค้างเล่น/หยุดในนั้น: ระดับเสียง
-Push Centre two times	Push Centre two times	กดปุ่มกลางสองครั้ง
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	ปิดหน้าจอ ในหน้ากำลังเล่น กดครั้งเดียว
-Controls → Volume Guard	Controls → Volume Guard	การควบคุม → ป้องกันเสียงดัง
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	เปิดใช้: เผลอปัดโดนในกระเป๋า ระดับเสียงจะไม่เปลี่ยน
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	แตะไอคอนล็อกในการตั้งค่าด่วน
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	เมื่อปิดหน้าจอ: ล็อกปุ่ม ระดับเสียง หรือทั้งสองอย่าง
-Controls → Wake: Double Press	Controls → Wake: Double Press	การควบคุม → ปลุก: กดสองครั้ง
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ถูกกระแทกในกระเป๋า หน้าจอก็ยังปิดอยู่
-Hold Next or Previous	Hold Next or Previous	กดค้างปุ่มถัดไปหรือก่อนหน้า
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	เมื่อปิดหน้าจอ: กรอเพลงไปข้างหน้าหรือย้อนกลับ
-More Languages…	More Languages…	ภาษาเพิ่มเติม…
+Shut Down	Shut Down	ปิดเครื่อง
 Automatic Uploads	Automatic Uploads	อัปโหลดอัตโนมัติ
 Update to %s	Update to %s	อัปเดตเป็น %s
 Latest firmware installed	Latest firmware installed	ติดตั้งเฟิร์มแวร์ล่าสุดแล้ว
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	เชื่
 Checked just now	Checked just now	ตรวจสอบเมื่อสักครู่
 Checked %u min ago	Checked %u min ago	ตรวจสอบเมื่อ %u นาทีที่แล้ว
 Checked %u h ago	Checked %u h ago	ตรวจสอบเมื่อ %u ชม. ที่แล้ว
+%d update	%d update	อัปเดต %d รายการ
+%d updates	%d updates	อัปเดต %d รายการ
 Waiting…	Waiting…	กำลังรอ…
 Press again to remove	Press again to remove	กดอีกครั้งเพื่อลบ
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	เริ่มเมื่อเปิดเครื่อง กดอีกครั้งเพื่อติดตั้ง
 %d app can be updated	%d app can be updated	อัปเดตแอปได้ %d รายการ
 %d apps can be updated	%d apps can be updated	อัปเดตแอปได้ %d รายการ
 All apps are up to date	All apps are up to date	แอปทั้งหมดเป็นเวอร์ชันล่าสุด
 The download is not a usable app	The download is not a usable app	ไฟล์ที่ดาวน์โหลดไม่ใช่แอปที่ใช้งานได้
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox พร้อมใช้งาน อยู่ที่หน้าหลัก
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	ธีม Rockbox พร้อมใช้งานในการตั้งค่าธีมของ Rockbox
+Appearance	Appearance	รูปลักษณ์
 %s is ready in %s	%s is ready in %s	%s พร้อมใช้งานใน %s
 %s is ready	%s is ready	%s พร้อมใช้งาน
 %s removed	%s removed	ลบ %s แล้ว
 Spotify's login and cache erased	Spotify's login and cache erased	ลบการเข้าสู่ระบบและแคชของ Spotify แล้ว
 Also installing %s, which %s needs	Also installing %s, which %s needs	กำลังติดตั้ง %s ด้วย เพราะ %s ต้องใช้
 Stopped checking for updates	Stopped checking for updates	หยุดตรวจสอบอัปเดตแล้ว
+Wait for the one in progress	Wait for the one in progress	รอรายการที่กำลังทำอยู่
 Install Rockbox first	Install Rockbox first	ติดตั้ง Rockbox ก่อน
 Themes	Themes	ธีม
 Check for Updates	Check for Updates	ตรวจสอบอัปเดต
 Update All	Update All	อัปเดตทั้งหมด
+Location	Location	ตำแหน่ง
+Unknown	Unknown	ไม่ทราบ
 %d of %d	%d of %d	%d จาก %d
+Now Playing	Now Playing	กำลังเล่น
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	เนื้อเพลงอัลบั้ม
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB ไม่ตอบสนอง
 Cancelled	Cancelled	ยกเลิกแล้ว
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	ไม่มีสิ่งที่ต้อ�
 Reset to defaults	Reset to defaults	คืนค่าเริ่มต้น
 Enabled	Enabled	เปิดใช้งาน
 EQ per Output	EQ per Output	EQ ตามเอาต์พุต
+Centre	Centre	ปุ่มกลาง
+Balance	Balance	บาลานซ์
 Preamp	Preamp	พรีแอมป์
 Presets	Presets	พรีเซ็ต
 Band	Band	แบนด์
@@ -963,11 +775,6 @@ Low	Low	ต่ำ
 Mid	Mid	กลาง
 High	High	สูง
 Simple	Simple	ง่าย
-No photos	No photos	ไม่มีรูปภาพ
-All Photos	All Photos	รูปภาพทั้งหมด
-Photos	Photos	รูปภาพ
-Can't open this photo	Can't open this photo	เปิดรูปนี้ไม่ได้
-%d of %d  %s	%d of %d  %s	%d จาก %d  %s
 Could not save folder speed	Could not save folder speed	บันทึกความเร็วโฟลเดอร์ไม่ได้
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	ยาวเกินกว่า Q2 จะเล่นได้: แบ่งเป็นหลายส่วน
 Press again to restart	Press again to restart	กดอีกครั้งเพื่อรีสตาร์ต
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	ลบออกจากเพลย�
 Search: %s	Search: %s	ค้นหา: %s
 No songs match	No songs match	ไม่มีเพลงที่ตรงกัน
 Search for more songs	Search for more songs	ค้นหาเพลงเพิ่ม
+Too many songs to add	Too many songs to add	มีเพลงมากเกินกว่าจะเพิ่มได้
+Saved as %s	Saved as %s	บันทึกเป็น %s
 Delete Playlist?	Delete Playlist?	ลบเพลย์ลิสต์หรือไม่
-Delete	Delete	ลบ
 Playlist deleted	Playlist deleted	ลบเพลย์ลิสต์แล้ว
 Could not delete playlist	Could not delete playlist	ลบเพลย์ลิสต์ไม่ได้
 Delete Playlist	Delete Playlist	ลบเพลย์ลิสต์
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	เลือกเพลย์ลิส�
 Import Playlists	Import Playlists	นำเข้าเพลย์ลิสต์
 Export	Export	ส่งออก
 No other group	No other group	ไม่มีกลุ่มอื่น
-Too many songs to add	Too many songs to add	มีเพลงมากเกินกว่าจะเพิ่มได้
-Saved as %s	Saved as %s	บันทึกเป็น %s
+No songs yet	No songs yet	ยังไม่มีเพลง
 Folder not found	Folder not found	ไม่พบโฟลเดอร์
 All Songs	All Songs	เพลงทั้งหมด
 Songs in Album	Songs in Album	เพลงในอัลบั้ม
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	โฟลเดอร์ถัดไป
 Previous Folder	Previous Folder	โฟลเดอร์ก่อนหน้า
 Wheel: Volume	Wheel: Volume	วงล้อ: ระดับเสียง
 Wheel: Brightness	Wheel: Brightness	วงล้อ: ความสว่าง
-Could not save Favourites	Could not save Favourites	บันทึกรายการโปรดไม่ได้
-Added to Favourites	Added to Favourites	เพิ่มในรายการโปรดแล้ว
-Removed from Favourites	Removed from Favourites	ลบออกจากรายการโปรดแล้ว
-Stopped	Stopped	หยุดแล้ว
-Can't play: %s	Can't play: %s	เล่นไม่ได้: %s
-Can't play this station	Can't play this station	เล่นสถานีนี้ไม่ได้
-Connecting…	Connecting…	กำลังเชื่อมต่อ…
-Search is too long	Search is too long	คำค้นหายาวเกินไป
-Search stations	Search stations	ค้นหาสถานี
-Favourites	Favourites	รายการโปรด
-Featured	Featured	แนะนำ
-Top Stations	Top Stations	สถานียอดนิยม
-By Country	By Country	ตามประเทศ
-By Genre	By Genre	ตามแนวเพลง
-Countries	Countries	ประเทศ
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	กำลังเชื่อมต่อ Wi-Fi…
-Directory unavailable	Directory unavailable	ไม่มีไดเรกทอรี
-No Wi-Fi	No Wi-Fi	ไม่มี Wi-Fi
-No stations	No stations	ไม่มีสถานี
-No favourites	No favourites	ไม่มีรายการโปรด
 Rating not saved	Rating not saved	บันทึกคะแนนไม่ได้
 Ratings are full	Ratings are full	คะแนนเต็ม
 Favourite not sent to the app	Favourite not sent to the app	ส่งรายการโปรดไปยังแอปไม่ได้
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	คะแนนสูงสุด
 Loved	Loved	ถูกใจ
 All Rated	All Rated	ให้คะแนนแล้วทั้งหมด
 Disliked	Disliked	ไม่ถูกใจ
-No songs yet	No songs yet	ยังไม่มีเพลง
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	กดหัวใจค้างในหน้ากำลังเล่นเพื่อให้คะแนน
 No rated albums yet	No rated albums yet	ยังไม่มีอัลบั้มที่ให้คะแนน
 No rated artists yet	No rated artists yet	ยังไม่มีศิลปินที่ให้คะแนน
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	แก้ไข .scr
 Uploading scrobbles	Uploading scrobbles	กำลังอัปโหลด Scrobble
 Already uploading	Already uploading	กำลังอัปโหลดอยู่แล้ว
 Upload failed	Upload failed	อัปโหลดไม่สำเร็จ
+Press Centre to Change Mode	Press Centre to Change Mode	กดปุ่มกลางเพื่อเปลี่ยนโหมด
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	กดปุ่มกลางเพื่อเปิดหรือปิด
+Press Centre When Finished	Press Centre When Finished	กดปุ่มกลางเมื่อเสร็จ
+Sleep Timer	Sleep Timer	ตั้งเวลาปิด
+Lock Screen	Lock Screen	ล็อกหน้าจอ
+Accent	Accent	สีเน้น
+Everything	Everything	ทั้งหมด
+Buttons only	Buttons only	เฉพาะปุ่ม
+Volume only	Volume only	เฉพาะระดับเสียง
+Charge Limit (%u%%)	Charge Limit (%u%%)	จำกัดการชาร์จ (%u%%)
+Wake: Single Press	Wake: Single Press	ปลุก: กดครั้งเดียว
+Wake: Double Press	Wake: Double Press	ปลุก: กดสองครั้ง
+Artist View: Grid	Artist View: Grid	มุมมองศิลปิน: ตาราง
+Artist View: Cover Flow	Artist View: Cover Flow	มุมมองศิลปิน: Cover Flow
+Artist View: List	Artist View: List	มุมมองศิลปิน: รายการ
+Year Order: Newest First	Year Order: Newest First	เรียงปี: ใหม่สุดก่อน
+Year Order: Oldest First	Year Order: Oldest First	เรียงปี: เก่าสุดก่อน
+Artists: Artist	Artists: Artist	ศิลปิน: ศิลปินเพลง
+Artists: Album Artist	Artists: Album Artist	ศิลปิน: ศิลปินอัลบั้ม
+Resume on Connect	Resume on Connect	เล่นต่อเมื่อเชื่อมต่อ
+Clock: Standard	Clock: Standard	นาฬิกา: มาตรฐาน
+Clock: Large	Clock: Large	นาฬิกา: ใหญ่
+Artist Album Order: Year	Artist Album Order: Year	เรียงอัลบั้มของศิลปิน: ปี
+Artist Album Order: A–Z	Artist Album Order: A–Z	เรียงอัลบั้มของศิลปิน: A–Z
+Volume Guard	Volume Guard	ป้องกันเสียงดัง
+Hold Return: Recent	Hold Return: Recent	กดค้างกลับ: ล่าสุด
+Hold Return: Home	Hold Return: Home	กดค้างกลับ: หน้าหลัก
+Standby Limit: Off	Standby Limit: Off	จำกัดสแตนด์บาย: ปิด
+Standby Limit: %u h	Standby Limit: %u h	จำกัดสแตนด์บาย: %u ชม.
+Control Device Volume	Control Device Volume	ควบคุมระดับเสียงอุปกรณ์
+Refresh Cover Flow	Refresh Cover Flow	รีเฟรช Cover Flow
+Key Tone	Key Tone	เสียงปุ่ม
+In-Vehicle Mode	In-Vehicle Mode	โหมดในรถยนต์
+Smart Wi-Fi	Smart Wi-Fi	Wi-Fi อัจฉริยะ
+Enlarged Album Art	Enlarged Album Art	ขยายปกอัลบั้ม
+Folder Album Cover	Folder Album Cover	ปกอัลบั้มโฟลเดอร์
+Fast Navigation	Fast Navigation	นำทางเร็ว
+Playlist View: List	Playlist View: List	มุมมองเพลย์ลิสต์: รายการ
+Playlist View: Cover Flow	Playlist View: Cover Flow	มุมมองเพลย์ลิสต์: Cover Flow
+Scan Song Durations	Scan Song Durations	สแกนความยาวเพลง
+Position Bar	Position Bar	แถบตำแหน่ง
+Hide Streaming	Hide Streaming	ซ่อนสตรีมมิง
+Hide Folder	Hide Folder	ซ่อนโฟลเดอร์
+Update Notifications: Off	Update Notifications: Off	แจ้งเตือนอัปเดต: ปิด
+Update Notifications: On	Update Notifications: On	แจ้งเตือนอัปเดต: เปิด
+Album View: List	Album View: List	มุมมองอัลบั้ม: รายการ
+Album View: Grid	Album View: Grid	มุมมองอัลบั้ม: ตาราง
+Hide Apps	Hide Apps	ซ่อนแอป
+Hide Games	Hide Games	ซ่อนเกม
+Hide App Store	Hide App Store	ซ่อน App Store
+Hide Hi-Res	Hide Hi-Res	ซ่อน Hi-Res
+Receive Audio	Receive Audio	รับเสียง
+Log Failed Artwork	Log Failed Artwork	เก็บบันทึกภาพปกที่ล้มเหลว
+Hide Duplicate Albums	Hide Duplicate Albums	ซ่อนอัลบั้มที่ซ้ำ
+Hide Duplicate Songs	Hide Duplicate Songs	ซ่อนเพลงที่ซ้ำ
+Layout: Default	Layout: Default	การจัดวาง: มาตรฐาน
+Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพรวม
+Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
+Background: Plain	Background: Plain	พื้นหลัง: ธรรมดา
+Background: Blurred Cover	Background: Blurred Cover	พื้นหลัง: ปกเบลอ
+Slider: Flat	Slider: Flat	ตัวเลื่อน: เรียบ
+Slider: Classic	Slider: Classic	ตัวเลื่อน: คลาสสิก
+Slider: Off	Slider: Off	ตัวเลื่อน: ปิด
+Return Unlocks	Return Unlocks	ปุ่มกลับปลดล็อก
+Wheel Unlocks	Wheel Unlocks	วงล้อปลดล็อก
+Show Sample Rate	Show Sample Rate	แสดงแซมเปิลเรต
+Crossfeed: Off	Crossfeed: Off	Crossfeed: ปิด
+Crossfeed: Low	Crossfeed: Low	Crossfeed: ต่ำ
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: ปานกลาง
+Crossfeed: High	Crossfeed: High	Crossfeed: สูง
+Split Artists	Split Artists	แยกศิลปิน
+Split Genres	Split Genres	แยกแนวเพลง
+Album Skip	Album Skip	ข้ามอัลบั้ม
+Disc Headings	Disc Headings	หัวข้อแผ่น
+24-Hour	24-Hour	24 ชั่วโมง
+Auto Reconnect	Auto Reconnect	เชื่อมต่อใหม่อัตโนมัติ
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow จะสร้างภาพปกใหม่ครั้งถัดไป
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	ปิดแล้วเปิด Bluetooth ใหม่เพื่อใช้งาน
+Folder Root: %s	Folder Root: %s	โฟลเดอร์ราก: %s
+Folder Root: Card	Folder Root: Card	โฟลเดอร์ราก: การ์ด
+Library & Folders	Library & Folders	คลังเพลงและโฟลเดอร์
+Home: Split	Home: Split	หน้าหลัก: แยกจอ
+Home: Full	Home: Full	หน้าหลัก: เต็มจอ
+Home: Carousel	Home: Carousel	หน้าหลัก: หมุนวน
+Battery: Icon	Battery: Icon	แบตเตอรี่: ไอคอน
+Battery: Percent	Battery: Percent	แบตเตอรี่: เปอร์เซ็นต์
+Battery: Icon + Percent	Battery: Icon + Percent	แบตเตอรี่: ไอคอน + เปอร์เซ็นต์
+Battery: Percent Inside	Battery: Percent Inside	แบตเตอรี่: เปอร์เซ็นต์ในไอคอน
+Light Mode: Off	Light Mode: Off	โหมดสว่าง: ปิด
+Light Mode: On	Light Mode: On	โหมดสว่าง: เปิด
+Light Mode: Auto	Light Mode: Auto	โหมดสว่าง: อัตโนมัติ
+Accent: Card Theme	Accent: Card Theme	สีเน้น: ธีมจากการ์ด
+Battery: Card Theme	Battery: Card Theme	แบตเตอรี่: ธีมจากการ์ด
+Light Mode: Card Theme	Light Mode: Card Theme	โหมดสว่าง: ธีมจากการ์ด
+Accent: %s	Accent: %s	สีเน้น: %s
+Theme: %s	Theme: %s	ธีม: %s
+Shortcut: None	Shortcut: None	ทางลัด: ไม่มี
+Shortcut: %s	Shortcut: %s	ทางลัด: %s
+Rounded Corners	Rounded Corners	มุมโค้งมน
+Smart Awake	Smart Awake	ตื่นอัจฉริยะ
+Centred Now Playing	Centred Now Playing	กำลังเล่นแบบกึ่งกลาง
+Click With Headphones	Click With Headphones	เสียงปุ่มแม้ใช้หูฟัง
+Single Press Scrub	Single Press Scrub	กรอด้วยการกดครั้งเดียว
+Time in Title	Time in Title	เวลาในชื่อเรื่อง
+Set by the card theme	Set by the card theme	ตั้งค่าโดยธีมจากการ์ด
+Restart to apply?	Restart to apply?	รีสตาร์ตเพื่อใช้งานหรือไม่
+Restart	Restart	รีสตาร์ต
+Controls	Controls	การควบคุม
+Theme	Theme	ธีม
+Hide	Hide	ซ่อน
+Shortcut	Shortcut	ทางลัด
+Startup Screen	Startup Screen	หน้าจอตอนเปิดเครื่อง
+Boot to: %s	Boot to: %s	เปิดเครื่องไปที่: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	เปิดเครื่องไปที่: Q2 Pod
+Could not save boot choice	Could not save boot choice	บันทึกตัวเลือกการเปิดเครื่องไม่ได้
+Tips	Tips	เคล็ดลับ
+Spotify Cache: %s	Spotify Cache: %s	แคช Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	แคช Tidal: %s
+Erasing…	Erasing…	กำลังลบ…
+Press again to erase login and cache	Press again to erase login and cache	กดอีกครั้งเพื่อลบการเข้าสู่ระบบและแคช
+Erase Spotify Data	Erase Spotify Data	ลบข้อมูล Spotify
+Could not save setting	Could not save setting	บันทึกการตั้งค่าไม่ได้
+Streaming stopped	Streaming stopped	หยุดสตรีมมิงแล้ว
+Stop Streaming Services	Stop Streaming Services	หยุดบริการสตรีมมิง
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	ขอบคุณ Shanling ทีมซอฟต์แวร์ของ Shanling และ Frankie สำหรับ Q2 และเฟิร์มแวร์กับรากฐานซึ่ง Q2 Pod ใช้เป็นฐาน
+Code	Code	โค้ด
+Apps and games	Apps and games	แอปและเกม
+Credits	Credits	เครดิต
+CFW. Version	CFW. Version	เวอร์ชัน CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	แถบทรงเม็ดยาและไทล์มุมมน
+Full-width bars in the accent colour	Full-width bars in the accent colour	แถบเต็มความกว้างสีเน้น
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	ดีไซน์แบบ iPod แถบเงา แถวเล็กลง
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic พร้อมการตั้งค่าด่วนและพรอมต์แบบเรียบ
+Hold Play/Pause	Hold Play/Pause	กดค้างเล่น/หยุด
+Options for a song, album or playlist.	Options for a song, album or playlist.	ตัวเลือกของเพลง อัลบั้ม หรือเพลย์ลิสต์
+Hold Return	Hold Return	กดค้างกลับ
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	เปิดหน้ากำลังเล่น กดค้างอีกครั้งเพื่อกลับไปหน้าเดิม
+Hold the heart	Hold the heart	กดหัวใจค้าง
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	ในหน้ากำลังเล่น: ให้คะแนนเพลง 0 ถึง 5 หัวใจ
+Pull the Library list down	Pull the Library list down	ดึงรายการในคลังเพลงลง
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	ค้นหา ในธีม Classic ให้เลือกค้นหา
+Swipe down from the top	Swipe down from the top	ปัดลงจากขอบบน
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	การตั้งค่าด่วน กดค้างเล่น/หยุดในนั้น: ระดับเสียง
+Push Centre two times	Push Centre two times	กดปุ่มกลางสองครั้ง
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	ปิดหน้าจอ ในหน้ากำลังเล่น กดครั้งเดียว
+Controls → Volume Guard	Controls → Volume Guard	การควบคุม → ป้องกันเสียงดัง
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	เปิดใช้: เผลอปัดโดนในกระเป๋า ระดับเสียงจะไม่เปลี่ยน
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	แตะไอคอนล็อกในการตั้งค่าด่วน
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	เมื่อปิดหน้าจอ: ล็อกปุ่ม ระดับเสียง หรือทั้งสองอย่าง
+Controls → Wake: Double Press	Controls → Wake: Double Press	การควบคุม → ปลุก: กดสองครั้ง
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ถูกกระแทกในกระเป๋า หน้าจอก็ยังปิดอยู่
+Hold Next or Previous	Hold Next or Previous	กดค้างปุ่มถัดไปหรือก่อนหน้า
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	เมื่อปิดหน้าจอ: กรอเพลงไปข้างหน้าหรือย้อนกลับ
+Connecting…	Connecting…	กำลังเชื่อมต่อ…
+More Languages…	More Languages…	ภาษาเพิ่มเติม…
+Continue	Continue	เล่นต่อ
+Welcome to Q2 Pod	Welcome to Q2 Pod	ยินดีต้อนรับสู่ Q2 Pod
+Get Started	Get Started	เริ่มต้นใช้งาน
+Skip	Skip	ข้าม
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	ต้องใช้ Wi-Fi เพื่อดาวน์โหลดภาษาเพิ่มเติม
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	เลือก Wi-Fi เชื่อมต่อเครือข่าย แล้วกดกลับ
 Sleep Timer: %d min	Sleep Timer: %d min	ตั้งเวลาปิด: %d นาที
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	ตั้งเวลาปิด: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	กำลังเชื่อมต่อ Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	เชื่อมต่อ Wi-Fi ก่อน
+Nothing playing	Nothing playing	ไม่มีเพลงที่กำลังเล่น
 Waiting for Spotify	Waiting for Spotify	กำลังรอ Spotify
 Spotify isn't on the card	Spotify isn't on the card	ไม่มี Spotify ในการ์ด
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	ดูวิธีเพิ่มในคู่มือ Q2 Pod
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	ย้อนกลับแล้ว
 Starting playback	Starting playback	กำลังเริ่มเล่น
 Update Spotify on the card	Update Spotify on the card	อัปเดต Spotify ในการ์ด
 See the Q2 Pod guide	See the Q2 Pod guide	ดูคู่มือ Q2 Pod
-Nothing playing	Nothing playing	ไม่มีเพลงที่กำลังเล่น
 Choose music in Spotify	Choose music in Spotify	เลือกเพลงใน Spotify
 Liked Songs	Liked Songs	เพลงที่ถูกใจ
 Queue	Queue	คิว
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	พื้นที่ไม่พอสำหรับแอนิเมชันตอนเปิดเครื่อง
 Preparing startup animation	Preparing startup animation	กำลังเตรียมแอนิเมชันตอนเปิดเครื่อง
 Default	Default	ค่าเริ่มต้น
+Stopped	Stopped	หยุดแล้ว
+Can't play: %s	Can't play: %s	เล่นไม่ได้: %s
+Can't play this station	Can't play this station	เล่นสถานีนี้ไม่ได้
+EQ	EQ	EQ
+Update Library	Update Library	อัปเดตคลังเพลง
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	จำกัดการชาร์จจะไม่ทำงานขณะที่ Q2 ปิดอยู่
 Enable Auto-shutdown?	Enable Auto-shutdown?	เปิดใช้งาน ปิดเครื่องอัตโนมัติหรือไม่
+Accept	Accept	ยอมรับ
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	สแตนด์บายอาจทำให้ Q2 ไม่ตอบสนอง
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	ควรใช้การปิดเครื่องอัตโนมัติแทน เปิดใช้งานสแตนด์บายหรือไม่
 15min	15min	15 นาที
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 นาที
 45min	45min	45 นาที
 1h	1h	1 ชม.
-Accept	Accept	ยอมรับ
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	โลโก้ตอนเปิดเครื่องต้องเป็น JPEG ขนาด 320x375
 Could not save boot logo	Could not save boot logo	บันทึกโลโก้ตอนเปิดเครื่องไม่ได้
 Accent: Graphite	Accent: Graphite	สีเน้น: กราไฟต์
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	สีเน้น: ม่วงพลัม
 Accent: Ivory	Accent: Ivory	สีเน้น: งาช้าง
 Accent: Green	Accent: Green	สีเน้น: เขียว
 Accent: Pink	Accent: Pink	สีเน้น: ชมพู
-Favorites	Favorites	รายการโปรด
 Rated Albums	Rated Albums	อัลบั้มที่ให้คะแนน
 Podcasts	Podcasts	พอดแคสต์
 Audiobooks	Audiobooks	หนังสือเสียง
@@ -1206,8 +1158,6 @@ None	None	ไม่มี
 Rated Artists	Rated Artists	ศิลปินที่ให้คะแนน
 %s is not on the card	%s is not on the card	ไม่มี %s ในการ์ด
 Card Theme	Card Theme	ธีมจากการ์ด
-Groovebox can't start from the card	Groovebox can't start from the card	เริ่ม Groovebox จากการ์ดไม่ได้
-Groovebox is not on the card	Groovebox is not on the card	ไม่มี Groovebox ในการ์ด
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	เล่นอัลบั้มหรือเพลย์ลิสต์ Tidal ก่อน
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	กำลังดาวน์โหลด %u จาก %u กดเพื่อหยุด
 Download Playing Songs	Download Playing Songs	ดาวน์โหลดเพลงที่กำลังเล่น
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	คลังเพลงบนหน้าหล
 Row Preview	Row Preview	ตัวอย่างแถว
 Row Art	Row Art	ภาพปกในแถว
 Classic Blue	Classic Blue	คลาสสิกบลู
+msg_actionnotsupport	Non-local songs,not currently supported	ไม่ใช่เพลงในเครื่อง ยังไม่รองรับ
+msg_lowarn	Line Out sets max volume,continue?	Line Out จะตั้งระดับเสียงสูงสุด ดำเนินการต่อหรือไม่
+msg_no_storage	Storage is full.Some songs couldn't be added.	พื้นที่เก็บข้อมูลเต็ม เพิ่มเพลงไม่ครบทั้งหมด
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	ไม่สามารถเล่นได้หากไม่มีหูฟัง กรุณาเสียบหูฟัง
+playset_noplay	Require Output (Beta)	ต้องมีเอาต์พุต (เบต้า)
+Sudoku	Sudoku	ซูโดกุ
+Solitaire	Solitaire	ไพ่คนเดียว
+Snake	Snake	งู
+Paused	Paused	หยุดชั่วคราว
+Quit	Quit	ออก
+New best!	New best!	สถิติใหม่!
+Game over	Game over	จบเกม
+Centre: play again	Centre: play again	ปุ่มกลาง: เล่นอีกครั้ง
+Play/Pause: resume	Play/Pause: resume	เล่น/หยุด: เล่นต่อ
+New game?	New game?	เริ่มเกมใหม่หรือไม่
+Centre: yes   Return: no	Centre: yes   Return: no	ปุ่มกลาง: ใช่   กลับ: ไม่
+Solved!	Solved!	ไขได้แล้ว!
+Play/Pause: new game	Play/Pause: new game	เล่น/หยุด: เกมใหม่
+Score	Score	คะแนน
+Best	Best	ดีที่สุด
+Level	Level	ระดับ
+You win!	You win!	คุณชนะ!
+Internet Radio	Internet Radio	วิทยุอินเทอร์เน็ต
+Resume on Connect: Off	Resume on Connect: Off	เล่นต่อเมื่อเชื่อมต่อ: ปิด
+Resume on Connect: On	Resume on Connect: On	เล่นต่อเมื่อเชื่อมต่อ: เปิด
+Volume Guard: Off	Volume Guard: Off	ป้องกันเสียงดัง: ปิด
+Volume Guard: On	Volume Guard: On	ป้องกันเสียงดัง: เปิด
+Classic Slider	Classic Slider	ตัวเลื่อนคลาสสิก
+Shine	Shine	ประกายแสง
+Boot to: Rockbox	Boot to: Rockbox	เปิดเครื่องไปที่: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	ไม่มี Rockbox ในการ์ด
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	เริ่มเมื่อเปิดเครื่อง กดอีกครั้งเพื่อติดตั้ง
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox พร้อมใช้งาน อยู่ที่หน้าหลัก
+No photos	No photos	ไม่มีรูปภาพ
+All Photos	All Photos	รูปภาพทั้งหมด
+Photos	Photos	รูปภาพ
+Can't open this photo	Can't open this photo	เปิดรูปนี้ไม่ได้
+%d of %d  %s	%d of %d  %s	%d จาก %d  %s
+Could not save Favourites	Could not save Favourites	บันทึกรายการโปรดไม่ได้
+Added to Favourites	Added to Favourites	เพิ่มในรายการโปรดแล้ว
+Removed from Favourites	Removed from Favourites	ลบออกจากรายการโปรดแล้ว
+Search stations	Search stations	ค้นหาสถานี
+Featured	Featured	แนะนำ
+Top Stations	Top Stations	สถานียอดนิยม
+By Country	By Country	ตามประเทศ
+By Genre	By Genre	ตามแนวเพลง
+Countries	Countries	ประเทศ
+Directory unavailable	Directory unavailable	ไม่มีไดเรกทอรี
+No Wi-Fi	No Wi-Fi	ไม่มี Wi-Fi
+No stations	No stations	ไม่มีสถานี
+No favourites	No favourites	ไม่มีรายการโปรด
+Favorites	Favorites	รายการโปรด
+Groovebox can't start from the card	Groovebox can't start from the card	เริ่ม Groovebox จากการ์ดไม่ได้
+Groovebox is not on the card	Groovebox is not on the card	ไม่มี Groovebox ในการ์ด

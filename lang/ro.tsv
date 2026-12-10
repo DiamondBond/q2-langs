@@ -114,7 +114,6 @@ memplay_location	Location	Locaţie
 memplay_off	Off	Oprit
 memplay_track	Track	Piesă
 msg_actionnotsupport	Non-local songs, not currently supported	Melodiile non-locale nu sunt acceptate
-msg_actionnotsupport	Non-local songs,not currently supported	Melodiile non-locale nu sunt acceptate
 msg_actionscan	Scan music?	Scanaţi muzica?
 msg_add_task	Please enter the URL of the file you want to download	Introduceţi adresa URL a fişierului de descărcat
 msg_addfailed	Adding Failed	Adăugare eşuată
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Toate setările au fost
 msg_latestfw	Latest Fw. Installed	Firmware la zi
 msg_linkerror	WiFi Connection Error	Eroare de conectare Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Line Out setează volumul maxim. Continuaţi?
-msg_lowarn	Line Out sets max volume,continue?	Line Out setează volumul maxim. Continuaţi?
 msg_lowpower	Low Battery	Baterie slabă
 msg_namenull	The name can't be empty	Numele nu poate fi gol
 msg_netnameerr	Network Must Be Named	Reţeaua trebuie să aibă un nume
 msg_no	Cancel	Anulează
 msg_no_storage	Storage is full. Some songs couldn't be added.	Memorie plină. Unele melodii nu au putut fi adăugate.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Redarea este dezactivată fără căşti. Conectaţi căşti.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Memorie plină. Unele melodii nu au putut fi adăugate.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Redarea este dezactivată fără căşti. Conectaţi căşti.
 msg_nosongs	No songs in this folder	Nicio melodie în acest dosar
 msg_notalbuminfo	This file has no Album data	Fişierul nu are date despre album
 msg_notfile	File Not Found	Fişier negăsit
@@ -262,7 +258,6 @@ playset_gain	Gain	Câştig
 playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Volum maxim
 playset_memplay	Memory Playback	Reluare redare
-playset_noplay	Require Output (Beta)	Cere ieşire (Beta)
 playset_noplay	Require Output	Cere ieşire
 playset_playmode	Play Mode	Mod de redare
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Anulează
 %s isn't running	%s isn't running	%s nu rulează
 %s didn't answer	%s didn't answer	%s nu a răspuns
 Too long	Too long	Prea lung
+Search is too long	Search is too long	Căutarea este prea lungă
 %s stopped	%s stopped	%s s-a oprit
 %s isn't on the card	%s isn't on the card	%s nu este pe card
 Apps	Apps	Aplicaţii
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	%s nu a putut fi importat
 Playlists updated	Playlists updated	Playlisturi actualizate
 No memory card	No memory card	Niciun card de memorie
-Games	Games	Jocuri
-No games	No games	Niciun joc
-%d update	%d update	%d actualizare
-%d updates	%d updates	Actualizări: %d
 INSTALL	INSTALL	INSTALEAZĂ
 UPDATE	UPDATE	ACTUALIZEAZĂ
 INSTALLED	INSTALLED	INSTALAT
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	ian
-Feb	Feb	feb
-Mar	Mar	mar
-Apr	Apr	apr
-May	May	mai
-Jun	Jun	iun
-Jul	Jul	iul
-Aug	Aug	aug
-Sep	Sep	sep
-Oct	Oct	oct
-Nov	Nov	nov
-Dec	Dec	dec
 The card is in use over USB	The card is in use over USB	Cardul este folosit prin USB
 Storage unavailable	Storage unavailable	Stocare indisponibilă
 The card is full	The card is full	Cardul este plin
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	Fişierul temei de pe card nu poate fi folosit
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema de pe card a fost salvată. Reporniţi pentru a o aplica
 Could not save card theme	Could not save card theme	Tema de pe card nu a putut fi salvată
+Chapter %d	Chapter %d	Capitolul %d
+Chapters	Chapters	Capitole
+Could not read chapters	Could not read chapters	Capitolele nu au putut fi citite
+No embedded chapters	No embedded chapters	Fără capitole încorporate
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Prea lung pentru citirea capitolelor pe Q2
+Loading chapters…	Loading chapters…	Se încarcă capitolele…
 Done	Done	Gata
 space	space	spaţiu
 New Playlist	New Playlist	Playlist nou
@@ -481,6 +467,18 @@ Connected	Connected	Conectat
 Eject before disconnecting	Eject before disconnecting	Scoateţi în siguranţă înainte de deconectare
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	ian
+Feb	Feb	feb
+Mar	Mar	mar
+Apr	Apr	apr
+May	May	mai
+Jun	Jun	iun
+Jul	Jul	iul
+Aug	Aug	aug
+Sep	Sep	sep
+Oct	Oct	oct
+Nov	Nov	nov
+Dec	Dec	dec
 Save	Save	Salvează
 Sort: Album	Sort: Album	Sortare: Album
 Sort: Artist	Sort: Artist	Sortare: Artist
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Sortare: An
 %u song	%u song	%u melodie
 %u songs	%u songs	Melodii: %u
 Also Appears On…	Also Appears On…	Apare şi pe…
+Favourites	Favourites	Favorite
 All albums	All albums	Toate albumele
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Se pregătesc copertele… %d/%d
 Update Library first	Update Library first	Actualizaţi mai întâi biblioteca
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Reluare melodii: Oprit
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Oprit
-Mono Audio	Mono Audio	Audio mono
 Swap L/R	Swap L/R	Inversează S/D
+Mono Audio	Mono Audio	Audio mono
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade cere Gapless
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Sensibilitate rotiţă
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Disc %d
 Measuring song lengths…	Measuring song lengths…	Se măsoară durata melodiilor…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitaire
-Snake	Snake	Snake
-Paused	Paused	Pauză
-Continue	Continue	Continuă
-Welcome to Q2 Pod	Welcome to Q2 Pod	Bun venit la Q2 Pod
-Get Started	Get Started	Începe
-Skip	Skip	Omite
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi necesar pentru a descărca mai multe limbi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Alegeţi Wi-Fi, conectaţi-vă la reţea şi apăsaţi Înapoi
-Tips	Tips	Sfaturi
-Quit	Quit	Ieşire
-New best!	New best!	Record nou!
-Game over	Game over	Joc terminat
-Centre: play again	Centre: play again	Centru: joacă din nou
-Play/Pause: resume	Play/Pause: resume	Redare/Pauză: reluare
-New game?	New game?	Joc nou?
-Centre: yes   Return: no	Centre: yes   Return: no	Centru: da   Înapoi: nu
-Solved!	Solved!	Rezolvat!
-Play/Pause: new game	Play/Pause: new game	Redare/Pauză: joc nou
-Score	Score	Scor
-Best	Best	Record
-Level	Level	Nivel
-Centre	Centre	Centru
-You win!	You win!	Ai câştigat!
+Games	Games	Jocuri
+No games	No games	Niciun joc
 Shuffle	Shuffle	Aleatoriu
 Era	Era	Deceniu
 Ratings	Ratings	Evaluări
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Melodii lungi
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Trimite scrobble-uri
 Tidal Downloads	Tidal Downloads	Descărcări Tidal
-Internet Radio	Internet Radio	Radio internet
 Configuration	Configuration	Configurare
-Restart to apply?	Restart to apply?	Reporniţi pentru a aplica?
-Restart	Restart	Reporneşte
 Couldn't copy the language	Couldn't copy the language	Limba nu a putut fi copiată
 Could not save to this card	Could not save to this card	Nu s-a putut salva pe acest card
 This code is no longer valid	This code is no longer valid	Acest cod nu mai este valid
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Niciun album cu dată încă
 No songs over 10 minutes	No songs over 10 minutes	Nicio melodie de peste 10 minute
 Measuring songs… %d/%d	Measuring songs… %d/%d	Se măsoară melodiile… %d/%d
 Measuring songs…	Measuring songs…	Se măsoară melodiile…
+No albums	No albums	Niciun album
+No artists	No artists	Niciun artist
+No composers	No composers	Niciun compozitor
+No genres	No genres	Niciun gen
+No %s folder on the card	No %s folder on the card	Niciun dosar %s pe card
 Full scan	Full scan	Scanare completă
 Sunday	Sunday	duminică
 Monday	Monday	luni
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Glisaţi pentru a debloca
 Release to search	Release to search	Eliberaţi pentru a căuta
 Pull to search	Pull to search	Trageţi pentru a căuta
-Shut Down	Shut Down	Opreşte
-Sleep Timer	Sleep Timer	Temporizator de oprire
-Lock Screen	Lock Screen	Ecran de blocare
-Accent	Accent	Accent
-Everything	Everything	Totul
-Buttons only	Buttons only	Doar butoanele
-Volume only	Volume only	Doar volumul
-Wake: Single Press	Wake: Single Press	Trezire: O apăsare
-Wake: Double Press	Wake: Double Press	Trezire: Dublă apăsare
-Artist View: Grid	Artist View: Grid	Vizualizare artişti: Grilă
-Artist View: Cover Flow	Artist View: Cover Flow	Vizualizare artişti: Cover Flow
-Artist View: List	Artist View: List	Vizualizare artişti: Listă
-Year Order: Newest First	Year Order: Newest First	Ordine ani: Cele mai noi întâi
-Year Order: Oldest First	Year Order: Oldest First	Ordine ani: Cele mai vechi întâi
-Artists: Artist	Artists: Artist	Artişti: Artist
-Artists: Album Artist	Artists: Album Artist	Artişti: Artistul albumului
-Resume on Connect: Off	Resume on Connect: Off	Reluare la conectare: Oprit
-Resume on Connect: On	Resume on Connect: On	Reluare la conectare: Pornit
-Clock: Standard	Clock: Standard	Ceas: Standard
-Clock: Large	Clock: Large	Ceas: Mare
-Artist Album Order: Year	Artist Album Order: Year	Ordine albume artist: An
-Artist Album Order: A–Z	Artist Album Order: A–Z	Ordine albume artist: A–Z
-Volume Guard: Off	Volume Guard: Off	Protecţie volum: Oprit
-Volume Guard: On	Volume Guard: On	Protecţie volum: Pornit
-Hold Return: Recent	Hold Return: Recent	Menţinere Înapoi: Recente
-Hold Return: Home	Hold Return: Home	Menţinere Înapoi: Acasă
-Standby Limit: Off	Standby Limit: Off	Limită standby: Oprit
-Standby Limit: %u h	Standby Limit: %u h	Limită standby: %u h
-Refresh Cover Flow	Refresh Cover Flow	Reîmprospătează Cover Flow
-Playlist View: List	Playlist View: List	Vizualizare playlisturi: Listă
-Playlist View: Cover Flow	Playlist View: Cover Flow	Vizualizare playlisturi: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Notificări actualizări: Oprit
-Update Notifications: On	Update Notifications: On	Notificări actualizări: Pornit
-Album View: List	Album View: List	Vizualizare albume: Listă
-Album View: Grid	Album View: Grid	Vizualizare albume: Grilă
-Charge Limit (%u%%)	Charge Limit (%u%%)	Limită de încărcare (%u%%)
-Resume on Connect	Resume on Connect	Reluare la conectare
-Volume Guard	Volume Guard	Protecţie volum
-Control Device Volume	Control Device Volume	Controlează volumul dispozitivului
-Key Tone	Key Tone	Sunet taste
-In-Vehicle Mode	In-Vehicle Mode	Mod auto
-Smart Wi-Fi	Smart Wi-Fi	Wi-Fi inteligent
-Enlarged Album Art	Enlarged Album Art	Copertă mărită
-Folder Album Cover	Folder Album Cover	Coperta dosarului
-Fast Navigation	Fast Navigation	Navigare rapidă
-Scan Song Durations	Scan Song Durations	Măsoară durata melodiilor
-Position Bar	Position Bar	Bară de poziţie
-Hide Streaming	Hide Streaming	Ascunde Streaming
-Hide Folder	Hide Folder	Ascunde dosarul
-Hide Apps	Hide Apps	Ascunde aplicaţiile
-Hide Games	Hide Games	Ascunde jocurile
-Hide App Store	Hide App Store	Ascunde App Store
-Hide Hi-Res	Hide Hi-Res	Ascunde Hi-Res
-Receive Audio	Receive Audio	Primeşte audio
-Log Failed Artwork	Log Failed Artwork	Jurnal copertelor eşuate
-Hide Duplicate Albums	Hide Duplicate Albums	Ascunde albumele duplicate
-Hide Duplicate Songs	Hide Duplicate Songs	Ascunde melodiile duplicate
-Show Sample Rate	Show Sample Rate	Rată de eşantionare
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Oprit
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Mic
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mediu
-Crossfeed: High	Crossfeed: High	Crossfeed: Mare
-Split Artists	Split Artists	Separă artiştii
-Split Genres	Split Genres	Separă genurile
-Album Skip	Album Skip	Salt între albume
-Disc Headings	Disc Headings	Antete de disc
-24-Hour	24-Hour	24 de ore
-Auto Reconnect	Auto Reconnect	Reconectare automată
-Layout: Default	Layout: Default	Aspect: Standard
-Layout: At a Glance	Layout: At a Glance	Aspect: Panoramă
-Background: Cover Colour	Background: Cover Colour	Fundal: Culoare copertă
-Background: Plain	Background: Plain	Fundal: Simplu
-Background: Blurred Cover	Background: Blurred Cover	Fundal: Estompat
-Slider: Flat	Slider: Flat	Glisor: Plat
-Slider: Classic	Slider: Classic	Glisor: Clasic
-Slider: Off	Slider: Off	Glisor: Oprit
-Classic Slider	Classic Slider	Glisor clasic
-Shine	Shine	Strălucire
-Return Unlocks	Return Unlocks	Deblochează cu Înapoi
-Wheel Unlocks	Wheel Unlocks	Deblochează cu rotiţa
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow reface copertele data viitoare
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Opriţi şi reporniţi Bluetooth pentru a aplica
-Folder Root: %s	Folder Root: %s	Rădăcină dosare: %s
-Folder Root: Card	Folder Root: Card	Rădăcină dosare: Card
-Library & Folders	Library & Folders	Bibliotecă şi dosare
-Press Centre to Change Mode	Press Centre to Change Mode	Apăsaţi Centru pentru a schimba modul
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Apăsaţi Centru pentru a porni sau opri
-Press Centre When Finished	Press Centre When Finished	Apăsaţi Centru când terminaţi
+Delete	Delete	Şterge
 OK to Disconnect	OK to Disconnect	Puteţi deconecta
-Now Playing	Now Playing	Se redă acum
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Actualizează biblioteca
-Balance	Balance	Balans
-Home: Split	Home: Split	Acasă: Împărţit
-Home: Full	Home: Full	Acasă: Complet
-Home: Carousel	Home: Carousel	Acasă: Carusel
-Battery: Icon	Battery: Icon	Baterie: Pictogramă
-Battery: Percent	Battery: Percent	Baterie: Procent
-Battery: Icon + Percent	Battery: Icon + Percent	Baterie: Pictogramă + procent
-Battery: Percent Inside	Battery: Percent Inside	Baterie: Procent în interior
-Light Mode: Off	Light Mode: Off	Mod luminos: Oprit
-Light Mode: On	Light Mode: On	Mod luminos: Pornit
-Light Mode: Auto	Light Mode: Auto	Mod luminos: Auto
-Accent: Card Theme	Accent: Card Theme	Accent: Tema cardului
-Battery: Card Theme	Battery: Card Theme	Baterie: Tema cardului
-Light Mode: Card Theme	Light Mode: Card Theme	Mod luminos: Tema cardului
-Accent: %s	Accent: %s	Accent: %s
-Theme: %s	Theme: %s	Temă: %s
-Shortcut: None	Shortcut: None	Comandă rapidă: Niciuna
-Shortcut: %s	Shortcut: %s	Comandă rapidă: %s
-Rounded Corners	Rounded Corners	Colţuri rotunjite
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Se redă acum centrat
-Click With Headphones	Click With Headphones	Clic cu căşti
-Single Press Scrub	Single Press Scrub	Derulare cu o apăsare
-Time in Title	Time in Title	Ora în titlu
-Set by the card theme	Set by the card theme	Stabilit de tema cardului
-Location	Location	Locaţie
-Unknown	Unknown	Necunoscut
-Appearance	Appearance	Aspect
-Controls	Controls	Comenzi
-Theme	Theme	Temă
-Hide	Hide	Ascunde
-Shortcut	Shortcut	Comandă rapidă
-Startup Screen	Startup Screen	Ecran de pornire
-Boot to: %s	Boot to: %s	Pornire în: %s
-Boot to: Rockbox	Boot to: Rockbox	Pornire în: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Pornire în: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox nu este pe card
-Could not save boot choice	Could not save boot choice	Alegerea de pornire nu a putut fi salvată
-No albums	No albums	Niciun album
-No artists	No artists	Niciun artist
-No composers	No composers	Niciun compozitor
-No genres	No genres	Niciun gen
-Chapter %d	Chapter %d	Capitolul %d
-Chapters	Chapters	Capitole
-Could not read chapters	Could not read chapters	Capitolele nu au putut fi citite
-No embedded chapters	No embedded chapters	Fără capitole încorporate
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Prea lung pentru citirea capitolelor pe Q2
-Loading chapters…	Loading chapters…	Se încarcă capitolele…
-Spotify Cache: %s	Spotify Cache: %s	Cache Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Cache Tidal: %s
-Erasing…	Erasing…	Se şterge…
-Press again to erase login and cache	Press again to erase login and cache	Apăsaţi din nou pentru a şterge autentificarea şi cache-ul
-Erase Spotify Data	Erase Spotify Data	Şterge datele Spotify
-Could not save setting	Could not save setting	Setarea nu a putut fi salvată
-Streaming stopped	Streaming stopped	Streaming oprit
-Wait for the one in progress	Wait for the one in progress	Aşteptaţi-l pe cel în curs
-Stop Streaming Services	Stop Streaming Services	Opreşte serviciile de streaming
-No %s folder on the card	No %s folder on the card	Niciun dosar %s pe card
-CFW. Version	CFW. Version	Versiune CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Bare în formă de pilulă şi plăci rotunjite
-Full-width bars in the accent colour	Full-width bars in the accent colour	Bare pe toată lăţimea, în culoarea accentului
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Aspectul iPod: bară lucioasă, rânduri mai mici
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic cu Setări rapide şi mesaje plate
-Hold Play/Pause	Hold Play/Pause	Ţineţi apăsat Redare/Pauză
-Options for a song, album or playlist.	Options for a song, album or playlist.	Opţiuni pentru melodie, album sau playlist.
-Hold Return	Hold Return	Ţineţi apăsat Înapoi
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Deschide Se redă acum. Repetaţi pentru a reveni.
-Hold the heart	Hold the heart	Ţineţi apăsată inima
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	În Se redă acum: evaluaţi de la 0 la 5 inimi.
-Pull the Library list down	Pull the Library list down	Trageţi în jos lista din Bibliotecă
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Caută. În temele Classic, selectaţi Caută.
-Swipe down from the top	Swipe down from the top	Glisaţi în jos din partea de sus
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Setări rapide. Ţineţi apăsat acolo Redare/Pauză: volum.
-Push Centre two times	Push Centre two times	Apăsaţi Centru de două ori
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Stinge ecranul. În Se redă acum, o apăsare.
-Controls → Volume Guard	Controls → Volume Guard	Comenzi → Protecţie volum
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Activaţi: o atingere în buzunar nu schimbă volumul.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Atingeţi lacătul din Setări rapide
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Cu ecranul stins: blocaţi butoanele, volumul sau ambele.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Comenzi → Trezire: Dublă apăsare
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	O lovitură în buzunar nu aprinde ecranul.
-Hold Next or Previous	Hold Next or Previous	Ţineţi apăsat Următorul sau Anteriorul
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Cu ecranul stins: derulaţi înainte sau înapoi.
-More Languages…	More Languages…	Mai multe limbi…
+Shut Down	Shut Down	Opreşte
 Automatic Uploads	Automatic Uploads	Trimiteri automate
 Update to %s	Update to %s	Actualizare la %s
 Latest firmware installed	Latest firmware installed	Firmware la zi
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Conectaţi-v
 Checked just now	Checked just now	Verificat chiar acum
 Checked %u min ago	Checked %u min ago	Verificat acum %u min
 Checked %u h ago	Checked %u h ago	Verificat acum %u h
+%d update	%d update	%d actualizare
+%d updates	%d updates	Actualizări: %d
 Waiting…	Waiting…	Se aşteaptă…
 Press again to remove	Press again to remove	Apăsaţi din nou pentru a elimina
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Porneşte la pornirea dispozitivului. Apăsaţi din nou pentru a instala
 %d app can be updated	%d app can be updated	%d aplicaţie poate fi actualizată
 %d apps can be updated	%d apps can be updated	Aplicaţii de actualizat: %d
 All apps are up to date	All apps are up to date	Toate aplicaţiile sunt la zi
 The download is not a usable app	The download is not a usable app	Descărcarea nu este o aplicaţie utilizabilă
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox este gata. Îl găsiţi pe Acasă
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Temele Rockbox sunt gata în setările de temă din Rockbox
+Appearance	Appearance	Aspect
 %s is ready in %s	%s is ready in %s	%s este gata în %s
 %s is ready	%s is ready	%s este gata
 %s removed	%s removed	%s eliminat
 Spotify's login and cache erased	Spotify's login and cache erased	Autentificarea şi cache-ul Spotify au fost şterse
 Also installing %s, which %s needs	Also installing %s, which %s needs	Se instalează şi %s, de care are nevoie %s
 Stopped checking for updates	Stopped checking for updates	Verificarea actualizărilor s-a oprit
+Wait for the one in progress	Wait for the one in progress	Aşteptaţi-l pe cel în curs
 Install Rockbox first	Install Rockbox first	Instalaţi mai întâi Rockbox
 Themes	Themes	Teme
 Check for Updates	Check for Updates	Caută actualizări
 Update All	Update All	Actualizează tot
+Location	Location	Locaţie
+Unknown	Unknown	Necunoscut
 %d of %d	%d of %d	%d din %d
+Now Playing	Now Playing	Se redă acum
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Versuri album
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB nu mai răspunde
 Cancelled	Cancelled	Anulat
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Nimic de aplicat
 Reset to defaults	Reset to defaults	Revino la valorile implicite
 Enabled	Enabled	Activat
 EQ per Output	EQ per Output	EQ pe ieşire
+Centre	Centre	Centru
+Balance	Balance	Balans
 Preamp	Preamp	Preamp
 Presets	Presets	Presetări
 Band	Band	Bandă
@@ -963,11 +775,6 @@ Low	Low	Grave
 Mid	Mid	Medii
 High	High	Înalte
 Simple	Simple	Simplu
-No photos	No photos	Nicio fotografie
-All Photos	All Photos	Toate fotografiile
-Photos	Photos	Fotografii
-Can't open this photo	Can't open this photo	Fotografia nu poate fi deschisă
-%d of %d  %s	%d of %d  %s	%d din %d  %s
 Could not save folder speed	Could not save folder speed	Viteza dosarului nu a putut fi salvată
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Prea lung pentru Q2: împărţiţi-l în părţi
 Press again to restart	Press again to restart	Apăsaţi din nou pentru a reporni
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Elimină din playlist
 Search: %s	Search: %s	Căutare: %s
 No songs match	No songs match	Nicio melodie potrivită
 Search for more songs	Search for more songs	Caută mai multe melodii
+Too many songs to add	Too many songs to add	Prea multe melodii de adăugat
+Saved as %s	Saved as %s	Salvat ca %s
 Delete Playlist?	Delete Playlist?	Ştergeţi playlistul?
-Delete	Delete	Şterge
 Playlist deleted	Playlist deleted	Playlist şters
 Could not delete playlist	Could not delete playlist	Playlistul nu a putut fi şters
 Delete Playlist	Delete Playlist	Şterge playlistul
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Alege playlisturi…
 Import Playlists	Import Playlists	Importă playlisturi
 Export	Export	Exportă
 No other group	No other group	Niciun alt grup
-Too many songs to add	Too many songs to add	Prea multe melodii de adăugat
-Saved as %s	Saved as %s	Salvat ca %s
+No songs yet	No songs yet	Nicio melodie încă
 Folder not found	Folder not found	Dosar negăsit
 All Songs	All Songs	Toate melodiile
 Songs in Album	Songs in Album	Melodii din album
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Dosarul următor
 Previous Folder	Previous Folder	Dosarul anterior
 Wheel: Volume	Wheel: Volume	Rotiţă: Volum
 Wheel: Brightness	Wheel: Brightness	Rotiţă: Luminozitate
-Could not save Favourites	Could not save Favourites	Favoritele nu au putut fi salvate
-Added to Favourites	Added to Favourites	Adăugat la favorite
-Removed from Favourites	Removed from Favourites	Eliminat din favorite
-Stopped	Stopped	Oprit
-Can't play: %s	Can't play: %s	Nu se poate reda: %s
-Can't play this station	Can't play this station	Această staţie nu poate fi redată
-Connecting…	Connecting…	Se conectează…
-Search is too long	Search is too long	Căutarea este prea lungă
-Search stations	Search stations	Caută staţii
-Favourites	Favourites	Favorite
-Featured	Featured	Recomandate
-Top Stations	Top Stations	Staţii de top
-By Country	By Country	După ţară
-By Genre	By Genre	După gen
-Countries	Countries	Ţări
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Se conectează la Wi-Fi…
-Directory unavailable	Directory unavailable	Director indisponibil
-No Wi-Fi	No Wi-Fi	Fără Wi-Fi
-No stations	No stations	Nicio staţie
-No favourites	No favourites	Niciun favorit
 Rating not saved	Rating not saved	Evaluarea nu a fost salvată
 Ratings are full	Ratings are full	Evaluările sunt pline
 Favourite not sent to the app	Favourite not sent to the app	Favoritul nu a fost trimis aplicaţiei
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Cele mai bine evaluate
 Loved	Loved	Îndrăgite
 All Rated	All Rated	Toate evaluate
 Disliked	Disliked	Neapreciate
-No songs yet	No songs yet	Nicio melodie încă
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Ţineţi apăsată inima din Se redă acum pentru a evalua
 No rated albums yet	No rated albums yet	Niciun album evaluat încă
 No rated artists yet	No rated artists yet	Niciun artist evaluat încă
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nu s-a putut modific
 Uploading scrobbles	Uploading scrobbles	Se trimit scrobble-urile
 Already uploading	Already uploading	Se trimite deja
 Upload failed	Upload failed	Trimitere eşuată
+Press Centre to Change Mode	Press Centre to Change Mode	Apăsaţi Centru pentru a schimba modul
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Apăsaţi Centru pentru a porni sau opri
+Press Centre When Finished	Press Centre When Finished	Apăsaţi Centru când terminaţi
+Sleep Timer	Sleep Timer	Temporizator de oprire
+Lock Screen	Lock Screen	Ecran de blocare
+Accent	Accent	Accent
+Everything	Everything	Totul
+Buttons only	Buttons only	Doar butoanele
+Volume only	Volume only	Doar volumul
+Charge Limit (%u%%)	Charge Limit (%u%%)	Limită de încărcare (%u%%)
+Wake: Single Press	Wake: Single Press	Trezire: O apăsare
+Wake: Double Press	Wake: Double Press	Trezire: Dublă apăsare
+Artist View: Grid	Artist View: Grid	Vizualizare artişti: Grilă
+Artist View: Cover Flow	Artist View: Cover Flow	Vizualizare artişti: Cover Flow
+Artist View: List	Artist View: List	Vizualizare artişti: Listă
+Year Order: Newest First	Year Order: Newest First	Ordine ani: Cele mai noi întâi
+Year Order: Oldest First	Year Order: Oldest First	Ordine ani: Cele mai vechi întâi
+Artists: Artist	Artists: Artist	Artişti: Artist
+Artists: Album Artist	Artists: Album Artist	Artişti: Artistul albumului
+Resume on Connect	Resume on Connect	Reluare la conectare
+Clock: Standard	Clock: Standard	Ceas: Standard
+Clock: Large	Clock: Large	Ceas: Mare
+Artist Album Order: Year	Artist Album Order: Year	Ordine albume artist: An
+Artist Album Order: A–Z	Artist Album Order: A–Z	Ordine albume artist: A–Z
+Volume Guard	Volume Guard	Protecţie volum
+Hold Return: Recent	Hold Return: Recent	Menţinere Înapoi: Recente
+Hold Return: Home	Hold Return: Home	Menţinere Înapoi: Acasă
+Standby Limit: Off	Standby Limit: Off	Limită standby: Oprit
+Standby Limit: %u h	Standby Limit: %u h	Limită standby: %u h
+Control Device Volume	Control Device Volume	Controlează volumul dispozitivului
+Refresh Cover Flow	Refresh Cover Flow	Reîmprospătează Cover Flow
+Key Tone	Key Tone	Sunet taste
+In-Vehicle Mode	In-Vehicle Mode	Mod auto
+Smart Wi-Fi	Smart Wi-Fi	Wi-Fi inteligent
+Enlarged Album Art	Enlarged Album Art	Copertă mărită
+Folder Album Cover	Folder Album Cover	Coperta dosarului
+Fast Navigation	Fast Navigation	Navigare rapidă
+Playlist View: List	Playlist View: List	Vizualizare playlisturi: Listă
+Playlist View: Cover Flow	Playlist View: Cover Flow	Vizualizare playlisturi: Cover Flow
+Scan Song Durations	Scan Song Durations	Măsoară durata melodiilor
+Position Bar	Position Bar	Bară de poziţie
+Hide Streaming	Hide Streaming	Ascunde Streaming
+Hide Folder	Hide Folder	Ascunde dosarul
+Update Notifications: Off	Update Notifications: Off	Notificări actualizări: Oprit
+Update Notifications: On	Update Notifications: On	Notificări actualizări: Pornit
+Album View: List	Album View: List	Vizualizare albume: Listă
+Album View: Grid	Album View: Grid	Vizualizare albume: Grilă
+Hide Apps	Hide Apps	Ascunde aplicaţiile
+Hide Games	Hide Games	Ascunde jocurile
+Hide App Store	Hide App Store	Ascunde App Store
+Hide Hi-Res	Hide Hi-Res	Ascunde Hi-Res
+Receive Audio	Receive Audio	Primeşte audio
+Log Failed Artwork	Log Failed Artwork	Jurnal copertelor eşuate
+Hide Duplicate Albums	Hide Duplicate Albums	Ascunde albumele duplicate
+Hide Duplicate Songs	Hide Duplicate Songs	Ascunde melodiile duplicate
+Layout: Default	Layout: Default	Aspect: Standard
+Layout: At a Glance	Layout: At a Glance	Aspect: Panoramă
+Background: Cover Colour	Background: Cover Colour	Fundal: Culoare copertă
+Background: Plain	Background: Plain	Fundal: Simplu
+Background: Blurred Cover	Background: Blurred Cover	Fundal: Estompat
+Slider: Flat	Slider: Flat	Glisor: Plat
+Slider: Classic	Slider: Classic	Glisor: Clasic
+Slider: Off	Slider: Off	Glisor: Oprit
+Return Unlocks	Return Unlocks	Deblochează cu Înapoi
+Wheel Unlocks	Wheel Unlocks	Deblochează cu rotiţa
+Show Sample Rate	Show Sample Rate	Rată de eşantionare
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Oprit
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Mic
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Mediu
+Crossfeed: High	Crossfeed: High	Crossfeed: Mare
+Split Artists	Split Artists	Separă artiştii
+Split Genres	Split Genres	Separă genurile
+Album Skip	Album Skip	Salt între albume
+Disc Headings	Disc Headings	Antete de disc
+24-Hour	24-Hour	24 de ore
+Auto Reconnect	Auto Reconnect	Reconectare automată
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow reface copertele data viitoare
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Opriţi şi reporniţi Bluetooth pentru a aplica
+Folder Root: %s	Folder Root: %s	Rădăcină dosare: %s
+Folder Root: Card	Folder Root: Card	Rădăcină dosare: Card
+Library & Folders	Library & Folders	Bibliotecă şi dosare
+Home: Split	Home: Split	Acasă: Împărţit
+Home: Full	Home: Full	Acasă: Complet
+Home: Carousel	Home: Carousel	Acasă: Carusel
+Battery: Icon	Battery: Icon	Baterie: Pictogramă
+Battery: Percent	Battery: Percent	Baterie: Procent
+Battery: Icon + Percent	Battery: Icon + Percent	Baterie: Pictogramă + procent
+Battery: Percent Inside	Battery: Percent Inside	Baterie: Procent în interior
+Light Mode: Off	Light Mode: Off	Mod luminos: Oprit
+Light Mode: On	Light Mode: On	Mod luminos: Pornit
+Light Mode: Auto	Light Mode: Auto	Mod luminos: Auto
+Accent: Card Theme	Accent: Card Theme	Accent: Tema cardului
+Battery: Card Theme	Battery: Card Theme	Baterie: Tema cardului
+Light Mode: Card Theme	Light Mode: Card Theme	Mod luminos: Tema cardului
+Accent: %s	Accent: %s	Accent: %s
+Theme: %s	Theme: %s	Temă: %s
+Shortcut: None	Shortcut: None	Comandă rapidă: Niciuna
+Shortcut: %s	Shortcut: %s	Comandă rapidă: %s
+Rounded Corners	Rounded Corners	Colţuri rotunjite
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Se redă acum centrat
+Click With Headphones	Click With Headphones	Clic cu căşti
+Single Press Scrub	Single Press Scrub	Derulare cu o apăsare
+Time in Title	Time in Title	Ora în titlu
+Set by the card theme	Set by the card theme	Stabilit de tema cardului
+Restart to apply?	Restart to apply?	Reporniţi pentru a aplica?
+Restart	Restart	Reporneşte
+Controls	Controls	Comenzi
+Theme	Theme	Temă
+Hide	Hide	Ascunde
+Shortcut	Shortcut	Comandă rapidă
+Startup Screen	Startup Screen	Ecran de pornire
+Boot to: %s	Boot to: %s	Pornire în: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Pornire în: Q2 Pod
+Could not save boot choice	Could not save boot choice	Alegerea de pornire nu a putut fi salvată
+Tips	Tips	Sfaturi
+Spotify Cache: %s	Spotify Cache: %s	Cache Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Cache Tidal: %s
+Erasing…	Erasing…	Se şterge…
+Press again to erase login and cache	Press again to erase login and cache	Apăsaţi din nou pentru a şterge autentificarea şi cache-ul
+Erase Spotify Data	Erase Spotify Data	Şterge datele Spotify
+Could not save setting	Could not save setting	Setarea nu a putut fi salvată
+Streaming stopped	Streaming stopped	Streaming oprit
+Stop Streaming Services	Stop Streaming Services	Opreşte serviciile de streaming
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Mulţumim companiei Shanling, echipei ei de software şi lui Frankie, pentru Q2 şi pentru firmware-ul şi baza pe care este construit Q2 Pod.
+Code	Code	Cod program
+Apps and games	Apps and games	Aplicaţii şi jocuri
+Credits	Credits	Generic
+CFW. Version	CFW. Version	Versiune CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Bare în formă de pilulă şi plăci rotunjite
+Full-width bars in the accent colour	Full-width bars in the accent colour	Bare pe toată lăţimea, în culoarea accentului
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Aspectul iPod: bară lucioasă, rânduri mai mici
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic cu Setări rapide şi mesaje plate
+Hold Play/Pause	Hold Play/Pause	Ţineţi apăsat Redare/Pauză
+Options for a song, album or playlist.	Options for a song, album or playlist.	Opţiuni pentru melodie, album sau playlist.
+Hold Return	Hold Return	Ţineţi apăsat Înapoi
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Deschide Se redă acum. Repetaţi pentru a reveni.
+Hold the heart	Hold the heart	Ţineţi apăsată inima
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	În Se redă acum: evaluaţi de la 0 la 5 inimi.
+Pull the Library list down	Pull the Library list down	Trageţi în jos lista din Bibliotecă
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Caută. În temele Classic, selectaţi Caută.
+Swipe down from the top	Swipe down from the top	Glisaţi în jos din partea de sus
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Setări rapide. Ţineţi apăsat acolo Redare/Pauză: volum.
+Push Centre two times	Push Centre two times	Apăsaţi Centru de două ori
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Stinge ecranul. În Se redă acum, o apăsare.
+Controls → Volume Guard	Controls → Volume Guard	Comenzi → Protecţie volum
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Activaţi: o atingere în buzunar nu schimbă volumul.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Atingeţi lacătul din Setări rapide
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Cu ecranul stins: blocaţi butoanele, volumul sau ambele.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Comenzi → Trezire: Dublă apăsare
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	O lovitură în buzunar nu aprinde ecranul.
+Hold Next or Previous	Hold Next or Previous	Ţineţi apăsat Următorul sau Anteriorul
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Cu ecranul stins: derulaţi înainte sau înapoi.
+Connecting…	Connecting…	Se conectează…
+More Languages…	More Languages…	Mai multe limbi…
+Continue	Continue	Continuă
+Welcome to Q2 Pod	Welcome to Q2 Pod	Bun venit la Q2 Pod
+Get Started	Get Started	Începe
+Skip	Skip	Omite
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi necesar pentru a descărca mai multe limbi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Alegeţi Wi-Fi, conectaţi-vă la reţea şi apăsaţi Înapoi
 Sleep Timer: %d min	Sleep Timer: %d min	Temporizator de oprire: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Temporizator de oprire: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Se conectează la Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Conectaţi-vă mai întâi la Wi-Fi
+Nothing playing	Nothing playing	Nimic în redare
 Waiting for Spotify	Waiting for Spotify	Se aşteaptă Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify nu este pe card
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Vedeţi ghidul Q2 Pod pentru a-l adăuga
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Reveniţi şi încercaţi din nou
 Starting playback	Starting playback	Se porneşte redarea
 Update Spotify on the card	Update Spotify on the card	Actualizaţi Spotify pe card
 See the Q2 Pod guide	See the Q2 Pod guide	Vedeţi ghidul Q2 Pod
-Nothing playing	Nothing playing	Nimic în redare
 Choose music in Spotify	Choose music in Spotify	Alegeţi muzică în Spotify
 Liked Songs	Liked Songs	Melodii apreciate
 Queue	Queue	Coadă
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Spaţiu insuficient pentru animaţia de pornire
 Preparing startup animation	Preparing startup animation	Se pregăteşte animaţia de pornire
 Default	Default	Implicit
+Stopped	Stopped	Oprit
+Can't play: %s	Can't play: %s	Nu se poate reda: %s
+Can't play this station	Can't play this station	Această staţie nu poate fi redată
+EQ	EQ	EQ
+Update Library	Update Library	Actualizează biblioteca
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Limita de încărcare nu se aplică cât timp Q2 este oprit.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Activaţi oprirea automată?
+Accept	Accept	Activează
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Standby poate face ca Q2 să nu mai răspundă.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Preferaţi oprirea automată. Activaţi totuşi Standby?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Activează
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo-ul de pornire trebuie să fie un JPEG 320x375
 Could not save boot logo	Could not save boot logo	Logo-ul de pornire nu a putut fi salvat
 Accent: Graphite	Accent: Graphite	Accent: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Accent: Prună
 Accent: Ivory	Accent: Ivory	Accent: Fildeş
 Accent: Green	Accent: Green	Accent: Verde
 Accent: Pink	Accent: Pink	Accent: Roz
-Favorites	Favorites	Favorite
 Rated Albums	Rated Albums	Albume evaluate
 Podcasts	Podcasts	Podcasturi
 Audiobooks	Audiobooks	Cărţi audio
@@ -1206,8 +1158,6 @@ None	None	Niciuna
 Rated Artists	Rated Artists	Artişti evaluaţi
 %s is not on the card	%s is not on the card	%s nu este pe card
 Card Theme	Card Theme	Tema cardului
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nu poate porni de pe card
-Groovebox is not on the card	Groovebox is not on the card	Groovebox nu este pe card
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Redaţi mai întâi un album sau un playlist Tidal
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Se descarcă %u din %u. Apăsaţi pentru a opri
 Download Playing Songs	Download Playing Songs	Descarcă melodiile în redare
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Biblioteca pe Acasă
 Row Preview	Row Preview	Previzualizare rânduri
 Row Art	Row Art	Copertele rândurilor
 Classic Blue	Classic Blue	Albastru clasic
+msg_actionnotsupport	Non-local songs,not currently supported	Melodiile non-locale nu sunt acceptate
+msg_lowarn	Line Out sets max volume,continue?	Line Out setează volumul maxim. Continuaţi?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Memorie plină. Unele melodii nu au putut fi adăugate.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Redarea este dezactivată fără căşti. Conectaţi căşti.
+playset_noplay	Require Output (Beta)	Cere ieşire (Beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitaire
+Snake	Snake	Snake
+Paused	Paused	Pauză
+Quit	Quit	Ieşire
+New best!	New best!	Record nou!
+Game over	Game over	Joc terminat
+Centre: play again	Centre: play again	Centru: joacă din nou
+Play/Pause: resume	Play/Pause: resume	Redare/Pauză: reluare
+New game?	New game?	Joc nou?
+Centre: yes   Return: no	Centre: yes   Return: no	Centru: da   Înapoi: nu
+Solved!	Solved!	Rezolvat!
+Play/Pause: new game	Play/Pause: new game	Redare/Pauză: joc nou
+Score	Score	Scor
+Best	Best	Record
+Level	Level	Nivel
+You win!	You win!	Ai câştigat!
+Internet Radio	Internet Radio	Radio internet
+Resume on Connect: Off	Resume on Connect: Off	Reluare la conectare: Oprit
+Resume on Connect: On	Resume on Connect: On	Reluare la conectare: Pornit
+Volume Guard: Off	Volume Guard: Off	Protecţie volum: Oprit
+Volume Guard: On	Volume Guard: On	Protecţie volum: Pornit
+Classic Slider	Classic Slider	Glisor clasic
+Shine	Shine	Strălucire
+Boot to: Rockbox	Boot to: Rockbox	Pornire în: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox nu este pe card
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Porneşte la pornirea dispozitivului. Apăsaţi din nou pentru a instala
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox este gata. Îl găsiţi pe Acasă
+No photos	No photos	Nicio fotografie
+All Photos	All Photos	Toate fotografiile
+Photos	Photos	Fotografii
+Can't open this photo	Can't open this photo	Fotografia nu poate fi deschisă
+%d of %d  %s	%d of %d  %s	%d din %d  %s
+Could not save Favourites	Could not save Favourites	Favoritele nu au putut fi salvate
+Added to Favourites	Added to Favourites	Adăugat la favorite
+Removed from Favourites	Removed from Favourites	Eliminat din favorite
+Search stations	Search stations	Caută staţii
+Featured	Featured	Recomandate
+Top Stations	Top Stations	Staţii de top
+By Country	By Country	După ţară
+By Genre	By Genre	După gen
+Countries	Countries	Ţări
+Directory unavailable	Directory unavailable	Director indisponibil
+No Wi-Fi	No Wi-Fi	Fără Wi-Fi
+No stations	No stations	Nicio staţie
+No favourites	No favourites	Niciun favorit
+Favorites	Favorites	Favorite
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nu poate porni de pe card
+Groovebox is not on the card	Groovebox is not on the card	Groovebox nu este pe card

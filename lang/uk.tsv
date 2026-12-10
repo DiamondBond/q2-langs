@@ -114,7 +114,6 @@ memplay_location	Location	Позиція
 memplay_off	Off	Вимкнено
 memplay_track	Track	Трек
 msg_actionnotsupport	Non-local songs, not currently supported	Нелокальні пісні поки не підтримуються
-msg_actionnotsupport	Non-local songs,not currently supported	Нелокальні пісні поки не підтримуються
 msg_actionscan	Scan music?	Сканувати музику?
 msg_add_task	Please enter the URL of the file you want to download	Введіть URL файлу для завантаження
 msg_addfailed	Adding Failed	Не вдалося додати
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Усі налаштув
 msg_latestfw	Latest Fw. Installed	Встановлено останню прошивку
 msg_linkerror	WiFi Connection Error	Помилка підключення до Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Line Out задає максимальну гучність. Продовжити?
-msg_lowarn	Line Out sets max volume,continue?	Line Out задає максимальну гучність. Продовжити?
 msg_lowpower	Low Battery	Низький заряд
 msg_namenull	The name can't be empty	Назва не може бути порожньою
 msg_netnameerr	Network Must Be Named	Потрібна назва мережі
 msg_no	Cancel	Скасувати
 msg_no_storage	Storage is full. Some songs couldn't be added.	Сховище заповнене. Не всі пісні вдалося додати.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Без навушників відтворення вимкнено. Підключіть навушники.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Сховище заповнене. Не всі пісні вдалося додати.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Без навушників відтворення вимкнено. Підключіть навушники.
 msg_nosongs	No songs in this folder	У цій папці немає пісень
 msg_notalbuminfo	This file has no Album data	У цьому файлі немає даних про альбом
 msg_notfile	File Not Found	Файл не знайдено
@@ -262,7 +258,6 @@ playset_gain	Gain	Підсилення
 playset_gapless	Gapless	Без пауз
 playset_maxvol	Max Volume	Макс. гучність
 playset_memplay	Memory Playback	Пам'ять відтворення
-playset_noplay	Require Output (Beta)	Потрібен вихід (бета)
 playset_noplay	Require Output	Потрібен вихід
 playset_playmode	Play Mode	Режим відтворення
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Скасувати
 %s isn't running	%s isn't running	%s не запущено
 %s didn't answer	%s didn't answer	%s не відповідає
 Too long	Too long	Занадто довгий запит
+Search is too long	Search is too long	Запит надто довгий
 %s stopped	%s stopped	%s зупинено
 %s isn't on the card	%s isn't on the card	%s немає на картці
 Apps	Apps	Застосунки
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Не вдалося імпортувати %s
 Playlists updated	Playlists updated	Плейлисти оновлено
 No memory card	No memory card	Немає карти пам'яті
-Games	Games	Ігри
-No games	No games	Немає ігор
-%d update	%d update	%d оновлення
-%d updates	%d updates	Оновлень: %d
 INSTALL	INSTALL	ВСТАНОВИТИ
 UPDATE	UPDATE	ОНОВИТИ
 INSTALLED	INSTALLED	ВСТАНОВЛЕНО
 AM	AM	дп
 PM	PM	пп
-Jan	Jan	січ
-Feb	Feb	лют
-Mar	Mar	бер
-Apr	Apr	кві
-May	May	тра
-Jun	Jun	чер
-Jul	Jul	лип
-Aug	Aug	сер
-Sep	Sep	вер
-Oct	Oct	жов
-Nov	Nov	лис
-Dec	Dec	гру
 The card is in use over USB	The card is in use over USB	Картка використовується через USB
 Storage unavailable	Storage unavailable	Сховище недоступне
 The card is full	The card is full	Картка заповнена
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Те
 Card theme file can't be used	Card theme file can't be used	Не вдалося використати файл теми з картки
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Тему з картки збережено. Перезапустіть, щоб застосувати
 Could not save card theme	Could not save card theme	Не вдалося зберегти тему з картки
+Chapter %d	Chapter %d	Розділ %d
+Chapters	Chapters	Розділи
+Could not read chapters	Could not read chapters	Не вдалося прочитати розділи
+No embedded chapters	No embedded chapters	Вбудованих розділів немає
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Занадто довго для читання розділів на Q2
+Loading chapters…	Loading chapters…	Завантаження розділів…
 Done	Done	Готово
 space	space	пробіл
 New Playlist	New Playlist	Новий плейлист
@@ -481,6 +467,18 @@ Connected	Connected	Підключено
 Eject before disconnecting	Eject before disconnecting	Вилучіть перед відключенням
 %d:%02d AM	%d:%02d AM	%d:%02d дп
 %d:%02d PM	%d:%02d PM	%d:%02d пп
+Jan	Jan	січ
+Feb	Feb	лют
+Mar	Mar	бер
+Apr	Apr	кві
+May	May	тра
+Jun	Jun	чер
+Jul	Jul	лип
+Aug	Aug	сер
+Sep	Sep	вер
+Oct	Oct	жов
+Nov	Nov	лис
+Dec	Dec	гру
 Save	Save	Зберегти
 Sort: Album	Sort: Album	Сортування: Альбом
 Sort: Artist	Sort: Artist	Сортування: Виконавець
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Сортування: Рік
 %u song	%u song	%u пісня
 %u songs	%u songs	Пісень: %u
 Also Appears On…	Also Appears On…	Також бере участь у…
+Favourites	Favourites	Вибране
 All albums	All albums	Усі альбоми
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Підготовка обкладинок… %d/%d
 Update Library first	Update Library first	Спершу оновіть медіатеку
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Відновлення позиції: Ви�
 Night Shift: %dK	Night Shift: %dK	Нічний режим: %dK
 Night Shift: Auto	Night Shift: Auto	Нічний режим: Авто
 Night Shift: Off	Night Shift: Off	Нічний режим: Вимкнено
-Mono Audio	Mono Audio	Моно звук
 Swap L/R	Swap L/R	Поміняти Л/П
+Mono Audio	Mono Audio	Моно звук
 Crossfade needs Gapless	Crossfade needs Gapless	Кросфейду потрібен режим без пауз
 Auto	Auto	Авто
 Night Shift	Night Shift	Нічний режим
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Чутливість колеса
 Crossfade	Crossfade	Кросфейд
 Disc %d	Disc %d	Диск %d
 Measuring song lengths…	Measuring song lengths…	Вимірювання тривалості пісень…
-Sudoku	Sudoku	Судоку
-Solitaire	Solitaire	Пасьянс
-Snake	Snake	Змійка
-Paused	Paused	Пауза
-Continue	Continue	Продовжити
-Welcome to Q2 Pod	Welcome to Q2 Pod	Ласкаво просимо до Q2 Pod
-Get Started	Get Started	Почати
-Skip	Skip	Пропустити
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для завантаження інших мов потрібен Wi-Fi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Виберіть Wi-Fi, підключіться, натисніть Назад
-Tips	Tips	Поради
-Quit	Quit	Вийти
-New best!	New best!	Новий рекорд!
-Game over	Game over	Гру закінчено
-Centre: play again	Centre: play again	Центр: ще раз
-Play/Pause: resume	Play/Pause: resume	Грати/Пауза: продовжити
-New game?	New game?	Нова гра?
-Centre: yes   Return: no	Centre: yes   Return: no	Центр: так   Назад: ні
-Solved!	Solved!	Розв'язано!
-Play/Pause: new game	Play/Pause: new game	Грати/Пауза: нова гра
-Score	Score	Рахунок
-Best	Best	Рекорд
-Level	Level	Рівень
-Centre	Centre	Центр
-You win!	You win!	Ви виграли!
+Games	Games	Ігри
+No games	No games	Немає ігор
 Shuffle	Shuffle	Перемішати
 Era	Era	Десятиліття
 Ratings	Ratings	Оцінки
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Довгі пісні
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Надіслати скробли
 Tidal Downloads	Tidal Downloads	Завантаження Tidal
-Internet Radio	Internet Radio	Інтернет-радіо
 Configuration	Configuration	Конфігурація
-Restart to apply?	Restart to apply?	Перезапустити, щоб застосувати?
-Restart	Restart	Перезапустити
 Couldn't copy the language	Couldn't copy the language	Не вдалося скопіювати мову
 Could not save to this card	Could not save to this card	Не вдалося зберегти на картку
 This code is no longer valid	This code is no longer valid	Код більше не дійсний
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Альбомів з датою ще не
 No songs over 10 minutes	No songs over 10 minutes	Немає пісень довших за 10 хвилин
 Measuring songs… %d/%d	Measuring songs… %d/%d	Вимірювання пісень… %d/%d
 Measuring songs…	Measuring songs…	Вимірювання пісень…
+No albums	No albums	Немає альбомів
+No artists	No artists	Немає виконавців
+No composers	No composers	Немає композиторів
+No genres	No genres	Немає жанрів
+No %s folder on the card	No %s folder on the card	На картці немає папки %s
 Full scan	Full scan	Повне сканування
 Sunday	Sunday	неділя
 Monday	Monday	понеділок
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Розблокуйте
 Release to search	Release to search	Відпустіть для пошуку
 Pull to search	Pull to search	Потягніть для пошуку
-Shut Down	Shut Down	Вимкнути
-Sleep Timer	Sleep Timer	Таймер сну
-Lock Screen	Lock Screen	Екран блокування
-Accent	Accent	Акцент
-Everything	Everything	Усе
-Buttons only	Buttons only	Лише кнопки
-Volume only	Volume only	Лише гучність
-Wake: Single Press	Wake: Single Press	Пробудження: одне натискання
-Wake: Double Press	Wake: Double Press	Пробудження: подвійне натискання
-Artist View: Grid	Artist View: Grid	Вигляд виконавців: Сітка
-Artist View: Cover Flow	Artist View: Cover Flow	Вигляд виконавців: Cover Flow
-Artist View: List	Artist View: List	Вигляд виконавців: Список
-Year Order: Newest First	Year Order: Newest First	Порядок років: нові першими
-Year Order: Oldest First	Year Order: Oldest First	Порядок років: старі першими
-Artists: Artist	Artists: Artist	Виконавці: Виконавець
-Artists: Album Artist	Artists: Album Artist	Виконавці: Виконавець альбому
-Resume on Connect: Off	Resume on Connect: Off	Відновлення при підключенні: Вимкнено
-Resume on Connect: On	Resume on Connect: On	Відновлення при підключенні: Увімкнено
-Clock: Standard	Clock: Standard	Годинник: Стандартний
-Clock: Large	Clock: Large	Годинник: Великий
-Artist Album Order: Year	Artist Album Order: Year	Альбоми виконавця: За роком
-Artist Album Order: A–Z	Artist Album Order: A–Z	Альбоми виконавця: А–Я
-Volume Guard: Off	Volume Guard: Off	Захист гучності: Вимкнено
-Volume Guard: On	Volume Guard: On	Захист гучності: Увімкнено
-Hold Return: Recent	Hold Return: Recent	Утримання Назад: Нещодавні
-Hold Return: Home	Hold Return: Home	Утримання Назад: Головна
-Standby Limit: Off	Standby Limit: Off	Ліміт очікування: Вимкнено
-Standby Limit: %u h	Standby Limit: %u h	Ліміт очікування: %u год
-Refresh Cover Flow	Refresh Cover Flow	Оновити Cover Flow
-Playlist View: List	Playlist View: List	Вигляд плейлистів: Список
-Playlist View: Cover Flow	Playlist View: Cover Flow	Вигляд плейлистів: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Сповіщення про оновлення: Вимкнено
-Update Notifications: On	Update Notifications: On	Сповіщення про оновлення: Увімкнено
-Album View: List	Album View: List	Вигляд альбомів: Список
-Album View: Grid	Album View: Grid	Вигляд альбомів: Сітка
-Charge Limit (%u%%)	Charge Limit (%u%%)	Ліміт заряду (%u%%)
-Resume on Connect	Resume on Connect	Відновлення при підключенні
-Volume Guard	Volume Guard	Захист гучності
-Control Device Volume	Control Device Volume	Керування гучністю пристрою
-Key Tone	Key Tone	Звук кнопок
-In-Vehicle Mode	In-Vehicle Mode	Автомобільний режим
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Збільшена обкладинка
-Folder Album Cover	Folder Album Cover	Обкладинка папки
-Fast Navigation	Fast Navigation	Швидка навігація
-Scan Song Durations	Scan Song Durations	Сканувати тривалість пісень
-Position Bar	Position Bar	Смуга позиції
-Hide Streaming	Hide Streaming	Сховати стримінг
-Hide Folder	Hide Folder	Сховати папки
-Hide Apps	Hide Apps	Сховати застосунки
-Hide Games	Hide Games	Сховати ігри
-Hide App Store	Hide App Store	Сховати App Store
-Hide Hi-Res	Hide Hi-Res	Сховати Hi-Res
-Receive Audio	Receive Audio	Приймати звук
-Log Failed Artwork	Log Failed Artwork	Журнал збоїв обкладинок
-Hide Duplicate Albums	Hide Duplicate Albums	Сховати дублікати альбомів
-Hide Duplicate Songs	Hide Duplicate Songs	Сховати дублікати пісень
-Show Sample Rate	Show Sample Rate	Частота дискретизації
-Crossfeed: Off	Crossfeed: Off	Кросфід: Вимкнено
-Crossfeed: Low	Crossfeed: Low	Кросфід: Низький
-Crossfeed: Medium	Crossfeed: Medium	Кросфід: Середній
-Crossfeed: High	Crossfeed: High	Кросфід: Високий
-Split Artists	Split Artists	Окремі виконавці
-Split Genres	Split Genres	Окремі жанри
-Album Skip	Album Skip	Альбоми поспіль
-Disc Headings	Disc Headings	Заголовки дисків
-24-Hour	24-Hour	24-годинний
-Auto Reconnect	Auto Reconnect	Автоперепідключення
-Layout: Default	Layout: Default	Макет: Стандартний
-Layout: At a Glance	Layout: At a Glance	Макет: Огляд
-Background: Cover Colour	Background: Cover Colour	Фон: Колір обкладинки
-Background: Plain	Background: Plain	Фон: Простий
-Background: Blurred Cover	Background: Blurred Cover	Фон: Розмитий
-Slider: Flat	Slider: Flat	Повзунок: Плаский
-Slider: Classic	Slider: Classic	Повзунок: Класичний
-Slider: Off	Slider: Off	Повзунок: Вимкнено
-Classic Slider	Classic Slider	Класичний повзунок
-Shine	Shine	Блиск
-Return Unlocks	Return Unlocks	«Назад» розблокує
-Wheel Unlocks	Wheel Unlocks	Колесо розблокує
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow оновить обкладинки наступного разу
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Вимкніть і ввімкніть Bluetooth, щоб застосувати
-Folder Root: %s	Folder Root: %s	Корінь папок: %s
-Folder Root: Card	Folder Root: Card	Корінь папок: Картка
-Library & Folders	Library & Folders	Медіатека й папки
-Press Centre to Change Mode	Press Centre to Change Mode	Натисніть Центр, щоб змінити режим
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Натисніть Центр, щоб увімкнути чи вимкнути
-Press Centre When Finished	Press Centre When Finished	Натисніть Центр, коли закінчите
+Delete	Delete	Видалити
 OK to Disconnect	OK to Disconnect	Можна відключати
-Now Playing	Now Playing	Зараз грає
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Оновити медіатеку
-Balance	Balance	Баланс
-Home: Split	Home: Split	Головна: Розділена
-Home: Full	Home: Full	Головна: Повна
-Home: Carousel	Home: Carousel	Головна: Карусель
-Battery: Icon	Battery: Icon	Батарея: Значок
-Battery: Percent	Battery: Percent	Батарея: Відсотки
-Battery: Icon + Percent	Battery: Icon + Percent	Батарея: Значок + відсотки
-Battery: Percent Inside	Battery: Percent Inside	Батарея: Відсотки всередині
-Light Mode: Off	Light Mode: Off	Світлий режим: Вимкнено
-Light Mode: On	Light Mode: On	Світлий режим: Увімкнено
-Light Mode: Auto	Light Mode: Auto	Світлий режим: Авто
-Accent: Card Theme	Accent: Card Theme	Акцент: Тема з картки
-Battery: Card Theme	Battery: Card Theme	Батарея: Тема з картки
-Light Mode: Card Theme	Light Mode: Card Theme	Світлий режим: Тема з картки
-Accent: %s	Accent: %s	Акцент: %s
-Theme: %s	Theme: %s	Тема: %s
-Shortcut: None	Shortcut: None	Ярлик: Немає
-Shortcut: %s	Shortcut: %s	Ярлик: %s
-Rounded Corners	Rounded Corners	Округлі кути
-Smart Awake	Smart Awake	Розумне пробудження
-Centred Now Playing	Centred Now Playing	Зараз грає по центру
-Click With Headphones	Click With Headphones	Клік із навушниками
-Single Press Scrub	Single Press Scrub	Перемотування одним натисканням
-Time in Title	Time in Title	Час у заголовку
-Set by the card theme	Set by the card theme	Задано темою з картки
-Location	Location	Розташування
-Unknown	Unknown	Невідомо
-Appearance	Appearance	Вигляд
-Controls	Controls	Керування
-Theme	Theme	Тема
-Hide	Hide	Сховати
-Shortcut	Shortcut	Ярлик
-Startup Screen	Startup Screen	Екран запуску
-Boot to: %s	Boot to: %s	Запуск: %s
-Boot to: Rockbox	Boot to: Rockbox	Запуск: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Запуск: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox немає на картці
-Could not save boot choice	Could not save boot choice	Не вдалося зберегти вибір запуску
-No albums	No albums	Немає альбомів
-No artists	No artists	Немає виконавців
-No composers	No composers	Немає композиторів
-No genres	No genres	Немає жанрів
-Chapter %d	Chapter %d	Розділ %d
-Chapters	Chapters	Розділи
-Could not read chapters	Could not read chapters	Не вдалося прочитати розділи
-No embedded chapters	No embedded chapters	Вбудованих розділів немає
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Занадто довго для читання розділів на Q2
-Loading chapters…	Loading chapters…	Завантаження розділів…
-Spotify Cache: %s	Spotify Cache: %s	Кеш Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Кеш Tidal: %s
-Erasing…	Erasing…	Стирання…
-Press again to erase login and cache	Press again to erase login and cache	Натисніть ще раз, щоб стерти вхід і кеш
-Erase Spotify Data	Erase Spotify Data	Стерти дані Spotify
-Could not save setting	Could not save setting	Не вдалося зберегти налаштування
-Streaming stopped	Streaming stopped	Стримінг зупинено
-Wait for the one in progress	Wait for the one in progress	Зачекайте на завершення поточного
-Stop Streaming Services	Stop Streaming Services	Зупинити стримінгові сервіси
-No %s folder on the card	No %s folder on the card	На картці немає папки %s
-CFW. Version	CFW. Version	Версія CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Панелі-таблетки та заокруглені плитки
-Full-width bars in the accent colour	Full-width bars in the accent colour	Панелі на всю ширину в кольорі акценту
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Вигляд iPod: глянцева панель, менші рядки
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic з плоскою шторкою та вікнами
-Hold Play/Pause	Hold Play/Pause	Утримуйте Грати/Пауза
-Options for a song, album or playlist.	Options for a song, album or playlist.	Дії з піснею, альбомом чи плейлистом.
-Hold Return	Hold Return	Утримуйте Назад
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Відкриває Зараз грає. Ще раз — повернення.
-Hold the heart	Hold the heart	Утримуйте серце
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Зараз грає: оцініть пісню від 0 до 5 сердець.
-Pull the Library list down	Pull the Library list down	Потягніть Медіатеку вниз
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Пошук. У темах Classic виберіть Пошук.
-Swipe down from the top	Swipe down from the top	Проведіть пальцем згори вниз
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Шторка. Утримуйте там Грати/Пауза: гучність.
-Push Centre two times	Push Centre two times	Натисніть Центр двічі
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Вимикає екран. На Зараз грає — один раз.
-Controls → Volume Guard	Controls → Volume Guard	Керування → Захист гучності
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Увімкніть: дотик у кишені не змінить гучність.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Торкніться замка в шторці
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Екран вимкнено: блокує кнопки, гучність чи все.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Керування → Пробудження: подвійне натискання
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Поштовх у кишені не ввімкне екран.
-Hold Next or Previous	Hold Next or Previous	Утримуйте Далі чи Попередній
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Екран вимкнено: перемотує вперед чи назад.
-More Languages…	More Languages…	Інші мови…
+Shut Down	Shut Down	Вимкнути
 Automatic Uploads	Automatic Uploads	Автонадсилання
 Update to %s	Update to %s	Оновити до %s
 Latest firmware installed	Latest firmware installed	Встановлено останню прошивку
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Підклю
 Checked just now	Checked just now	Щойно перевірено
 Checked %u min ago	Checked %u min ago	Перевірено %u хв тому
 Checked %u h ago	Checked %u h ago	Перевірено %u год тому
+%d update	%d update	%d оновлення
+%d updates	%d updates	Оновлень: %d
 Waiting…	Waiting…	Очікування…
 Press again to remove	Press again to remove	Натисніть ще раз, щоб видалити
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Запускається під час ввімкнення. Натисніть ще раз, щоб встановити
 %d app can be updated	%d app can be updated	%d застосунок можна оновити
 %d apps can be updated	%d apps can be updated	Застосунків для оновлення: %d
 All apps are up to date	All apps are up to date	Усі застосунки оновлено
 The download is not a usable app	The download is not a usable app	Завантажене не є робочим застосунком
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox готовий. Він на Головній
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Теми Rockbox готові в налаштуваннях тем Rockbox
+Appearance	Appearance	Вигляд
 %s is ready in %s	%s is ready in %s	%s готово: %s
 %s is ready	%s is ready	%s готово
 %s removed	%s removed	%s видалено
 Spotify's login and cache erased	Spotify's login and cache erased	Вхід і кеш Spotify стерто
 Also installing %s, which %s needs	Also installing %s, which %s needs	Також встановлюється %s — це потрібно для %s
 Stopped checking for updates	Stopped checking for updates	Перевірку оновлень зупинено
+Wait for the one in progress	Wait for the one in progress	Зачекайте на завершення поточного
 Install Rockbox first	Install Rockbox first	Спершу встановіть Rockbox
 Themes	Themes	Теми
 Check for Updates	Check for Updates	Перевірити оновлення
 Update All	Update All	Оновити все
+Location	Location	Розташування
+Unknown	Unknown	Невідомо
 %d of %d	%d of %d	%d з %d
+Now Playing	Now Playing	Зараз грає
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Тексти альбому
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB перестав відповідати
 Cancelled	Cancelled	Скасовано
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Немає змін
 Reset to defaults	Reset to defaults	Скинути до типових
 Enabled	Enabled	Увімкнено
 EQ per Output	EQ per Output	EQ для кожного виходу
+Centre	Centre	Центр
+Balance	Balance	Баланс
 Preamp	Preamp	Передпідсилення
 Presets	Presets	Пресети
 Band	Band	Смуга
@@ -963,11 +775,6 @@ Low	Low	Низькі
 Mid	Mid	Середні
 High	High	Високі
 Simple	Simple	Простий
-No photos	No photos	Немає фото
-All Photos	All Photos	Усі фото
-Photos	Photos	Фото
-Can't open this photo	Can't open this photo	Не вдалося відкрити фото
-%d of %d  %s	%d of %d  %s	%d з %d  %s
 Could not save folder speed	Could not save folder speed	Не вдалося зберегти швидкість папки
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Задовга для відтворення на Q2: розділіть на частини
 Press again to restart	Press again to restart	Натисніть ще раз для перезапуску
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Видалити з плейлиста
 Search: %s	Search: %s	Пошук: %s
 No songs match	No songs match	Збігів немає
 Search for more songs	Search for more songs	Шукати більше пісень
+Too many songs to add	Too many songs to add	Забагато пісень для додавання
+Saved as %s	Saved as %s	Збережено як %s
 Delete Playlist?	Delete Playlist?	Видалити плейлист?
-Delete	Delete	Видалити
 Playlist deleted	Playlist deleted	Плейлист видалено
 Could not delete playlist	Could not delete playlist	Не вдалося видалити плейлист
 Delete Playlist	Delete Playlist	Видалити плейлист
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Вибрати плейлисти…
 Import Playlists	Import Playlists	Імпортувати плейлисти
 Export	Export	Експортувати
 No other group	No other group	Іншої групи немає
-Too many songs to add	Too many songs to add	Забагато пісень для додавання
-Saved as %s	Saved as %s	Збережено як %s
+No songs yet	No songs yet	Пісень ще немає
 Folder not found	Folder not found	Папку не знайдено
 All Songs	All Songs	Усі пісні
 Songs in Album	Songs in Album	Пісні альбому
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Наступна папка
 Previous Folder	Previous Folder	Попередня папка
 Wheel: Volume	Wheel: Volume	Колесо: Гучність
 Wheel: Brightness	Wheel: Brightness	Колесо: Яскравість
-Could not save Favourites	Could not save Favourites	Не вдалося зберегти вибране
-Added to Favourites	Added to Favourites	Додано до вибраного
-Removed from Favourites	Removed from Favourites	Видалено з вибраного
-Stopped	Stopped	Зупинено
-Can't play: %s	Can't play: %s	Не вдалося відтворити: %s
-Can't play this station	Can't play this station	Станцію неможливо відтворити
-Connecting…	Connecting…	Підключення…
-Search is too long	Search is too long	Запит надто довгий
-Search stations	Search stations	Пошук станцій
-Favourites	Favourites	Вибране
-Featured	Featured	Рекомендовані
-Top Stations	Top Stations	Топ станцій
-By Country	By Country	За країною
-By Genre	By Genre	За жанром
-Countries	Countries	Країни
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Підключення до Wi-Fi…
-Directory unavailable	Directory unavailable	Каталог недоступний
-No Wi-Fi	No Wi-Fi	Немає Wi-Fi
-No stations	No stations	Немає станцій
-No favourites	No favourites	Вибраного немає
 Rating not saved	Rating not saved	Оцінку не збережено
 Ratings are full	Ratings are full	Місце для оцінок вичерпано
 Favourite not sent to the app	Favourite not sent to the app	Вибране не передано застосунку
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Найкраще оцінені
 Loved	Loved	Улюблені
 All Rated	All Rated	Усі оцінені
 Disliked	Disliked	Не сподобалися
-No songs yet	No songs yet	Пісень ще немає
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Щоб оцінити, утримуйте серце на екрані Зараз грає
 No rated albums yet	No rated albums yet	Оцінених альбомів ще немає
 No rated artists yet	No rated artists yet	Оцінених виконавців ще немає
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Не вдалося 
 Uploading scrobbles	Uploading scrobbles	Надсилання скроблів
 Already uploading	Already uploading	Уже надсилається
 Upload failed	Upload failed	Не вдалося надіслати
+Press Centre to Change Mode	Press Centre to Change Mode	Натисніть Центр, щоб змінити режим
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Натисніть Центр, щоб увімкнути чи вимкнути
+Press Centre When Finished	Press Centre When Finished	Натисніть Центр, коли закінчите
+Sleep Timer	Sleep Timer	Таймер сну
+Lock Screen	Lock Screen	Екран блокування
+Accent	Accent	Акцент
+Everything	Everything	Усе
+Buttons only	Buttons only	Лише кнопки
+Volume only	Volume only	Лише гучність
+Charge Limit (%u%%)	Charge Limit (%u%%)	Ліміт заряду (%u%%)
+Wake: Single Press	Wake: Single Press	Пробудження: одне натискання
+Wake: Double Press	Wake: Double Press	Пробудження: подвійне натискання
+Artist View: Grid	Artist View: Grid	Вигляд виконавців: Сітка
+Artist View: Cover Flow	Artist View: Cover Flow	Вигляд виконавців: Cover Flow
+Artist View: List	Artist View: List	Вигляд виконавців: Список
+Year Order: Newest First	Year Order: Newest First	Порядок років: нові першими
+Year Order: Oldest First	Year Order: Oldest First	Порядок років: старі першими
+Artists: Artist	Artists: Artist	Виконавці: Виконавець
+Artists: Album Artist	Artists: Album Artist	Виконавці: Виконавець альбому
+Resume on Connect	Resume on Connect	Відновлення при підключенні
+Clock: Standard	Clock: Standard	Годинник: Стандартний
+Clock: Large	Clock: Large	Годинник: Великий
+Artist Album Order: Year	Artist Album Order: Year	Альбоми виконавця: За роком
+Artist Album Order: A–Z	Artist Album Order: A–Z	Альбоми виконавця: А–Я
+Volume Guard	Volume Guard	Захист гучності
+Hold Return: Recent	Hold Return: Recent	Утримання Назад: Нещодавні
+Hold Return: Home	Hold Return: Home	Утримання Назад: Головна
+Standby Limit: Off	Standby Limit: Off	Ліміт очікування: Вимкнено
+Standby Limit: %u h	Standby Limit: %u h	Ліміт очікування: %u год
+Control Device Volume	Control Device Volume	Керування гучністю пристрою
+Refresh Cover Flow	Refresh Cover Flow	Оновити Cover Flow
+Key Tone	Key Tone	Звук кнопок
+In-Vehicle Mode	In-Vehicle Mode	Автомобільний режим
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Збільшена обкладинка
+Folder Album Cover	Folder Album Cover	Обкладинка папки
+Fast Navigation	Fast Navigation	Швидка навігація
+Playlist View: List	Playlist View: List	Вигляд плейлистів: Список
+Playlist View: Cover Flow	Playlist View: Cover Flow	Вигляд плейлистів: Cover Flow
+Scan Song Durations	Scan Song Durations	Сканувати тривалість пісень
+Position Bar	Position Bar	Смуга позиції
+Hide Streaming	Hide Streaming	Сховати стримінг
+Hide Folder	Hide Folder	Сховати папки
+Update Notifications: Off	Update Notifications: Off	Сповіщення про оновлення: Вимкнено
+Update Notifications: On	Update Notifications: On	Сповіщення про оновлення: Увімкнено
+Album View: List	Album View: List	Вигляд альбомів: Список
+Album View: Grid	Album View: Grid	Вигляд альбомів: Сітка
+Hide Apps	Hide Apps	Сховати застосунки
+Hide Games	Hide Games	Сховати ігри
+Hide App Store	Hide App Store	Сховати App Store
+Hide Hi-Res	Hide Hi-Res	Сховати Hi-Res
+Receive Audio	Receive Audio	Приймати звук
+Log Failed Artwork	Log Failed Artwork	Журнал збоїв обкладинок
+Hide Duplicate Albums	Hide Duplicate Albums	Сховати дублікати альбомів
+Hide Duplicate Songs	Hide Duplicate Songs	Сховати дублікати пісень
+Layout: Default	Layout: Default	Макет: Стандартний
+Layout: At a Glance	Layout: At a Glance	Макет: Огляд
+Background: Cover Colour	Background: Cover Colour	Фон: Колір обкладинки
+Background: Plain	Background: Plain	Фон: Простий
+Background: Blurred Cover	Background: Blurred Cover	Фон: Розмитий
+Slider: Flat	Slider: Flat	Повзунок: Плаский
+Slider: Classic	Slider: Classic	Повзунок: Класичний
+Slider: Off	Slider: Off	Повзунок: Вимкнено
+Return Unlocks	Return Unlocks	«Назад» розблокує
+Wheel Unlocks	Wheel Unlocks	Колесо розблокує
+Show Sample Rate	Show Sample Rate	Частота дискретизації
+Crossfeed: Off	Crossfeed: Off	Кросфід: Вимкнено
+Crossfeed: Low	Crossfeed: Low	Кросфід: Низький
+Crossfeed: Medium	Crossfeed: Medium	Кросфід: Середній
+Crossfeed: High	Crossfeed: High	Кросфід: Високий
+Split Artists	Split Artists	Окремі виконавці
+Split Genres	Split Genres	Окремі жанри
+Album Skip	Album Skip	Альбоми поспіль
+Disc Headings	Disc Headings	Заголовки дисків
+24-Hour	24-Hour	24-годинний
+Auto Reconnect	Auto Reconnect	Автоперепідключення
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow оновить обкладинки наступного разу
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Вимкніть і ввімкніть Bluetooth, щоб застосувати
+Folder Root: %s	Folder Root: %s	Корінь папок: %s
+Folder Root: Card	Folder Root: Card	Корінь папок: Картка
+Library & Folders	Library & Folders	Медіатека й папки
+Home: Split	Home: Split	Головна: Розділена
+Home: Full	Home: Full	Головна: Повна
+Home: Carousel	Home: Carousel	Головна: Карусель
+Battery: Icon	Battery: Icon	Батарея: Значок
+Battery: Percent	Battery: Percent	Батарея: Відсотки
+Battery: Icon + Percent	Battery: Icon + Percent	Батарея: Значок + відсотки
+Battery: Percent Inside	Battery: Percent Inside	Батарея: Відсотки всередині
+Light Mode: Off	Light Mode: Off	Світлий режим: Вимкнено
+Light Mode: On	Light Mode: On	Світлий режим: Увімкнено
+Light Mode: Auto	Light Mode: Auto	Світлий режим: Авто
+Accent: Card Theme	Accent: Card Theme	Акцент: Тема з картки
+Battery: Card Theme	Battery: Card Theme	Батарея: Тема з картки
+Light Mode: Card Theme	Light Mode: Card Theme	Світлий режим: Тема з картки
+Accent: %s	Accent: %s	Акцент: %s
+Theme: %s	Theme: %s	Тема: %s
+Shortcut: None	Shortcut: None	Ярлик: Немає
+Shortcut: %s	Shortcut: %s	Ярлик: %s
+Rounded Corners	Rounded Corners	Округлі кути
+Smart Awake	Smart Awake	Розумне пробудження
+Centred Now Playing	Centred Now Playing	Зараз грає по центру
+Click With Headphones	Click With Headphones	Клік із навушниками
+Single Press Scrub	Single Press Scrub	Перемотування одним натисканням
+Time in Title	Time in Title	Час у заголовку
+Set by the card theme	Set by the card theme	Задано темою з картки
+Restart to apply?	Restart to apply?	Перезапустити, щоб застосувати?
+Restart	Restart	Перезапустити
+Controls	Controls	Керування
+Theme	Theme	Тема
+Hide	Hide	Сховати
+Shortcut	Shortcut	Ярлик
+Startup Screen	Startup Screen	Екран запуску
+Boot to: %s	Boot to: %s	Запуск: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Запуск: Q2 Pod
+Could not save boot choice	Could not save boot choice	Не вдалося зберегти вибір запуску
+Tips	Tips	Поради
+Spotify Cache: %s	Spotify Cache: %s	Кеш Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Кеш Tidal: %s
+Erasing…	Erasing…	Стирання…
+Press again to erase login and cache	Press again to erase login and cache	Натисніть ще раз, щоб стерти вхід і кеш
+Erase Spotify Data	Erase Spotify Data	Стерти дані Spotify
+Could not save setting	Could not save setting	Не вдалося зберегти налаштування
+Streaming stopped	Streaming stopped	Стримінг зупинено
+Stop Streaming Services	Stop Streaming Services	Зупинити стримінгові сервіси
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Дякуємо компанії Shanling, її команді розробників та Frankie за Q2 і за прошивку та основу, на яких побудовано Q2 Pod.
+Code	Code	Код програми
+Apps and games	Apps and games	Застосунки та ігри
+Credits	Credits	Титри
+CFW. Version	CFW. Version	Версія CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Панелі-таблетки та заокруглені плитки
+Full-width bars in the accent colour	Full-width bars in the accent colour	Панелі на всю ширину в кольорі акценту
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Вигляд iPod: глянцева панель, менші рядки
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic з плоскою шторкою та вікнами
+Hold Play/Pause	Hold Play/Pause	Утримуйте Грати/Пауза
+Options for a song, album or playlist.	Options for a song, album or playlist.	Дії з піснею, альбомом чи плейлистом.
+Hold Return	Hold Return	Утримуйте Назад
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Відкриває Зараз грає. Ще раз — повернення.
+Hold the heart	Hold the heart	Утримуйте серце
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Зараз грає: оцініть пісню від 0 до 5 сердець.
+Pull the Library list down	Pull the Library list down	Потягніть Медіатеку вниз
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Пошук. У темах Classic виберіть Пошук.
+Swipe down from the top	Swipe down from the top	Проведіть пальцем згори вниз
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Шторка. Утримуйте там Грати/Пауза: гучність.
+Push Centre two times	Push Centre two times	Натисніть Центр двічі
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Вимикає екран. На Зараз грає — один раз.
+Controls → Volume Guard	Controls → Volume Guard	Керування → Захист гучності
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Увімкніть: дотик у кишені не змінить гучність.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Торкніться замка в шторці
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Екран вимкнено: блокує кнопки, гучність чи все.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Керування → Пробудження: подвійне натискання
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Поштовх у кишені не ввімкне екран.
+Hold Next or Previous	Hold Next or Previous	Утримуйте Далі чи Попередній
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Екран вимкнено: перемотує вперед чи назад.
+Connecting…	Connecting…	Підключення…
+More Languages…	More Languages…	Інші мови…
+Continue	Continue	Продовжити
+Welcome to Q2 Pod	Welcome to Q2 Pod	Ласкаво просимо до Q2 Pod
+Get Started	Get Started	Почати
+Skip	Skip	Пропустити
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для завантаження інших мов потрібен Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Виберіть Wi-Fi, підключіться, натисніть Назад
 Sleep Timer: %d min	Sleep Timer: %d min	Таймер сну: %d хв
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Таймер сну: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Підключення до Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Спершу підключіться до Wi-Fi
+Nothing playing	Nothing playing	Нічого не грає
 Waiting for Spotify	Waiting for Spotify	Очікування Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify немає на картці
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Як додати, дивіться в посібнику Q2 Pod
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Поверніться й спроб
 Starting playback	Starting playback	Початок відтворення
 Update Spotify on the card	Update Spotify on the card	Оновіть Spotify на картці
 See the Q2 Pod guide	See the Q2 Pod guide	Дивіться посібник Q2 Pod
-Nothing playing	Nothing playing	Нічого не грає
 Choose music in Spotify	Choose music in Spotify	Виберіть музику в Spotify
 Liked Songs	Liked Songs	Вподобані пісні
 Queue	Queue	Черга
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Недостатньо місця для анімації запуску
 Preparing startup animation	Preparing startup animation	Підготовка анімації запуску
 Default	Default	За замовчуванням
+Stopped	Stopped	Зупинено
+Can't play: %s	Can't play: %s	Не вдалося відтворити: %s
+Can't play this station	Can't play this station	Станцію неможливо відтворити
+EQ	EQ	EQ
+Update Library	Update Library	Оновити медіатеку
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Ліміт заряду не діє, поки Q2 вимкнено.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Увімкнути автовимкнення?
+Accept	Accept	Увімкнути
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Очікування може спричинити зависання Q2.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Краще автовимкнення. Увімкнути очікування?
 15min	15min	15 хв
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 хв
 45min	45min	45 хв
 1h	1h	1 год
-Accept	Accept	Увімкнути
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Логотип запуску має бути JPEG 320x375
 Could not save boot logo	Could not save boot logo	Не вдалося зберегти логотип запуску
 Accent: Graphite	Accent: Graphite	Акцент: Графіт
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Акцент: Слива
 Accent: Ivory	Accent: Ivory	Акцент: Слонова кістка
 Accent: Green	Accent: Green	Акцент: Зелений
 Accent: Pink	Accent: Pink	Акцент: Рожевий
-Favorites	Favorites	Вибране
 Rated Albums	Rated Albums	Оцінені альбоми
 Podcasts	Podcasts	Подкасти
 Audiobooks	Audiobooks	Аудіокниги
@@ -1206,8 +1158,6 @@ None	None	Немає
 Rated Artists	Rated Artists	Оцінені виконавці
 %s is not on the card	%s is not on the card	%s немає на картці
 Card Theme	Card Theme	Тема з картки
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не можна запустити з картки
-Groovebox is not on the card	Groovebox is not on the card	Groovebox немає на картці
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Спершу відтворіть альбом або плейлист Tidal
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Завантаження %u з %u. Натисніть, щоб зупинити
 Download Playing Songs	Download Playing Songs	Завантажити пісні, що грають
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Медіатека на Головній
 Row Preview	Row Preview	Попередній перегляд рядка
 Row Art	Row Art	Обкладинки в рядках
 Classic Blue	Classic Blue	Класична синя
+msg_actionnotsupport	Non-local songs,not currently supported	Нелокальні пісні поки не підтримуються
+msg_lowarn	Line Out sets max volume,continue?	Line Out задає максимальну гучність. Продовжити?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Сховище заповнене. Не всі пісні вдалося додати.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Без навушників відтворення вимкнено. Підключіть навушники.
+playset_noplay	Require Output (Beta)	Потрібен вихід (бета)
+Sudoku	Sudoku	Судоку
+Solitaire	Solitaire	Пасьянс
+Snake	Snake	Змійка
+Paused	Paused	Пауза
+Quit	Quit	Вийти
+New best!	New best!	Новий рекорд!
+Game over	Game over	Гру закінчено
+Centre: play again	Centre: play again	Центр: ще раз
+Play/Pause: resume	Play/Pause: resume	Грати/Пауза: продовжити
+New game?	New game?	Нова гра?
+Centre: yes   Return: no	Centre: yes   Return: no	Центр: так   Назад: ні
+Solved!	Solved!	Розв'язано!
+Play/Pause: new game	Play/Pause: new game	Грати/Пауза: нова гра
+Score	Score	Рахунок
+Best	Best	Рекорд
+Level	Level	Рівень
+You win!	You win!	Ви виграли!
+Internet Radio	Internet Radio	Інтернет-радіо
+Resume on Connect: Off	Resume on Connect: Off	Відновлення при підключенні: Вимкнено
+Resume on Connect: On	Resume on Connect: On	Відновлення при підключенні: Увімкнено
+Volume Guard: Off	Volume Guard: Off	Захист гучності: Вимкнено
+Volume Guard: On	Volume Guard: On	Захист гучності: Увімкнено
+Classic Slider	Classic Slider	Класичний повзунок
+Shine	Shine	Блиск
+Boot to: Rockbox	Boot to: Rockbox	Запуск: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox немає на картці
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Запускається під час ввімкнення. Натисніть ще раз, щоб встановити
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox готовий. Він на Головній
+No photos	No photos	Немає фото
+All Photos	All Photos	Усі фото
+Photos	Photos	Фото
+Can't open this photo	Can't open this photo	Не вдалося відкрити фото
+%d of %d  %s	%d of %d  %s	%d з %d  %s
+Could not save Favourites	Could not save Favourites	Не вдалося зберегти вибране
+Added to Favourites	Added to Favourites	Додано до вибраного
+Removed from Favourites	Removed from Favourites	Видалено з вибраного
+Search stations	Search stations	Пошук станцій
+Featured	Featured	Рекомендовані
+Top Stations	Top Stations	Топ станцій
+By Country	By Country	За країною
+By Genre	By Genre	За жанром
+Countries	Countries	Країни
+Directory unavailable	Directory unavailable	Каталог недоступний
+No Wi-Fi	No Wi-Fi	Немає Wi-Fi
+No stations	No stations	Немає станцій
+No favourites	No favourites	Вибраного немає
+Favorites	Favorites	Вибране
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не можна запустити з картки
+Groovebox is not on the card	Groovebox is not on the card	Groovebox немає на картці

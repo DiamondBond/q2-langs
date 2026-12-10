@@ -114,7 +114,6 @@ memplay_location	Location	Umístění
 memplay_off	Off	Vyp.
 memplay_track	Track	Skladba
 msg_actionnotsupport	Non-local songs, not currently supported	Skladby mimo zařízení zatím nejsou podporovány
-msg_actionnotsupport	Non-local songs,not currently supported	Skladby mimo zařízení zatím nejsou podporovány
 msg_actionscan	Scan music?	Prohledat hudbu?
 msg_add_task	Please enter the URL of the file you want to download	Zadejte adresu URL souboru ke stažení
 msg_addfailed	Adding Failed	Přidání se nezdařilo
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Všechna nastavení byl
 msg_latestfw	Latest Fw. Installed	Je nainstalován nejnovější firmware
 msg_linkerror	WiFi Connection Error	Chyba připojení Wi-Fi
 msg_lowarn	Line Out sets max volume, continue?	Line Out nastaví maximální hlasitost. Pokračovat?
-msg_lowarn	Line Out sets max volume,continue?	Line Out nastaví maximální hlasitost. Pokračovat?
 msg_lowpower	Low Battery	Slabá baterie
 msg_namenull	The name can't be empty	Název nesmí být prázdný
 msg_netnameerr	Network Must Be Named	Zadejte název sítě
 msg_no	Cancel	Zrušit
 msg_no_storage	Storage is full. Some songs couldn't be added.	Úložiště je plné. Některé skladby nebylo možné přidat.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Bez sluchátek je přehrávání zakázáno. Připojte sluchátka.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Úložiště je plné. Některé skladby nebylo možné přidat.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Bez sluchátek je přehrávání zakázáno. Připojte sluchátka.
 msg_nosongs	No songs in this folder	V této složce nejsou žádné skladby
 msg_notalbuminfo	This file has no Album data	Tento soubor nemá údaje o albu
 msg_notfile	File Not Found	Soubor nenalezen
@@ -262,7 +258,6 @@ playset_gain	Gain	Zesílení
 playset_gapless	Gapless	Bez mezer
 playset_maxvol	Max Volume	Max. hlasitost
 playset_memplay	Memory Playback	Zapamatovat přehrávání
-playset_noplay	Require Output (Beta)	Vyžadovat výstup (beta)
 playset_noplay	Require Output	Vyžadovat výstup
 playset_playmode	Play Mode	Režim přehrávání
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Zrušit
 %s isn't running	%s isn't running	%s neběží
 %s didn't answer	%s didn't answer	%s neodpovídá
 Too long	Too long	Příliš dlouhé
+Search is too long	Search is too long	Hledaný výraz je příliš dlouhý
 %s stopped	%s stopped	%s zastaveno
 %s isn't on the card	%s isn't on the card	%s není na kartě
 Apps	Apps	Aplikace
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Nepodařilo se importovat: %s
 Playlists updated	Playlists updated	Playlisty aktualizovány
 No memory card	No memory card	Žádná paměťová karta
-Games	Games	Hry
-No games	No games	Žádné hry
-%d update	%d update	%d aktualizace
-%d updates	%d updates	Aktualizace: %d
 INSTALL	INSTALL	INSTALOVAT
 UPDATE	UPDATE	AKTUALIZOVAT
 INSTALLED	INSTALLED	NAINSTALOVÁNO
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	led
-Feb	Feb	úno
-Mar	Mar	bře
-Apr	Apr	dub
-May	May	kvě
-Jun	Jun	čvn
-Jul	Jul	čvc
-Aug	Aug	srp
-Sep	Sep	zář
-Oct	Oct	říj
-Nov	Nov	lis
-Dec	Dec	pro
 The card is in use over USB	The card is in use over USB	Kartu právě používá USB
 Storage unavailable	Storage unavailable	Úložiště není dostupné
 The card is full	The card is full	Karta je plná
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Moti
 Card theme file can't be used	Card theme file can't be used	Soubor motivu z karty nelze použít
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Motiv z karty uložen. Použijete restartem
 Could not save card theme	Could not save card theme	Motiv z karty se nepodařilo uložit
+Chapter %d	Chapter %d	Kapitola %d
+Chapters	Chapters	Kapitoly
+Could not read chapters	Could not read chapters	Kapitoly se nepodařilo přečíst
+No embedded chapters	No embedded chapters	Žádné vložené kapitoly
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Příliš dlouhé pro čtení kapitol na Q2
+Loading chapters…	Loading chapters…	Načítání kapitol…
 Done	Done	Hotovo
 space	space	mezera
 New Playlist	New Playlist	Nový playlist
@@ -481,6 +467,18 @@ Connected	Connected	Připojeno
 Eject before disconnecting	Eject before disconnecting	Před odpojením vysuňte
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	led
+Feb	Feb	úno
+Mar	Mar	bře
+Apr	Apr	dub
+May	May	kvě
+Jun	Jun	čvn
+Jul	Jul	čvc
+Aug	Aug	srp
+Sep	Sep	zář
+Oct	Oct	říj
+Nov	Nov	lis
+Dec	Dec	pro
 Save	Save	Uložit
 Sort: Album	Sort: Album	Řadit: Album
 Sort: Artist	Sort: Artist	Řadit: Interpret
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Řadit: Rok
 %u song	%u song	%u skladba
 %u songs	%u songs	Skladby: %u
 Also Appears On…	Also Appears On…	Objevuje se také na…
+Favourites	Favourites	Oblíbené
 All albums	All albums	Všechna alba
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Příprava obalů… %d/%d
 Update Library first	Update Library first	Nejprve aktualizujte knihovnu
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Pokračování skladeb: Vyp.
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Vyp.
-Mono Audio	Mono Audio	Mono zvuk
 Swap L/R	Swap L/R	Prohodit L/P
+Mono Audio	Mono Audio	Mono zvuk
 Crossfade needs Gapless	Crossfade needs Gapless	Prolínání vyžaduje režim Bez mezer
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Citlivost kolečka
 Crossfade	Crossfade	Prolínání
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Měření délky skladeb…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitaire
-Snake	Snake	Had
-Paused	Paused	Pozastaveno
-Continue	Continue	Pokračovat
-Welcome to Q2 Pod	Welcome to Q2 Pod	Vítejte v Q2 Pod
-Get Started	Get Started	Začít
-Skip	Skip	Přeskočit
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	K stažení dalších jazyků je třeba Wi-Fi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, připojte se k síti a stiskněte Zpět
-Tips	Tips	Tipy
-Quit	Quit	Ukončit
-New best!	New best!	Nový rekord!
-Game over	Game over	Konec hry
-Centre: play again	Centre: play again	Střed: hrát znovu
-Play/Pause: resume	Play/Pause: resume	Přehrát/Pauza: pokračovat
-New game?	New game?	Nová hra?
-Centre: yes   Return: no	Centre: yes   Return: no	Střed: ano   Zpět: ne
-Solved!	Solved!	Vyřešeno!
-Play/Pause: new game	Play/Pause: new game	Přehrát/Pauza: nová hra
-Score	Score	Skóre
-Best	Best	Rekord
-Level	Level	Úroveň
-Centre	Centre	Střed
-You win!	You win!	Vyhráli jste!
+Games	Games	Hry
+No games	No games	Žádné hry
 Shuffle	Shuffle	Náhodně
 Era	Era	Dekáda
 Ratings	Ratings	Hodnocení
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Dlouhé skladby
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Odeslat scrobbly
 Tidal Downloads	Tidal Downloads	Stažené z Tidalu
-Internet Radio	Internet Radio	Internetové rádio
 Configuration	Configuration	Konfigurace
-Restart to apply?	Restart to apply?	Restartovat a použít?
-Restart	Restart	Restartovat
 Couldn't copy the language	Couldn't copy the language	Jazyk se nepodařilo zkopírovat
 Could not save to this card	Could not save to this card	Na tuto kartu nelze uložit
 This code is no longer valid	This code is no longer valid	Tento kód už není platný
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Zatím žádná alba s datem
 No songs over 10 minutes	No songs over 10 minutes	Žádné skladby delší než 10 minut
 Measuring songs… %d/%d	Measuring songs… %d/%d	Měření skladeb… %d/%d
 Measuring songs…	Measuring songs…	Měření skladeb…
+No albums	No albums	Žádná alba
+No artists	No artists	Žádní interpreti
+No composers	No composers	Žádní skladatelé
+No genres	No genres	Žádné žánry
+No %s folder on the card	No %s folder on the card	Na kartě není složka %s
 Full scan	Full scan	Úplné prohledání
 Sunday	Sunday	neděle
 Monday	Monday	pondělí
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Posunutím odemknete
 Release to search	Release to search	Uvolněte a hledejte
 Pull to search	Pull to search	Přetažením vyhledáte
-Shut Down	Shut Down	Vypnout
-Sleep Timer	Sleep Timer	Časovač vypnutí
-Lock Screen	Lock Screen	Zamykací obrazovka
-Accent	Accent	Zvýraznění
-Everything	Everything	Vše
-Buttons only	Buttons only	Jen tlačítka
-Volume only	Volume only	Jen hlasitost
-Wake: Single Press	Wake: Single Press	Probuzení: jedno stisknutí
-Wake: Double Press	Wake: Double Press	Probuzení: dvojí stisknutí
-Artist View: Grid	Artist View: Grid	Zobrazení interpretů: Mřížka
-Artist View: Cover Flow	Artist View: Cover Flow	Zobrazení interpretů: Cover Flow
-Artist View: List	Artist View: List	Zobrazení interpretů: Seznam
-Year Order: Newest First	Year Order: Newest First	Řazení let: nejnovější první
-Year Order: Oldest First	Year Order: Oldest First	Řazení let: nejstarší první
-Artists: Artist	Artists: Artist	Interpreti: Interpret
-Artists: Album Artist	Artists: Album Artist	Interpreti: Interpret alba
-Resume on Connect: Off	Resume on Connect: Off	Pokračovat při připojení: Vyp.
-Resume on Connect: On	Resume on Connect: On	Pokračovat při připojení: Zap.
-Clock: Standard	Clock: Standard	Hodiny: Standardní
-Clock: Large	Clock: Large	Hodiny: Velké
-Artist Album Order: Year	Artist Album Order: Year	Pořadí alb interpreta: Rok
-Artist Album Order: A–Z	Artist Album Order: A–Z	Pořadí alb interpreta: A–Z
-Volume Guard: Off	Volume Guard: Off	Ochrana hlasitosti: Vyp.
-Volume Guard: On	Volume Guard: On	Ochrana hlasitosti: Zap.
-Hold Return: Recent	Hold Return: Recent	Podržení Zpět: Nedávné
-Hold Return: Home	Hold Return: Home	Podržení Zpět: Domů
-Standby Limit: Off	Standby Limit: Off	Limit pohotovosti: Vyp.
-Standby Limit: %u h	Standby Limit: %u h	Limit pohotovosti: %u h
-Refresh Cover Flow	Refresh Cover Flow	Obnovit Cover Flow
-Playlist View: List	Playlist View: List	Zobrazení playlistů: Seznam
-Playlist View: Cover Flow	Playlist View: Cover Flow	Zobrazení playlistů: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Oznámení o aktualizaci: Vyp.
-Update Notifications: On	Update Notifications: On	Oznámení o aktualizaci: Zap.
-Album View: List	Album View: List	Zobrazení alb: Seznam
-Album View: Grid	Album View: Grid	Zobrazení alb: Mřížka
-Charge Limit (%u%%)	Charge Limit (%u%%)	Limit nabíjení (%u%%)
-Resume on Connect	Resume on Connect	Pokračovat při připojení
-Volume Guard	Volume Guard	Ochrana hlasitosti
-Control Device Volume	Control Device Volume	Ovládat hlasitost zařízení
-Key Tone	Key Tone	Zvuk tlačítek
-In-Vehicle Mode	In-Vehicle Mode	Režim do auta
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Velký obal alba
-Folder Album Cover	Folder Album Cover	Obal alba ze složky
-Fast Navigation	Fast Navigation	Rychlá navigace
-Scan Song Durations	Scan Song Durations	Zjistit délky skladeb
-Position Bar	Position Bar	Ukazatel pozice
-Hide Streaming	Hide Streaming	Skrýt Streamování
-Hide Folder	Hide Folder	Skrýt složku
-Hide Apps	Hide Apps	Skrýt Aplikace
-Hide Games	Hide Games	Skrýt Hry
-Hide App Store	Hide App Store	Skrýt App Store
-Hide Hi-Res	Hide Hi-Res	Skrýt Hi-Res
-Receive Audio	Receive Audio	Přijímat zvuk
-Log Failed Artwork	Log Failed Artwork	Protokolovat chyby obalů
-Hide Duplicate Albums	Hide Duplicate Albums	Skrýt duplicitní alba
-Hide Duplicate Songs	Hide Duplicate Songs	Skrýt duplicitní skladby
-Show Sample Rate	Show Sample Rate	Vzorkovací frekvence
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Vyp.
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Nízký
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Střední
-Crossfeed: High	Crossfeed: High	Crossfeed: Vysoký
-Split Artists	Split Artists	Rozdělit interprety
-Split Genres	Split Genres	Rozdělit žánry
-Album Skip	Album Skip	Přejít na další album
-Disc Headings	Disc Headings	Nadpisy disků
-24-Hour	24-Hour	24hodinový
-Auto Reconnect	Auto Reconnect	Automaticky připojovat
-Layout: Default	Layout: Default	Rozvržení: Standardní
-Layout: At a Glance	Layout: At a Glance	Rozvržení: Přehled
-Background: Cover Colour	Background: Cover Colour	Pozadí: Barva obalu
-Background: Plain	Background: Plain	Pozadí: Prosté
-Background: Blurred Cover	Background: Blurred Cover	Pozadí: Rozmazané
-Slider: Flat	Slider: Flat	Posuvník: Plochý
-Slider: Classic	Slider: Classic	Posuvník: Klasický
-Slider: Off	Slider: Off	Posuvník: Vyp.
-Classic Slider	Classic Slider	Klasický posuvník
-Shine	Shine	Lesk
-Return Unlocks	Return Unlocks	Zpět odemyká
-Wheel Unlocks	Wheel Unlocks	Kolečko odemyká
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow příště obaly sestaví znovu
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Použijete vypnutím a zapnutím Bluetooth
-Folder Root: %s	Folder Root: %s	Kořenová složka: %s
-Folder Root: Card	Folder Root: Card	Kořenová složka: Karta
-Library & Folders	Library & Folders	Knihovna a složky
-Press Centre to Change Mode	Press Centre to Change Mode	Stiskem středu změníte režim
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Stiskem středu zapnete či vypnete
-Press Centre When Finished	Press Centre When Finished	Po dokončení stiskněte střed
+Delete	Delete	Smazat
 OK to Disconnect	OK to Disconnect	Lze odpojit
-Now Playing	Now Playing	Právě hraje
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Aktualizovat knihovnu
-Balance	Balance	Vyvážení
-Home: Split	Home: Split	Domů: Dělené
-Home: Full	Home: Full	Domů: Plné
-Home: Carousel	Home: Carousel	Domů: Karusel
-Battery: Icon	Battery: Icon	Baterie: Ikona
-Battery: Percent	Battery: Percent	Baterie: Procenta
-Battery: Icon + Percent	Battery: Icon + Percent	Baterie: Ikona + procenta
-Battery: Percent Inside	Battery: Percent Inside	Baterie: Procenta uvnitř
-Light Mode: Off	Light Mode: Off	Světlý režim: Vyp.
-Light Mode: On	Light Mode: On	Světlý režim: Zap.
-Light Mode: Auto	Light Mode: Auto	Světlý režim: Auto
-Accent: Card Theme	Accent: Card Theme	Zvýraznění: Motiv z karty
-Battery: Card Theme	Battery: Card Theme	Baterie: Motiv z karty
-Light Mode: Card Theme	Light Mode: Card Theme	Světlý režim: Motiv z karty
-Accent: %s	Accent: %s	Zvýraznění: %s
-Theme: %s	Theme: %s	Motiv: %s
-Shortcut: None	Shortcut: None	Zkratka: Žádná
-Shortcut: %s	Shortcut: %s	Zkratka: %s
-Rounded Corners	Rounded Corners	Zaoblené rohy
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Právě hraje na střed
-Click With Headphones	Click With Headphones	Klik se sluchátky
-Single Press Scrub	Single Press Scrub	Převíjení jedním stiskem
-Time in Title	Time in Title	Čas v záhlaví
-Set by the card theme	Set by the card theme	Nastaveno motivem z karty
-Location	Location	Umístění
-Unknown	Unknown	Neznámé
-Appearance	Appearance	Vzhled
-Controls	Controls	Ovládání
-Theme	Theme	Motiv
-Hide	Hide	Skrýt
-Shortcut	Shortcut	Zkratka
-Startup Screen	Startup Screen	Spouštěcí obrazovka
-Boot to: %s	Boot to: %s	Po zapnutí: %s
-Boot to: Rockbox	Boot to: Rockbox	Po zapnutí: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Po zapnutí: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox není na kartě
-Could not save boot choice	Could not save boot choice	Volbu startu se nepodařilo uložit
-No albums	No albums	Žádná alba
-No artists	No artists	Žádní interpreti
-No composers	No composers	Žádní skladatelé
-No genres	No genres	Žádné žánry
-Chapter %d	Chapter %d	Kapitola %d
-Chapters	Chapters	Kapitoly
-Could not read chapters	Could not read chapters	Kapitoly se nepodařilo přečíst
-No embedded chapters	No embedded chapters	Žádné vložené kapitoly
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Příliš dlouhé pro čtení kapitol na Q2
-Loading chapters…	Loading chapters…	Načítání kapitol…
-Spotify Cache: %s	Spotify Cache: %s	Mezipaměť Spotify: %s
-Tidal Cache: %s	Tidal Cache: %s	Mezipaměť Tidal: %s
-Erasing…	Erasing…	Mazání…
-Press again to erase login and cache	Press again to erase login and cache	Dalším stiskem smažete přihlášení a mezipaměť
-Erase Spotify Data	Erase Spotify Data	Smazat data Spotify
-Could not save setting	Could not save setting	Nastavení se nepodařilo uložit
-Streaming stopped	Streaming stopped	Streamování zastaveno
-Wait for the one in progress	Wait for the one in progress	Počkejte na probíhající
-Stop Streaming Services	Stop Streaming Services	Zastavit streamovací služby
-No %s folder on the card	No %s folder on the card	Na kartě není složka %s
-CFW. Version	CFW. Version	Verze CFW
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilulkové lišty a zaoblené dlaždice
-Full-width bars in the accent colour	Full-width bars in the accent colour	Lišty přes celou šířku v barvě zvýraznění
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Vzhled iPod: lesklá lišta, menší řádky
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – ploché rychlé nastavení a výzvy
-Hold Play/Pause	Hold Play/Pause	Podržte Přehrát/Pauza
-Options for a song, album or playlist.	Options for a song, album or playlist.	Možnosti skladby, alba nebo playlistu.
-Hold Return	Hold Return	Podržte Zpět
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Otevře Právě hraje. Opakováním se vrátíte.
-Hold the heart	Hold the heart	Podržte srdce
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Na Právě hraje: hodnoťte skladbu 0 až 5 srdci.
-Pull the Library list down	Pull the Library list down	Přetáhněte seznam Knihovny dolů
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Hledat. V motivech Classic vyberte Hledat.
-Swipe down from the top	Swipe down from the top	Přejeďte shora dolů
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Rychlé nastavení. Podržte tam Přehrát/Pauza: hlasitost.
-Push Centre two times	Push Centre two times	Dvakrát stiskněte střed
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Vypne displej. Na Právě hraje stiskněte jednou.
-Controls → Volume Guard	Controls → Volume Guard	Ovládání → Ochrana hlasitosti
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Zapněte: dotek v kapse nezmění hlasitost.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Klepněte na zámek rychlého nastavení
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Vypnutý displej: zamkne tlačítka, hlasitost či obojí.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Ovládání → Probuzení: dvojí stisknutí
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Náraz v kapse displej nezapne.
-Hold Next or Previous	Hold Next or Previous	Podržte Další nebo Předchozí
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Vypnutý displej: převíjí skladbu vpřed či vzad.
-More Languages…	More Languages…	Další jazyky…
+Shut Down	Shut Down	Vypnout
 Automatic Uploads	Automatic Uploads	Odesílat automaticky
 Update to %s	Update to %s	Aktualizovat na %s
 Latest firmware installed	Latest firmware installed	Je nainstalován nejnovější firmware
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Seznam načt
 Checked just now	Checked just now	Právě zkontrolováno
 Checked %u min ago	Checked %u min ago	Zkontrolováno před %u min
 Checked %u h ago	Checked %u h ago	Zkontrolováno před %u h
+%d update	%d update	%d aktualizace
+%d updates	%d updates	Aktualizace: %d
 Waiting…	Waiting…	Čekání…
 Press again to remove	Press again to remove	Dalším stiskem odeberete
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Spustí se při zapnutí. Dalším stiskem nainstalujete
 %d app can be updated	%d app can be updated	%d aplikaci lze aktualizovat
 %d apps can be updated	%d apps can be updated	Aplikací k aktualizaci: %d
 All apps are up to date	All apps are up to date	Všechny aplikace jsou aktuální
 The download is not a usable app	The download is not a usable app	Stažený soubor není použitelná aplikace
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox je připraven. Najdete ho na úvodní obrazovce
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Motivy Rockbox jsou připraveny v nastavení motivů Rockboxu
+Appearance	Appearance	Vzhled
 %s is ready in %s	%s is ready in %s	%s: připraveno (%s)
 %s is ready	%s is ready	%s: připraveno
 %s removed	%s removed	%s odebráno
 Spotify's login and cache erased	Spotify's login and cache erased	Přihlášení a mezipaměť Spotify smazány
 Also installing %s, which %s needs	Also installing %s, which %s needs	Instaluje se také aplikace %s, kterou potřebuje %s
 Stopped checking for updates	Stopped checking for updates	Kontrola aktualizací zastavena
+Wait for the one in progress	Wait for the one in progress	Počkejte na probíhající
 Install Rockbox first	Install Rockbox first	Nejprve nainstalujte Rockbox
 Themes	Themes	Motivy
 Check for Updates	Check for Updates	Zkontrolovat aktualizace
 Update All	Update All	Aktualizovat vše
+Location	Location	Umístění
+Unknown	Unknown	Neznámé
 %d of %d	%d of %d	%d z %d
+Now Playing	Now Playing	Právě hraje
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Texty alba
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB přestal odpovídat
 Cancelled	Cancelled	Zrušeno
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Není co použít
 Reset to defaults	Reset to defaults	Obnovit výchozí
 Enabled	Enabled	Aktivní
 EQ per Output	EQ per Output	EQ pro každý výstup
+Centre	Centre	Střed
+Balance	Balance	Vyvážení
 Preamp	Preamp	Předzesílení
 Presets	Presets	Předvolby
 Band	Band	Pásmo
@@ -963,11 +775,6 @@ Low	Low	Hloubky
 Mid	Mid	Středy
 High	High	Výšky
 Simple	Simple	Jednoduché
-No photos	No photos	Žádné fotky
-All Photos	All Photos	Všechny fotky
-Photos	Photos	Fotky
-Can't open this photo	Can't open this photo	Fotku nelze otevřít
-%d of %d  %s	%d of %d  %s	%d z %d  %s
 Could not save folder speed	Could not save folder speed	Rychlost složky se nepodařilo uložit
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Příliš dlouhé pro přehrání na Q2: rozdělte na části
 Press again to restart	Press again to restart	Dalším stiskem restartujete
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Odebrat z playlistu
 Search: %s	Search: %s	Hledat: %s
 No songs match	No songs match	Žádné odpovídající skladby
 Search for more songs	Search for more songs	Hledat další skladby
+Too many songs to add	Too many songs to add	Příliš mnoho skladeb k přidání
+Saved as %s	Saved as %s	Uloženo jako %s
 Delete Playlist?	Delete Playlist?	Smazat playlist?
-Delete	Delete	Smazat
 Playlist deleted	Playlist deleted	Playlist smazán
 Could not delete playlist	Could not delete playlist	Playlist se nepodařilo smazat
 Delete Playlist	Delete Playlist	Smazat playlist
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Vybrat playlisty…
 Import Playlists	Import Playlists	Importovat playlisty
 Export	Export	Exportovat
 No other group	No other group	Žádná jiná skupina
-Too many songs to add	Too many songs to add	Příliš mnoho skladeb k přidání
-Saved as %s	Saved as %s	Uloženo jako %s
+No songs yet	No songs yet	Zatím žádné skladby
 Folder not found	Folder not found	Složka nenalezena
 All Songs	All Songs	Všechny skladby
 Songs in Album	Songs in Album	Skladby v albu
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Další složka
 Previous Folder	Previous Folder	Předchozí složka
 Wheel: Volume	Wheel: Volume	Kolečko: Hlasitost
 Wheel: Brightness	Wheel: Brightness	Kolečko: Jas
-Could not save Favourites	Could not save Favourites	Oblíbené se nepodařilo uložit
-Added to Favourites	Added to Favourites	Přidáno do oblíbených
-Removed from Favourites	Removed from Favourites	Odebráno z oblíbených
-Stopped	Stopped	Zastaveno
-Can't play: %s	Can't play: %s	Nelze přehrát: %s
-Can't play this station	Can't play this station	Tuto stanici nelze přehrát
-Connecting…	Connecting…	Připojování…
-Search is too long	Search is too long	Hledaný výraz je příliš dlouhý
-Search stations	Search stations	Hledat stanice
-Favourites	Favourites	Oblíbené
-Featured	Featured	Doporučené
-Top Stations	Top Stations	Nejlepší stanice
-By Country	By Country	Podle země
-By Genre	By Genre	Podle žánru
-Countries	Countries	Země
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Připojování k Wi-Fi…
-Directory unavailable	Directory unavailable	Adresář není dostupný
-No Wi-Fi	No Wi-Fi	Žádná Wi-Fi
-No stations	No stations	Žádné stanice
-No favourites	No favourites	Žádné oblíbené
 Rating not saved	Rating not saved	Hodnocení nebylo uloženo
 Ratings are full	Ratings are full	Hodnocení je plné
 Favourite not sent to the app	Favourite not sent to the app	Oblíbené nebylo odesláno aplikaci
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Nejlépe hodnocené
 Loved	Loved	Milované
 All Rated	All Rated	Všechna hodnocená
 Disliked	Disliked	Nelíbí se
-No songs yet	No songs yet	Zatím žádné skladby
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Podržením srdce na Právě hraje ohodnotíte
 No rated albums yet	No rated albums yet	Zatím žádná hodnocená alba
 No rated artists yet	No rated artists yet	Zatím žádní hodnocení interpreti
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nelze změnit .scrob
 Uploading scrobbles	Uploading scrobbles	Odesílání scrobblů
 Already uploading	Already uploading	Odesílání již probíhá
 Upload failed	Upload failed	Odeslání selhalo
+Press Centre to Change Mode	Press Centre to Change Mode	Stiskem středu změníte režim
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Stiskem středu zapnete či vypnete
+Press Centre When Finished	Press Centre When Finished	Po dokončení stiskněte střed
+Sleep Timer	Sleep Timer	Časovač vypnutí
+Lock Screen	Lock Screen	Zamykací obrazovka
+Accent	Accent	Zvýraznění
+Everything	Everything	Vše
+Buttons only	Buttons only	Jen tlačítka
+Volume only	Volume only	Jen hlasitost
+Charge Limit (%u%%)	Charge Limit (%u%%)	Limit nabíjení (%u%%)
+Wake: Single Press	Wake: Single Press	Probuzení: jedno stisknutí
+Wake: Double Press	Wake: Double Press	Probuzení: dvojí stisknutí
+Artist View: Grid	Artist View: Grid	Zobrazení interpretů: Mřížka
+Artist View: Cover Flow	Artist View: Cover Flow	Zobrazení interpretů: Cover Flow
+Artist View: List	Artist View: List	Zobrazení interpretů: Seznam
+Year Order: Newest First	Year Order: Newest First	Řazení let: nejnovější první
+Year Order: Oldest First	Year Order: Oldest First	Řazení let: nejstarší první
+Artists: Artist	Artists: Artist	Interpreti: Interpret
+Artists: Album Artist	Artists: Album Artist	Interpreti: Interpret alba
+Resume on Connect	Resume on Connect	Pokračovat při připojení
+Clock: Standard	Clock: Standard	Hodiny: Standardní
+Clock: Large	Clock: Large	Hodiny: Velké
+Artist Album Order: Year	Artist Album Order: Year	Pořadí alb interpreta: Rok
+Artist Album Order: A–Z	Artist Album Order: A–Z	Pořadí alb interpreta: A–Z
+Volume Guard	Volume Guard	Ochrana hlasitosti
+Hold Return: Recent	Hold Return: Recent	Podržení Zpět: Nedávné
+Hold Return: Home	Hold Return: Home	Podržení Zpět: Domů
+Standby Limit: Off	Standby Limit: Off	Limit pohotovosti: Vyp.
+Standby Limit: %u h	Standby Limit: %u h	Limit pohotovosti: %u h
+Control Device Volume	Control Device Volume	Ovládat hlasitost zařízení
+Refresh Cover Flow	Refresh Cover Flow	Obnovit Cover Flow
+Key Tone	Key Tone	Zvuk tlačítek
+In-Vehicle Mode	In-Vehicle Mode	Režim do auta
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Velký obal alba
+Folder Album Cover	Folder Album Cover	Obal alba ze složky
+Fast Navigation	Fast Navigation	Rychlá navigace
+Playlist View: List	Playlist View: List	Zobrazení playlistů: Seznam
+Playlist View: Cover Flow	Playlist View: Cover Flow	Zobrazení playlistů: Cover Flow
+Scan Song Durations	Scan Song Durations	Zjistit délky skladeb
+Position Bar	Position Bar	Ukazatel pozice
+Hide Streaming	Hide Streaming	Skrýt Streamování
+Hide Folder	Hide Folder	Skrýt složku
+Update Notifications: Off	Update Notifications: Off	Oznámení o aktualizaci: Vyp.
+Update Notifications: On	Update Notifications: On	Oznámení o aktualizaci: Zap.
+Album View: List	Album View: List	Zobrazení alb: Seznam
+Album View: Grid	Album View: Grid	Zobrazení alb: Mřížka
+Hide Apps	Hide Apps	Skrýt Aplikace
+Hide Games	Hide Games	Skrýt Hry
+Hide App Store	Hide App Store	Skrýt App Store
+Hide Hi-Res	Hide Hi-Res	Skrýt Hi-Res
+Receive Audio	Receive Audio	Přijímat zvuk
+Log Failed Artwork	Log Failed Artwork	Protokolovat chyby obalů
+Hide Duplicate Albums	Hide Duplicate Albums	Skrýt duplicitní alba
+Hide Duplicate Songs	Hide Duplicate Songs	Skrýt duplicitní skladby
+Layout: Default	Layout: Default	Rozvržení: Standardní
+Layout: At a Glance	Layout: At a Glance	Rozvržení: Přehled
+Background: Cover Colour	Background: Cover Colour	Pozadí: Barva obalu
+Background: Plain	Background: Plain	Pozadí: Prosté
+Background: Blurred Cover	Background: Blurred Cover	Pozadí: Rozmazané
+Slider: Flat	Slider: Flat	Posuvník: Plochý
+Slider: Classic	Slider: Classic	Posuvník: Klasický
+Slider: Off	Slider: Off	Posuvník: Vyp.
+Return Unlocks	Return Unlocks	Zpět odemyká
+Wheel Unlocks	Wheel Unlocks	Kolečko odemyká
+Show Sample Rate	Show Sample Rate	Vzorkovací frekvence
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Vyp.
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Nízký
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Střední
+Crossfeed: High	Crossfeed: High	Crossfeed: Vysoký
+Split Artists	Split Artists	Rozdělit interprety
+Split Genres	Split Genres	Rozdělit žánry
+Album Skip	Album Skip	Přejít na další album
+Disc Headings	Disc Headings	Nadpisy disků
+24-Hour	24-Hour	24hodinový
+Auto Reconnect	Auto Reconnect	Automaticky připojovat
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow příště obaly sestaví znovu
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Použijete vypnutím a zapnutím Bluetooth
+Folder Root: %s	Folder Root: %s	Kořenová složka: %s
+Folder Root: Card	Folder Root: Card	Kořenová složka: Karta
+Library & Folders	Library & Folders	Knihovna a složky
+Home: Split	Home: Split	Domů: Dělené
+Home: Full	Home: Full	Domů: Plné
+Home: Carousel	Home: Carousel	Domů: Karusel
+Battery: Icon	Battery: Icon	Baterie: Ikona
+Battery: Percent	Battery: Percent	Baterie: Procenta
+Battery: Icon + Percent	Battery: Icon + Percent	Baterie: Ikona + procenta
+Battery: Percent Inside	Battery: Percent Inside	Baterie: Procenta uvnitř
+Light Mode: Off	Light Mode: Off	Světlý režim: Vyp.
+Light Mode: On	Light Mode: On	Světlý režim: Zap.
+Light Mode: Auto	Light Mode: Auto	Světlý režim: Auto
+Accent: Card Theme	Accent: Card Theme	Zvýraznění: Motiv z karty
+Battery: Card Theme	Battery: Card Theme	Baterie: Motiv z karty
+Light Mode: Card Theme	Light Mode: Card Theme	Světlý režim: Motiv z karty
+Accent: %s	Accent: %s	Zvýraznění: %s
+Theme: %s	Theme: %s	Motiv: %s
+Shortcut: None	Shortcut: None	Zkratka: Žádná
+Shortcut: %s	Shortcut: %s	Zkratka: %s
+Rounded Corners	Rounded Corners	Zaoblené rohy
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Právě hraje na střed
+Click With Headphones	Click With Headphones	Klik se sluchátky
+Single Press Scrub	Single Press Scrub	Převíjení jedním stiskem
+Time in Title	Time in Title	Čas v záhlaví
+Set by the card theme	Set by the card theme	Nastaveno motivem z karty
+Restart to apply?	Restart to apply?	Restartovat a použít?
+Restart	Restart	Restartovat
+Controls	Controls	Ovládání
+Theme	Theme	Motiv
+Hide	Hide	Skrýt
+Shortcut	Shortcut	Zkratka
+Startup Screen	Startup Screen	Spouštěcí obrazovka
+Boot to: %s	Boot to: %s	Po zapnutí: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Po zapnutí: Q2 Pod
+Could not save boot choice	Could not save boot choice	Volbu startu se nepodařilo uložit
+Tips	Tips	Tipy
+Spotify Cache: %s	Spotify Cache: %s	Mezipaměť Spotify: %s
+Tidal Cache: %s	Tidal Cache: %s	Mezipaměť Tidal: %s
+Erasing…	Erasing…	Mazání…
+Press again to erase login and cache	Press again to erase login and cache	Dalším stiskem smažete přihlášení a mezipaměť
+Erase Spotify Data	Erase Spotify Data	Smazat data Spotify
+Could not save setting	Could not save setting	Nastavení se nepodařilo uložit
+Streaming stopped	Streaming stopped	Streamování zastaveno
+Stop Streaming Services	Stop Streaming Services	Zastavit streamovací služby
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Děkujeme společnosti Shanling, jejímu softwarovému týmu a Frankie za Q2 a za firmware a základ, na kterém je postaven Q2 Pod.
+Code	Code	Kód
+Apps and games	Apps and games	Aplikace a hry
+Credits	Credits	Zásluhy
+CFW. Version	CFW. Version	Verze CFW
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilulkové lišty a zaoblené dlaždice
+Full-width bars in the accent colour	Full-width bars in the accent colour	Lišty přes celou šířku v barvě zvýraznění
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	Vzhled iPod: lesklá lišta, menší řádky
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – ploché rychlé nastavení a výzvy
+Hold Play/Pause	Hold Play/Pause	Podržte Přehrát/Pauza
+Options for a song, album or playlist.	Options for a song, album or playlist.	Možnosti skladby, alba nebo playlistu.
+Hold Return	Hold Return	Podržte Zpět
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Otevře Právě hraje. Opakováním se vrátíte.
+Hold the heart	Hold the heart	Podržte srdce
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Na Právě hraje: hodnoťte skladbu 0 až 5 srdci.
+Pull the Library list down	Pull the Library list down	Přetáhněte seznam Knihovny dolů
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Hledat. V motivech Classic vyberte Hledat.
+Swipe down from the top	Swipe down from the top	Přejeďte shora dolů
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Rychlé nastavení. Podržte tam Přehrát/Pauza: hlasitost.
+Push Centre two times	Push Centre two times	Dvakrát stiskněte střed
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Vypne displej. Na Právě hraje stiskněte jednou.
+Controls → Volume Guard	Controls → Volume Guard	Ovládání → Ochrana hlasitosti
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Zapněte: dotek v kapse nezmění hlasitost.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Klepněte na zámek rychlého nastavení
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Vypnutý displej: zamkne tlačítka, hlasitost či obojí.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Ovládání → Probuzení: dvojí stisknutí
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Náraz v kapse displej nezapne.
+Hold Next or Previous	Hold Next or Previous	Podržte Další nebo Předchozí
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Vypnutý displej: převíjí skladbu vpřed či vzad.
+Connecting…	Connecting…	Připojování…
+More Languages…	More Languages…	Další jazyky…
+Continue	Continue	Pokračovat
+Welcome to Q2 Pod	Welcome to Q2 Pod	Vítejte v Q2 Pod
+Get Started	Get Started	Začít
+Skip	Skip	Přeskočit
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	K stažení dalších jazyků je třeba Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, připojte se k síti a stiskněte Zpět
 Sleep Timer: %d min	Sleep Timer: %d min	Časovač vypnutí: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Časovač vypnutí: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Připojování k Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Nejprve se připojte k Wi-Fi
+Nothing playing	Nothing playing	Nic nehraje
 Waiting for Spotify	Waiting for Spotify	Čekání na Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify není na kartě
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Jak ho přidat, najdete v průvodci Q2 Pod
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Vraťte se a zkuste to znovu
 Starting playback	Starting playback	Spouštění přehrávání
 Update Spotify on the card	Update Spotify on the card	Aktualizujte Spotify na kartě
 See the Q2 Pod guide	See the Q2 Pod guide	Viz průvodce Q2 Pod
-Nothing playing	Nothing playing	Nic nehraje
 Choose music in Spotify	Choose music in Spotify	Vyberte hudbu ve Spotify
 Liked Songs	Liked Songs	Oblíbené skladby
 Queue	Queue	Fronta
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Pro spouštěcí animaci není dost místa
 Preparing startup animation	Preparing startup animation	Příprava spouštěcí animace
 Default	Default	Výchozí
+Stopped	Stopped	Zastaveno
+Can't play: %s	Can't play: %s	Nelze přehrát: %s
+Can't play this station	Can't play this station	Tuto stanici nelze přehrát
+EQ	EQ	EQ
+Update Library	Update Library	Aktualizovat knihovnu
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Limit nabíjení nefunguje, když je Q2 vypnuté.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Zapnout Auto-vypnutí?
+Accept	Accept	Zapnout
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Pohotovost může způsobit, že Q2 přestane reagovat.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Použijte raději Auto-vypnutí. Zapnout pohotovost?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Zapnout
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Logo při spuštění musí být JPEG 320x375
 Could not save boot logo	Could not save boot logo	Logo při spuštění se nepodařilo uložit
 Accent: Graphite	Accent: Graphite	Zvýraznění: Grafit
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Zvýraznění: Švestka
 Accent: Ivory	Accent: Ivory	Zvýraznění: Slonovina
 Accent: Green	Accent: Green	Zvýraznění: Zelená
 Accent: Pink	Accent: Pink	Zvýraznění: Růžová
-Favorites	Favorites	Oblíbené
 Rated Albums	Rated Albums	Hodnocená alba
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audioknihy
@@ -1206,8 +1158,6 @@ None	None	Žádná
 Rated Artists	Rated Artists	Hodnocení interpreti
 %s is not on the card	%s is not on the card	%s není na kartě
 Card Theme	Card Theme	Motiv z karty
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nelze spustit z karty
-Groovebox is not on the card	Groovebox is not on the card	Groovebox není na kartě
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Nejprve přehrajte album nebo playlist z Tidalu
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Stahování %u z %u. Stiskem zastavíte
 Download Playing Songs	Download Playing Songs	Stáhnout přehrávané skladby
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Knihovna na úvodní obrazovce
 Row Preview	Row Preview	Náhled řádku
 Row Art	Row Art	Obaly v řádcích
 Classic Blue	Classic Blue	Klasická modrá
+msg_actionnotsupport	Non-local songs,not currently supported	Skladby mimo zařízení zatím nejsou podporovány
+msg_lowarn	Line Out sets max volume,continue?	Line Out nastaví maximální hlasitost. Pokračovat?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Úložiště je plné. Některé skladby nebylo možné přidat.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Bez sluchátek je přehrávání zakázáno. Připojte sluchátka.
+playset_noplay	Require Output (Beta)	Vyžadovat výstup (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitaire
+Snake	Snake	Had
+Paused	Paused	Pozastaveno
+Quit	Quit	Ukončit
+New best!	New best!	Nový rekord!
+Game over	Game over	Konec hry
+Centre: play again	Centre: play again	Střed: hrát znovu
+Play/Pause: resume	Play/Pause: resume	Přehrát/Pauza: pokračovat
+New game?	New game?	Nová hra?
+Centre: yes   Return: no	Centre: yes   Return: no	Střed: ano   Zpět: ne
+Solved!	Solved!	Vyřešeno!
+Play/Pause: new game	Play/Pause: new game	Přehrát/Pauza: nová hra
+Score	Score	Skóre
+Best	Best	Rekord
+Level	Level	Úroveň
+You win!	You win!	Vyhráli jste!
+Internet Radio	Internet Radio	Internetové rádio
+Resume on Connect: Off	Resume on Connect: Off	Pokračovat při připojení: Vyp.
+Resume on Connect: On	Resume on Connect: On	Pokračovat při připojení: Zap.
+Volume Guard: Off	Volume Guard: Off	Ochrana hlasitosti: Vyp.
+Volume Guard: On	Volume Guard: On	Ochrana hlasitosti: Zap.
+Classic Slider	Classic Slider	Klasický posuvník
+Shine	Shine	Lesk
+Boot to: Rockbox	Boot to: Rockbox	Po zapnutí: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox není na kartě
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Spustí se při zapnutí. Dalším stiskem nainstalujete
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox je připraven. Najdete ho na úvodní obrazovce
+No photos	No photos	Žádné fotky
+All Photos	All Photos	Všechny fotky
+Photos	Photos	Fotky
+Can't open this photo	Can't open this photo	Fotku nelze otevřít
+%d of %d  %s	%d of %d  %s	%d z %d  %s
+Could not save Favourites	Could not save Favourites	Oblíbené se nepodařilo uložit
+Added to Favourites	Added to Favourites	Přidáno do oblíbených
+Removed from Favourites	Removed from Favourites	Odebráno z oblíbených
+Search stations	Search stations	Hledat stanice
+Featured	Featured	Doporučené
+Top Stations	Top Stations	Nejlepší stanice
+By Country	By Country	Podle země
+By Genre	By Genre	Podle žánru
+Countries	Countries	Země
+Directory unavailable	Directory unavailable	Adresář není dostupný
+No Wi-Fi	No Wi-Fi	Žádná Wi-Fi
+No stations	No stations	Žádné stanice
+No favourites	No favourites	Žádné oblíbené
+Favorites	Favorites	Oblíbené
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox nelze spustit z karty
+Groovebox is not on the card	Groovebox is not on the card	Groovebox není na kartě

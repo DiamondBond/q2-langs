@@ -114,7 +114,6 @@ memplay_location	Location	Vieta
 memplay_off	Off	Išjungta
 memplay_track	Track	Daina
 msg_actionnotsupport	Non-local songs, not currently supported	Ne vietinės dainos kol kas nepalaikomos
-msg_actionnotsupport	Non-local songs,not currently supported	Ne vietinės dainos kol kas nepalaikomos
 msg_actionscan	Scan music?	Nuskaityti muziką?
 msg_add_task	Please enter the URL of the file you want to download	Įveskite atsisiunčiamo failo URL
 msg_addfailed	Adding Failed	Nepavyko pridėti
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Visi nustatymai atstaty
 msg_latestfw	Latest Fw. Installed	Įdiegta naujausia programinė įranga
 msg_linkerror	WiFi Connection Error	Wi-Fi ryšio klaida
 msg_lowarn	Line Out sets max volume, continue?	Line Out nustatys didžiausią garsumą. Tęsti?
-msg_lowarn	Line Out sets max volume,continue?	Line Out nustatys didžiausią garsumą. Tęsti?
 msg_lowpower	Low Battery	Senka baterija
 msg_namenull	The name can't be empty	Pavadinimas negali būti tuščias
 msg_netnameerr	Network Must Be Named	Nurodykite tinklo pavadinimą
 msg_no	Cancel	Atšaukti
 msg_no_storage	Storage is full. Some songs couldn't be added.	Atmintis pilna. Kai kurių dainų nepavyko pridėti.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Be ausinių grojimas išjungtas. Prijunkite ausines.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Atmintis pilna. Kai kurių dainų nepavyko pridėti.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Be ausinių grojimas išjungtas. Prijunkite ausines.
 msg_nosongs	No songs in this folder	Šiame aplanke nėra dainų
 msg_notalbuminfo	This file has no Album data	Šiame faile nėra albumo duomenų
 msg_notfile	File Not Found	Failas nerastas
@@ -262,7 +258,6 @@ playset_gain	Gain	Stiprinimas
 playset_gapless	Gapless	Be pauzių
 playset_maxvol	Max Volume	Didžiausias garsumas
 playset_memplay	Memory Playback	Prisiminti grojimą
-playset_noplay	Require Output (Beta)	Reikalauti išvesties (beta)
 playset_noplay	Require Output	Reikalauti išvesties
 playset_playmode	Play Mode	Grojimo režimas
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Atšaukti
 %s isn't running	%s isn't running	%s neveikia
 %s didn't answer	%s didn't answer	%s neatsako
 Too long	Too long	Per ilgas
+Search is too long	Search is too long	Paieška per ilga
 %s stopped	%s stopped	%s sustabdyta
 %s isn't on the card	%s isn't on the card	%s nėra kortelėje
 Apps	Apps	Programos
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Nepavyko importuoti: %s
 Playlists updated	Playlists updated	Grojaraščiai atnaujinti
 No memory card	No memory card	Nėra atminties kortelės
-Games	Games	Žaidimai
-No games	No games	Žaidimų nėra
-%d update	%d update	%d naujinimas
-%d updates	%d updates	Naujinimų: %d
 INSTALL	INSTALL	ĮDIEGTI
 UPDATE	UPDATE	ATNAUJINTI
 INSTALLED	INSTALLED	ĮDIEGTA
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	sau
-Feb	Feb	vas
-Mar	Mar	kov
-Apr	Apr	bal
-May	May	geg
-Jun	Jun	bir
-Jul	Jul	lie
-Aug	Aug	rgp
-Sep	Sep	rgs
-Oct	Oct	spa
-Nov	Nov	lap
-Dec	Dec	gru
 The card is in use over USB	The card is in use over USB	Kortele naudojamasi per USB
 Storage unavailable	Storage unavailable	Saugykla nepasiekiama
 The card is full	The card is full	Kortelė pilna
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Kortelės temos failo naudoti negalima
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kortelės tema išsaugota. Paleiskite iš naujo, kad pritaikytumėte
 Could not save card theme	Could not save card theme	Nepavyko išsaugoti kortelės temos
+Chapter %d	Chapter %d	Skyrius %d
+Chapters	Chapters	Skyriai
+Could not read chapters	Could not read chapters	Nepavyko nuskaityti skyrių
+No embedded chapters	No embedded chapters	Įterptų skyrių nėra
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Per ilga, kad Q2 nuskaitytų skyrius
+Loading chapters…	Loading chapters…	Įkeliami skyriai…
 Done	Done	Baigta
 space	space	tarpas
 New Playlist	New Playlist	Naujas grojaraštis
@@ -481,6 +467,18 @@ Connected	Connected	Prijungta
 Eject before disconnecting	Eject before disconnecting	Prieš atjungdami, išimkite
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	sau
+Feb	Feb	vas
+Mar	Mar	kov
+Apr	Apr	bal
+May	May	geg
+Jun	Jun	bir
+Jul	Jul	lie
+Aug	Aug	rgp
+Sep	Sep	rgs
+Oct	Oct	spa
+Nov	Nov	lap
+Dec	Dec	gru
 Save	Save	Išsaugoti
 Sort: Album	Sort: Album	Rikiuoti: albumas
 Sort: Artist	Sort: Artist	Rikiuoti: atlikėjas
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Rikiuoti: metai
 %u song	%u song	%u daina
 %u songs	%u songs	Dainų: %u
 Also Appears On…	Also Appears On…	Taip pat dalyvauja…
+Favourites	Favourites	Mėgstamiausi
 All albums	All albums	Visi albumai
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Ruošiami viršeliai… %d/%d
 Update Library first	Update Library first	Pirmiausia atnaujinkite biblioteką
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Dainų tęsimas: išjungta
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: auto
 Night Shift: Off	Night Shift: Off	Night Shift: išjungta
-Mono Audio	Mono Audio	Mono garsas
 Swap L/R	Swap L/R	Sukeisti K/D
+Mono Audio	Mono Audio	Mono garsas
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade reikia režimo „Be pauzių“
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Ratuko jautrumas
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Diskas %d
 Measuring song lengths…	Measuring song lengths…	Matuojamas dainų ilgis…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Pasjansas
-Snake	Snake	Gyvatėlė
-Paused	Paused	Pristabdyta
-Continue	Continue	Tęsti
-Welcome to Q2 Pod	Welcome to Q2 Pod	Sveiki atvykę į Q2 Pod
-Get Started	Get Started	Pradėti
-Skip	Skip	Praleisti
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Norint atsisiųsti daugiau kalbų, reikia Wi-Fi
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pasirinkite Wi-Fi, prisijunkite ir spauskite „Atgal“
-Tips	Tips	Patarimai
-Quit	Quit	Išeiti
-New best!	New best!	Naujas rekordas!
-Game over	Game over	Žaidimas baigtas
-Centre: play again	Centre: play again	Centras: žaisti dar kartą
-Play/Pause: resume	Play/Pause: resume	Groti/Pauzė: tęsti
-New game?	New game?	Naujas žaidimas?
-Centre: yes   Return: no	Centre: yes   Return: no	Centras: taip   Atgal: ne
-Solved!	Solved!	Išspręsta!
-Play/Pause: new game	Play/Pause: new game	Groti/Pauzė: naujas žaidimas
-Score	Score	Rezultatas
-Best	Best	Rekordas
-Level	Level	Lygis
-Centre	Centre	Centras
-You win!	You win!	Jūs laimėjote!
+Games	Games	Žaidimai
+No games	No games	Žaidimų nėra
 Shuffle	Shuffle	Maišyti
 Era	Era	Dešimtmečiai
 Ratings	Ratings	Įvertinimai
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Ilgos dainos
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Išsiųsti scrobblus
 Tidal Downloads	Tidal Downloads	Tidal atsisiuntimai
-Internet Radio	Internet Radio	Interneto radijas
 Configuration	Configuration	Konfigūracija
-Restart to apply?	Restart to apply?	Paleisti iš naujo ir pritaikyti?
-Restart	Restart	Paleisti iš naujo
 Couldn't copy the language	Couldn't copy the language	Nepavyko nukopijuoti kalbos
 Could not save to this card	Could not save to this card	Nepavyko įrašyti į šią kortelę
 This code is no longer valid	This code is no longer valid	Šis kodas nebegalioja
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Albumų su data dar nėra
 No songs over 10 minutes	No songs over 10 minutes	Dainų, ilgesnių nei 10 minučių, nėra
 Measuring songs… %d/%d	Measuring songs… %d/%d	Matuojamos dainos… %d/%d
 Measuring songs…	Measuring songs…	Matuojamos dainos…
+No albums	No albums	Albumų nėra
+No artists	No artists	Atlikėjų nėra
+No composers	No composers	Kompozitorių nėra
+No genres	No genres	Žanrų nėra
+No %s folder on the card	No %s folder on the card	Kortelėje nėra aplanko %s
 Full scan	Full scan	Pilnas nuskaitymas
 Sunday	Sunday	sekmadienis
 Monday	Monday	pirmadienis
@@ -619,183 +597,9 @@ MD	MD	MD
 slide to unlock	slide to unlock	Atrakinkite
 Release to search	Release to search	Atleiskite, kad ieškotumėte
 Pull to search	Pull to search	Patraukite, kad ieškotumėte
-Shut Down	Shut Down	Išjungti
-Sleep Timer	Sleep Timer	Miego laikmatis
-Lock Screen	Lock Screen	Užrakinimo ekranas
-Accent	Accent	Akcento spalva
-Everything	Everything	Viskas
-Buttons only	Buttons only	Tik mygtukai
-Volume only	Volume only	Tik garsumas
-Wake: Single Press	Wake: Single Press	Pažadinimas: vienas paspaudimas
-Wake: Double Press	Wake: Double Press	Pažadinimas: dvigubas paspaudimas
-Artist View: Grid	Artist View: Grid	Atlikėjų rodinys: tinklelis
-Artist View: Cover Flow	Artist View: Cover Flow	Atlikėjų rodinys: Cover Flow
-Artist View: List	Artist View: List	Atlikėjų rodinys: sąrašas
-Year Order: Newest First	Year Order: Newest First	Metų tvarka: naujausi pirmi
-Year Order: Oldest First	Year Order: Oldest First	Metų tvarka: seniausi pirmi
-Artists: Artist	Artists: Artist	Atlikėjai: atlikėjas
-Artists: Album Artist	Artists: Album Artist	Atlikėjai: albumo atlikėjas
-Resume on Connect: Off	Resume on Connect: Off	Tęsti prisijungus: išjungta
-Resume on Connect: On	Resume on Connect: On	Tęsti prisijungus: įjungta
-Clock: Standard	Clock: Standard	Laikrodis: įprastas
-Clock: Large	Clock: Large	Laikrodis: didelis
-Artist Album Order: Year	Artist Album Order: Year	Atlikėjo albumų tvarka: metai
-Artist Album Order: A–Z	Artist Album Order: A–Z	Atlikėjo albumų tvarka: A–Ž
-Volume Guard: Off	Volume Guard: Off	Garsumo apsauga: išjungta
-Volume Guard: On	Volume Guard: On	Garsumo apsauga: įjungta
-Hold Return: Recent	Hold Return: Recent	Laikyti „Atgal“: neseniai grotos
-Hold Return: Home	Hold Return: Home	Laikyti „Atgal“: pradžia
-Standby Limit: Off	Standby Limit: Off	Budėjimo riba: išjungta
-Standby Limit: %u h	Standby Limit: %u h	Budėjimo riba: %u val.
-Refresh Cover Flow	Refresh Cover Flow	Atnaujinti Cover Flow
-Playlist View: List	Playlist View: List	Grojaraščių rodinys: sąrašas
-Playlist View: Cover Flow	Playlist View: Cover Flow	Grojaraščių rodinys: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Naujinimų pranešimai: išjungta
-Update Notifications: On	Update Notifications: On	Naujinimų pranešimai: įjungta
-Album View: List	Album View: List	Albumų rodinys: sąrašas
-Album View: Grid	Album View: Grid	Albumų rodinys: tinklelis
-Charge Limit (%u%%)	Charge Limit (%u%%)	Įkrovos riba (%u%%)
-Resume on Connect	Resume on Connect	Tęsti prisijungus
-Volume Guard	Volume Guard	Garsumo apsauga
-Control Device Volume	Control Device Volume	Valdyti įrenginio garsumą
-Key Tone	Key Tone	Mygtukų garsas
-In-Vehicle Mode	In-Vehicle Mode	Automobilio režimas
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Didelis viršelis
-Folder Album Cover	Folder Album Cover	Aplanko viršelis
-Fast Navigation	Fast Navigation	Greitoji naršyba
-Scan Song Durations	Scan Song Durations	Matuoti dainų trukmę
-Position Bar	Position Bar	Pozicijos juosta
-Hide Streaming	Hide Streaming	Slėpti srautinį perdavimą
-Hide Folder	Hide Folder	Slėpti aplankus
-Hide Apps	Hide Apps	Slėpti programas
-Hide Games	Hide Games	Slėpti žaidimus
-Hide App Store	Hide App Store	Slėpti App Store
-Hide Hi-Res	Hide Hi-Res	Slėpti Hi-Res
-Receive Audio	Receive Audio	Priimti garsą
-Log Failed Artwork	Log Failed Artwork	Registruoti viršelių klaidas
-Hide Duplicate Albums	Hide Duplicate Albums	Slėpti pasikartojančius albumus
-Hide Duplicate Songs	Hide Duplicate Songs	Slėpti pasikartojančias dainas
-Show Sample Rate	Show Sample Rate	Diskretizavimo dažnis
-Crossfeed: Off	Crossfeed: Off	Crossfeed: išjungta
-Crossfeed: Low	Crossfeed: Low	Crossfeed: mažas
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: vidutinis
-Crossfeed: High	Crossfeed: High	Crossfeed: didelis
-Split Artists	Split Artists	Skaidyti atlikėjus
-Split Genres	Split Genres	Skaidyti žanrus
-Album Skip	Album Skip	Albumų praleidimas
-Disc Headings	Disc Headings	Diskų antraštės
-24-Hour	24-Hour	24 val.
-Auto Reconnect	Auto Reconnect	Automatiškai jungtis iš naujo
-Layout: Default	Layout: Default	Išdėstymas: numatytasis
-Layout: At a Glance	Layout: At a Glance	Išdėstymas: apžvalga
-Background: Cover Colour	Background: Cover Colour	Fonas: viršelio spalva
-Background: Plain	Background: Plain	Fonas: paprastas
-Background: Blurred Cover	Background: Blurred Cover	Fonas: neryškus
-Slider: Flat	Slider: Flat	Slankiklis: plokščias
-Slider: Classic	Slider: Classic	Slankiklis: klasikinis
-Slider: Off	Slider: Off	Slankiklis: išjungtas
-Classic Slider	Classic Slider	Klasikinis slankiklis
-Shine	Shine	Blizgesys
-Return Unlocks	Return Unlocks	„Atgal“ atrakina
-Wheel Unlocks	Wheel Unlocks	Ratukas atrakina
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow viršelius sukurs iš naujo kitą kartą
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Išjunkite ir vėl įjunkite Bluetooth, kad pritaikytumėte
-Folder Root: %s	Folder Root: %s	Aplankų šaknis: %s
-Folder Root: Card	Folder Root: Card	Aplankų šaknis: kortelė
-Library & Folders	Library & Folders	Biblioteka ir aplankai
-Press Centre to Change Mode	Press Centre to Change Mode	Spauskite Centrą, kad pakeistumėte režimą
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Spauskite Centrą, kad įjungtumėte ar išjungtumėte
-Press Centre When Finished	Press Centre When Finished	Baigę spauskite Centrą
+Delete	Delete	Ištrinti
 OK to Disconnect	OK to Disconnect	Galima atjungti
-Now Playing	Now Playing	Groja dabar
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	Ekvalaizeris
-Update Library	Update Library	Atnaujinti biblioteką
-Balance	Balance	Balansas
-Home: Split	Home: Split	Pradžia: padalinta
-Home: Full	Home: Full	Pradžia: pilna
-Home: Carousel	Home: Carousel	Pradžia: karuselė
-Battery: Icon	Battery: Icon	Baterija: piktograma
-Battery: Percent	Battery: Percent	Baterija: procentai
-Battery: Icon + Percent	Battery: Icon + Percent	Baterija: piktograma + procentai
-Battery: Percent Inside	Battery: Percent Inside	Baterija: procentai viduje
-Light Mode: Off	Light Mode: Off	Šviesus režimas: išjungta
-Light Mode: On	Light Mode: On	Šviesus režimas: įjungta
-Light Mode: Auto	Light Mode: Auto	Šviesus režimas: auto
-Accent: Card Theme	Accent: Card Theme	Akcentas: kortelės tema
-Battery: Card Theme	Battery: Card Theme	Baterija: kortelės tema
-Light Mode: Card Theme	Light Mode: Card Theme	Šviesus režimas: kortelės tema
-Accent: %s	Accent: %s	Akcentas: %s
-Theme: %s	Theme: %s	Tema: %s
-Shortcut: None	Shortcut: None	Nuoroda: nėra
-Shortcut: %s	Shortcut: %s	Nuoroda: %s
-Rounded Corners	Rounded Corners	Suapvalinti kampai
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	„Groja dabar“ centre
-Click With Headphones	Click With Headphones	Spragtelėjimas su ausinėmis
-Single Press Scrub	Single Press Scrub	Prasukimas vienu paspaudimu
-Time in Title	Time in Title	Laikas antraštėje
-Set by the card theme	Set by the card theme	Nustatyta pagal kortelės temą
-Location	Location	Vieta
-Unknown	Unknown	Nežinoma
-Appearance	Appearance	Išvaizda
-Controls	Controls	Valdymas
-Theme	Theme	Tema
-Hide	Hide	Slėpti
-Shortcut	Shortcut	Nuoroda
-Startup Screen	Startup Screen	Paleidimo ekranas
-Boot to: %s	Boot to: %s	Paleisti: %s
-Boot to: Rockbox	Boot to: Rockbox	Paleisti: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Paleisti: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox nėra kortelėje
-Could not save boot choice	Could not save boot choice	Nepavyko išsaugoti pasirinkimo
-No albums	No albums	Albumų nėra
-No artists	No artists	Atlikėjų nėra
-No composers	No composers	Kompozitorių nėra
-No genres	No genres	Žanrų nėra
-Chapter %d	Chapter %d	Skyrius %d
-Chapters	Chapters	Skyriai
-Could not read chapters	Could not read chapters	Nepavyko nuskaityti skyrių
-No embedded chapters	No embedded chapters	Įterptų skyrių nėra
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Per ilga, kad Q2 nuskaitytų skyrius
-Loading chapters…	Loading chapters…	Įkeliami skyriai…
-Spotify Cache: %s	Spotify Cache: %s	Spotify talpykla: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal talpykla: %s
-Erasing…	Erasing…	Trinama…
-Press again to erase login and cache	Press again to erase login and cache	Spauskite dar kartą, kad ištrintumėte prisijungimą ir talpyklą
-Erase Spotify Data	Erase Spotify Data	Ištrinti Spotify duomenis
-Could not save setting	Could not save setting	Nepavyko išsaugoti nustatymo
-Streaming stopped	Streaming stopped	Srautinis perdavimas sustabdytas
-Wait for the one in progress	Wait for the one in progress	Palaukite, kol baigsis vykdoma operacija
-Stop Streaming Services	Stop Streaming Services	Sustabdyti srautinio perdavimo paslaugas
-No %s folder on the card	No %s folder on the card	Kortelėje nėra aplanko %s
-CFW. Version	CFW. Version	CFW versija
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Tabletės formos juostos ir suapvalintos plytelės
-Full-width bars in the accent colour	Full-width bars in the accent colour	Viso pločio juostos akcento spalva
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod stilius: blizgi juosta, mažesnės eilutės
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – plokšti spartieji nustatymai ir langai
-Hold Play/Pause	Hold Play/Pause	Palaikykite „Groti/Pauzė“
-Options for a song, album or playlist.	Options for a song, album or playlist.	Dainos, albumo ar grojaraščio parinktys.
-Hold Return	Hold Return	Palaikykite „Atgal“
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Atveria „Groja dabar“. Palaikykite dar kartą, kad grįžtumėte.
-Hold the heart	Hold the heart	Palaikykite širdelę
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Ekrane „Groja dabar“: įvertinkite dainą nuo 0 iki 5 širdžių.
-Pull the Library list down	Pull the Library list down	Patraukite biblioteką žemyn
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Paieška. Classic temose pasirinkite „Paieška“.
-Swipe down from the top	Swipe down from the top	Perbraukite žemyn nuo viršaus
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Spartieji nustatymai. Ten palaikykite „Groti/Pauzė“: garsumas.
-Push Centre two times	Push Centre two times	Spauskite Centrą du kartus
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Išjungia ekraną. Ekrane „Groja dabar“ paspauskite kartą.
-Controls → Volume Guard	Controls → Volume Guard	Valdymas → Garsumo apsauga
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Įjunkite: lengvas prisilietimas kišenėje nekeičia garsumo.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Bakstelėkite užraktą sparčiuosiuose nustatymuose
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Išjungus ekraną: užrakinkite mygtukus, garsumą ar abu.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Valdymas → Pažadinimas: dvigubas paspaudimas
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Netyčia kliudžius kišenėje, ekranas neįsijungia.
-Hold Next or Previous	Hold Next or Previous	Palaikykite „Kitas“ ar „Ankstesnis“
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Išjungus ekraną: prasukite pirmyn ar atgal.
-More Languages…	More Languages…	Daugiau kalbų…
+Shut Down	Shut Down	Išjungti
 Automatic Uploads	Automatic Uploads	Automatinis siuntimas
 Update to %s	Update to %s	Atnaujinti iki %s
 Latest firmware installed	Latest firmware installed	Įdiegta naujausia programinė įranga
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Prisijunkite
 Checked just now	Checked just now	Patikrinta ką tik
 Checked %u min ago	Checked %u min ago	Patikrinta prieš %u min.
 Checked %u h ago	Checked %u h ago	Patikrinta prieš %u val.
+%d update	%d update	%d naujinimas
+%d updates	%d updates	Naujinimų: %d
 Waiting…	Waiting…	Laukiama…
 Press again to remove	Press again to remove	Spauskite dar kartą, kad pašalintumėte
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Paleidžiama įjungus. Spauskite dar kartą, kad įdiegtumėte
 %d app can be updated	%d app can be updated	Galima atnaujinti %d programą
 %d apps can be updated	%d apps can be updated	Atnaujintinos programos: %d
 All apps are up to date	All apps are up to date	Visos programos atnaujintos
 The download is not a usable app	The download is not a usable app	Atsisiųstas failas nėra tinkama programa
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox paruoštas. Rasite jį pradžioje
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox temos paruoštos Rockbox temos nustatymuose
+Appearance	Appearance	Išvaizda
 %s is ready in %s	%s is ready in %s	%s paruošta: %s
 %s is ready	%s is ready	%s paruošta
 %s removed	%s removed	%s pašalinta
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify prisijungimas ir talpykla ištrinti
 Also installing %s, which %s needs	Also installing %s, which %s needs	Taip pat diegiama programa %s, reikalinga programai %s
 Stopped checking for updates	Stopped checking for updates	Naujinimų tikrinimas sustabdytas
+Wait for the one in progress	Wait for the one in progress	Palaukite, kol baigsis vykdoma operacija
 Install Rockbox first	Install Rockbox first	Pirmiausia įdiekite Rockbox
 Themes	Themes	Temos
 Check for Updates	Check for Updates	Tikrinti naujinimus
 Update All	Update All	Naujinti viską
+Location	Location	Vieta
+Unknown	Unknown	Nežinoma
 %d of %d	%d of %d	%d iš %d
+Now Playing	Now Playing	Groja dabar
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albumo žodžiai
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB nustojo atsakyti
 Cancelled	Cancelled	Atšaukta
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Nėra ko taikyti
 Reset to defaults	Reset to defaults	Atstatyti numatytuosius
 Enabled	Enabled	Aktyvus
 EQ per Output	EQ per Output	EQ pagal išvestį
+Centre	Centre	Centras
+Balance	Balance	Balansas
 Preamp	Preamp	Preamp
 Presets	Presets	Išankstiniai nustatymai
 Band	Band	Juosta
@@ -963,11 +775,6 @@ Low	Low	Žemieji
 Mid	Mid	Vidurys
 High	High	Aukštieji
 Simple	Simple	Paprastas
-No photos	No photos	Nuotraukų nėra
-All Photos	All Photos	Visos nuotraukos
-Photos	Photos	Nuotraukos
-Can't open this photo	Can't open this photo	Nepavyksta atidaryti nuotraukos
-%d of %d  %s	%d of %d  %s	%d iš %d  %s
 Could not save folder speed	Could not save folder speed	Nepavyko išsaugoti aplanko greičio
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Per ilga groti Q2: padalykite į dalis
 Press again to restart	Press again to restart	Spauskite dar kartą, kad paleistumėte
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Pašalinti iš grojaraščio
 Search: %s	Search: %s	Paieška: %s
 No songs match	No songs match	Tinkamų dainų nėra
 Search for more songs	Search for more songs	Ieškoti daugiau dainų
+Too many songs to add	Too many songs to add	Per daug dainų pridėti
+Saved as %s	Saved as %s	Išsaugota kaip %s
 Delete Playlist?	Delete Playlist?	Ištrinti grojaraštį?
-Delete	Delete	Ištrinti
 Playlist deleted	Playlist deleted	Grojaraštis ištrintas
 Could not delete playlist	Could not delete playlist	Nepavyko ištrinti grojaraščio
 Delete Playlist	Delete Playlist	Ištrinti grojaraštį
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Pasirinkti grojaraščius…
 Import Playlists	Import Playlists	Importuoti grojaraščius
 Export	Export	Eksportuoti
 No other group	No other group	Kitos grupės nėra
-Too many songs to add	Too many songs to add	Per daug dainų pridėti
-Saved as %s	Saved as %s	Išsaugota kaip %s
+No songs yet	No songs yet	Dainų dar nėra
 Folder not found	Folder not found	Aplankas nerastas
 All Songs	All Songs	Visos dainos
 Songs in Album	Songs in Album	Albumo dainos
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Kitas aplankas
 Previous Folder	Previous Folder	Ankstesnis aplankas
 Wheel: Volume	Wheel: Volume	Ratukas: garsumas
 Wheel: Brightness	Wheel: Brightness	Ratukas: ryškumas
-Could not save Favourites	Could not save Favourites	Nepavyko išsaugoti mėgstamiausių
-Added to Favourites	Added to Favourites	Pridėta prie mėgstamiausių
-Removed from Favourites	Removed from Favourites	Pašalinta iš mėgstamiausių
-Stopped	Stopped	Sustabdyta
-Can't play: %s	Can't play: %s	Nepavyksta groti: %s
-Can't play this station	Can't play this station	Šios stoties groti nepavyksta
-Connecting…	Connecting…	Jungiamasi…
-Search is too long	Search is too long	Paieška per ilga
-Search stations	Search stations	Ieškoti stočių
-Favourites	Favourites	Mėgstamiausi
-Featured	Featured	Rekomenduojamos
-Top Stations	Top Stations	Populiariausios stotys
-By Country	By Country	Pagal šalį
-By Genre	By Genre	Pagal žanrą
-Countries	Countries	Šalys
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Jungiamasi prie Wi-Fi…
-Directory unavailable	Directory unavailable	Katalogas nepasiekiamas
-No Wi-Fi	No Wi-Fi	Nėra Wi-Fi
-No stations	No stations	Stočių nėra
-No favourites	No favourites	Mėgstamiausių nėra
 Rating not saved	Rating not saved	Įvertinimas neišsaugotas
 Ratings are full	Ratings are full	Įvertinimų sąrašas pilnas
 Favourite not sent to the app	Favourite not sent to the app	Mėgstamiausias nebuvo išsiųstas programai
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Geriausiai įvertinti
 Loved	Loved	Pamėgti
 All Rated	All Rated	Visi įvertinti
 Disliked	Disliked	Nepatikę
-No songs yet	No songs yet	Dainų dar nėra
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Norėdami įvertinti, palaikykite širdelę ekrane „Groja dabar“
 No rated albums yet	No rated albums yet	Įvertintų albumų dar nėra
 No rated artists yet	No rated artists yet	Įvertintų atlikėjų dar nėra
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Nepavyko pakeisti .s
 Uploading scrobbles	Uploading scrobbles	Siunčiami scrobblai
 Already uploading	Already uploading	Jau siunčiama
 Upload failed	Upload failed	Nepavyko išsiųsti
+Press Centre to Change Mode	Press Centre to Change Mode	Spauskite Centrą, kad pakeistumėte režimą
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Spauskite Centrą, kad įjungtumėte ar išjungtumėte
+Press Centre When Finished	Press Centre When Finished	Baigę spauskite Centrą
+Sleep Timer	Sleep Timer	Miego laikmatis
+Lock Screen	Lock Screen	Užrakinimo ekranas
+Accent	Accent	Akcento spalva
+Everything	Everything	Viskas
+Buttons only	Buttons only	Tik mygtukai
+Volume only	Volume only	Tik garsumas
+Charge Limit (%u%%)	Charge Limit (%u%%)	Įkrovos riba (%u%%)
+Wake: Single Press	Wake: Single Press	Pažadinimas: vienas paspaudimas
+Wake: Double Press	Wake: Double Press	Pažadinimas: dvigubas paspaudimas
+Artist View: Grid	Artist View: Grid	Atlikėjų rodinys: tinklelis
+Artist View: Cover Flow	Artist View: Cover Flow	Atlikėjų rodinys: Cover Flow
+Artist View: List	Artist View: List	Atlikėjų rodinys: sąrašas
+Year Order: Newest First	Year Order: Newest First	Metų tvarka: naujausi pirmi
+Year Order: Oldest First	Year Order: Oldest First	Metų tvarka: seniausi pirmi
+Artists: Artist	Artists: Artist	Atlikėjai: atlikėjas
+Artists: Album Artist	Artists: Album Artist	Atlikėjai: albumo atlikėjas
+Resume on Connect	Resume on Connect	Tęsti prisijungus
+Clock: Standard	Clock: Standard	Laikrodis: įprastas
+Clock: Large	Clock: Large	Laikrodis: didelis
+Artist Album Order: Year	Artist Album Order: Year	Atlikėjo albumų tvarka: metai
+Artist Album Order: A–Z	Artist Album Order: A–Z	Atlikėjo albumų tvarka: A–Ž
+Volume Guard	Volume Guard	Garsumo apsauga
+Hold Return: Recent	Hold Return: Recent	Laikyti „Atgal“: neseniai grotos
+Hold Return: Home	Hold Return: Home	Laikyti „Atgal“: pradžia
+Standby Limit: Off	Standby Limit: Off	Budėjimo riba: išjungta
+Standby Limit: %u h	Standby Limit: %u h	Budėjimo riba: %u val.
+Control Device Volume	Control Device Volume	Valdyti įrenginio garsumą
+Refresh Cover Flow	Refresh Cover Flow	Atnaujinti Cover Flow
+Key Tone	Key Tone	Mygtukų garsas
+In-Vehicle Mode	In-Vehicle Mode	Automobilio režimas
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Didelis viršelis
+Folder Album Cover	Folder Album Cover	Aplanko viršelis
+Fast Navigation	Fast Navigation	Greitoji naršyba
+Playlist View: List	Playlist View: List	Grojaraščių rodinys: sąrašas
+Playlist View: Cover Flow	Playlist View: Cover Flow	Grojaraščių rodinys: Cover Flow
+Scan Song Durations	Scan Song Durations	Matuoti dainų trukmę
+Position Bar	Position Bar	Pozicijos juosta
+Hide Streaming	Hide Streaming	Slėpti srautinį perdavimą
+Hide Folder	Hide Folder	Slėpti aplankus
+Update Notifications: Off	Update Notifications: Off	Naujinimų pranešimai: išjungta
+Update Notifications: On	Update Notifications: On	Naujinimų pranešimai: įjungta
+Album View: List	Album View: List	Albumų rodinys: sąrašas
+Album View: Grid	Album View: Grid	Albumų rodinys: tinklelis
+Hide Apps	Hide Apps	Slėpti programas
+Hide Games	Hide Games	Slėpti žaidimus
+Hide App Store	Hide App Store	Slėpti App Store
+Hide Hi-Res	Hide Hi-Res	Slėpti Hi-Res
+Receive Audio	Receive Audio	Priimti garsą
+Log Failed Artwork	Log Failed Artwork	Registruoti viršelių klaidas
+Hide Duplicate Albums	Hide Duplicate Albums	Slėpti pasikartojančius albumus
+Hide Duplicate Songs	Hide Duplicate Songs	Slėpti pasikartojančias dainas
+Layout: Default	Layout: Default	Išdėstymas: numatytasis
+Layout: At a Glance	Layout: At a Glance	Išdėstymas: apžvalga
+Background: Cover Colour	Background: Cover Colour	Fonas: viršelio spalva
+Background: Plain	Background: Plain	Fonas: paprastas
+Background: Blurred Cover	Background: Blurred Cover	Fonas: neryškus
+Slider: Flat	Slider: Flat	Slankiklis: plokščias
+Slider: Classic	Slider: Classic	Slankiklis: klasikinis
+Slider: Off	Slider: Off	Slankiklis: išjungtas
+Return Unlocks	Return Unlocks	„Atgal“ atrakina
+Wheel Unlocks	Wheel Unlocks	Ratukas atrakina
+Show Sample Rate	Show Sample Rate	Diskretizavimo dažnis
+Crossfeed: Off	Crossfeed: Off	Crossfeed: išjungta
+Crossfeed: Low	Crossfeed: Low	Crossfeed: mažas
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: vidutinis
+Crossfeed: High	Crossfeed: High	Crossfeed: didelis
+Split Artists	Split Artists	Skaidyti atlikėjus
+Split Genres	Split Genres	Skaidyti žanrus
+Album Skip	Album Skip	Albumų praleidimas
+Disc Headings	Disc Headings	Diskų antraštės
+24-Hour	24-Hour	24 val.
+Auto Reconnect	Auto Reconnect	Automatiškai jungtis iš naujo
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow viršelius sukurs iš naujo kitą kartą
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Išjunkite ir vėl įjunkite Bluetooth, kad pritaikytumėte
+Folder Root: %s	Folder Root: %s	Aplankų šaknis: %s
+Folder Root: Card	Folder Root: Card	Aplankų šaknis: kortelė
+Library & Folders	Library & Folders	Biblioteka ir aplankai
+Home: Split	Home: Split	Pradžia: padalinta
+Home: Full	Home: Full	Pradžia: pilna
+Home: Carousel	Home: Carousel	Pradžia: karuselė
+Battery: Icon	Battery: Icon	Baterija: piktograma
+Battery: Percent	Battery: Percent	Baterija: procentai
+Battery: Icon + Percent	Battery: Icon + Percent	Baterija: piktograma + procentai
+Battery: Percent Inside	Battery: Percent Inside	Baterija: procentai viduje
+Light Mode: Off	Light Mode: Off	Šviesus režimas: išjungta
+Light Mode: On	Light Mode: On	Šviesus režimas: įjungta
+Light Mode: Auto	Light Mode: Auto	Šviesus režimas: auto
+Accent: Card Theme	Accent: Card Theme	Akcentas: kortelės tema
+Battery: Card Theme	Battery: Card Theme	Baterija: kortelės tema
+Light Mode: Card Theme	Light Mode: Card Theme	Šviesus režimas: kortelės tema
+Accent: %s	Accent: %s	Akcentas: %s
+Theme: %s	Theme: %s	Tema: %s
+Shortcut: None	Shortcut: None	Nuoroda: nėra
+Shortcut: %s	Shortcut: %s	Nuoroda: %s
+Rounded Corners	Rounded Corners	Suapvalinti kampai
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	„Groja dabar“ centre
+Click With Headphones	Click With Headphones	Spragtelėjimas su ausinėmis
+Single Press Scrub	Single Press Scrub	Prasukimas vienu paspaudimu
+Time in Title	Time in Title	Laikas antraštėje
+Set by the card theme	Set by the card theme	Nustatyta pagal kortelės temą
+Restart to apply?	Restart to apply?	Paleisti iš naujo ir pritaikyti?
+Restart	Restart	Paleisti iš naujo
+Controls	Controls	Valdymas
+Theme	Theme	Tema
+Hide	Hide	Slėpti
+Shortcut	Shortcut	Nuoroda
+Startup Screen	Startup Screen	Paleidimo ekranas
+Boot to: %s	Boot to: %s	Paleisti: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Paleisti: Q2 Pod
+Could not save boot choice	Could not save boot choice	Nepavyko išsaugoti pasirinkimo
+Tips	Tips	Patarimai
+Spotify Cache: %s	Spotify Cache: %s	Spotify talpykla: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal talpykla: %s
+Erasing…	Erasing…	Trinama…
+Press again to erase login and cache	Press again to erase login and cache	Spauskite dar kartą, kad ištrintumėte prisijungimą ir talpyklą
+Erase Spotify Data	Erase Spotify Data	Ištrinti Spotify duomenis
+Could not save setting	Could not save setting	Nepavyko išsaugoti nustatymo
+Streaming stopped	Streaming stopped	Srautinis perdavimas sustabdytas
+Stop Streaming Services	Stop Streaming Services	Sustabdyti srautinio perdavimo paslaugas
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Dėkojame Shanling kompanijai, Shanling programinės įrangos komandai ir Frankie už Q2, programinę įrangą ir pagrindą, ant kurio pastatytas Q2 Pod.
+Code	Code	Programinis kodas
+Apps and games	Apps and games	Programos ir žaidimai
+Credits	Credits	Titrai
+CFW. Version	CFW. Version	CFW versija
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Tabletės formos juostos ir suapvalintos plytelės
+Full-width bars in the accent colour	Full-width bars in the accent colour	Viso pločio juostos akcento spalva
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod stilius: blizgi juosta, mažesnės eilutės
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic – plokšti spartieji nustatymai ir langai
+Hold Play/Pause	Hold Play/Pause	Palaikykite „Groti/Pauzė“
+Options for a song, album or playlist.	Options for a song, album or playlist.	Dainos, albumo ar grojaraščio parinktys.
+Hold Return	Hold Return	Palaikykite „Atgal“
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Atveria „Groja dabar“. Palaikykite dar kartą, kad grįžtumėte.
+Hold the heart	Hold the heart	Palaikykite širdelę
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Ekrane „Groja dabar“: įvertinkite dainą nuo 0 iki 5 širdžių.
+Pull the Library list down	Pull the Library list down	Patraukite biblioteką žemyn
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Paieška. Classic temose pasirinkite „Paieška“.
+Swipe down from the top	Swipe down from the top	Perbraukite žemyn nuo viršaus
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Spartieji nustatymai. Ten palaikykite „Groti/Pauzė“: garsumas.
+Push Centre two times	Push Centre two times	Spauskite Centrą du kartus
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Išjungia ekraną. Ekrane „Groja dabar“ paspauskite kartą.
+Controls → Volume Guard	Controls → Volume Guard	Valdymas → Garsumo apsauga
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Įjunkite: lengvas prisilietimas kišenėje nekeičia garsumo.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Bakstelėkite užraktą sparčiuosiuose nustatymuose
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Išjungus ekraną: užrakinkite mygtukus, garsumą ar abu.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Valdymas → Pažadinimas: dvigubas paspaudimas
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Netyčia kliudžius kišenėje, ekranas neįsijungia.
+Hold Next or Previous	Hold Next or Previous	Palaikykite „Kitas“ ar „Ankstesnis“
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Išjungus ekraną: prasukite pirmyn ar atgal.
+Connecting…	Connecting…	Jungiamasi…
+More Languages…	More Languages…	Daugiau kalbų…
+Continue	Continue	Tęsti
+Welcome to Q2 Pod	Welcome to Q2 Pod	Sveiki atvykę į Q2 Pod
+Get Started	Get Started	Pradėti
+Skip	Skip	Praleisti
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Norint atsisiųsti daugiau kalbų, reikia Wi-Fi
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pasirinkite Wi-Fi, prisijunkite ir spauskite „Atgal“
 Sleep Timer: %d min	Sleep Timer: %d min	Miego laikmatis: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Miego laikmatis: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Jungiamasi prie Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Pirmiausia prisijunkite prie Wi-Fi
+Nothing playing	Nothing playing	Nieko negroja
 Waiting for Spotify	Waiting for Spotify	Laukiama Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify nėra kortelėje
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Kaip pridėti, žr. Q2 Pod vadove
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Grįžkite ir bandykite dar kartą
 Starting playback	Starting playback	Pradedamas grojimas
 Update Spotify on the card	Update Spotify on the card	Atnaujinkite Spotify kortelėje
 See the Q2 Pod guide	See the Q2 Pod guide	Žr. Q2 Pod vadovą
-Nothing playing	Nothing playing	Nieko negroja
 Choose music in Spotify	Choose music in Spotify	Pasirinkite muziką Spotify
 Liked Songs	Liked Songs	Patikusios dainos
 Queue	Queue	Eilė
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Nepakanka vietos paleidimo animacijai
 Preparing startup animation	Preparing startup animation	Ruošiama paleidimo animacija
 Default	Default	Numatytasis
+Stopped	Stopped	Sustabdyta
+Can't play: %s	Can't play: %s	Nepavyksta groti: %s
+Can't play this station	Can't play this station	Šios stoties groti nepavyksta
+EQ	EQ	Ekvalaizeris
+Update Library	Update Library	Atnaujinti biblioteką
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Įkrovos riba netaikoma, kai Q2 išjungtas.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Įjungti automatinį išjungimą?
+Accept	Accept	Priimti
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Po budėjimo Q2 gali nebereaguoti.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Verčiau naudokite automatinį išjungimą. Įjungti budėjimą?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 val.
-Accept	Accept	Priimti
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Paleidimo logotipas turi būti 320x375 JPEG
 Could not save boot logo	Could not save boot logo	Nepavyko išsaugoti paleidimo logotipo
 Accent: Graphite	Accent: Graphite	Akcentas: grafitas
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Akcentas: slyva
 Accent: Ivory	Accent: Ivory	Akcentas: dramblio kaulas
 Accent: Green	Accent: Green	Akcentas: žalia
 Accent: Pink	Accent: Pink	Akcentas: rožinė
-Favorites	Favorites	Mėgstamiausi
 Rated Albums	Rated Albums	Įvertinti albumai
 Podcasts	Podcasts	Tinklalaidės
 Audiobooks	Audiobooks	Audioknygos
@@ -1206,8 +1158,6 @@ None	None	Nėra
 Rated Artists	Rated Artists	Įvertinti atlikėjai
 %s is not on the card	%s is not on the card	%s nėra kortelėje
 Card Theme	Card Theme	Kortelės tema
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox negali pasileisti iš kortelės
-Groovebox is not on the card	Groovebox is not on the card	Groovebox nėra kortelėje
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Pirmiausia paleiskite Tidal albumą ar grojaraštį
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Atsisiunčiama %u iš %u. Spauskite, kad sustabdytumėte
 Download Playing Songs	Download Playing Songs	Atsisiųsti grojamas dainas
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Biblioteka pradžioje
 Row Preview	Row Preview	Eilutės peržiūra
 Row Art	Row Art	Eilučių viršeliai
 Classic Blue	Classic Blue	Klasikinė mėlyna
+msg_actionnotsupport	Non-local songs,not currently supported	Ne vietinės dainos kol kas nepalaikomos
+msg_lowarn	Line Out sets max volume,continue?	Line Out nustatys didžiausią garsumą. Tęsti?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Atmintis pilna. Kai kurių dainų nepavyko pridėti.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Be ausinių grojimas išjungtas. Prijunkite ausines.
+playset_noplay	Require Output (Beta)	Reikalauti išvesties (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Pasjansas
+Snake	Snake	Gyvatėlė
+Paused	Paused	Pristabdyta
+Quit	Quit	Išeiti
+New best!	New best!	Naujas rekordas!
+Game over	Game over	Žaidimas baigtas
+Centre: play again	Centre: play again	Centras: žaisti dar kartą
+Play/Pause: resume	Play/Pause: resume	Groti/Pauzė: tęsti
+New game?	New game?	Naujas žaidimas?
+Centre: yes   Return: no	Centre: yes   Return: no	Centras: taip   Atgal: ne
+Solved!	Solved!	Išspręsta!
+Play/Pause: new game	Play/Pause: new game	Groti/Pauzė: naujas žaidimas
+Score	Score	Rezultatas
+Best	Best	Rekordas
+Level	Level	Lygis
+You win!	You win!	Jūs laimėjote!
+Internet Radio	Internet Radio	Interneto radijas
+Resume on Connect: Off	Resume on Connect: Off	Tęsti prisijungus: išjungta
+Resume on Connect: On	Resume on Connect: On	Tęsti prisijungus: įjungta
+Volume Guard: Off	Volume Guard: Off	Garsumo apsauga: išjungta
+Volume Guard: On	Volume Guard: On	Garsumo apsauga: įjungta
+Classic Slider	Classic Slider	Klasikinis slankiklis
+Shine	Shine	Blizgesys
+Boot to: Rockbox	Boot to: Rockbox	Paleisti: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox nėra kortelėje
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Paleidžiama įjungus. Spauskite dar kartą, kad įdiegtumėte
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox paruoštas. Rasite jį pradžioje
+No photos	No photos	Nuotraukų nėra
+All Photos	All Photos	Visos nuotraukos
+Photos	Photos	Nuotraukos
+Can't open this photo	Can't open this photo	Nepavyksta atidaryti nuotraukos
+%d of %d  %s	%d of %d  %s	%d iš %d  %s
+Could not save Favourites	Could not save Favourites	Nepavyko išsaugoti mėgstamiausių
+Added to Favourites	Added to Favourites	Pridėta prie mėgstamiausių
+Removed from Favourites	Removed from Favourites	Pašalinta iš mėgstamiausių
+Search stations	Search stations	Ieškoti stočių
+Featured	Featured	Rekomenduojamos
+Top Stations	Top Stations	Populiariausios stotys
+By Country	By Country	Pagal šalį
+By Genre	By Genre	Pagal žanrą
+Countries	Countries	Šalys
+Directory unavailable	Directory unavailable	Katalogas nepasiekiamas
+No Wi-Fi	No Wi-Fi	Nėra Wi-Fi
+No stations	No stations	Stočių nėra
+No favourites	No favourites	Mėgstamiausių nėra
+Favorites	Favorites	Mėgstamiausi
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox negali pasileisti iš kortelės
+Groovebox is not on the card	Groovebox is not on the card	Groovebox nėra kortelėje

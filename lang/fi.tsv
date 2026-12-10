@@ -114,7 +114,6 @@ memplay_location	Location	Sijainti
 memplay_off	Off	Pois
 memplay_track	Track	Kappale
 msg_actionnotsupport	Non-local songs, not currently supported	Muut kuin paikalliset kappaleet eivät ole tuettuja
-msg_actionnotsupport	Non-local songs,not currently supported	Muut kuin paikalliset kappaleet eivät ole tuettuja
 msg_actionscan	Scan music?	Skannataanko musiikki?
 msg_add_task	Please enter the URL of the file you want to download	Anna ladattavan tiedoston URL-osoite
 msg_addfailed	Adding Failed	Lisäys epäonnistui
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Kaikki asetukset nollat
 msg_latestfw	Latest Fw. Installed	Uusin laiteohjelmisto asennettu
 msg_linkerror	WiFi Connection Error	Wi-Fi-yhteysvirhe
 msg_lowarn	Line Out sets max volume, continue?	Line Out asettaa äänenvoimakkuuden maksimiin. Jatketaanko?
-msg_lowarn	Line Out sets max volume,continue?	Line Out asettaa äänenvoimakkuuden maksimiin. Jatketaanko?
 msg_lowpower	Low Battery	Akku vähissä
 msg_namenull	The name can't be empty	Nimi ei voi olla tyhjä
 msg_netnameerr	Network Must Be Named	Verkolla on oltava nimi
 msg_no	Cancel	Peruuta
 msg_no_storage	Storage is full. Some songs couldn't be added.	Tallennustila täynnä. Kaikkia kappaleita ei voitu lisätä.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Toisto on estetty ilman kuulokkeita. Liitä kuulokkeet.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Tallennustila täynnä. Kaikkia kappaleita ei voitu lisätä.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Toisto on estetty ilman kuulokkeita. Liitä kuulokkeet.
 msg_nosongs	No songs in this folder	Tässä kansiossa ei ole kappaleita
 msg_notalbuminfo	This file has no Album data	Tiedostossa ei ole albumitietoja
 msg_notfile	File Not Found	Tiedostoa ei löydy
@@ -262,7 +258,6 @@ playset_gain	Gain	Vahvistus
 playset_gapless	Gapless	Saumaton toisto
 playset_maxvol	Max Volume	Enimmäisäänenvoimakkuus
 playset_memplay	Memory Playback	Toiston muisti
-playset_noplay	Require Output (Beta)	Vaadi lähtö (beta)
 playset_noplay	Require Output	Vaadi lähtö
 playset_playmode	Play Mode	Toistotila
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Peruuta
 %s isn't running	%s isn't running	%s ei ole käynnissä
 %s didn't answer	%s didn't answer	%s ei vastannut
 Too long	Too long	Liian pitkä
+Search is too long	Search is too long	Haku on liian pitkä
 %s stopped	%s stopped	%s pysähtyi
 %s isn't on the card	%s isn't on the card	%s ei ole kortilla
 Apps	Apps	Sovellukset
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	Tuonti epäonnistui: %s
 Playlists updated	Playlists updated	Soittolistat päivitetty
 No memory card	No memory card	Ei muistikorttia
-Games	Games	Pelit
-No games	No games	Ei pelejä
-%d update	%d update	%d päivitys
-%d updates	%d updates	%d päivitystä
 INSTALL	INSTALL	ASENNA
 UPDATE	UPDATE	PÄIVITÄ
 INSTALLED	INSTALLED	ASENNETTU
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	Tam
-Feb	Feb	Hel
-Mar	Mar	Maa
-Apr	Apr	Huh
-May	May	Tou
-Jun	Jun	Kes
-Jul	Jul	Hei
-Aug	Aug	Elo
-Sep	Sep	Syy
-Oct	Oct	Lok
-Nov	Nov	Mar
-Dec	Dec	Jou
 The card is in use over USB	The card is in use over USB	Korttia käytetään USB:n kautta
 Storage unavailable	Storage unavailable	Tallennustila ei käytettävissä
 The card is full	The card is full	Kortti on täynnä
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Kortin teematiedostoa ei voi käyttää
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kortin teema tallennettu. Ota käyttöön käynnistämällä uudelleen
 Could not save card theme	Could not save card theme	Kortin teeman tallennus epäonnistui
+Chapter %d	Chapter %d	Luku %d
+Chapters	Chapters	Luvut
+Could not read chapters	Could not read chapters	Lukujen lukeminen epäonnistui
+No embedded chapters	No embedded chapters	Ei sisäänrakennettuja lukuja
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Liian pitkä, lukuja ei voi lukea Q2:lla
+Loading chapters…	Loading chapters…	Ladataan lukuja…
 Done	Done	Valmis
 space	space	väli
 New Playlist	New Playlist	Uusi soittolista
@@ -481,6 +467,18 @@ Connected	Connected	Yhdistetty
 Eject before disconnecting	Eject before disconnecting	Poista laite ennen irrottamista
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	Tam
+Feb	Feb	Hel
+Mar	Mar	Maa
+Apr	Apr	Huh
+May	May	Tou
+Jun	Jun	Kes
+Jul	Jul	Hei
+Aug	Aug	Elo
+Sep	Sep	Syy
+Oct	Oct	Lok
+Nov	Nov	Mar
+Dec	Dec	Jou
 Save	Save	Tallenna
 Sort: Album	Sort: Album	Lajittelu: Albumi
 Sort: Artist	Sort: Artist	Lajittelu: Esittäjä
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Lajittelu: Vuosi
 %u song	%u song	%u kappale
 %u songs	%u songs	%u kappaletta
 Also Appears On…	Also Appears On…	Esiintyy myös…
+Favourites	Favourites	Suosikit
 All albums	All albums	Kaikki albumit
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Valmistellaan kansikuvia… %d/%d
 Update Library first	Update Library first	Päivitä kirjasto ensin
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Kappaleiden jatko: Pois
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Pois
-Mono Audio	Mono Audio	Mono-ääni
 Swap L/R	Swap L/R	Vaihda V/O
+Mono Audio	Mono Audio	Mono-ääni
 Crossfade needs Gapless	Crossfade needs Gapless	Ristiinhäivytys vaatii saumattoman toiston
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Kiekon herkkyys
 Crossfade	Crossfade	Ristiinhäivytys
 Disc %d	Disc %d	Levy %d
 Measuring song lengths…	Measuring song lengths…	Mitataan kappaleiden kestoa…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Pasianssi
-Snake	Snake	Snake
-Paused	Paused	Tauolla
-Continue	Continue	Jatka
-Welcome to Q2 Pod	Welcome to Q2 Pod	Tervetuloa Q2 Pod -soittimeen
-Get Started	Get Started	Aloita
-Skip	Skip	Ohita
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Lisäkielten lataus vaatii Wi-Fi-yhteyden
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Valitse Wi-Fi, yhdistä verkkoon ja paina sitten Paluu
-Tips	Tips	Vinkit
-Quit	Quit	Lopeta
-New best!	New best!	Uusi ennätys!
-Game over	Game over	Peli ohi
-Centre: play again	Centre: play again	Keski: pelaa uudelleen
-Play/Pause: resume	Play/Pause: resume	Toisto/Tauko: jatka
-New game?	New game?	Uusi peli?
-Centre: yes   Return: no	Centre: yes   Return: no	Keski: kyllä   Paluu: ei
-Solved!	Solved!	Ratkaistu!
-Play/Pause: new game	Play/Pause: new game	Toisto/Tauko: uusi peli
-Score	Score	Pisteet
-Best	Best	Ennätys
-Level	Level	Taso
-Centre	Centre	Keski
-You win!	You win!	Voitit!
+Games	Games	Pelit
+No games	No games	Ei pelejä
 Shuffle	Shuffle	Sekoitus
 Era	Era	Vuosikymmen
 Ratings	Ratings	Arvosanat
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Pitkät kappaleet
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Lähetä scrobblet
 Tidal Downloads	Tidal Downloads	Tidal-lataukset
-Internet Radio	Internet Radio	Internetradio
 Configuration	Configuration	Määritykset
-Restart to apply?	Restart to apply?	Käynnistetäänkö uudelleen?
-Restart	Restart	Käynnistä uudelleen
 Couldn't copy the language	Couldn't copy the language	Kielen kopiointi epäonnistui
 Could not save to this card	Could not save to this card	Tälle kortille ei voitu tallentaa
 This code is no longer valid	This code is no longer valid	Koodi ei ole enää voimassa
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Ei vielä vuosiluvullisia albumeita
 No songs over 10 minutes	No songs over 10 minutes	Ei yli 10 minuutin kappaleita
 Measuring songs… %d/%d	Measuring songs… %d/%d	Mitataan kappaleita… %d/%d
 Measuring songs…	Measuring songs…	Mitataan kappaleita…
+No albums	No albums	Ei albumeita
+No artists	No artists	Ei esittäjiä
+No composers	No composers	Ei säveltäjiä
+No genres	No genres	Ei tyylilajeja
+No %s folder on the card	No %s folder on the card	Ei %s-kansiota kortilla
 Full scan	Full scan	Täydellinen skannaus
 Sunday	Sunday	sunnuntai
 Monday	Monday	maanantai
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	liu'uta avataksesi
 Release to search	Release to search	Vapauta hakua varten
 Pull to search	Pull to search	Vedä hakeaksesi
-Shut Down	Shut Down	Sammuta
-Sleep Timer	Sleep Timer	Uniajastin
-Lock Screen	Lock Screen	Näytön lukitus
-Accent	Accent	Korostusväri
-Everything	Everything	Kaikki
-Buttons only	Buttons only	Vain painikkeet
-Volume only	Volume only	Vain äänenvoimakkuus
-Wake: Single Press	Wake: Single Press	Herätys: Yksi painallus
-Wake: Double Press	Wake: Double Press	Herätys: Kaksoispainallus
-Artist View: Grid	Artist View: Grid	Esittäjänäkymä: Ruudukko
-Artist View: Cover Flow	Artist View: Cover Flow	Esittäjänäkymä: Cover Flow
-Artist View: List	Artist View: List	Esittäjänäkymä: Luettelo
-Year Order: Newest First	Year Order: Newest First	Vuosijärjestys: Uusimmat ensin
-Year Order: Oldest First	Year Order: Oldest First	Vuosijärjestys: Vanhimmat ensin
-Artists: Artist	Artists: Artist	Esittäjät: Esittäjä
-Artists: Album Artist	Artists: Album Artist	Esittäjät: Albumin esittäjä
-Resume on Connect: Off	Resume on Connect: Off	Jatka yhdistettäessä: Pois
-Resume on Connect: On	Resume on Connect: On	Jatka yhdistettäessä: Päällä
-Clock: Standard	Clock: Standard	Kello: Normaali
-Clock: Large	Clock: Large	Kello: Suuri
-Artist Album Order: Year	Artist Album Order: Year	Esittäjän albumit: Vuosi
-Artist Album Order: A–Z	Artist Album Order: A–Z	Esittäjän albumit: A–Ö
-Volume Guard: Off	Volume Guard: Off	Äänenvoimakkuuden suoja: Pois
-Volume Guard: On	Volume Guard: On	Äänenvoimakkuuden suoja: Päällä
-Hold Return: Recent	Hold Return: Recent	Paluun pito: Äskettäin soitetut
-Hold Return: Home	Hold Return: Home	Paluun pito: Aloitus
-Standby Limit: Off	Standby Limit: Off	Valmiustilan raja: Pois
-Standby Limit: %u h	Standby Limit: %u h	Valmiustilan raja: %u h
-Refresh Cover Flow	Refresh Cover Flow	Päivitä Cover Flow
-Playlist View: List	Playlist View: List	Soittolistanäkymä: Luettelo
-Playlist View: Cover Flow	Playlist View: Cover Flow	Soittolistanäkymä: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Päivitysilmoitukset: Pois
-Update Notifications: On	Update Notifications: On	Päivitysilmoitukset: Päällä
-Album View: List	Album View: List	Albuminäkymä: Luettelo
-Album View: Grid	Album View: Grid	Albuminäkymä: Ruudukko
-Charge Limit (%u%%)	Charge Limit (%u%%)	Latausraja (%u%%)
-Resume on Connect	Resume on Connect	Jatka yhdistettäessä
-Volume Guard	Volume Guard	Äänenvoimakkuuden suoja
-Control Device Volume	Control Device Volume	Ohjaa laitteen äänenvoimakkuutta
-Key Tone	Key Tone	Painikeääni
-In-Vehicle Mode	In-Vehicle Mode	Autotila
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Suurennettu albumin kansi
-Folder Album Cover	Folder Album Cover	Kansion albumikansi
-Fast Navigation	Fast Navigation	Pikaselaus
-Scan Song Durations	Scan Song Durations	Skannaa kappaleiden kestot
-Position Bar	Position Bar	Sijaintipalkki
-Hide Streaming	Hide Streaming	Piilota suoratoisto
-Hide Folder	Hide Folder	Piilota kansio
-Hide Apps	Hide Apps	Piilota sovellukset
-Hide Games	Hide Games	Piilota pelit
-Hide App Store	Hide App Store	Piilota App Store
-Hide Hi-Res	Hide Hi-Res	Piilota Hi-Res
-Receive Audio	Receive Audio	Vastaanota ääntä
-Log Failed Artwork	Log Failed Artwork	Kirjaa kansikuvavirheet
-Hide Duplicate Albums	Hide Duplicate Albums	Piilota päällekkäiset albumit
-Hide Duplicate Songs	Hide Duplicate Songs	Piilota päällekkäiset kappaleet
-Show Sample Rate	Show Sample Rate	Näytteenottotaajuus
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Pois
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Pieni
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Keskitaso
-Crossfeed: High	Crossfeed: High	Crossfeed: Suuri
-Split Artists	Split Artists	Erottele esittäjät
-Split Genres	Split Genres	Erottele tyylilajit
-Album Skip	Album Skip	Albumin ohitus
-Disc Headings	Disc Headings	Levyotsikot
-24-Hour	24-Hour	24 tuntia
-Auto Reconnect	Auto Reconnect	Yhdistä automaattisesti
-Layout: Default	Layout: Default	Asettelu: Oletus
-Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
-Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
-Background: Plain	Background: Plain	Tausta: Tasainen
-Background: Blurred Cover	Background: Blurred Cover	Tausta: Sumea kansi
-Slider: Flat	Slider: Flat	Liukusäädin: Litteä
-Slider: Classic	Slider: Classic	Liukusäädin: Klassinen
-Slider: Off	Slider: Off	Liukusäädin: Pois
-Classic Slider	Classic Slider	Klassinen liukusäädin
-Shine	Shine	Kiilto
-Return Unlocks	Return Unlocks	Paluu avaa lukituksen
-Wheel Unlocks	Wheel Unlocks	Kiekko avaa lukituksen
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow rakentaa kansikuvat uudelleen ensi kerralla
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Ota käyttöön kytkemällä Bluetooth pois ja päälle
-Folder Root: %s	Folder Root: %s	Kansion juuri: %s
-Folder Root: Card	Folder Root: Card	Kansion juuri: Kortti
-Library & Folders	Library & Folders	Kirjasto ja kansiot
-Press Centre to Change Mode	Press Centre to Change Mode	Vaihda tilaa painamalla Keskipainiketta
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Kytke päälle tai pois painamalla Keskipainiketta
-Press Centre When Finished	Press Centre When Finished	Paina Keskipainiketta, kun olet valmis
+Delete	Delete	Poista
 OK to Disconnect	OK to Disconnect	Voi irrottaa
-Now Playing	Now Playing	Nyt soi
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	Taajuuskorjain
-Update Library	Update Library	Päivitä kirjasto
-Balance	Balance	Tasapaino
-Home: Split	Home: Split	Aloitus: Jaettu
-Home: Full	Home: Full	Aloitus: Koko näyttö
-Home: Carousel	Home: Carousel	Aloitus: Karuselli
-Battery: Icon	Battery: Icon	Akku: Kuvake
-Battery: Percent	Battery: Percent	Akku: Prosentti
-Battery: Icon + Percent	Battery: Icon + Percent	Akku: Kuvake + prosentti
-Battery: Percent Inside	Battery: Percent Inside	Akku: Prosentti kuvakkeessa
-Light Mode: Off	Light Mode: Off	Vaalea tila: Pois
-Light Mode: On	Light Mode: On	Vaalea tila: Päällä
-Light Mode: Auto	Light Mode: Auto	Vaalea tila: Auto
-Accent: Card Theme	Accent: Card Theme	Korostusväri: Kortin teema
-Battery: Card Theme	Battery: Card Theme	Akku: Kortin teema
-Light Mode: Card Theme	Light Mode: Card Theme	Vaalea tila: Kortin teema
-Accent: %s	Accent: %s	Korostusväri: %s
-Theme: %s	Theme: %s	Teema: %s
-Shortcut: None	Shortcut: None	Pikavalinta: Ei mitään
-Shortcut: %s	Shortcut: %s	Pikavalinta: %s
-Rounded Corners	Rounded Corners	Pyöristetyt kulmat
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Keskitetty Nyt soi
-Click With Headphones	Click With Headphones	Napsahdus kuulokkeilla
-Single Press Scrub	Single Press Scrub	Kelaus yhdellä painalluksella
-Time in Title	Time in Title	Kellonaika otsikossa
-Set by the card theme	Set by the card theme	Kortin teeman asettama
-Location	Location	Sijainti
-Unknown	Unknown	Tuntematon
-Appearance	Appearance	Ulkoasu
-Controls	Controls	Ohjaus
-Theme	Theme	Teema
-Hide	Hide	Piilota
-Shortcut	Shortcut	Pikavalinta
-Startup Screen	Startup Screen	Käynnistysnäyttö
-Boot to: %s	Boot to: %s	Käynnistys: %s
-Boot to: Rockbox	Boot to: Rockbox	Käynnistys: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Käynnistys: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox puuttuu kortilta
-Could not save boot choice	Could not save boot choice	Käynnistysvalinnan tallennus epäonnistui
-No albums	No albums	Ei albumeita
-No artists	No artists	Ei esittäjiä
-No composers	No composers	Ei säveltäjiä
-No genres	No genres	Ei tyylilajeja
-Chapter %d	Chapter %d	Luku %d
-Chapters	Chapters	Luvut
-Could not read chapters	Could not read chapters	Lukujen lukeminen epäonnistui
-No embedded chapters	No embedded chapters	Ei sisäänrakennettuja lukuja
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Liian pitkä, lukuja ei voi lukea Q2:lla
-Loading chapters…	Loading chapters…	Ladataan lukuja…
-Spotify Cache: %s	Spotify Cache: %s	Spotify-välimuisti: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal-välimuisti: %s
-Erasing…	Erasing…	Poistetaan…
-Press again to erase login and cache	Press again to erase login and cache	Paina uudelleen poistaaksesi kirjautumisen ja välimuistin
-Erase Spotify Data	Erase Spotify Data	Poista Spotify-tiedot
-Could not save setting	Could not save setting	Asetuksen tallennus epäonnistui
-Streaming stopped	Streaming stopped	Suoratoisto pysäytetty
-Wait for the one in progress	Wait for the one in progress	Odota käynnissä olevaa
-Stop Streaming Services	Stop Streaming Services	Pysäytä suoratoistopalvelut
-No %s folder on the card	No %s folder on the card	Ei %s-kansiota kortilla
-CFW. Version	CFW. Version	CFW-versio
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pillerinmuotoiset palkit ja pyöristetyt laatat
-Full-width bars in the accent colour	Full-width bars in the accent colour	Täysleveät palkit korostusvärillä
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-ulkoasu: kiiltävä palkki, pienemmät rivit
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic litteillä pikaasetuksilla ja kehotteilla
-Hold Play/Pause	Hold Play/Pause	Pidä Toisto/Tauko painettuna
-Options for a song, album or playlist.	Options for a song, album or playlist.	Kappaleen, albumin tai soittolistan valinnat.
-Hold Return	Hold Return	Pidä Paluu painettuna
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Avaa Nyt soi -näkymän. Palaa pitämällä taas.
-Hold the heart	Hold the heart	Pidä sydäntä painettuna
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Arvostele Nyt soi -näkymässä: 0–5 sydäntä.
-Pull the Library list down	Pull the Library list down	Vedä Kirjaston luetteloa alaspäin
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Haku. Valitse Classic-teemoissa Haku.
-Swipe down from the top	Swipe down from the top	Pyyhkäise ylhäältä alas
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Pika-asetukset. Siellä Toisto/Tauon pito: äänenvoimakkuus.
-Push Centre two times	Push Centre two times	Paina Keskipainiketta kahdesti
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Näyttö pois. Nyt soi -näkymässä paina kerran.
-Controls → Volume Guard	Controls → Volume Guard	Ohjaus → Äänenvoimakkuuden suoja
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Kytke päälle: hipaisu taskussa ei muuta äänenvoimakkuutta.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Napauta lukkoa pika-asetuksissa
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Näyttö sammutettuna: lukitse painikkeet, äänenvoimakkuus tai molemmat.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Ohjaus → Herätys: Kaksoispainallus
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Kolahdus taskussa ei sytytä näyttöä.
-Hold Next or Previous	Hold Next or Previous	Pidä Seuraava tai Edellinen painettuna
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Näyttö sammutettuna: kelaa eteen tai taakse.
-More Languages…	More Languages…	Lisää kieliä…
+Shut Down	Shut Down	Sammuta
 Automatic Uploads	Automatic Uploads	Automaattinen lähetys
 Update to %s	Update to %s	Päivitä versioon %s
 Latest firmware installed	Latest firmware installed	Uusin laiteohjelmisto asennettu
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Lataa luette
 Checked just now	Checked just now	Tarkistettu juuri nyt
 Checked %u min ago	Checked %u min ago	Tarkistettu %u min sitten
 Checked %u h ago	Checked %u h ago	Tarkistettu %u h sitten
+%d update	%d update	%d päivitys
+%d updates	%d updates	%d päivitystä
 Waiting…	Waiting…	Odotetaan…
 Press again to remove	Press again to remove	Poista painamalla uudelleen
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Alkaa virran kytkeytyessä. Asenna painamalla uudelleen
 %d app can be updated	%d app can be updated	%d sovellus voidaan päivittää
 %d apps can be updated	%d apps can be updated	%d sovellusta voidaan päivittää
 All apps are up to date	All apps are up to date	Kaikki sovellukset ovat ajan tasalla
 The download is not a usable app	The download is not a usable app	Lataus ei ole käyttökelpoinen sovellus
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox on valmis. Löydät sen aloitusnäytöstä
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox-teemat ovat valmiina Rockbox-teema-asetuksissa
+Appearance	Appearance	Ulkoasu
 %s is ready in %s	%s is ready in %s	%s on valmis kohdassa: %s
 %s is ready	%s is ready	%s on valmis
 %s removed	%s removed	Poistettu: %s
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify-kirjautuminen ja välimuisti poistettu
 Also installing %s, which %s needs	Also installing %s, which %s needs	Asennetaan myös %s, jota %s tarvitsee
 Stopped checking for updates	Stopped checking for updates	Päivitysten haku lopetettu
+Wait for the one in progress	Wait for the one in progress	Odota käynnissä olevaa
 Install Rockbox first	Install Rockbox first	Asenna Rockbox ensin
 Themes	Themes	Teemat
 Check for Updates	Check for Updates	Hae päivityksiä
 Update All	Update All	Päivitä kaikki
+Location	Location	Sijainti
+Unknown	Unknown	Tuntematon
 %d of %d	%d of %d	%d / %d
+Now Playing	Now Playing	Nyt soi
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albumin sanoitukset
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB lakkasi vastaamasta
 Cancelled	Cancelled	Peruttu
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Ei otettavaa käyttöön
 Reset to defaults	Reset to defaults	Palauta oletukset
 Enabled	Enabled	Käytössä
 EQ per Output	EQ per Output	Taajuuskorjain lähdöittäin
+Centre	Centre	Keski
+Balance	Balance	Tasapaino
 Preamp	Preamp	Preamp
 Presets	Presets	Esiasetukset
 Band	Band	Kaista
@@ -963,11 +775,6 @@ Low	Low	Basso
 Mid	Mid	Keskiäänet
 High	High	Diskantti
 Simple	Simple	Yksinkertainen
-No photos	No photos	Ei valokuvia
-All Photos	All Photos	Kaikki valokuvat
-Photos	Photos	Valokuvat
-Can't open this photo	Can't open this photo	Valokuvaa ei voi avata
-%d of %d  %s	%d of %d  %s	%d / %d  %s
 Could not save folder speed	Could not save folder speed	Kansion nopeuden tallennus epäonnistui
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Liian pitkä toistettavaksi Q2:lla: jaa osiin
 Press again to restart	Press again to restart	Käynnistä uudelleen painamalla vielä kerran
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Poista soittolistalta
 Search: %s	Search: %s	Haku: %s
 No songs match	No songs match	Ei vastaavia kappaleita
 Search for more songs	Search for more songs	Hae lisää kappaleita
+Too many songs to add	Too many songs to add	Liian monta kappaletta lisättäväksi
+Saved as %s	Saved as %s	Tallennettu nimellä %s
 Delete Playlist?	Delete Playlist?	Poistetaanko soittolista?
-Delete	Delete	Poista
 Playlist deleted	Playlist deleted	Soittolista poistettu
 Could not delete playlist	Could not delete playlist	Soittolistan poisto epäonnistui
 Delete Playlist	Delete Playlist	Poista soittolista
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Valitse soittolistoja…
 Import Playlists	Import Playlists	Tuo soittolistoja
 Export	Export	Vie
 No other group	No other group	Ei toista ryhmää
-Too many songs to add	Too many songs to add	Liian monta kappaletta lisättäväksi
-Saved as %s	Saved as %s	Tallennettu nimellä %s
+No songs yet	No songs yet	Ei vielä kappaleita
 Folder not found	Folder not found	Kansiota ei löydy
 All Songs	All Songs	Kaikki kappaleet
 Songs in Album	Songs in Album	Albumin kappaleet
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Seuraava kansio
 Previous Folder	Previous Folder	Edellinen kansio
 Wheel: Volume	Wheel: Volume	Kiekko: Äänenvoimakkuus
 Wheel: Brightness	Wheel: Brightness	Kiekko: Kirkkaus
-Could not save Favourites	Could not save Favourites	Suosikkien tallennus epäonnistui
-Added to Favourites	Added to Favourites	Lisätty suosikkeihin
-Removed from Favourites	Removed from Favourites	Poistettu suosikeista
-Stopped	Stopped	Pysäytetty
-Can't play: %s	Can't play: %s	Ei voi toistaa: %s
-Can't play this station	Can't play this station	Asemaa ei voi toistaa
-Connecting…	Connecting…	Yhdistetään…
-Search is too long	Search is too long	Haku on liian pitkä
-Search stations	Search stations	Hae asemia
-Favourites	Favourites	Suosikit
-Featured	Featured	Esittelyssä
-Top Stations	Top Stations	Suosituimmat asemat
-By Country	By Country	Maan mukaan
-By Genre	By Genre	Tyylilajin mukaan
-Countries	Countries	Maat
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Yhdistetään Wi-Fi-verkkoon…
-Directory unavailable	Directory unavailable	Hakemisto ei käytettävissä
-No Wi-Fi	No Wi-Fi	Ei Wi-Fi-yhteyttä
-No stations	No stations	Ei asemia
-No favourites	No favourites	Ei suosikkeja
 Rating not saved	Rating not saved	Arvosanaa ei tallennettu
 Ratings are full	Ratings are full	Arvosanatila täynnä
 Favourite not sent to the app	Favourite not sent to the app	Suosikkia ei lähetetty sovellukselle
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Parhaiten arvostellut
 Loved	Loved	Tykätyt
 All Rated	All Rated	Kaikki arvostellut
 Disliked	Disliked	Ei-tykätyt
-No songs yet	No songs yet	Ei vielä kappaleita
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Arvostele pitämällä sydäntä painettuna Nyt soi -näkymässä
 No rated albums yet	No rated albums yet	Ei vielä arvosteltuja albumeita
 No rated artists yet	No rated artists yet	Ei vielä arvosteltuja esittäjiä
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Tiedostoa .scrobble.
 Uploading scrobbles	Uploading scrobbles	Lähetetään scrobblet
 Already uploading	Already uploading	Lähetys on jo käynnissä
 Upload failed	Upload failed	Lähetys epäonnistui
+Press Centre to Change Mode	Press Centre to Change Mode	Vaihda tilaa painamalla Keskipainiketta
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Kytke päälle tai pois painamalla Keskipainiketta
+Press Centre When Finished	Press Centre When Finished	Paina Keskipainiketta, kun olet valmis
+Sleep Timer	Sleep Timer	Uniajastin
+Lock Screen	Lock Screen	Näytön lukitus
+Accent	Accent	Korostusväri
+Everything	Everything	Kaikki
+Buttons only	Buttons only	Vain painikkeet
+Volume only	Volume only	Vain äänenvoimakkuus
+Charge Limit (%u%%)	Charge Limit (%u%%)	Latausraja (%u%%)
+Wake: Single Press	Wake: Single Press	Herätys: Yksi painallus
+Wake: Double Press	Wake: Double Press	Herätys: Kaksoispainallus
+Artist View: Grid	Artist View: Grid	Esittäjänäkymä: Ruudukko
+Artist View: Cover Flow	Artist View: Cover Flow	Esittäjänäkymä: Cover Flow
+Artist View: List	Artist View: List	Esittäjänäkymä: Luettelo
+Year Order: Newest First	Year Order: Newest First	Vuosijärjestys: Uusimmat ensin
+Year Order: Oldest First	Year Order: Oldest First	Vuosijärjestys: Vanhimmat ensin
+Artists: Artist	Artists: Artist	Esittäjät: Esittäjä
+Artists: Album Artist	Artists: Album Artist	Esittäjät: Albumin esittäjä
+Resume on Connect	Resume on Connect	Jatka yhdistettäessä
+Clock: Standard	Clock: Standard	Kello: Normaali
+Clock: Large	Clock: Large	Kello: Suuri
+Artist Album Order: Year	Artist Album Order: Year	Esittäjän albumit: Vuosi
+Artist Album Order: A–Z	Artist Album Order: A–Z	Esittäjän albumit: A–Ö
+Volume Guard	Volume Guard	Äänenvoimakkuuden suoja
+Hold Return: Recent	Hold Return: Recent	Paluun pito: Äskettäin soitetut
+Hold Return: Home	Hold Return: Home	Paluun pito: Aloitus
+Standby Limit: Off	Standby Limit: Off	Valmiustilan raja: Pois
+Standby Limit: %u h	Standby Limit: %u h	Valmiustilan raja: %u h
+Control Device Volume	Control Device Volume	Ohjaa laitteen äänenvoimakkuutta
+Refresh Cover Flow	Refresh Cover Flow	Päivitä Cover Flow
+Key Tone	Key Tone	Painikeääni
+In-Vehicle Mode	In-Vehicle Mode	Autotila
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Suurennettu albumin kansi
+Folder Album Cover	Folder Album Cover	Kansion albumikansi
+Fast Navigation	Fast Navigation	Pikaselaus
+Playlist View: List	Playlist View: List	Soittolistanäkymä: Luettelo
+Playlist View: Cover Flow	Playlist View: Cover Flow	Soittolistanäkymä: Cover Flow
+Scan Song Durations	Scan Song Durations	Skannaa kappaleiden kestot
+Position Bar	Position Bar	Sijaintipalkki
+Hide Streaming	Hide Streaming	Piilota suoratoisto
+Hide Folder	Hide Folder	Piilota kansio
+Update Notifications: Off	Update Notifications: Off	Päivitysilmoitukset: Pois
+Update Notifications: On	Update Notifications: On	Päivitysilmoitukset: Päällä
+Album View: List	Album View: List	Albuminäkymä: Luettelo
+Album View: Grid	Album View: Grid	Albuminäkymä: Ruudukko
+Hide Apps	Hide Apps	Piilota sovellukset
+Hide Games	Hide Games	Piilota pelit
+Hide App Store	Hide App Store	Piilota App Store
+Hide Hi-Res	Hide Hi-Res	Piilota Hi-Res
+Receive Audio	Receive Audio	Vastaanota ääntä
+Log Failed Artwork	Log Failed Artwork	Kirjaa kansikuvavirheet
+Hide Duplicate Albums	Hide Duplicate Albums	Piilota päällekkäiset albumit
+Hide Duplicate Songs	Hide Duplicate Songs	Piilota päällekkäiset kappaleet
+Layout: Default	Layout: Default	Asettelu: Oletus
+Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
+Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
+Background: Plain	Background: Plain	Tausta: Tasainen
+Background: Blurred Cover	Background: Blurred Cover	Tausta: Sumea kansi
+Slider: Flat	Slider: Flat	Liukusäädin: Litteä
+Slider: Classic	Slider: Classic	Liukusäädin: Klassinen
+Slider: Off	Slider: Off	Liukusäädin: Pois
+Return Unlocks	Return Unlocks	Paluu avaa lukituksen
+Wheel Unlocks	Wheel Unlocks	Kiekko avaa lukituksen
+Show Sample Rate	Show Sample Rate	Näytteenottotaajuus
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Pois
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Pieni
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Keskitaso
+Crossfeed: High	Crossfeed: High	Crossfeed: Suuri
+Split Artists	Split Artists	Erottele esittäjät
+Split Genres	Split Genres	Erottele tyylilajit
+Album Skip	Album Skip	Albumin ohitus
+Disc Headings	Disc Headings	Levyotsikot
+24-Hour	24-Hour	24 tuntia
+Auto Reconnect	Auto Reconnect	Yhdistä automaattisesti
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow rakentaa kansikuvat uudelleen ensi kerralla
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Ota käyttöön kytkemällä Bluetooth pois ja päälle
+Folder Root: %s	Folder Root: %s	Kansion juuri: %s
+Folder Root: Card	Folder Root: Card	Kansion juuri: Kortti
+Library & Folders	Library & Folders	Kirjasto ja kansiot
+Home: Split	Home: Split	Aloitus: Jaettu
+Home: Full	Home: Full	Aloitus: Koko näyttö
+Home: Carousel	Home: Carousel	Aloitus: Karuselli
+Battery: Icon	Battery: Icon	Akku: Kuvake
+Battery: Percent	Battery: Percent	Akku: Prosentti
+Battery: Icon + Percent	Battery: Icon + Percent	Akku: Kuvake + prosentti
+Battery: Percent Inside	Battery: Percent Inside	Akku: Prosentti kuvakkeessa
+Light Mode: Off	Light Mode: Off	Vaalea tila: Pois
+Light Mode: On	Light Mode: On	Vaalea tila: Päällä
+Light Mode: Auto	Light Mode: Auto	Vaalea tila: Auto
+Accent: Card Theme	Accent: Card Theme	Korostusväri: Kortin teema
+Battery: Card Theme	Battery: Card Theme	Akku: Kortin teema
+Light Mode: Card Theme	Light Mode: Card Theme	Vaalea tila: Kortin teema
+Accent: %s	Accent: %s	Korostusväri: %s
+Theme: %s	Theme: %s	Teema: %s
+Shortcut: None	Shortcut: None	Pikavalinta: Ei mitään
+Shortcut: %s	Shortcut: %s	Pikavalinta: %s
+Rounded Corners	Rounded Corners	Pyöristetyt kulmat
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Keskitetty Nyt soi
+Click With Headphones	Click With Headphones	Napsahdus kuulokkeilla
+Single Press Scrub	Single Press Scrub	Kelaus yhdellä painalluksella
+Time in Title	Time in Title	Kellonaika otsikossa
+Set by the card theme	Set by the card theme	Kortin teeman asettama
+Restart to apply?	Restart to apply?	Käynnistetäänkö uudelleen?
+Restart	Restart	Käynnistä uudelleen
+Controls	Controls	Ohjaus
+Theme	Theme	Teema
+Hide	Hide	Piilota
+Shortcut	Shortcut	Pikavalinta
+Startup Screen	Startup Screen	Käynnistysnäyttö
+Boot to: %s	Boot to: %s	Käynnistys: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Käynnistys: Q2 Pod
+Could not save boot choice	Could not save boot choice	Käynnistysvalinnan tallennus epäonnistui
+Tips	Tips	Vinkit
+Spotify Cache: %s	Spotify Cache: %s	Spotify-välimuisti: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal-välimuisti: %s
+Erasing…	Erasing…	Poistetaan…
+Press again to erase login and cache	Press again to erase login and cache	Paina uudelleen poistaaksesi kirjautumisen ja välimuistin
+Erase Spotify Data	Erase Spotify Data	Poista Spotify-tiedot
+Could not save setting	Could not save setting	Asetuksen tallennus epäonnistui
+Streaming stopped	Streaming stopped	Suoratoisto pysäytetty
+Stop Streaming Services	Stop Streaming Services	Pysäytä suoratoistopalvelut
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Kiitos Shanlingille, Shanlingin ohjelmistotiimille ja Frankielle Q2:sta sekä laiteohjelmistosta ja perustasta, jonka päälle Q2 Pod on rakennettu.
+Code	Code	Koodi
+Apps and games	Apps and games	Sovellukset ja pelit
+Credits	Credits	Tekijät
+CFW. Version	CFW. Version	CFW-versio
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pillerinmuotoiset palkit ja pyöristetyt laatat
+Full-width bars in the accent colour	Full-width bars in the accent colour	Täysleveät palkit korostusvärillä
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPod-ulkoasu: kiiltävä palkki, pienemmät rivit
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic litteillä pikaasetuksilla ja kehotteilla
+Hold Play/Pause	Hold Play/Pause	Pidä Toisto/Tauko painettuna
+Options for a song, album or playlist.	Options for a song, album or playlist.	Kappaleen, albumin tai soittolistan valinnat.
+Hold Return	Hold Return	Pidä Paluu painettuna
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Avaa Nyt soi -näkymän. Palaa pitämällä taas.
+Hold the heart	Hold the heart	Pidä sydäntä painettuna
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Arvostele Nyt soi -näkymässä: 0–5 sydäntä.
+Pull the Library list down	Pull the Library list down	Vedä Kirjaston luetteloa alaspäin
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Haku. Valitse Classic-teemoissa Haku.
+Swipe down from the top	Swipe down from the top	Pyyhkäise ylhäältä alas
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Pika-asetukset. Siellä Toisto/Tauon pito: äänenvoimakkuus.
+Push Centre two times	Push Centre two times	Paina Keskipainiketta kahdesti
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Näyttö pois. Nyt soi -näkymässä paina kerran.
+Controls → Volume Guard	Controls → Volume Guard	Ohjaus → Äänenvoimakkuuden suoja
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Kytke päälle: hipaisu taskussa ei muuta äänenvoimakkuutta.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Napauta lukkoa pika-asetuksissa
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Näyttö sammutettuna: lukitse painikkeet, äänenvoimakkuus tai molemmat.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Ohjaus → Herätys: Kaksoispainallus
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Kolahdus taskussa ei sytytä näyttöä.
+Hold Next or Previous	Hold Next or Previous	Pidä Seuraava tai Edellinen painettuna
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Näyttö sammutettuna: kelaa eteen tai taakse.
+Connecting…	Connecting…	Yhdistetään…
+More Languages…	More Languages…	Lisää kieliä…
+Continue	Continue	Jatka
+Welcome to Q2 Pod	Welcome to Q2 Pod	Tervetuloa Q2 Pod -soittimeen
+Get Started	Get Started	Aloita
+Skip	Skip	Ohita
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Lisäkielten lataus vaatii Wi-Fi-yhteyden
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Valitse Wi-Fi, yhdistä verkkoon ja paina sitten Paluu
 Sleep Timer: %d min	Sleep Timer: %d min	Uniajastin: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Uniajastin: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Yhdistetään Wi-Fi-verkkoon…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Yhdistä ensin Wi-Fi-verkkoon
+Nothing playing	Nothing playing	Mikään ei soi
 Waiting for Spotify	Waiting for Spotify	Odotetaan Spotify-yhteyttä
 Spotify isn't on the card	Spotify isn't on the card	Spotify ei ole kortilla
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Katso lisäys Q2 Pod -oppaasta
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Palaa takaisin ja yritä uudelleen
 Starting playback	Starting playback	Käynnistetään toisto
 Update Spotify on the card	Update Spotify on the card	Päivitä Spotify kortilla
 See the Q2 Pod guide	See the Q2 Pod guide	Katso Q2 Pod -opas
-Nothing playing	Nothing playing	Mikään ei soi
 Choose music in Spotify	Choose music in Spotify	Valitse musiikkia Spotify-sovelluksessa
 Liked Songs	Liked Songs	Tykätyt kappaleet
 Queue	Queue	Jono
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Tallennustila ei riitä käynnistysanimaatiolle
 Preparing startup animation	Preparing startup animation	Valmistellaan käynnistysanimaatiota
 Default	Default	Oletus
+Stopped	Stopped	Pysäytetty
+Can't play: %s	Can't play: %s	Ei voi toistaa: %s
+Can't play this station	Can't play this station	Asemaa ei voi toistaa
+EQ	EQ	Taajuuskorjain
+Update Library	Update Library	Päivitä kirjasto
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Latausrajaa ei noudateta, kun Q2 on sammutettuna.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Otetaanko automaattinen sammutus käyttöön?
+Accept	Accept	Hyväksy
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Valmiustilan jälkeen Q2 ei välttämättä reagoi.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Käytä sen sijaan automaattista sammutusta. Otetaanko valmiustila käyttöön?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 h
-Accept	Accept	Hyväksy
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Käynnistyslogon on oltava 320x375 JPEG
 Could not save boot logo	Could not save boot logo	Käynnistyslogon tallennus epäonnistui
 Accent: Graphite	Accent: Graphite	Korostusväri: Grafiitti
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Korostusväri: Luumu
 Accent: Ivory	Accent: Ivory	Korostusväri: Norsunluu
 Accent: Green	Accent: Green	Korostusväri: Vihreä
 Accent: Pink	Accent: Pink	Korostusväri: Pinkki
-Favorites	Favorites	Suosikit
 Rated Albums	Rated Albums	Arvostellut albumit
 Podcasts	Podcasts	Podcastit
 Audiobooks	Audiobooks	Äänikirjat
@@ -1206,8 +1158,6 @@ None	None	Ei mitään
 Rated Artists	Rated Artists	Arvostellut esittäjät
 %s is not on the card	%s is not on the card	%s ei ole kortilla
 Card Theme	Card Theme	Kortin teema
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ei voi käynnistyä kortilta
-Groovebox is not on the card	Groovebox is not on the card	Groovebox ei ole kortilla
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Soita ensin Tidal-albumi tai -soittolista
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Ladataan %u / %u. Pysäytä painamalla
 Download Playing Songs	Download Playing Songs	Lataa soivat kappaleet
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Kirjasto aloitusnäytössä
 Row Preview	Row Preview	Rivien esikatselu
 Row Art	Row Art	Rivien kuvat
 Classic Blue	Classic Blue	Klassinen sininen
+msg_actionnotsupport	Non-local songs,not currently supported	Muut kuin paikalliset kappaleet eivät ole tuettuja
+msg_lowarn	Line Out sets max volume,continue?	Line Out asettaa äänenvoimakkuuden maksimiin. Jatketaanko?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Tallennustila täynnä. Kaikkia kappaleita ei voitu lisätä.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Toisto on estetty ilman kuulokkeita. Liitä kuulokkeet.
+playset_noplay	Require Output (Beta)	Vaadi lähtö (beta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Pasianssi
+Snake	Snake	Snake
+Paused	Paused	Tauolla
+Quit	Quit	Lopeta
+New best!	New best!	Uusi ennätys!
+Game over	Game over	Peli ohi
+Centre: play again	Centre: play again	Keski: pelaa uudelleen
+Play/Pause: resume	Play/Pause: resume	Toisto/Tauko: jatka
+New game?	New game?	Uusi peli?
+Centre: yes   Return: no	Centre: yes   Return: no	Keski: kyllä   Paluu: ei
+Solved!	Solved!	Ratkaistu!
+Play/Pause: new game	Play/Pause: new game	Toisto/Tauko: uusi peli
+Score	Score	Pisteet
+Best	Best	Ennätys
+Level	Level	Taso
+You win!	You win!	Voitit!
+Internet Radio	Internet Radio	Internetradio
+Resume on Connect: Off	Resume on Connect: Off	Jatka yhdistettäessä: Pois
+Resume on Connect: On	Resume on Connect: On	Jatka yhdistettäessä: Päällä
+Volume Guard: Off	Volume Guard: Off	Äänenvoimakkuuden suoja: Pois
+Volume Guard: On	Volume Guard: On	Äänenvoimakkuuden suoja: Päällä
+Classic Slider	Classic Slider	Klassinen liukusäädin
+Shine	Shine	Kiilto
+Boot to: Rockbox	Boot to: Rockbox	Käynnistys: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox puuttuu kortilta
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Alkaa virran kytkeytyessä. Asenna painamalla uudelleen
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox on valmis. Löydät sen aloitusnäytöstä
+No photos	No photos	Ei valokuvia
+All Photos	All Photos	Kaikki valokuvat
+Photos	Photos	Valokuvat
+Can't open this photo	Can't open this photo	Valokuvaa ei voi avata
+%d of %d  %s	%d of %d  %s	%d / %d  %s
+Could not save Favourites	Could not save Favourites	Suosikkien tallennus epäonnistui
+Added to Favourites	Added to Favourites	Lisätty suosikkeihin
+Removed from Favourites	Removed from Favourites	Poistettu suosikeista
+Search stations	Search stations	Hae asemia
+Featured	Featured	Esittelyssä
+Top Stations	Top Stations	Suosituimmat asemat
+By Country	By Country	Maan mukaan
+By Genre	By Genre	Tyylilajin mukaan
+Countries	Countries	Maat
+Directory unavailable	Directory unavailable	Hakemisto ei käytettävissä
+No Wi-Fi	No Wi-Fi	Ei Wi-Fi-yhteyttä
+No stations	No stations	Ei asemia
+No favourites	No favourites	Ei suosikkeja
+Favorites	Favorites	Suosikit
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ei voi käynnistyä kortilta
+Groovebox is not on the card	Groovebox is not on the card	Groovebox ei ole kortilla

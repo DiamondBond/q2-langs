@@ -114,7 +114,6 @@ memplay_location	Location	Locatie
 memplay_off	Off	Uit
 memplay_track	Track	Nummer
 msg_actionnotsupport	Non-local songs, not currently supported	Niet-lokale nummers worden niet ondersteund
-msg_actionnotsupport	Non-local songs,not currently supported	Niet-lokale nummers worden niet ondersteund
 msg_actionscan	Scan music?	Muziek scannen?
 msg_add_task	Please enter the URL of the file you want to download	Voer de URL in van het bestand dat je wilt downloaden
 msg_addfailed	Adding Failed	Toevoegen mislukt
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	Alle instellingen zijn 
 msg_latestfw	Latest Fw. Installed	Nieuwste firmware geïnstalleerd
 msg_linkerror	WiFi Connection Error	Wi-Fi-verbindingsfout
 msg_lowarn	Line Out sets max volume, continue?	Line Out stelt het maximale volume in. Doorgaan?
-msg_lowarn	Line Out sets max volume,continue?	Line Out stelt het maximale volume in. Doorgaan?
 msg_lowpower	Low Battery	Batterij bijna leeg
 msg_namenull	The name can't be empty	De naam mag niet leeg zijn
 msg_netnameerr	Network Must Be Named	Netwerk heeft een naam nodig
 msg_no	Cancel	Annuleren
 msg_no_storage	Storage is full. Some songs couldn't be added.	Opslag vol. Sommige nummers konden niet worden toegevoegd.
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	Afspelen is uitgeschakeld zonder koptelefoon. Sluit een koptelefoon aan.
-msg_no_storage	Storage is full.Some songs couldn't be added.	Opslag vol. Sommige nummers konden niet worden toegevoegd.
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Afspelen is uitgeschakeld zonder koptelefoon. Sluit een koptelefoon aan.
 msg_nosongs	No songs in this folder	Geen nummers in deze map
 msg_notalbuminfo	This file has no Album data	Dit bestand heeft geen albumgegevens
 msg_notfile	File Not Found	Bestand niet gevonden
@@ -262,7 +258,6 @@ playset_gain	Gain	Versterking
 playset_gapless	Gapless	Gapless
 playset_maxvol	Max Volume	Max. volume
 playset_memplay	Memory Playback	Afspelen onthouden
-playset_noplay	Require Output (Beta)	Uitvoer vereist (bèta)
 playset_noplay	Require Output	Uitvoer vereist
 playset_playmode	Play Mode	Afspeelmodus
 playset_replaygain	ReplayGain	ReplayGain
@@ -411,6 +406,7 @@ Cancel	Cancel	Annuleren
 %s isn't running	%s isn't running	%s is niet actief
 %s didn't answer	%s didn't answer	%s reageert niet
 Too long	Too long	Te lang
+Search is too long	Search is too long	Zoekopdracht is te lang
 %s stopped	%s stopped	%s gestopt
 %s isn't on the card	%s isn't on the card	%s staat niet op de kaart
 Apps	Apps	Apps
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	%s importeren mislukt
 Playlists updated	Playlists updated	Afspeellijsten bijgewerkt
 No memory card	No memory card	Geen geheugenkaart
-Games	Games	Games
-No games	No games	Geen games
-%d update	%d update	%d update
-%d updates	%d updates	%d updates
 INSTALL	INSTALL	INSTALLEREN
 UPDATE	UPDATE	BIJWERKEN
 INSTALLED	INSTALLED	GEÏNSTALLEERD
 AM	AM	AM
 PM	PM	PM
-Jan	Jan	Jan
-Feb	Feb	Feb
-Mar	Mar	Mrt
-Apr	Apr	Apr
-May	May	Mei
-Jun	Jun	Jun
-Jul	Jul	Jul
-Aug	Aug	Aug
-Sep	Sep	Sep
-Oct	Oct	Okt
-Nov	Nov	Nov
-Dec	Dec	Dec
 The card is in use over USB	The card is in use over USB	De kaart wordt via USB gebruikt
 Storage unavailable	Storage unavailable	Opslag niet beschikbaar
 The card is full	The card is full	De kaart is vol
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kaar
 Card theme file can't be used	Card theme file can't be used	Kaartthemabestand is onbruikbaar
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kaartthema opgeslagen. Start opnieuw op om toe te passen
 Could not save card theme	Could not save card theme	Kaartthema kon niet worden opgeslagen
+Chapter %d	Chapter %d	Hoofdstuk %d
+Chapters	Chapters	Hoofdstukken
+Could not read chapters	Could not read chapters	Hoofdstukken konden niet worden gelezen
+No embedded chapters	No embedded chapters	Geen ingebedde hoofdstukken
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	Te lang om hoofdstukken op de Q2 te lezen
+Loading chapters…	Loading chapters…	Hoofdstukken laden…
 Done	Done	Klaar
 space	space	spatie
 New Playlist	New Playlist	Nieuwe afspeellijst
@@ -481,6 +467,18 @@ Connected	Connected	Verbonden
 Eject before disconnecting	Eject before disconnecting	Werp uit voor het loskoppelen
 %d:%02d AM	%d:%02d AM	%d:%02d AM
 %d:%02d PM	%d:%02d PM	%d:%02d PM
+Jan	Jan	Jan
+Feb	Feb	Feb
+Mar	Mar	Mrt
+Apr	Apr	Apr
+May	May	Mei
+Jun	Jun	Jun
+Jul	Jul	Jul
+Aug	Aug	Aug
+Sep	Sep	Sep
+Oct	Oct	Okt
+Nov	Nov	Nov
+Dec	Dec	Dec
 Save	Save	Opslaan
 Sort: Album	Sort: Album	Sortering: Album
 Sort: Artist	Sort: Artist	Sortering: Artiest
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	Sortering: Jaar
 %u song	%u song	%u nummer
 %u songs	%u songs	%u nummers
 Also Appears On…	Also Appears On…	Verschijnt ook op…
+Favourites	Favourites	Favorieten
 All albums	All albums	Alle albums
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Hoezen voorbereiden… %d/%d
 Update Library first	Update Library first	Werk eerst de bibliotheek bij
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	Nummers hervatten: Uit
 Night Shift: %dK	Night Shift: %dK	Night Shift: %dK
 Night Shift: Auto	Night Shift: Auto	Night Shift: Auto
 Night Shift: Off	Night Shift: Off	Night Shift: Uit
-Mono Audio	Mono Audio	Mono-audio
 Swap L/R	Swap L/R	L/R wisselen
+Mono Audio	Mono Audio	Mono-audio
 Crossfade needs Gapless	Crossfade needs Gapless	Crossfade vereist Gapless
 Auto	Auto	Auto
 Night Shift	Night Shift	Night Shift
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	Wielgevoeligheid
 Crossfade	Crossfade	Crossfade
 Disc %d	Disc %d	Schijf %d
 Measuring song lengths…	Measuring song lengths…	Duur van nummers meten…
-Sudoku	Sudoku	Sudoku
-Solitaire	Solitaire	Solitaire
-Snake	Snake	Snake
-Paused	Paused	Gepauzeerd
-Continue	Continue	Doorgaan
-Welcome to Q2 Pod	Welcome to Q2 Pod	Welkom bij Q2 Pod
-Get Started	Get Started	Aan de slag
-Skip	Skip	Overslaan
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi is nodig om meer talen te downloaden
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Kies Wi-Fi, maak verbinding en druk dan op Terug
-Tips	Tips	Tips
-Quit	Quit	Stoppen
-New best!	New best!	Nieuw record!
-Game over	Game over	Game over
-Centre: play again	Centre: play again	Midden: opnieuw spelen
-Play/Pause: resume	Play/Pause: resume	Afspelen/Pauze: hervatten
-New game?	New game?	Nieuw spel?
-Centre: yes   Return: no	Centre: yes   Return: no	Midden: ja   Terug: nee
-Solved!	Solved!	Opgelost!
-Play/Pause: new game	Play/Pause: new game	Afspelen/Pauze: nieuw spel
-Score	Score	Score
-Best	Best	Record
-Level	Level	Level
-Centre	Centre	Midden
-You win!	You win!	Gewonnen!
+Games	Games	Games
+No games	No games	Geen games
 Shuffle	Shuffle	Willekeurig
 Era	Era	Decennium
 Ratings	Ratings	Beoordelingen
@@ -559,10 +535,7 @@ Long Songs	Long Songs	Lange nummers
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobbles uploaden
 Tidal Downloads	Tidal Downloads	Tidal-downloads
-Internet Radio	Internet Radio	Internetradio
 Configuration	Configuration	Configuratie
-Restart to apply?	Restart to apply?	Herstarten om toe te passen?
-Restart	Restart	Herstarten
 Couldn't copy the language	Couldn't copy the language	Taal kopiëren mislukt
 Could not save to this card	Could not save to this card	Opslaan op deze kaart mislukt
 This code is no longer valid	This code is no longer valid	Deze code is niet meer geldig
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	Nog geen albums met jaartal
 No songs over 10 minutes	No songs over 10 minutes	Geen nummers van meer dan 10 minuten
 Measuring songs… %d/%d	Measuring songs… %d/%d	Nummers meten… %d/%d
 Measuring songs…	Measuring songs…	Nummers meten…
+No albums	No albums	Geen albums
+No artists	No artists	Geen artiesten
+No composers	No composers	Geen componisten
+No genres	No genres	Geen genres
+No %s folder on the card	No %s folder on the card	Geen map %s op de kaart
 Full scan	Full scan	Volledig scannen
 Sunday	Sunday	zondag
 Monday	Monday	maandag
@@ -619,183 +597,9 @@ MD	MD	DM
 slide to unlock	slide to unlock	Ontgrendel
 Release to search	Release to search	Laat los om te zoeken
 Pull to search	Pull to search	Trek om te zoeken
-Shut Down	Shut Down	Uitschakelen
-Sleep Timer	Sleep Timer	Slaaptimer
-Lock Screen	Lock Screen	Scherm vergrendelen
-Accent	Accent	Accent
-Everything	Everything	Alles
-Buttons only	Buttons only	Alleen knoppen
-Volume only	Volume only	Alleen volume
-Wake: Single Press	Wake: Single Press	Wekken: Eén keer drukken
-Wake: Double Press	Wake: Double Press	Wekken: Twee keer drukken
-Artist View: Grid	Artist View: Grid	Artiestenweergave: Raster
-Artist View: Cover Flow	Artist View: Cover Flow	Artiestenweergave: Cover Flow
-Artist View: List	Artist View: List	Artiestenweergave: Lijst
-Year Order: Newest First	Year Order: Newest First	Jaarvolgorde: Nieuwste eerst
-Year Order: Oldest First	Year Order: Oldest First	Jaarvolgorde: Oudste eerst
-Artists: Artist	Artists: Artist	Artiesten: Artiest
-Artists: Album Artist	Artists: Album Artist	Artiesten: Albumartiest
-Resume on Connect: Off	Resume on Connect: Off	Hervatten bij verbinden: Uit
-Resume on Connect: On	Resume on Connect: On	Hervatten bij verbinden: Aan
-Clock: Standard	Clock: Standard	Klok: Standaard
-Clock: Large	Clock: Large	Klok: Groot
-Artist Album Order: Year	Artist Album Order: Year	Albumvolgorde artiest: Jaar
-Artist Album Order: A–Z	Artist Album Order: A–Z	Albumvolgorde artiest: A–Z
-Volume Guard: Off	Volume Guard: Off	Volumebeveiliging: Uit
-Volume Guard: On	Volume Guard: On	Volumebeveiliging: Aan
-Hold Return: Recent	Hold Return: Recent	Terug vasthouden: Recent
-Hold Return: Home	Hold Return: Home	Terug vasthouden: Start
-Standby Limit: Off	Standby Limit: Off	Stand-by-limiet: Uit
-Standby Limit: %u h	Standby Limit: %u h	Stand-by-limiet: %u u
-Refresh Cover Flow	Refresh Cover Flow	Cover Flow vernieuwen
-Playlist View: List	Playlist View: List	Afspeellijstweergave: Lijst
-Playlist View: Cover Flow	Playlist View: Cover Flow	Afspeellijstweergave: Cover Flow
-Update Notifications: Off	Update Notifications: Off	Updatemeldingen: Uit
-Update Notifications: On	Update Notifications: On	Updatemeldingen: Aan
-Album View: List	Album View: List	Albumweergave: Lijst
-Album View: Grid	Album View: Grid	Albumweergave: Raster
-Charge Limit (%u%%)	Charge Limit (%u%%)	Laadlimiet (%u%%)
-Resume on Connect	Resume on Connect	Hervatten bij verbinden
-Volume Guard	Volume Guard	Volumebeveiliging
-Control Device Volume	Control Device Volume	Volume van apparaat regelen
-Key Tone	Key Tone	Toetsgeluid
-In-Vehicle Mode	In-Vehicle Mode	Automodus
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	Grote albumhoes
-Folder Album Cover	Folder Album Cover	Maphoes
-Fast Navigation	Fast Navigation	Snelle navigatie
-Scan Song Durations	Scan Song Durations	Nummerduur scannen
-Position Bar	Position Bar	Positiebalk
-Hide Streaming	Hide Streaming	Streaming verbergen
-Hide Folder	Hide Folder	Map verbergen
-Hide Apps	Hide Apps	Apps verbergen
-Hide Games	Hide Games	Games verbergen
-Hide App Store	Hide App Store	App Store verbergen
-Hide Hi-Res	Hide Hi-Res	Hi-Res verbergen
-Receive Audio	Receive Audio	Audio ontvangen
-Log Failed Artwork	Log Failed Artwork	Mislukte hoezen loggen
-Hide Duplicate Albums	Hide Duplicate Albums	Dubbele albums verbergen
-Hide Duplicate Songs	Hide Duplicate Songs	Dubbele nummers verbergen
-Show Sample Rate	Show Sample Rate	Samplefrequentie
-Crossfeed: Off	Crossfeed: Off	Crossfeed: Uit
-Crossfeed: Low	Crossfeed: Low	Crossfeed: Laag
-Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Gemiddeld
-Crossfeed: High	Crossfeed: High	Crossfeed: Hoog
-Split Artists	Split Artists	Artiesten splitsen
-Split Genres	Split Genres	Genres splitsen
-Album Skip	Album Skip	Album overslaan
-Disc Headings	Disc Headings	Schijftitels
-24-Hour	24-Hour	24-uurs
-Auto Reconnect	Auto Reconnect	Automatisch verbinden
-Layout: Default	Layout: Default	Indeling: Standaard
-Layout: At a Glance	Layout: At a Glance	Indeling: Overzicht
-Background: Cover Colour	Background: Cover Colour	Achtergrond: Hoeskleur
-Background: Plain	Background: Plain	Achtergrond: Effen
-Background: Blurred Cover	Background: Blurred Cover	Achtergrond: Vervaagd
-Slider: Flat	Slider: Flat	Schuifregelaar: Vlak
-Slider: Classic	Slider: Classic	Schuifregelaar: Classic
-Slider: Off	Slider: Off	Schuifregelaar: Uit
-Classic Slider	Classic Slider	Classic-schuifregelaar
-Shine	Shine	Glans
-Return Unlocks	Return Unlocks	Terug ontgrendelt
-Wheel Unlocks	Wheel Unlocks	Wiel ontgrendelt
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bouwt de hoezen de volgende keer opnieuw op
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Zet Bluetooth uit en weer aan om toe te passen
-Folder Root: %s	Folder Root: %s	Hoofdmap: %s
-Folder Root: Card	Folder Root: Card	Hoofdmap: Kaart
-Library & Folders	Library & Folders	Bibliotheek en mappen
-Press Centre to Change Mode	Press Centre to Change Mode	Druk op Midden om de modus te wijzigen
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	Druk op Midden om in of uit te schakelen
-Press Centre When Finished	Press Centre When Finished	Druk op Midden als je klaar bent
+Delete	Delete	Verwijderen
 OK to Disconnect	OK to Disconnect	Veilig om los te koppelen
-Now Playing	Now Playing	Huidig nummer
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	Bibliotheek bijwerken
-Balance	Balance	Balans
-Home: Split	Home: Split	Start: Gesplitst
-Home: Full	Home: Full	Start: Volledig
-Home: Carousel	Home: Carousel	Start: Carrousel
-Battery: Icon	Battery: Icon	Batterij: Pictogram
-Battery: Percent	Battery: Percent	Batterij: Percentage
-Battery: Icon + Percent	Battery: Icon + Percent	Batterij: Pictogram + percentage
-Battery: Percent Inside	Battery: Percent Inside	Batterij: Percentage in pictogram
-Light Mode: Off	Light Mode: Off	Lichte modus: Uit
-Light Mode: On	Light Mode: On	Lichte modus: Aan
-Light Mode: Auto	Light Mode: Auto	Lichte modus: Auto
-Accent: Card Theme	Accent: Card Theme	Accent: Kaartthema
-Battery: Card Theme	Battery: Card Theme	Batterij: Kaartthema
-Light Mode: Card Theme	Light Mode: Card Theme	Lichte modus: Kaartthema
-Accent: %s	Accent: %s	Accent: %s
-Theme: %s	Theme: %s	Thema: %s
-Shortcut: None	Shortcut: None	Snelkoppeling: Geen
-Shortcut: %s	Shortcut: %s	Snelkoppeling: %s
-Rounded Corners	Rounded Corners	Afgeronde hoeken
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	Huidig nummer gecentreerd
-Click With Headphones	Click With Headphones	Klik met koptelefoon
-Single Press Scrub	Single Press Scrub	Spoelen met één druk
-Time in Title	Time in Title	Tijd in titelbalk
-Set by the card theme	Set by the card theme	Ingesteld door het kaartthema
-Location	Location	Locatie
-Unknown	Unknown	Onbekend
-Appearance	Appearance	Weergave
-Controls	Controls	Bediening
-Theme	Theme	Thema
-Hide	Hide	Verbergen
-Shortcut	Shortcut	Snelkoppeling
-Startup Screen	Startup Screen	Opstartscherm
-Boot to: %s	Boot to: %s	Opstarten naar: %s
-Boot to: Rockbox	Boot to: Rockbox	Opstarten naar: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	Opstarten naar: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockbox staat niet op de kaart
-Could not save boot choice	Could not save boot choice	Opstartkeuze kon niet worden opgeslagen
-No albums	No albums	Geen albums
-No artists	No artists	Geen artiesten
-No composers	No composers	Geen componisten
-No genres	No genres	Geen genres
-Chapter %d	Chapter %d	Hoofdstuk %d
-Chapters	Chapters	Hoofdstukken
-Could not read chapters	Could not read chapters	Hoofdstukken konden niet worden gelezen
-No embedded chapters	No embedded chapters	Geen ingebedde hoofdstukken
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	Te lang om hoofdstukken op de Q2 te lezen
-Loading chapters…	Loading chapters…	Hoofdstukken laden…
-Spotify Cache: %s	Spotify Cache: %s	Spotify-cache: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidal-cache: %s
-Erasing…	Erasing…	Wissen…
-Press again to erase login and cache	Press again to erase login and cache	Druk nogmaals om login en cache te wissen
-Erase Spotify Data	Erase Spotify Data	Spotify-gegevens wissen
-Could not save setting	Could not save setting	Instelling kon niet worden opgeslagen
-Streaming stopped	Streaming stopped	Streaming gestopt
-Wait for the one in progress	Wait for the one in progress	Wacht op het lopende proces
-Stop Streaming Services	Stop Streaming Services	Streamingdiensten stoppen
-No %s folder on the card	No %s folder on the card	Geen map %s op de kaart
-CFW. Version	CFW. Version	CFW-versie
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilvormige balken en afgeronde tegels
-Full-width bars in the accent colour	Full-width bars in the accent colour	Balken over de volle breedte in de accentkleur
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	De iPod-look: glanzende balk, kleinere rijen
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic met platte Snelinstellingen en dialogen
-Hold Play/Pause	Hold Play/Pause	Houd Afspelen/Pauze ingedrukt
-Options for a song, album or playlist.	Options for a song, album or playlist.	Opties voor een nummer, album of afspeellijst.
-Hold Return	Hold Return	Houd Terug ingedrukt
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Opent Huidig nummer. Nogmaals vasthouden brengt je terug.
-Hold the heart	Hold the heart	Houd het hart ingedrukt
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Op Huidig nummer: geef het 0 tot 5 harten.
-Pull the Library list down	Pull the Library list down	Trek de lijst in Bibliotheek omlaag
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Zoeken. Kies Zoeken in de Classic-thema's.
-Swipe down from the top	Swipe down from the top	Veeg omlaag vanaf de bovenkant
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Snelinstellingen. Houd daar Afspelen/Pauze ingedrukt: volume.
-Push Centre two times	Push Centre two times	Druk twee keer op Midden
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Scherm gaat uit. Eén druk op Huidig nummer.
-Controls → Volume Guard	Controls → Volume Guard	Bediening → Volumebeveiliging
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Zet aan: aanraken in je zak laat het volume staan.
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tik op het slot in Snelinstellingen
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Scherm uit: vergrendel knoppen, volume of beide.
-Controls → Wake: Double Press	Controls → Wake: Double Press	Bediening → Wekken: Twee keer drukken
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Een stoot in je zak zet het scherm niet aan.
-Hold Next or Previous	Hold Next or Previous	Houd Volgende of Vorige ingedrukt
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Scherm uit: spoel door of terug in het nummer.
-More Languages…	More Languages…	Meer talen…
+Shut Down	Shut Down	Uitschakelen
 Automatic Uploads	Automatic Uploads	Automatisch uploaden
 Update to %s	Update to %s	Bijwerken naar %s
 Latest firmware installed	Latest firmware installed	Nieuwste firmware geïnstalleerd
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	Verbind met 
 Checked just now	Checked just now	Zojuist gecontroleerd
 Checked %u min ago	Checked %u min ago	%u min geleden gecontroleerd
 Checked %u h ago	Checked %u h ago	%u u geleden gecontroleerd
+%d update	%d update	%d update
+%d updates	%d updates	%d updates
 Waiting…	Waiting…	Wachten…
 Press again to remove	Press again to remove	Druk nogmaals om te verwijderen
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	Start bij het opstarten. Druk nogmaals om te installeren
 %d app can be updated	%d app can be updated	%d app kan worden bijgewerkt
 %d apps can be updated	%d apps can be updated	%d apps kunnen worden bijgewerkt
 All apps are up to date	All apps are up to date	Alle apps zijn up-to-date
 The download is not a usable app	The download is not a usable app	De download is geen bruikbare app
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox is klaar. Je vindt het op Start
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox-thema's staan klaar in de themainstellingen van Rockbox
+Appearance	Appearance	Weergave
 %s is ready in %s	%s is ready in %s	%s staat klaar in %s
 %s is ready	%s is ready	%s staat klaar
 %s removed	%s removed	%s verwijderd
 Spotify's login and cache erased	Spotify's login and cache erased	Spotify-login en -cache gewist
 Also installing %s, which %s needs	Also installing %s, which %s needs	%s wordt ook geïnstalleerd, want %s heeft het nodig
 Stopped checking for updates	Stopped checking for updates	Zoeken naar updates gestopt
+Wait for the one in progress	Wait for the one in progress	Wacht op het lopende proces
 Install Rockbox first	Install Rockbox first	Installeer eerst Rockbox
 Themes	Themes	Thema's
 Check for Updates	Check for Updates	Controleren op updates
 Update All	Update All	Alles bijwerken
+Location	Location	Locatie
+Unknown	Unknown	Onbekend
 %d of %d	%d of %d	%d van %d
+Now Playing	Now Playing	Huidig nummer
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	Albumsongteksten
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIB reageert niet meer
 Cancelled	Cancelled	Geannuleerd
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	Niets om toe te passen
 Reset to defaults	Reset to defaults	Standaardwaarden herstellen
 Enabled	Enabled	Ingeschakeld
 EQ per Output	EQ per Output	EQ per uitvoer
+Centre	Centre	Midden
+Balance	Balance	Balans
 Preamp	Preamp	Preamp
 Presets	Presets	Presets
 Band	Band	Band
@@ -963,11 +775,6 @@ Low	Low	Laag
 Mid	Mid	Midden
 High	High	Hoog
 Simple	Simple	Eenvoudig
-No photos	No photos	Geen foto's
-All Photos	All Photos	Alle foto's
-Photos	Photos	Foto's
-Can't open this photo	Can't open this photo	Deze foto kan niet worden geopend
-%d of %d  %s	%d of %d  %s	%d van %d  %s
 Could not save folder speed	Could not save folder speed	Mapsnelheid kon niet worden opgeslagen
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Te lang om af te spelen op de Q2: splits het in delen
 Press again to restart	Press again to restart	Druk nogmaals om opnieuw te starten
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	Verwijderen uit afspeellijst
 Search: %s	Search: %s	Zoeken: %s
 No songs match	No songs match	Geen overeenkomende nummers
 Search for more songs	Search for more songs	Zoek naar meer nummers
+Too many songs to add	Too many songs to add	Te veel nummers om toe te voegen
+Saved as %s	Saved as %s	Opgeslagen als %s
 Delete Playlist?	Delete Playlist?	Afspeellijst verwijderen?
-Delete	Delete	Verwijderen
 Playlist deleted	Playlist deleted	Afspeellijst verwijderd
 Could not delete playlist	Could not delete playlist	Afspeellijst kon niet worden verwijderd
 Delete Playlist	Delete Playlist	Afspeellijst verwijderen
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	Afspeellijsten selecteren…
 Import Playlists	Import Playlists	Afspeellijsten importeren
 Export	Export	Exporteren
 No other group	No other group	Geen andere groep
-Too many songs to add	Too many songs to add	Te veel nummers om toe te voegen
-Saved as %s	Saved as %s	Opgeslagen als %s
+No songs yet	No songs yet	Nog geen nummers
 Folder not found	Folder not found	Map niet gevonden
 All Songs	All Songs	Alle nummers
 Songs in Album	Songs in Album	Nummers in album
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	Volgende map
 Previous Folder	Previous Folder	Vorige map
 Wheel: Volume	Wheel: Volume	Wiel: Volume
 Wheel: Brightness	Wheel: Brightness	Wiel: Helderheid
-Could not save Favourites	Could not save Favourites	Favorieten konden niet worden opgeslagen
-Added to Favourites	Added to Favourites	Toegevoegd aan favorieten
-Removed from Favourites	Removed from Favourites	Verwijderd uit favorieten
-Stopped	Stopped	Gestopt
-Can't play: %s	Can't play: %s	Kan niet afspelen: %s
-Can't play this station	Can't play this station	Deze zender kan niet worden afgespeeld
-Connecting…	Connecting…	Verbinden…
-Search is too long	Search is too long	Zoekopdracht is te lang
-Search stations	Search stations	Zenders zoeken
-Favourites	Favourites	Favorieten
-Featured	Featured	Uitgelicht
-Top Stations	Top Stations	Topzenders
-By Country	By Country	Per land
-By Genre	By Genre	Per genre
-Countries	Countries	Landen
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Verbinden met Wi-Fi…
-Directory unavailable	Directory unavailable	Overzicht niet beschikbaar
-No Wi-Fi	No Wi-Fi	Geen Wi-Fi
-No stations	No stations	Geen zenders
-No favourites	No favourites	Geen favorieten
 Rating not saved	Rating not saved	Beoordeling niet opgeslagen
 Ratings are full	Ratings are full	Beoordelingen zijn vol
 Favourite not sent to the app	Favourite not sent to the app	Favoriet niet naar de app gestuurd
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	Hoogst beoordeeld
 Loved	Loved	Geliefd
 All Rated	All Rated	Alles beoordeeld
 Disliked	Disliked	Niet leuk
-No songs yet	No songs yet	Nog geen nummers
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	Houd het hart op Huidig nummer ingedrukt om te beoordelen
 No rated albums yet	No rated albums yet	Nog geen beoordeelde albums
 No rated artists yet	No rated artists yet	Nog geen beoordeelde artiesten
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	Kan .scrobble.ini ni
 Uploading scrobbles	Uploading scrobbles	Scrobbles uploaden
 Already uploading	Already uploading	Uploaden bezig
 Upload failed	Upload failed	Uploaden mislukt
+Press Centre to Change Mode	Press Centre to Change Mode	Druk op Midden om de modus te wijzigen
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	Druk op Midden om in of uit te schakelen
+Press Centre When Finished	Press Centre When Finished	Druk op Midden als je klaar bent
+Sleep Timer	Sleep Timer	Slaaptimer
+Lock Screen	Lock Screen	Scherm vergrendelen
+Accent	Accent	Accent
+Everything	Everything	Alles
+Buttons only	Buttons only	Alleen knoppen
+Volume only	Volume only	Alleen volume
+Charge Limit (%u%%)	Charge Limit (%u%%)	Laadlimiet (%u%%)
+Wake: Single Press	Wake: Single Press	Wekken: Eén keer drukken
+Wake: Double Press	Wake: Double Press	Wekken: Twee keer drukken
+Artist View: Grid	Artist View: Grid	Artiestenweergave: Raster
+Artist View: Cover Flow	Artist View: Cover Flow	Artiestenweergave: Cover Flow
+Artist View: List	Artist View: List	Artiestenweergave: Lijst
+Year Order: Newest First	Year Order: Newest First	Jaarvolgorde: Nieuwste eerst
+Year Order: Oldest First	Year Order: Oldest First	Jaarvolgorde: Oudste eerst
+Artists: Artist	Artists: Artist	Artiesten: Artiest
+Artists: Album Artist	Artists: Album Artist	Artiesten: Albumartiest
+Resume on Connect	Resume on Connect	Hervatten bij verbinden
+Clock: Standard	Clock: Standard	Klok: Standaard
+Clock: Large	Clock: Large	Klok: Groot
+Artist Album Order: Year	Artist Album Order: Year	Albumvolgorde artiest: Jaar
+Artist Album Order: A–Z	Artist Album Order: A–Z	Albumvolgorde artiest: A–Z
+Volume Guard	Volume Guard	Volumebeveiliging
+Hold Return: Recent	Hold Return: Recent	Terug vasthouden: Recent
+Hold Return: Home	Hold Return: Home	Terug vasthouden: Start
+Standby Limit: Off	Standby Limit: Off	Stand-by-limiet: Uit
+Standby Limit: %u h	Standby Limit: %u h	Stand-by-limiet: %u u
+Control Device Volume	Control Device Volume	Volume van apparaat regelen
+Refresh Cover Flow	Refresh Cover Flow	Cover Flow vernieuwen
+Key Tone	Key Tone	Toetsgeluid
+In-Vehicle Mode	In-Vehicle Mode	Automodus
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	Grote albumhoes
+Folder Album Cover	Folder Album Cover	Maphoes
+Fast Navigation	Fast Navigation	Snelle navigatie
+Playlist View: List	Playlist View: List	Afspeellijstweergave: Lijst
+Playlist View: Cover Flow	Playlist View: Cover Flow	Afspeellijstweergave: Cover Flow
+Scan Song Durations	Scan Song Durations	Nummerduur scannen
+Position Bar	Position Bar	Positiebalk
+Hide Streaming	Hide Streaming	Streaming verbergen
+Hide Folder	Hide Folder	Map verbergen
+Update Notifications: Off	Update Notifications: Off	Updatemeldingen: Uit
+Update Notifications: On	Update Notifications: On	Updatemeldingen: Aan
+Album View: List	Album View: List	Albumweergave: Lijst
+Album View: Grid	Album View: Grid	Albumweergave: Raster
+Hide Apps	Hide Apps	Apps verbergen
+Hide Games	Hide Games	Games verbergen
+Hide App Store	Hide App Store	App Store verbergen
+Hide Hi-Res	Hide Hi-Res	Hi-Res verbergen
+Receive Audio	Receive Audio	Audio ontvangen
+Log Failed Artwork	Log Failed Artwork	Mislukte hoezen loggen
+Hide Duplicate Albums	Hide Duplicate Albums	Dubbele albums verbergen
+Hide Duplicate Songs	Hide Duplicate Songs	Dubbele nummers verbergen
+Layout: Default	Layout: Default	Indeling: Standaard
+Layout: At a Glance	Layout: At a Glance	Indeling: Overzicht
+Background: Cover Colour	Background: Cover Colour	Achtergrond: Hoeskleur
+Background: Plain	Background: Plain	Achtergrond: Effen
+Background: Blurred Cover	Background: Blurred Cover	Achtergrond: Vervaagd
+Slider: Flat	Slider: Flat	Schuifregelaar: Vlak
+Slider: Classic	Slider: Classic	Schuifregelaar: Classic
+Slider: Off	Slider: Off	Schuifregelaar: Uit
+Return Unlocks	Return Unlocks	Terug ontgrendelt
+Wheel Unlocks	Wheel Unlocks	Wiel ontgrendelt
+Show Sample Rate	Show Sample Rate	Samplefrequentie
+Crossfeed: Off	Crossfeed: Off	Crossfeed: Uit
+Crossfeed: Low	Crossfeed: Low	Crossfeed: Laag
+Crossfeed: Medium	Crossfeed: Medium	Crossfeed: Gemiddeld
+Crossfeed: High	Crossfeed: High	Crossfeed: Hoog
+Split Artists	Split Artists	Artiesten splitsen
+Split Genres	Split Genres	Genres splitsen
+Album Skip	Album Skip	Album overslaan
+Disc Headings	Disc Headings	Schijftitels
+24-Hour	24-Hour	24-uurs
+Auto Reconnect	Auto Reconnect	Automatisch verbinden
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bouwt de hoezen de volgende keer opnieuw op
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Zet Bluetooth uit en weer aan om toe te passen
+Folder Root: %s	Folder Root: %s	Hoofdmap: %s
+Folder Root: Card	Folder Root: Card	Hoofdmap: Kaart
+Library & Folders	Library & Folders	Bibliotheek en mappen
+Home: Split	Home: Split	Start: Gesplitst
+Home: Full	Home: Full	Start: Volledig
+Home: Carousel	Home: Carousel	Start: Carrousel
+Battery: Icon	Battery: Icon	Batterij: Pictogram
+Battery: Percent	Battery: Percent	Batterij: Percentage
+Battery: Icon + Percent	Battery: Icon + Percent	Batterij: Pictogram + percentage
+Battery: Percent Inside	Battery: Percent Inside	Batterij: Percentage in pictogram
+Light Mode: Off	Light Mode: Off	Lichte modus: Uit
+Light Mode: On	Light Mode: On	Lichte modus: Aan
+Light Mode: Auto	Light Mode: Auto	Lichte modus: Auto
+Accent: Card Theme	Accent: Card Theme	Accent: Kaartthema
+Battery: Card Theme	Battery: Card Theme	Batterij: Kaartthema
+Light Mode: Card Theme	Light Mode: Card Theme	Lichte modus: Kaartthema
+Accent: %s	Accent: %s	Accent: %s
+Theme: %s	Theme: %s	Thema: %s
+Shortcut: None	Shortcut: None	Snelkoppeling: Geen
+Shortcut: %s	Shortcut: %s	Snelkoppeling: %s
+Rounded Corners	Rounded Corners	Afgeronde hoeken
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	Huidig nummer gecentreerd
+Click With Headphones	Click With Headphones	Klik met koptelefoon
+Single Press Scrub	Single Press Scrub	Spoelen met één druk
+Time in Title	Time in Title	Tijd in titelbalk
+Set by the card theme	Set by the card theme	Ingesteld door het kaartthema
+Restart to apply?	Restart to apply?	Herstarten om toe te passen?
+Restart	Restart	Herstarten
+Controls	Controls	Bediening
+Theme	Theme	Thema
+Hide	Hide	Verbergen
+Shortcut	Shortcut	Snelkoppeling
+Startup Screen	Startup Screen	Opstartscherm
+Boot to: %s	Boot to: %s	Opstarten naar: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	Opstarten naar: Q2 Pod
+Could not save boot choice	Could not save boot choice	Opstartkeuze kon niet worden opgeslagen
+Tips	Tips	Tips
+Spotify Cache: %s	Spotify Cache: %s	Spotify-cache: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidal-cache: %s
+Erasing…	Erasing…	Wissen…
+Press again to erase login and cache	Press again to erase login and cache	Druk nogmaals om login en cache te wissen
+Erase Spotify Data	Erase Spotify Data	Spotify-gegevens wissen
+Could not save setting	Could not save setting	Instelling kon niet worden opgeslagen
+Streaming stopped	Streaming stopped	Streaming gestopt
+Stop Streaming Services	Stop Streaming Services	Streamingdiensten stoppen
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Dank aan Shanling, het softwareteam van Shanling en Frankie, voor de Q2 en de firmware en het fundament waarop Q2 Pod is gebouwd.
+Code	Code	Programmacode
+Apps and games	Apps and games	Apps en games
+Credits	Credits	Aftiteling
+CFW. Version	CFW. Version	CFW-versie
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	Pilvormige balken en afgeronde tegels
+Full-width bars in the accent colour	Full-width bars in the accent colour	Balken over de volle breedte in de accentkleur
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	De iPod-look: glanzende balk, kleinere rijen
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic met platte Snelinstellingen en dialogen
+Hold Play/Pause	Hold Play/Pause	Houd Afspelen/Pauze ingedrukt
+Options for a song, album or playlist.	Options for a song, album or playlist.	Opties voor een nummer, album of afspeellijst.
+Hold Return	Hold Return	Houd Terug ingedrukt
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	Opent Huidig nummer. Nogmaals vasthouden brengt je terug.
+Hold the heart	Hold the heart	Houd het hart ingedrukt
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	Op Huidig nummer: geef het 0 tot 5 harten.
+Pull the Library list down	Pull the Library list down	Trek de lijst in Bibliotheek omlaag
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	Zoeken. Kies Zoeken in de Classic-thema's.
+Swipe down from the top	Swipe down from the top	Veeg omlaag vanaf de bovenkant
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	Snelinstellingen. Houd daar Afspelen/Pauze ingedrukt: volume.
+Push Centre two times	Push Centre two times	Druk twee keer op Midden
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	Scherm gaat uit. Eén druk op Huidig nummer.
+Controls → Volume Guard	Controls → Volume Guard	Bediening → Volumebeveiliging
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	Zet aan: aanraken in je zak laat het volume staan.
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	Tik op het slot in Snelinstellingen
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	Scherm uit: vergrendel knoppen, volume of beide.
+Controls → Wake: Double Press	Controls → Wake: Double Press	Bediening → Wekken: Twee keer drukken
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	Een stoot in je zak zet het scherm niet aan.
+Hold Next or Previous	Hold Next or Previous	Houd Volgende of Vorige ingedrukt
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	Scherm uit: spoel door of terug in het nummer.
+Connecting…	Connecting…	Verbinden…
+More Languages…	More Languages…	Meer talen…
+Continue	Continue	Doorgaan
+Welcome to Q2 Pod	Welcome to Q2 Pod	Welkom bij Q2 Pod
+Get Started	Get Started	Aan de slag
+Skip	Skip	Overslaan
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi is nodig om meer talen te downloaden
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Kies Wi-Fi, maak verbinding en druk dan op Terug
 Sleep Timer: %d min	Sleep Timer: %d min	Slaaptimer: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Slaaptimer: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Verbinden met Wi-Fi…
 Connect to Wi-Fi first	Connect to Wi-Fi first	Verbind eerst met Wi-Fi
+Nothing playing	Nothing playing	Er speelt niets
 Waiting for Spotify	Waiting for Spotify	Wachten op Spotify
 Spotify isn't on the card	Spotify isn't on the card	Spotify staat niet op de kaart
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	Zie de Q2 Pod-handleiding om het toe te voegen
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	Ga terug en probeer opnieuw
 Starting playback	Starting playback	Afspelen starten
 Update Spotify on the card	Update Spotify on the card	Werk Spotify op de kaart bij
 See the Q2 Pod guide	See the Q2 Pod guide	Zie de Q2 Pod-handleiding
-Nothing playing	Nothing playing	Er speelt niets
 Choose music in Spotify	Choose music in Spotify	Kies muziek in Spotify
 Liked Songs	Liked Songs	Leuk gevonden nummers
 Queue	Queue	Wachtrij
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	Onvoldoende ruimte voor de opstartanimatie
 Preparing startup animation	Preparing startup animation	Opstartanimatie wordt voorbereid
 Default	Default	Standaard
+Stopped	Stopped	Gestopt
+Can't play: %s	Can't play: %s	Kan niet afspelen: %s
+Can't play this station	Can't play this station	Deze zender kan niet worden afgespeeld
+EQ	EQ	EQ
+Update Library	Update Library	Bibliotheek bijwerken
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	De laadlimiet geldt niet terwijl de Q2 uit staat.
 Enable Auto-shutdown?	Enable Auto-shutdown?	Automatisch uitschakelen inschakelen?
+Accept	Accept	Inschakelen
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	Stand-by kan ertoe leiden dat de Q2 niet meer reageert.
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	Gebruik liever Automatisch uitschakelen. Stand-by inschakelen?
 15min	15min	15 min
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30 min
 45min	45min	45 min
 1h	1h	1 u
-Accept	Accept	Inschakelen
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	Opstartlogo moet een JPEG van 320x375 zijn
 Could not save boot logo	Could not save boot logo	Opstartlogo kon niet worden opgeslagen
 Accent: Graphite	Accent: Graphite	Accent: Grafiet
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	Accent: Pruim
 Accent: Ivory	Accent: Ivory	Accent: Ivoor
 Accent: Green	Accent: Green	Accent: Groen
 Accent: Pink	Accent: Pink	Accent: Roze
-Favorites	Favorites	Favorieten
 Rated Albums	Rated Albums	Beoordeelde albums
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Luisterboeken
@@ -1206,8 +1158,6 @@ None	None	Geen
 Rated Artists	Rated Artists	Beoordeelde artiesten
 %s is not on the card	%s is not on the card	%s staat niet op de kaart
 Card Theme	Card Theme	Kaartthema
-Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan niet vanaf de kaart starten
-Groovebox is not on the card	Groovebox is not on the card	Groovebox staat niet op de kaart
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	Speel eerst een Tidal-album of -afspeellijst af
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	Downloaden %u van %u. Druk om te stoppen
 Download Playing Songs	Download Playing Songs	Huidige nummers downloaden
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	Bibliotheek op Start
 Row Preview	Row Preview	Rijvoorbeeld
 Row Art	Row Art	Rijafbeelding
 Classic Blue	Classic Blue	Classic blauw
+msg_actionnotsupport	Non-local songs,not currently supported	Niet-lokale nummers worden niet ondersteund
+msg_lowarn	Line Out sets max volume,continue?	Line Out stelt het maximale volume in. Doorgaan?
+msg_no_storage	Storage is full.Some songs couldn't be added.	Opslag vol. Sommige nummers konden niet worden toegevoegd.
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	Afspelen is uitgeschakeld zonder koptelefoon. Sluit een koptelefoon aan.
+playset_noplay	Require Output (Beta)	Uitvoer vereist (bèta)
+Sudoku	Sudoku	Sudoku
+Solitaire	Solitaire	Solitaire
+Snake	Snake	Snake
+Paused	Paused	Gepauzeerd
+Quit	Quit	Stoppen
+New best!	New best!	Nieuw record!
+Game over	Game over	Game over
+Centre: play again	Centre: play again	Midden: opnieuw spelen
+Play/Pause: resume	Play/Pause: resume	Afspelen/Pauze: hervatten
+New game?	New game?	Nieuw spel?
+Centre: yes   Return: no	Centre: yes   Return: no	Midden: ja   Terug: nee
+Solved!	Solved!	Opgelost!
+Play/Pause: new game	Play/Pause: new game	Afspelen/Pauze: nieuw spel
+Score	Score	Score
+Best	Best	Record
+Level	Level	Level
+You win!	You win!	Gewonnen!
+Internet Radio	Internet Radio	Internetradio
+Resume on Connect: Off	Resume on Connect: Off	Hervatten bij verbinden: Uit
+Resume on Connect: On	Resume on Connect: On	Hervatten bij verbinden: Aan
+Volume Guard: Off	Volume Guard: Off	Volumebeveiliging: Uit
+Volume Guard: On	Volume Guard: On	Volumebeveiliging: Aan
+Classic Slider	Classic Slider	Classic-schuifregelaar
+Shine	Shine	Glans
+Boot to: Rockbox	Boot to: Rockbox	Opstarten naar: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockbox staat niet op de kaart
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	Start bij het opstarten. Druk nogmaals om te installeren
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockbox is klaar. Je vindt het op Start
+No photos	No photos	Geen foto's
+All Photos	All Photos	Alle foto's
+Photos	Photos	Foto's
+Can't open this photo	Can't open this photo	Deze foto kan niet worden geopend
+%d of %d  %s	%d of %d  %s	%d van %d  %s
+Could not save Favourites	Could not save Favourites	Favorieten konden niet worden opgeslagen
+Added to Favourites	Added to Favourites	Toegevoegd aan favorieten
+Removed from Favourites	Removed from Favourites	Verwijderd uit favorieten
+Search stations	Search stations	Zenders zoeken
+Featured	Featured	Uitgelicht
+Top Stations	Top Stations	Topzenders
+By Country	By Country	Per land
+By Genre	By Genre	Per genre
+Countries	Countries	Landen
+Directory unavailable	Directory unavailable	Overzicht niet beschikbaar
+No Wi-Fi	No Wi-Fi	Geen Wi-Fi
+No stations	No stations	Geen zenders
+No favourites	No favourites	Geen favorieten
+Favorites	Favorites	Favorieten
+Groovebox can't start from the card	Groovebox can't start from the card	Groovebox kan niet vanaf de kaart starten
+Groovebox is not on the card	Groovebox is not on the card	Groovebox staat niet op de kaart

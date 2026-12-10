@@ -114,7 +114,6 @@ memplay_location	Location	停止位置
 memplay_off	Off	オフ
 memplay_track	Track	トラック
 msg_actionnotsupport	Non-local songs, not currently supported	ローカルにない曲は現在サポートしていません
-msg_actionnotsupport	Non-local songs,not currently supported	ローカルにない曲は現在サポートしていません
 msg_actionscan	Scan music?	音楽をスキャンしますか？
 msg_add_task	Please enter the URL of the file you want to download	ダウンロードするファイルのURLを入力してください
 msg_addfailed	Adding Failed	追加できませんでした
@@ -167,15 +166,12 @@ msg_initsetsuccess	All settings initialized successfully	すべての設定を�
 msg_latestfw	Latest Fw. Installed	最新のファームウェアです
 msg_linkerror	WiFi Connection Error	Wi-Fiに接続できません
 msg_lowarn	Line Out sets max volume, continue?	ライン出力では音量が最大に固定されます。続けますか？
-msg_lowarn	Line Out sets max volume,continue?	ライン出力では音量が最大に固定されます。続けますか？
 msg_lowpower	Low Battery	バッテリー残量わずか
 msg_namenull	The name can't be empty	名前を空にはできません
 msg_netnameerr	Network Must Be Named	ネットワーク名が必要です
 msg_no	Cancel	キャンセル
 msg_no_storage	Storage is full. Some songs couldn't be added.	空き容量がありません。追加できなかった曲があります。
 msg_noheadset	Playback is disabled without headphones. Please insert headphones.	ヘッドホンなしでは再生できません。ヘッドホンを接続してください。
-msg_no_storage	Storage is full.Some songs couldn't be added.	空き容量がありません。追加できなかった曲があります。
-msg_noheadset	Playback is disabled without headphones.Please insert headphones.	ヘッドホンなしでは再生できません。ヘッドホンを接続してください。
 msg_nosongs	No songs in this folder	このフォルダに曲がありません
 msg_notalbuminfo	This file has no Album data	このファイルにアルバム情報がありません
 msg_notfile	File Not Found	ファイルが見つかりません
@@ -262,7 +258,6 @@ playset_gain	Gain	ゲイン
 playset_gapless	Gapless	ギャップレス
 playset_maxvol	Max Volume	最大音量
 playset_memplay	Memory Playback	再生位置の記憶
-playset_noplay	Require Output (Beta)	出力接続時のみ再生(ベータ)
 playset_noplay	Require Output	出力接続時のみ再生
 playset_playmode	Play Mode	再生モード
 playset_replaygain	ReplayGain	リプレイゲイン
@@ -411,6 +406,7 @@ Cancel	Cancel	キャンセル
 %s isn't running	%s isn't running	%sは起動していません
 %s didn't answer	%s didn't answer	%sから応答がありません
 Too long	Too long	長すぎます
+Search is too long	Search is too long	検索語が長すぎます
 %s stopped	%s stopped	%sが停止しました
 %s isn't on the card	%s isn't on the card	%sがカードにありません
 Apps	Apps	アプリ
@@ -430,27 +426,11 @@ PIN	PIN	PIN
 Couldn't import %s	Couldn't import %s	%sをインポートできませんでした
 Playlists updated	Playlists updated	プレイリストを更新しました
 No memory card	No memory card	メモリーカードがありません
-Games	Games	ゲーム
-No games	No games	ゲームはありません
-%d update	%d update	%d件のアップデート
-%d updates	%d updates	%d件のアップデート
 INSTALL	INSTALL	インストール
 UPDATE	UPDATE	アップデート
 INSTALLED	INSTALLED	インストール済み
 AM	AM	午前
 PM	PM	午後
-Jan	Jan	1月
-Feb	Feb	2月
-Mar	Mar	3月
-Apr	Apr	4月
-May	May	5月
-Jun	Jun	6月
-Jul	Jul	7月
-Aug	Aug	8月
-Sep	Sep	9月
-Oct	Oct	10月
-Nov	Nov	11月
-Dec	Dec	12月
 The card is in use over USB	The card is in use over USB	カードはUSBで使用中です
 Storage unavailable	Storage unavailable	ストレージを利用できません
 The card is full	The card is full	カードがいっぱいです
@@ -464,6 +444,12 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	カ�
 Card theme file can't be used	Card theme file can't be used	カードのテーマファイルを使用できません
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	カードのテーマを保存しました。再起動すると適用されます
 Could not save card theme	Could not save card theme	カードのテーマを保存できませんでした
+Chapter %d	Chapter %d	チャプター %d
+Chapters	Chapters	チャプター
+Could not read chapters	Could not read chapters	チャプターを読み込めません
+No embedded chapters	No embedded chapters	埋め込みチャプターなし
+Too long to read chapters on the Q2	Too long to read chapters on the Q2	長すぎてQ2ではチャプターを読めません
+Loading chapters…	Loading chapters…	チャプターを読み込み中…
 Done	Done	完了
 space	space	スペース
 New Playlist	New Playlist	新しいプレイリスト
@@ -481,6 +467,18 @@ Connected	Connected	接続済み
 Eject before disconnecting	Eject before disconnecting	ケーブルを抜く前に取り出してください
 %d:%02d AM	%d:%02d AM	午前%d:%02d
 %d:%02d PM	%d:%02d PM	午後%d:%02d
+Jan	Jan	1月
+Feb	Feb	2月
+Mar	Mar	3月
+Apr	Apr	4月
+May	May	5月
+Jun	Jun	6月
+Jul	Jul	7月
+Aug	Aug	8月
+Sep	Sep	9月
+Oct	Oct	10月
+Nov	Nov	11月
+Dec	Dec	12月
 Save	Save	保存
 Sort: Album	Sort: Album	並べ替え: アルバム
 Sort: Artist	Sort: Artist	並べ替え: アーティスト
@@ -492,6 +490,7 @@ Sort: Year	Sort: Year	並べ替え: 年
 %u song	%u song	%u曲
 %u songs	%u songs	%u曲
 Also Appears On…	Also Appears On…	参加アルバム…
+Favourites	Favourites	お気に入り
 All albums	All albums	すべてのアルバム
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	アートワークを準備中… %d/%d
 Update Library first	Update Library first	先にライブラリを更新してください
@@ -516,8 +515,8 @@ Resume Songs: Off	Resume Songs: Off	続きから再生: オフ
 Night Shift: %dK	Night Shift: %dK	ナイトシフト: %dK
 Night Shift: Auto	Night Shift: Auto	ナイトシフト: 自動
 Night Shift: Off	Night Shift: Off	ナイトシフト: オフ
-Mono Audio	Mono Audio	モノラル音声
 Swap L/R	Swap L/R	左右を入れ替え
+Mono Audio	Mono Audio	モノラル音声
 Crossfade needs Gapless	Crossfade needs Gapless	クロスフェードにはギャップレスが必要です
 Auto	Auto	自動
 Night Shift	Night Shift	ナイトシフト
@@ -526,31 +525,8 @@ Wheel Sensitivity	Wheel Sensitivity	ホイール感度
 Crossfade	Crossfade	クロスフェード
 Disc %d	Disc %d	ディスク %d
 Measuring song lengths…	Measuring song lengths…	曲の長さを測定中…
-Sudoku	Sudoku	数独
-Solitaire	Solitaire	ソリティア
-Snake	Snake	スネーク
-Paused	Paused	一時停止中
-Continue	Continue	続ける
-Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Podへようこそ
-Get Started	Get Started	はじめる
-Skip	Skip	スキップ
-Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	言語を追加でダウンロードするにはWi-Fiが必要です
-Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fiを選んでネットワークに接続し、戻るを押す
-Tips	Tips	ヒント
-Quit	Quit	終了
-New best!	New best!	新記録！
-Game over	Game over	ゲームオーバー
-Centre: play again	Centre: play again	センター: もう一度
-Play/Pause: resume	Play/Pause: resume	再生/一時停止: 再開
-New game?	New game?	新しいゲームを始めますか？
-Centre: yes   Return: no	Centre: yes   Return: no	センター: はい   戻る: いいえ
-Solved!	Solved!	クリア！
-Play/Pause: new game	Play/Pause: new game	再生/一時停止: 新しいゲーム
-Score	Score	スコア
-Best	Best	ベスト
-Level	Level	レベル
-Centre	Centre	センター
-You win!	You win!	あなたの勝ち！
+Games	Games	ゲーム
+No games	No games	ゲームはありません
 Shuffle	Shuffle	シャッフル
 Era	Era	年代
 Ratings	Ratings	評価
@@ -559,10 +535,7 @@ Long Songs	Long Songs	長い曲
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	スクロブルを送信
 Tidal Downloads	Tidal Downloads	Tidalダウンロード
-Internet Radio	Internet Radio	インターネットラジオ
 Configuration	Configuration	ストリーミング設定
-Restart to apply?	Restart to apply?	再起動して適用しますか？
-Restart	Restart	再起動
 Couldn't copy the language	Couldn't copy the language	言語をコピーできませんでした
 Could not save to this card	Could not save to this card	このカードに保存できませんでした
 This code is no longer valid	This code is no longer valid	このコードは期限切れです
@@ -606,6 +579,11 @@ No dated albums yet	No dated albums yet	年のあるアルバムがありませ�
 No songs over 10 minutes	No songs over 10 minutes	10分を超える曲がありません
 Measuring songs… %d/%d	Measuring songs… %d/%d	曲を測定中… %d/%d
 Measuring songs…	Measuring songs…	曲を測定中…
+No albums	No albums	アルバムなし
+No artists	No artists	アーティストなし
+No composers	No composers	作曲者なし
+No genres	No genres	ジャンルなし
+No %s folder on the card	No %s folder on the card	カードに%sフォルダがありません
 Full scan	Full scan	フルスキャン
 Sunday	Sunday	日曜日
 Monday	Monday	月曜日
@@ -619,183 +597,9 @@ MD	MD	MD
 slide to unlock	slide to unlock	スライドでロック解除
 Release to search	Release to search	離して検索
 Pull to search	Pull to search	引いて検索
-Shut Down	Shut Down	シャットダウン
-Sleep Timer	Sleep Timer	スリープタイマー
-Lock Screen	Lock Screen	ロック画面
-Accent	Accent	アクセント
-Everything	Everything	すべて
-Buttons only	Buttons only	ボタンのみ
-Volume only	Volume only	音量のみ
-Wake: Single Press	Wake: Single Press	復帰: 1回押し
-Wake: Double Press	Wake: Double Press	復帰: 2回押し
-Artist View: Grid	Artist View: Grid	アーティスト表示: グリッド
-Artist View: Cover Flow	Artist View: Cover Flow	アーティスト表示: Cover Flow
-Artist View: List	Artist View: List	アーティスト表示: リスト
-Year Order: Newest First	Year Order: Newest First	年順: 新しい順
-Year Order: Oldest First	Year Order: Oldest First	年順: 古い順
-Artists: Artist	Artists: Artist	アーティスト: 曲のアーティスト
-Artists: Album Artist	Artists: Album Artist	アーティスト: アルバムアーティスト
-Resume on Connect: Off	Resume on Connect: Off	接続時に再開: オフ
-Resume on Connect: On	Resume on Connect: On	接続時に再開: オン
-Clock: Standard	Clock: Standard	時計: 標準
-Clock: Large	Clock: Large	時計: 大
-Artist Album Order: Year	Artist Album Order: Year	アーティストのアルバム順: 年
-Artist Album Order: A–Z	Artist Album Order: A–Z	アーティストのアルバム順: 名前順
-Volume Guard: Off	Volume Guard: Off	音量ガード: オフ
-Volume Guard: On	Volume Guard: On	音量ガード: オン
-Hold Return: Recent	Hold Return: Recent	戻る長押し: 最近再生
-Hold Return: Home	Hold Return: Home	戻る長押し: ホーム
-Standby Limit: Off	Standby Limit: Off	スタンバイ上限: オフ
-Standby Limit: %u h	Standby Limit: %u h	スタンバイ上限: %u時間
-Refresh Cover Flow	Refresh Cover Flow	Cover Flowを更新
-Playlist View: List	Playlist View: List	プレイリスト表示: リスト
-Playlist View: Cover Flow	Playlist View: Cover Flow	プレイリスト表示: Cover Flow
-Update Notifications: Off	Update Notifications: Off	アップデート通知: オフ
-Update Notifications: On	Update Notifications: On	アップデート通知: オン
-Album View: List	Album View: List	アルバム表示: リスト
-Album View: Grid	Album View: Grid	アルバム表示: グリッド
-Charge Limit (%u%%)	Charge Limit (%u%%)	充電上限 (%u%%)
-Resume on Connect	Resume on Connect	接続時に再開
-Volume Guard	Volume Guard	音量ガード
-Control Device Volume	Control Device Volume	機器の音量を操作
-Key Tone	Key Tone	キー操作音
-In-Vehicle Mode	In-Vehicle Mode	車載モード
-Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
-Enlarged Album Art	Enlarged Album Art	アルバムアートを拡大
-Folder Album Cover	Folder Album Cover	フォルダのアルバムカバー
-Fast Navigation	Fast Navigation	高速ナビゲーション
-Scan Song Durations	Scan Song Durations	曲の長さをスキャン
-Position Bar	Position Bar	位置バー
-Hide Streaming	Hide Streaming	ストリーミングを非表示
-Hide Folder	Hide Folder	フォルダを非表示
-Hide Apps	Hide Apps	アプリを非表示
-Hide Games	Hide Games	ゲームを非表示
-Hide App Store	Hide App Store	App Storeを非表示
-Hide Hi-Res	Hide Hi-Res	ハイレゾを非表示
-Receive Audio	Receive Audio	音声を受信
-Log Failed Artwork	Log Failed Artwork	失敗したアートワークを記録
-Hide Duplicate Albums	Hide Duplicate Albums	重複したアルバムを非表示
-Hide Duplicate Songs	Hide Duplicate Songs	重複した曲を非表示
-Show Sample Rate	Show Sample Rate	サンプリングレート
-Crossfeed: Off	Crossfeed: Off	クロスフィード: オフ
-Crossfeed: Low	Crossfeed: Low	クロスフィード: 低
-Crossfeed: Medium	Crossfeed: Medium	クロスフィード: 中
-Crossfeed: High	Crossfeed: High	クロスフィード: 高
-Split Artists	Split Artists	アーティストを分割
-Split Genres	Split Genres	ジャンルを分割
-Album Skip	Album Skip	アルバム間スキップ
-Disc Headings	Disc Headings	ディスクの見出し
-24-Hour	24-Hour	24時間表示
-Auto Reconnect	Auto Reconnect	自動再接続
-Layout: Default	Layout: Default	レイアウト: 標準
-Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
-Background: Cover Colour	Background: Cover Colour	背景: カバーの色
-Background: Plain	Background: Plain	背景: 無地
-Background: Blurred Cover	Background: Blurred Cover	背景: ぼかしカバー
-Slider: Flat	Slider: Flat	スライダー: フラット
-Slider: Classic	Slider: Classic	スライダー: クラシック
-Slider: Off	Slider: Off	スライダー: オフ
-Classic Slider	Classic Slider	クラシックスライダー
-Shine	Shine	輝き
-Return Unlocks	Return Unlocks	戻るボタンでロック解除
-Wheel Unlocks	Wheel Unlocks	ホイールでロック解除
-Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	次回、Cover Flowがアートワークを作り直します
-Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	適用するにはBluetoothをオフ/オンしてください
-Folder Root: %s	Folder Root: %s	フォルダのルート: %s
-Folder Root: Card	Folder Root: Card	フォルダのルート: カード
-Library & Folders	Library & Folders	ライブラリとフォルダ
-Press Centre to Change Mode	Press Centre to Change Mode	センターを押してモード変更
-Press Centre to Turn On or Off	Press Centre to Turn On or Off	センターを押してオン/オフ
-Press Centre When Finished	Press Centre When Finished	終わったらセンターを押す
+Delete	Delete	削除
 OK to Disconnect	OK to Disconnect	取り外せます
-Now Playing	Now Playing	再生中
-Cover Flow	Cover Flow	Cover Flow
-EQ	EQ	EQ
-Update Library	Update Library	ライブラリを更新
-Balance	Balance	バランス
-Home: Split	Home: Split	ホーム: 分割
-Home: Full	Home: Full	ホーム: フル
-Home: Carousel	Home: Carousel	ホーム: カルーセル
-Battery: Icon	Battery: Icon	バッテリー: アイコン
-Battery: Percent	Battery: Percent	バッテリー: パーセント
-Battery: Icon + Percent	Battery: Icon + Percent	バッテリー: アイコン + パーセント
-Battery: Percent Inside	Battery: Percent Inside	バッテリー: パーセント内表示
-Light Mode: Off	Light Mode: Off	ライトモード: オフ
-Light Mode: On	Light Mode: On	ライトモード: オン
-Light Mode: Auto	Light Mode: Auto	ライトモード: 自動
-Accent: Card Theme	Accent: Card Theme	アクセント: カードのテーマ
-Battery: Card Theme	Battery: Card Theme	バッテリー: カードのテーマ
-Light Mode: Card Theme	Light Mode: Card Theme	ライトモード: カードのテーマ
-Accent: %s	Accent: %s	アクセント: %s
-Theme: %s	Theme: %s	テーマ: %s
-Shortcut: None	Shortcut: None	ショートカット: なし
-Shortcut: %s	Shortcut: %s	ショートカット: %s
-Rounded Corners	Rounded Corners	角丸
-Smart Awake	Smart Awake	Smart Awake
-Centred Now Playing	Centred Now Playing	再生中を中央揃え
-Click With Headphones	Click With Headphones	ヘッドホンでクリック音
-Single Press Scrub	Single Press Scrub	1回押しでシーク
-Time in Title	Time in Title	タイトルに時刻
-Set by the card theme	Set by the card theme	カードのテーマで設定されています
-Location	Location	場所
-Unknown	Unknown	不明
-Appearance	Appearance	外観
-Controls	Controls	操作
-Theme	Theme	テーマ
-Hide	Hide	非表示
-Shortcut	Shortcut	ショートカット
-Startup Screen	Startup Screen	起動画面
-Boot to: %s	Boot to: %s	起動先: %s
-Boot to: Rockbox	Boot to: Rockbox	起動先: Rockbox
-Boot to: Q2 Pod	Boot to: Q2 Pod	起動先: Q2 Pod
-Rockbox is not on the card	Rockbox is not on the card	Rockboxがカードにありません
-Could not save boot choice	Could not save boot choice	起動先を保存できませんでした
-No albums	No albums	アルバムなし
-No artists	No artists	アーティストなし
-No composers	No composers	作曲者なし
-No genres	No genres	ジャンルなし
-Chapter %d	Chapter %d	チャプター %d
-Chapters	Chapters	チャプター
-Could not read chapters	Could not read chapters	チャプターを読み込めません
-No embedded chapters	No embedded chapters	埋め込みチャプターなし
-Too long to read chapters on the Q2	Too long to read chapters on the Q2	長すぎてQ2ではチャプターを読めません
-Loading chapters…	Loading chapters…	チャプターを読み込み中…
-Spotify Cache: %s	Spotify Cache: %s	Spotifyキャッシュ: %s
-Tidal Cache: %s	Tidal Cache: %s	Tidalキャッシュ: %s
-Erasing…	Erasing…	消去中…
-Press again to erase login and cache	Press again to erase login and cache	もう一度押すとログインとキャッシュを消去
-Erase Spotify Data	Erase Spotify Data	Spotifyデータを消去
-Could not save setting	Could not save setting	設定を保存できませんでした
-Streaming stopped	Streaming stopped	ストリーミングを停止しました
-Wait for the one in progress	Wait for the one in progress	実行中の処理をお待ちください
-Stop Streaming Services	Stop Streaming Services	ストリーミングサービスを停止
-No %s folder on the card	No %s folder on the card	カードに%sフォルダがありません
-CFW. Version	CFW. Version	CFWバージョン
-Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	ピル型のバーと角丸のタイル
-Full-width bars in the accent colour	Full-width bars in the accent colour	アクセント色の全幅バー
-The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPodスタイル: 光沢のあるバーと小さめの行
-Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic、クイック設定とプロンプトはフラット
-Hold Play/Pause	Hold Play/Pause	再生/一時停止を長押し
-Options for a song, album or playlist.	Options for a song, album or playlist.	曲、アルバム、プレイリストのメニュー。
-Hold Return	Hold Return	戻るを長押し
-Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	再生中を開く。もう一度長押しで元の画面へ。
-Hold the heart	Hold the heart	ハートを長押し
-On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	再生中: 曲を0から5個のハートで評価。
-Pull the Library list down	Pull the Library list down	ライブラリのリストを下に引く
-Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	検索。Classicテーマでは検索を選択。
-Swipe down from the top	Swipe down from the top	画面の上端から下にスワイプ
-Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	クイック設定。そこで再生/一時停止の長押しで音量。
-Push Centre two times	Push Centre two times	センターを2回押す
-Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	画面をオフ。再生中の画面で1回押す。
-Controls → Volume Guard	Controls → Volume Guard	操作 → 音量ガード
-Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	オン: ポケットで触れても音量は変わらない。
-Tap the lock in Quick Settings	Tap the lock in Quick Settings	クイック設定のロックをタップ
-Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	画面オフ時: ボタン/音量/両方をロック。
-Controls → Wake: Double Press	Controls → Wake: Double Press	操作 → 復帰: 2回押し
-A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ポケットで当たっても画面はオフのまま。
-Hold Next or Previous	Hold Next or Previous	次へまたは前へを長押し
-Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	画面オフ時: 曲を早送り/巻き戻し。
-More Languages…	More Languages…	その他の言語…
+Shut Down	Shut Down	シャットダウン
 Automatic Uploads	Automatic Uploads	自動送信
 Update to %s	Update to %s	%sにアップデート
 Latest firmware installed	Latest firmware installed	最新のファームウェアです
@@ -824,26 +628,32 @@ Connect to Wi-Fi to load the list	Connect to Wi-Fi to load the list	一覧を読
 Checked just now	Checked just now	たった今確認しました
 Checked %u min ago	Checked %u min ago	%u分前に確認
 Checked %u h ago	Checked %u h ago	%u時間前に確認
+%d update	%d update	%d件のアップデート
+%d updates	%d updates	%d件のアップデート
 Waiting…	Waiting…	待機中…
 Press again to remove	Press again to remove	もう一度押すと削除
-Starts at power-on. Press again to install	Starts at power-on. Press again to install	電源オン時に起動。もう一度押してインストール
 %d app can be updated	%d app can be updated	アプリ%d件を更新できます
 %d apps can be updated	%d apps can be updated	アプリ%d件を更新できます
 All apps are up to date	All apps are up to date	すべてのアプリは最新です
 The download is not a usable app	The download is not a usable app	ダウンロードしたものはアプリとして使えません
-Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockboxの準備ができました。ホームにあります
 Rockbox Themes are ready in Rockbox's Theme Settings	Rockbox Themes are ready in Rockbox's Theme Settings	RockboxのテーマはRockboxのテーマ設定で使えます
+Appearance	Appearance	外観
 %s is ready in %s	%s is ready in %s	%sを%sに追加しました
 %s is ready	%s is ready	%sの準備ができました
 %s removed	%s removed	%sを削除しました
 Spotify's login and cache erased	Spotify's login and cache erased	Spotifyのログインとキャッシュを消去しました
 Also installing %s, which %s needs	Also installing %s, which %s needs	%sは%sに必要なため、一緒にインストールします
 Stopped checking for updates	Stopped checking for updates	アップデートの確認を中止しました
+Wait for the one in progress	Wait for the one in progress	実行中の処理をお待ちください
 Install Rockbox first	Install Rockbox first	先にRockboxをインストールしてください
 Themes	Themes	テーマ
 Check for Updates	Check for Updates	アップデートを確認
 Update All	Update All	すべてアップデート
+Location	Location	場所
+Unknown	Unknown	不明
 %d of %d	%d of %d	%d / %d
+Now Playing	Now Playing	再生中
+Cover Flow	Cover Flow	Cover Flow
 Album lyrics	Album lyrics	アルバムの歌詞
 LRCLIB stopped answering	LRCLIB stopped answering	LRCLIBから応答がなくなりました
 Cancelled	Cancelled	キャンセルしました
@@ -922,6 +732,8 @@ Nothing to apply	Nothing to apply	適用する変更はありません
 Reset to defaults	Reset to defaults	初期設定に戻す
 Enabled	Enabled	有効
 EQ per Output	EQ per Output	出力別EQ
+Centre	Centre	センター
+Balance	Balance	バランス
 Preamp	Preamp	プリアンプ
 Presets	Presets	プリセット
 Band	Band	バンド
@@ -963,11 +775,6 @@ Low	Low	低域
 Mid	Mid	中域
 High	High	高域
 Simple	Simple	シンプル
-No photos	No photos	写真なし
-All Photos	All Photos	すべての写真
-Photos	Photos	写真
-Can't open this photo	Can't open this photo	この写真を開けません
-%d of %d  %s	%d of %d  %s	%d / %d  %s
 Could not save folder speed	Could not save folder speed	フォルダの再生速度を保存できませんでした
 Too long to play on the Q2: split it into parts	Too long to play on the Q2: split it into parts	Q2で再生するには長すぎます。分割してください
 Press again to restart	Press again to restart	もう一度押すと再起動
@@ -991,8 +798,9 @@ Remove from Playlist	Remove from Playlist	プレイリストから削除
 Search: %s	Search: %s	検索: %s
 No songs match	No songs match	一致する曲がありません
 Search for more songs	Search for more songs	ほかの曲を検索
+Too many songs to add	Too many songs to add	曲が多すぎて追加できません
+Saved as %s	Saved as %s	%sとして保存しました
 Delete Playlist?	Delete Playlist?	プレイリストを削除しますか？
-Delete	Delete	削除
 Playlist deleted	Playlist deleted	プレイリストを削除しました
 Could not delete playlist	Could not delete playlist	プレイリストを削除できませんでした
 Delete Playlist	Delete Playlist	プレイリストを削除
@@ -1013,8 +821,7 @@ Select Playlists…	Select Playlists…	プレイリストを選択…
 Import Playlists	Import Playlists	プレイリストをインポート
 Export	Export	エクスポート
 No other group	No other group	ほかのグループはありません
-Too many songs to add	Too many songs to add	曲が多すぎて追加できません
-Saved as %s	Saved as %s	%sとして保存しました
+No songs yet	No songs yet	曲はまだありません
 Folder not found	Folder not found	フォルダが見つかりません
 All Songs	All Songs	すべての曲
 Songs in Album	Songs in Album	アルバム内の曲
@@ -1056,26 +863,6 @@ Next Folder	Next Folder	次のフォルダ
 Previous Folder	Previous Folder	前のフォルダ
 Wheel: Volume	Wheel: Volume	ホイール: 音量
 Wheel: Brightness	Wheel: Brightness	ホイール: 明るさ
-Could not save Favourites	Could not save Favourites	お気に入りを保存できませんでした
-Added to Favourites	Added to Favourites	お気に入りに追加しました
-Removed from Favourites	Removed from Favourites	お気に入りから削除しました
-Stopped	Stopped	停止しました
-Can't play: %s	Can't play: %s	再生できません: %s
-Can't play this station	Can't play this station	この局は再生できません
-Connecting…	Connecting…	接続中…
-Search is too long	Search is too long	検索語が長すぎます
-Search stations	Search stations	局を検索
-Favourites	Favourites	お気に入り
-Featured	Featured	おすすめ
-Top Stations	Top Stations	人気の局
-By Country	By Country	国別
-By Genre	By Genre	ジャンル別
-Countries	Countries	国
-Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fiに接続中…
-Directory unavailable	Directory unavailable	ディレクトリを利用できません
-No Wi-Fi	No Wi-Fi	Wi-Fiなし
-No stations	No stations	局がありません
-No favourites	No favourites	お気に入りなし
 Rating not saved	Rating not saved	評価を保存できませんでした
 Ratings are full	Ratings are full	評価がいっぱいです
 Favourite not sent to the app	Favourite not sent to the app	お気に入りをアプリに送れませんでした
@@ -1091,7 +878,6 @@ Top Rated	Top Rated	高評価
 Loved	Loved	大好き
 All Rated	All Rated	すべての評価済み
 Disliked	Disliked	苦手
-No songs yet	No songs yet	曲はまだありません
 Hold the heart on Now Playing to rate	Hold the heart on Now Playing to rate	再生中のハートを長押しして評価
 No rated albums yet	No rated albums yet	評価済みのアルバムはまだありません
 No rated artists yet	No rated artists yet	評価済みのアーティストはまだいません
@@ -1107,9 +893,172 @@ Couldn't change .scrobble.ini	Couldn't change .scrobble.ini	.scrobble.iniを変�
 Uploading scrobbles	Uploading scrobbles	スクロブルを送信中
 Already uploading	Already uploading	すでに送信中です
 Upload failed	Upload failed	送信できませんでした
+Press Centre to Change Mode	Press Centre to Change Mode	センターを押してモード変更
+Press Centre to Turn On or Off	Press Centre to Turn On or Off	センターを押してオン/オフ
+Press Centre When Finished	Press Centre When Finished	終わったらセンターを押す
+Sleep Timer	Sleep Timer	スリープタイマー
+Lock Screen	Lock Screen	ロック画面
+Accent	Accent	アクセント
+Everything	Everything	すべて
+Buttons only	Buttons only	ボタンのみ
+Volume only	Volume only	音量のみ
+Charge Limit (%u%%)	Charge Limit (%u%%)	充電上限 (%u%%)
+Wake: Single Press	Wake: Single Press	復帰: 1回押し
+Wake: Double Press	Wake: Double Press	復帰: 2回押し
+Artist View: Grid	Artist View: Grid	アーティスト表示: グリッド
+Artist View: Cover Flow	Artist View: Cover Flow	アーティスト表示: Cover Flow
+Artist View: List	Artist View: List	アーティスト表示: リスト
+Year Order: Newest First	Year Order: Newest First	年順: 新しい順
+Year Order: Oldest First	Year Order: Oldest First	年順: 古い順
+Artists: Artist	Artists: Artist	アーティスト: 曲のアーティスト
+Artists: Album Artist	Artists: Album Artist	アーティスト: アルバムアーティスト
+Resume on Connect	Resume on Connect	接続時に再開
+Clock: Standard	Clock: Standard	時計: 標準
+Clock: Large	Clock: Large	時計: 大
+Artist Album Order: Year	Artist Album Order: Year	アーティストのアルバム順: 年
+Artist Album Order: A–Z	Artist Album Order: A–Z	アーティストのアルバム順: 名前順
+Volume Guard	Volume Guard	音量ガード
+Hold Return: Recent	Hold Return: Recent	戻る長押し: 最近再生
+Hold Return: Home	Hold Return: Home	戻る長押し: ホーム
+Standby Limit: Off	Standby Limit: Off	スタンバイ上限: オフ
+Standby Limit: %u h	Standby Limit: %u h	スタンバイ上限: %u時間
+Control Device Volume	Control Device Volume	機器の音量を操作
+Refresh Cover Flow	Refresh Cover Flow	Cover Flowを更新
+Key Tone	Key Tone	キー操作音
+In-Vehicle Mode	In-Vehicle Mode	車載モード
+Smart Wi-Fi	Smart Wi-Fi	Smart Wi-Fi
+Enlarged Album Art	Enlarged Album Art	アルバムアートを拡大
+Folder Album Cover	Folder Album Cover	フォルダのアルバムカバー
+Fast Navigation	Fast Navigation	高速ナビゲーション
+Playlist View: List	Playlist View: List	プレイリスト表示: リスト
+Playlist View: Cover Flow	Playlist View: Cover Flow	プレイリスト表示: Cover Flow
+Scan Song Durations	Scan Song Durations	曲の長さをスキャン
+Position Bar	Position Bar	位置バー
+Hide Streaming	Hide Streaming	ストリーミングを非表示
+Hide Folder	Hide Folder	フォルダを非表示
+Update Notifications: Off	Update Notifications: Off	アップデート通知: オフ
+Update Notifications: On	Update Notifications: On	アップデート通知: オン
+Album View: List	Album View: List	アルバム表示: リスト
+Album View: Grid	Album View: Grid	アルバム表示: グリッド
+Hide Apps	Hide Apps	アプリを非表示
+Hide Games	Hide Games	ゲームを非表示
+Hide App Store	Hide App Store	App Storeを非表示
+Hide Hi-Res	Hide Hi-Res	ハイレゾを非表示
+Receive Audio	Receive Audio	音声を受信
+Log Failed Artwork	Log Failed Artwork	失敗したアートワークを記録
+Hide Duplicate Albums	Hide Duplicate Albums	重複したアルバムを非表示
+Hide Duplicate Songs	Hide Duplicate Songs	重複した曲を非表示
+Layout: Default	Layout: Default	レイアウト: 標準
+Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
+Background: Cover Colour	Background: Cover Colour	背景: カバーの色
+Background: Plain	Background: Plain	背景: 無地
+Background: Blurred Cover	Background: Blurred Cover	背景: ぼかしカバー
+Slider: Flat	Slider: Flat	スライダー: フラット
+Slider: Classic	Slider: Classic	スライダー: クラシック
+Slider: Off	Slider: Off	スライダー: オフ
+Return Unlocks	Return Unlocks	戻るボタンでロック解除
+Wheel Unlocks	Wheel Unlocks	ホイールでロック解除
+Show Sample Rate	Show Sample Rate	サンプリングレート
+Crossfeed: Off	Crossfeed: Off	クロスフィード: オフ
+Crossfeed: Low	Crossfeed: Low	クロスフィード: 低
+Crossfeed: Medium	Crossfeed: Medium	クロスフィード: 中
+Crossfeed: High	Crossfeed: High	クロスフィード: 高
+Split Artists	Split Artists	アーティストを分割
+Split Genres	Split Genres	ジャンルを分割
+Album Skip	Album Skip	アルバム間スキップ
+Disc Headings	Disc Headings	ディスクの見出し
+24-Hour	24-Hour	24時間表示
+Auto Reconnect	Auto Reconnect	自動再接続
+Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	次回、Cover Flowがアートワークを作り直します
+Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	適用するにはBluetoothをオフ/オンしてください
+Folder Root: %s	Folder Root: %s	フォルダのルート: %s
+Folder Root: Card	Folder Root: Card	フォルダのルート: カード
+Library & Folders	Library & Folders	ライブラリとフォルダ
+Home: Split	Home: Split	ホーム: 分割
+Home: Full	Home: Full	ホーム: フル
+Home: Carousel	Home: Carousel	ホーム: カルーセル
+Battery: Icon	Battery: Icon	バッテリー: アイコン
+Battery: Percent	Battery: Percent	バッテリー: パーセント
+Battery: Icon + Percent	Battery: Icon + Percent	バッテリー: アイコン + パーセント
+Battery: Percent Inside	Battery: Percent Inside	バッテリー: パーセント内表示
+Light Mode: Off	Light Mode: Off	ライトモード: オフ
+Light Mode: On	Light Mode: On	ライトモード: オン
+Light Mode: Auto	Light Mode: Auto	ライトモード: 自動
+Accent: Card Theme	Accent: Card Theme	アクセント: カードのテーマ
+Battery: Card Theme	Battery: Card Theme	バッテリー: カードのテーマ
+Light Mode: Card Theme	Light Mode: Card Theme	ライトモード: カードのテーマ
+Accent: %s	Accent: %s	アクセント: %s
+Theme: %s	Theme: %s	テーマ: %s
+Shortcut: None	Shortcut: None	ショートカット: なし
+Shortcut: %s	Shortcut: %s	ショートカット: %s
+Rounded Corners	Rounded Corners	角丸
+Smart Awake	Smart Awake	Smart Awake
+Centred Now Playing	Centred Now Playing	再生中を中央揃え
+Click With Headphones	Click With Headphones	ヘッドホンでクリック音
+Single Press Scrub	Single Press Scrub	1回押しでシーク
+Time in Title	Time in Title	タイトルに時刻
+Set by the card theme	Set by the card theme	カードのテーマで設定されています
+Restart to apply?	Restart to apply?	再起動して適用しますか？
+Restart	Restart	再起動
+Controls	Controls	操作
+Theme	Theme	テーマ
+Hide	Hide	非表示
+Shortcut	Shortcut	ショートカット
+Startup Screen	Startup Screen	起動画面
+Boot to: %s	Boot to: %s	起動先: %s
+Boot to: Q2 Pod	Boot to: Q2 Pod	起動先: Q2 Pod
+Could not save boot choice	Could not save boot choice	起動先を保存できませんでした
+Tips	Tips	ヒント
+Spotify Cache: %s	Spotify Cache: %s	Spotifyキャッシュ: %s
+Tidal Cache: %s	Tidal Cache: %s	Tidalキャッシュ: %s
+Erasing…	Erasing…	消去中…
+Press again to erase login and cache	Press again to erase login and cache	もう一度押すとログインとキャッシュを消去
+Erase Spotify Data	Erase Spotify Data	Spotifyデータを消去
+Could not save setting	Could not save setting	設定を保存できませんでした
+Streaming stopped	Streaming stopped	ストリーミングを停止しました
+Stop Streaming Services	Stop Streaming Services	ストリーミングサービスを停止
+Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Shanling、Shanlingのソフトウェアチーム、そしてFrankieさんへ。Q2と、Q2 Podの土台となるファームウェアと基盤に、心から感謝します。
+Code	Code	プログラムコード
+Apps and games	Apps and games	アプリとゲーム
+Credits	Credits	クレジット
+CFW. Version	CFW. Version	CFWバージョン
+Pill-shaped bars and rounded tiles	Pill-shaped bars and rounded tiles	ピル型のバーと角丸のタイル
+Full-width bars in the accent colour	Full-width bars in the accent colour	アクセント色の全幅バー
+The iPod look: a glossy bar, smaller rows	The iPod look: a glossy bar, smaller rows	iPodスタイル: 光沢のあるバーと小さめの行
+Classic with flat Quick Settings and prompts	Classic with flat Quick Settings and prompts	Classic、クイック設定とプロンプトはフラット
+Hold Play/Pause	Hold Play/Pause	再生/一時停止を長押し
+Options for a song, album or playlist.	Options for a song, album or playlist.	曲、アルバム、プレイリストのメニュー。
+Hold Return	Hold Return	戻るを長押し
+Opens Now Playing. Hold it again to go back.	Opens Now Playing. Hold it again to go back.	再生中を開く。もう一度長押しで元の画面へ。
+Hold the heart	Hold the heart	ハートを長押し
+On Now Playing: rate the song, 0 to 5 hearts.	On Now Playing: rate the song, 0 to 5 hearts.	再生中: 曲を0から5個のハートで評価。
+Pull the Library list down	Pull the Library list down	ライブラリのリストを下に引く
+Search. In the Classic themes, select Search.	Search. In the Classic themes, select Search.	検索。Classicテーマでは検索を選択。
+Swipe down from the top	Swipe down from the top	画面の上端から下にスワイプ
+Quick Settings. Hold Play/Pause there: volume.	Quick Settings. Hold Play/Pause there: volume.	クイック設定。そこで再生/一時停止の長押しで音量。
+Push Centre two times	Push Centre two times	センターを2回押す
+Screen off. On Now Playing, push one time.	Screen off. On Now Playing, push one time.	画面をオフ。再生中の画面で1回押す。
+Controls → Volume Guard	Controls → Volume Guard	操作 → 音量ガード
+Turn on: a brush in a pocket keeps the volume.	Turn on: a brush in a pocket keeps the volume.	オン: ポケットで触れても音量は変わらない。
+Tap the lock in Quick Settings	Tap the lock in Quick Settings	クイック設定のロックをタップ
+Screen off: lock the buttons, volume or both.	Screen off: lock the buttons, volume or both.	画面オフ時: ボタン/音量/両方をロック。
+Controls → Wake: Double Press	Controls → Wake: Double Press	操作 → 復帰: 2回押し
+A bump in a pocket leaves the screen off.	A bump in a pocket leaves the screen off.	ポケットで当たっても画面はオフのまま。
+Hold Next or Previous	Hold Next or Previous	次へまたは前へを長押し
+Screen off: move forward or back in the song.	Screen off: move forward or back in the song.	画面オフ時: 曲を早送り/巻き戻し。
+Connecting…	Connecting…	接続中…
+More Languages…	More Languages…	その他の言語…
+Continue	Continue	続ける
+Welcome to Q2 Pod	Welcome to Q2 Pod	Q2 Podへようこそ
+Get Started	Get Started	はじめる
+Skip	Skip	スキップ
+Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	言語を追加でダウンロードするにはWi-Fiが必要です
+Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fiを選んでネットワークに接続し、戻るを押す
 Sleep Timer: %d min	Sleep Timer: %d min	スリープタイマー: %d分
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	スリープタイマー: %d:%02d
+Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fiに接続中…
 Connect to Wi-Fi first	Connect to Wi-Fi first	先にWi-Fiに接続してください
+Nothing playing	Nothing playing	再生中の曲なし
 Waiting for Spotify	Waiting for Spotify	Spotifyを待っています
 Spotify isn't on the card	Spotify isn't on the card	Spotifyがカードにありません
 See the Q2 Pod guide to add it	See the Q2 Pod guide to add it	追加方法はQ2 Podガイドをご覧ください
@@ -1122,7 +1071,6 @@ Go back and try again	Go back and try again	戻ってもう一度お試しくだ
 Starting playback	Starting playback	再生を開始中
 Update Spotify on the card	Update Spotify on the card	カード上のSpotifyをアップデートしてください
 See the Q2 Pod guide	See the Q2 Pod guide	Q2 Podガイドをご覧ください
-Nothing playing	Nothing playing	再生中の曲なし
 Choose music in Spotify	Choose music in Spotify	Spotifyで音楽を選んでください
 Liked Songs	Liked Songs	お気に入りの曲
 Queue	Queue	キュー
@@ -1175,8 +1123,14 @@ Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 37
 Not enough room for the startup animation	Not enough room for the startup animation	起動アニメーション用の空き容量が足りません
 Preparing startup animation	Preparing startup animation	起動アニメーションを準備中
 Default	Default	標準
+Stopped	Stopped	停止しました
+Can't play: %s	Can't play: %s	再生できません: %s
+Can't play this station	Can't play this station	この局は再生できません
+EQ	EQ	EQ
+Update Library	Update Library	ライブラリを更新
 Charge Limit is not enforced while the Q2 is off.	Charge Limit is not enforced while the Q2 is off.	Q2がオフ中は充電上限が効きません
 Enable Auto-shutdown?	Enable Auto-shutdown?	自動シャットダウンを有効にしますか？
+Accept	Accept	有効にする
 Standby may leave the Q2 unresponsive.	Standby may leave the Q2 unresponsive.	スタンバイで固まることがあります
 Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Standby?	自動シャットダウンをおすすめします。スタンバイを有効にしますか？
 15min	15min	15分
@@ -1185,7 +1139,6 @@ Use Auto-shutdown instead. Enable Standby?	Use Auto-shutdown instead. Enable Sta
 30min	30min	30分
 45min	45min	45分
 1h	1h	1時間
-Accept	Accept	有効にする
 Boot logo must be a 320x375 JPEG	Boot logo must be a 320x375 JPEG	起動ロゴは320x375のJPEGにしてください
 Could not save boot logo	Could not save boot logo	起動ロゴを保存できませんでした
 Accent: Graphite	Accent: Graphite	アクセント: グラファイト
@@ -1198,7 +1151,6 @@ Accent: Plum	Accent: Plum	アクセント: プラム
 Accent: Ivory	Accent: Ivory	アクセント: アイボリー
 Accent: Green	Accent: Green	アクセント: グリーン
 Accent: Pink	Accent: Pink	アクセント: ピンク
-Favorites	Favorites	お気に入り
 Rated Albums	Rated Albums	評価済みアルバム
 Podcasts	Podcasts	ポッドキャスト
 Audiobooks	Audiobooks	オーディオブック
@@ -1206,8 +1158,6 @@ None	None	なし
 Rated Artists	Rated Artists	評価済みアーティスト
 %s is not on the card	%s is not on the card	%sがカードにありません
 Card Theme	Card Theme	カードのテーマ
-Groovebox can't start from the card	Groovebox can't start from the card	Grooveboxをカードから起動できません
-Groovebox is not on the card	Groovebox is not on the card	Grooveboxがカードにありません
 Play a Tidal album or playlist first	Play a Tidal album or playlist first	先にTidalのアルバムかプレイリストを再生してください
 Downloading %u of %u. Press to stop	Downloading %u of %u. Press to stop	ダウンロード中 %u / %u。押すと停止
 Download Playing Songs	Download Playing Songs	再生中の曲をダウンロード
@@ -1332,3 +1282,57 @@ Library on Home	Library on Home	ホームにライブラリ
 Row Preview	Row Preview	行のプレビュー
 Row Art	Row Art	行のアート
 Classic Blue	Classic Blue	クラシックブルー
+msg_actionnotsupport	Non-local songs,not currently supported	ローカルにない曲は現在サポートしていません
+msg_lowarn	Line Out sets max volume,continue?	ライン出力では音量が最大に固定されます。続けますか？
+msg_no_storage	Storage is full.Some songs couldn't be added.	空き容量がありません。追加できなかった曲があります。
+msg_noheadset	Playback is disabled without headphones.Please insert headphones.	ヘッドホンなしでは再生できません。ヘッドホンを接続してください。
+playset_noplay	Require Output (Beta)	出力接続時のみ再生(ベータ)
+Sudoku	Sudoku	数独
+Solitaire	Solitaire	ソリティア
+Snake	Snake	スネーク
+Paused	Paused	一時停止中
+Quit	Quit	終了
+New best!	New best!	新記録！
+Game over	Game over	ゲームオーバー
+Centre: play again	Centre: play again	センター: もう一度
+Play/Pause: resume	Play/Pause: resume	再生/一時停止: 再開
+New game?	New game?	新しいゲームを始めますか？
+Centre: yes   Return: no	Centre: yes   Return: no	センター: はい   戻る: いいえ
+Solved!	Solved!	クリア！
+Play/Pause: new game	Play/Pause: new game	再生/一時停止: 新しいゲーム
+Score	Score	スコア
+Best	Best	ベスト
+Level	Level	レベル
+You win!	You win!	あなたの勝ち！
+Internet Radio	Internet Radio	インターネットラジオ
+Resume on Connect: Off	Resume on Connect: Off	接続時に再開: オフ
+Resume on Connect: On	Resume on Connect: On	接続時に再開: オン
+Volume Guard: Off	Volume Guard: Off	音量ガード: オフ
+Volume Guard: On	Volume Guard: On	音量ガード: オン
+Classic Slider	Classic Slider	クラシックスライダー
+Shine	Shine	輝き
+Boot to: Rockbox	Boot to: Rockbox	起動先: Rockbox
+Rockbox is not on the card	Rockbox is not on the card	Rockboxがカードにありません
+Starts at power-on. Press again to install	Starts at power-on. Press again to install	電源オン時に起動。もう一度押してインストール
+Rockbox is ready. Find it on Home	Rockbox is ready. Find it on Home	Rockboxの準備ができました。ホームにあります
+No photos	No photos	写真なし
+All Photos	All Photos	すべての写真
+Photos	Photos	写真
+Can't open this photo	Can't open this photo	この写真を開けません
+%d of %d  %s	%d of %d  %s	%d / %d  %s
+Could not save Favourites	Could not save Favourites	お気に入りを保存できませんでした
+Added to Favourites	Added to Favourites	お気に入りに追加しました
+Removed from Favourites	Removed from Favourites	お気に入りから削除しました
+Search stations	Search stations	局を検索
+Featured	Featured	おすすめ
+Top Stations	Top Stations	人気の局
+By Country	By Country	国別
+By Genre	By Genre	ジャンル別
+Countries	Countries	国
+Directory unavailable	Directory unavailable	ディレクトリを利用できません
+No Wi-Fi	No Wi-Fi	Wi-Fiなし
+No stations	No stations	局がありません
+No favourites	No favourites	お気に入りなし
+Favorites	Favorites	お気に入り
+Groovebox can't start from the card	Groovebox can't start from the card	Grooveboxをカードから起動できません
+Groovebox is not on the card	Groovebox is not on the card	Grooveboxがカードにありません
