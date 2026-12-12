@@ -969,6 +969,16 @@ Album Skip	Album Skip	Chuyển album
 Disc Headings	Disc Headings	Tiêu đề đĩa
 24-Hour	24-Hour	24 giờ
 Auto Reconnect	Auto Reconnect	Tự động kết nối lại
+Hide Genres	Hide Genres	Ẩn Thể loại
+Hide Era	Hide Era	Ẩn Thập niên
+Hide Ratings	Hide Ratings	Ẩn Xếp hạng
+Hide Recently Added	Hide Recently Added	Ẩn Mới thêm
+Hide Recent	Hide Recent	Ẩn Gần đây
+Hide Most Played	Hide Most Played	Ẩn Nghe nhiều nhất
+Hide Long Songs	Hide Long Songs	Ẩn Bài hát dài
+Hide Podcasts	Hide Podcasts	Ẩn Podcast
+Hide Audiobooks	Hide Audiobooks	Ẩn Sách nói
+Hide Upload Scrobbles	Hide Upload Scrobbles	Ẩn Gửi scrobble
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Lần sau Cover Flow sẽ tạo lại ảnh bìa
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Tắt rồi bật lại Bluetooth để áp dụng
 Folder Root: %s	Folder Root: %s	Gốc thư mục: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Bắt đầu
 Skip	Skip	Bỏ qua
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cần Wi-Fi để tải thêm ngôn ngữ
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Chọn Wi-Fi, kết nối mạng rồi nhấn Quay lại
+Tips are also in System settings → About	Tips are also in System settings → About	Mẹo cũng có trong Cài đặt hệ thống → Giới thiệu
 Sleep Timer: %d min	Sleep Timer: %d min	Hẹn giờ tắt nhạc: %d phút
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Hẹn giờ tắt nhạc: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Đang kết nối Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Màu nhấn: Mận
 Accent: Ivory	Accent: Ivory	Màu nhấn: Ngà
 Accent: Green	Accent: Green	Màu nhấn: Xanh lá
 Accent: Pink	Accent: Pink	Màu nhấn: Hồng
+Accent: Red	Accent: Red	Màu nhấn: Đỏ
 Rated Albums	Rated Albums	Album đã xếp hạng
 Podcasts	Podcasts	Podcast
 Audiobooks	Audiobooks	Sách nói

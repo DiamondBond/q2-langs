@@ -969,6 +969,16 @@ Album Skip	Album Skip	Saut d'album
 Disc Headings	Disc Headings	En-têtes des disques
 24-Hour	24-Hour	24 heures
 Auto Reconnect	Auto Reconnect	Reconnexion automatique
+Hide Genres	Hide Genres	Masquer Genres
+Hide Era	Hide Era	Masquer Décennie
+Hide Ratings	Hide Ratings	Masquer Notes
+Hide Recently Added	Hide Recently Added	Masquer Ajouts récents
+Hide Recent	Hide Recent	Masquer Récents
+Hide Most Played	Hide Most Played	Masquer Plus écoutés
+Hide Long Songs	Hide Long Songs	Masquer Morceaux longs
+Hide Podcasts	Hide Podcasts	Masquer Podcasts
+Hide Audiobooks	Hide Audiobooks	Masquer Livres audio
+Hide Upload Scrobbles	Hide Upload Scrobbles	Masquer Envoyer les scrobbles
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow recréera les pochettes ensuite
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Éteignez puis rallumez le Bluetooth pour appliquer
 Folder Root: %s	Folder Root: %s	Racine des dossiers: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Commencer
 Skip	Skip	Passer
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi requis pour télécharger d'autres langues
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Choisissez Wi-Fi, un réseau et appuyez sur Retour
+Tips are also in System settings → About	Tips are also in System settings → About	Astuces aussi dans Réglages système → À propos
 Sleep Timer: %d min	Sleep Timer: %d min	Minuterie: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Minuterie: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Connexion au Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Accent: Prune
 Accent: Ivory	Accent: Ivory	Accent: Ivoire
 Accent: Green	Accent: Green	Accent: Vert
 Accent: Pink	Accent: Pink	Accent: Rose
+Accent: Red	Accent: Red	Accent: Rouge
 Rated Albums	Rated Albums	Albums notés
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Livres audio

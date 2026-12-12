@@ -969,6 +969,16 @@ Album Skip	Album Skip	Pređi na sljedeći album
 Disc Headings	Disc Headings	Naslovi diskova
 24-Hour	24-Hour	24-satni format
 Auto Reconnect	Auto Reconnect	Automatski se ponovo spoji
+Hide Genres	Hide Genres	Sakrij Žanrove
+Hide Era	Hide Era	Sakrij Decenije
+Hide Ratings	Hide Ratings	Sakrij Ocjene
+Hide Recently Added	Hide Recently Added	Sakrij Nedavno dodano
+Hide Recent	Hide Recent	Sakrij Nedavno
+Hide Most Played	Hide Most Played	Sakrij Najviše slušano
+Hide Long Songs	Hide Long Songs	Sakrij Duge pjesme
+Hide Podcasts	Hide Podcasts	Sakrij Podcaste
+Hide Audiobooks	Hide Audiobooks	Sakrij Audioknjige
+Hide Upload Scrobbles	Hide Upload Scrobbles	Sakrij Slanje scrobbleova
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow će sljedeći put ponovo izgraditi omote
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Isključite i uključite Bluetooth da se primijeni
 Folder Root: %s	Folder Root: %s	Korijen foldera: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Započni
 Skip	Skip	Preskoči
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Za preuzimanje više jezika potreban je Wi-Fi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Odaberite Wi-Fi, povežite se, pa pritisnite Nazad
+Tips are also in System settings → About	Tips are also in System settings → About	Savjeti su i u Postavkama sistema → O uređaju
 Sleep Timer: %d min	Sleep Timer: %d min	Tajmer za spavanje: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Tajmer za spavanje: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Povezivanje na Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Akcent: Šljiva
 Accent: Ivory	Accent: Ivory	Akcent: Slonovača
 Accent: Green	Accent: Green	Akcent: Zelena
 Accent: Pink	Accent: Pink	Akcent: Ružičasta
+Accent: Red	Accent: Red	Akcent: Crvena
 Rated Albums	Rated Albums	Ocijenjeni albumi
 Podcasts	Podcasts	Podcasti
 Audiobooks	Audiobooks	Audioknjige

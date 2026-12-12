@@ -969,6 +969,16 @@ Album Skip	Album Skip	Albumok átugrása
 Disc Headings	Disc Headings	Lemezfejlécek
 24-Hour	24-Hour	24 órás
 Auto Reconnect	Auto Reconnect	Automatikus újracsatlakozás
+Hide Genres	Hide Genres	Műfajok elrejtése
+Hide Era	Hide Era	Évtized elrejtése
+Hide Ratings	Hide Ratings	Értékelések elrejtése
+Hide Recently Added	Hide Recently Added	Nemrég hozzáadott elrejtése
+Hide Recent	Hide Recent	Nemrég játszott elrejtése
+Hide Most Played	Hide Most Played	Legtöbbet játszott elrejtése
+Hide Long Songs	Hide Long Songs	Hosszú dalok elrejtése
+Hide Podcasts	Hide Podcasts	Podcastok elrejtése
+Hide Audiobooks	Hide Audiobooks	Hangoskönyvek elrejtése
+Hide Upload Scrobbles	Hide Upload Scrobbles	Scrobble-feltöltés elrejtése
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	A Cover Flow legközelebb újraépíti a borítókat
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	A módosításhoz kapcsolja ki, majd be a Bluetooth funkciót
 Folder Root: %s	Folder Root: %s	Gyökérmappa: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Kezdés
 Skip	Skip	Kihagyás
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Több nyelv letöltéséhez Wi-Fi szükséges
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Csatlakozzon Wi-Fi-hez, majd nyomja meg a Visszát
+Tips are also in System settings → About	Tips are also in System settings → About	A tippek a Rendszerbeállítások → Névjegy alatt is
 Sleep Timer: %d min	Sleep Timer: %d min	Alvásidőzítő: %d perc
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Alvásidőzítő: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Csatlakozás Wi-Fi-hez…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Kiemelőszín: Szilva
 Accent: Ivory	Accent: Ivory	Kiemelőszín: Elefántcsont
 Accent: Green	Accent: Green	Kiemelőszín: Zöld
 Accent: Pink	Accent: Pink	Kiemelőszín: Rózsaszín
+Accent: Red	Accent: Red	Kiemelőszín: Piros
 Rated Albums	Rated Albums	Értékelt albumok
 Podcasts	Podcasts	Podcastok
 Audiobooks	Audiobooks	Hangoskönyvek

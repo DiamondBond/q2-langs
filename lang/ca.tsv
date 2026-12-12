@@ -969,6 +969,16 @@ Album Skip	Album Skip	Salt d'àlbum
 Disc Headings	Disc Headings	Capçaleres de disc
 24-Hour	24-Hour	24 hores
 Auto Reconnect	Auto Reconnect	Reconnexió automàtica
+Hide Genres	Hide Genres	Amaga Gèneres
+Hide Era	Hide Era	Amaga Dècada
+Hide Ratings	Hide Ratings	Amaga Valoracions
+Hide Recently Added	Hide Recently Added	Amaga Afegits recentment
+Hide Recent	Hide Recent	Amaga Recents
+Hide Most Played	Hide Most Played	Amaga Més reproduïdes
+Hide Long Songs	Hide Long Songs	Amaga Cançons llargues
+Hide Podcasts	Hide Podcasts	Amaga Podcasts
+Hide Audiobooks	Hide Audiobooks	Amaga Audiollibres
+Hide Upload Scrobbles	Hide Upload Scrobbles	Amaga Envia els scrobbles
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow tornarà a fer les cobertes la propera vegada
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Apaga i encén el Bluetooth per aplicar-ho
 Folder Root: %s	Folder Root: %s	Carpeta arrel: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Comença
 Skip	Skip	Omet
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Cal Wi-Fi per baixar més idiomes
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Tria Wi-Fi, connecta't a una xarxa i prem Enrere
+Tips are also in System settings → About	Tips are also in System settings → About	Consells també a Ajustos del sistema → Quant a
 Sleep Timer: %d min	Sleep Timer: %d min	Temporitzador d'apagada: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Temporitzador d'apagada: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Connectant al Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Accent: Pruna
 Accent: Ivory	Accent: Ivory	Accent: Ivori
 Accent: Green	Accent: Green	Accent: Verd
 Accent: Pink	Accent: Pink	Accent: Rosa
+Accent: Red	Accent: Red	Accent: Vermell
 Rated Albums	Rated Albums	Àlbums valorats
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Audiollibres

@@ -969,6 +969,16 @@ Album Skip	Album Skip	Salt între albume
 Disc Headings	Disc Headings	Antete de disc
 24-Hour	24-Hour	24 de ore
 Auto Reconnect	Auto Reconnect	Reconectare automată
+Hide Genres	Hide Genres	Ascunde genurile
+Hide Era	Hide Era	Ascunde deceniul
+Hide Ratings	Hide Ratings	Ascunde evaluările
+Hide Recently Added	Hide Recently Added	Ascunde adăugate recent
+Hide Recent	Hide Recent	Ascunde recentele
+Hide Most Played	Hide Most Played	Ascunde cele mai ascultate
+Hide Long Songs	Hide Long Songs	Ascunde melodiile lungi
+Hide Podcasts	Hide Podcasts	Ascunde podcasturile
+Hide Audiobooks	Hide Audiobooks	Ascunde cărţile audio
+Hide Upload Scrobbles	Hide Upload Scrobbles	Ascunde trimiterea scrobble-urilor
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow reface copertele data viitoare
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Opriţi şi reporniţi Bluetooth pentru a aplica
 Folder Root: %s	Folder Root: %s	Rădăcină dosare: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Începe
 Skip	Skip	Omite
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi necesar pentru a descărca mai multe limbi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Alegeţi Wi-Fi, conectaţi-vă la reţea şi apăsaţi Înapoi
+Tips are also in System settings → About	Tips are also in System settings → About	Sfaturile sunt şi în Setări de sistem → Despre
 Sleep Timer: %d min	Sleep Timer: %d min	Temporizator de oprire: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Temporizator de oprire: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Se conectează la Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Accent: Prună
 Accent: Ivory	Accent: Ivory	Accent: Fildeş
 Accent: Green	Accent: Green	Accent: Verde
 Accent: Pink	Accent: Pink	Accent: Roz
+Accent: Red	Accent: Red	Accent: Roşu
 Rated Albums	Rated Albums	Albume evaluate
 Podcasts	Podcasts	Podcasturi
 Audiobooks	Audiobooks	Cărţi audio

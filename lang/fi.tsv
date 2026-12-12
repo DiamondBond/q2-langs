@@ -969,6 +969,16 @@ Album Skip	Album Skip	Albumin ohitus
 Disc Headings	Disc Headings	Levyotsikot
 24-Hour	24-Hour	24 tuntia
 Auto Reconnect	Auto Reconnect	Yhdistä automaattisesti
+Hide Genres	Hide Genres	Piilota tyylilajit
+Hide Era	Hide Era	Piilota vuosikymmen
+Hide Ratings	Hide Ratings	Piilota arvosanat
+Hide Recently Added	Hide Recently Added	Piilota äskettäin lisätyt
+Hide Recent	Hide Recent	Piilota äskettäin soitetut
+Hide Most Played	Hide Most Played	Piilota soitetuimmat
+Hide Long Songs	Hide Long Songs	Piilota pitkät kappaleet
+Hide Podcasts	Hide Podcasts	Piilota podcastit
+Hide Audiobooks	Hide Audiobooks	Piilota äänikirjat
+Hide Upload Scrobbles	Hide Upload Scrobbles	Piilota scrobble-lähetys
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow rakentaa kansikuvat uudelleen ensi kerralla
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Ota käyttöön kytkemällä Bluetooth pois ja päälle
 Folder Root: %s	Folder Root: %s	Kansion juuri: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Aloita
 Skip	Skip	Ohita
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Lisäkielten lataus vaatii Wi-Fi-yhteyden
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Valitse Wi-Fi, yhdistä verkkoon ja paina sitten Paluu
+Tips are also in System settings → About	Tips are also in System settings → About	Vinkit myös osiossa Järjestelmäasetukset → Tietoja
 Sleep Timer: %d min	Sleep Timer: %d min	Uniajastin: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Uniajastin: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Yhdistetään Wi-Fi-verkkoon…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Korostusväri: Luumu
 Accent: Ivory	Accent: Ivory	Korostusväri: Norsunluu
 Accent: Green	Accent: Green	Korostusväri: Vihreä
 Accent: Pink	Accent: Pink	Korostusväri: Pinkki
+Accent: Red	Accent: Red	Korostusväri: Punainen
 Rated Albums	Rated Albums	Arvostellut albumit
 Podcasts	Podcasts	Podcastit
 Audiobooks	Audiobooks	Äänikirjat

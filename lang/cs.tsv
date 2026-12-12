@@ -969,6 +969,16 @@ Album Skip	Album Skip	Přejít na další album
 Disc Headings	Disc Headings	Nadpisy disků
 24-Hour	24-Hour	24hodinový
 Auto Reconnect	Auto Reconnect	Automaticky připojovat
+Hide Genres	Hide Genres	Skrýt Žánry
+Hide Era	Hide Era	Skrýt Dekádu
+Hide Ratings	Hide Ratings	Skrýt Hodnocení
+Hide Recently Added	Hide Recently Added	Skrýt Nedávno přidané
+Hide Recent	Hide Recent	Skrýt Nedávné
+Hide Most Played	Hide Most Played	Skrýt Nejhranější
+Hide Long Songs	Hide Long Songs	Skrýt Dlouhé skladby
+Hide Podcasts	Hide Podcasts	Skrýt Podcasty
+Hide Audiobooks	Hide Audiobooks	Skrýt Audioknihy
+Hide Upload Scrobbles	Hide Upload Scrobbles	Skrýt Odesílání scrobblů
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow příště obaly sestaví znovu
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Použijete vypnutím a zapnutím Bluetooth
 Folder Root: %s	Folder Root: %s	Kořenová složka: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Začít
 Skip	Skip	Přeskočit
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	K stažení dalších jazyků je třeba Wi-Fi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, připojte se k síti a stiskněte Zpět
+Tips are also in System settings → About	Tips are also in System settings → About	Tipy najdete také v Nastavení systému → O přístroji
 Sleep Timer: %d min	Sleep Timer: %d min	Časovač vypnutí: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Časovač vypnutí: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Připojování k Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Zvýraznění: Švestka
 Accent: Ivory	Accent: Ivory	Zvýraznění: Slonovina
 Accent: Green	Accent: Green	Zvýraznění: Zelená
 Accent: Pink	Accent: Pink	Zvýraznění: Růžová
+Accent: Red	Accent: Red	Zvýraznění: Červená
 Rated Albums	Rated Albums	Hodnocená alba
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audioknihy

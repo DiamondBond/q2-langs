@@ -968,6 +968,16 @@ Album Skip	Album Skip	settings.c
 Disc Headings	Disc Headings	settings.c
 24-Hour	24-Hour	settings.c
 Auto Reconnect	Auto Reconnect	settings.c
+Hide Genres	Hide Genres	settings.c
+Hide Era	Hide Era	settings.c
+Hide Ratings	Hide Ratings	settings.c
+Hide Recently Added	Hide Recently Added	settings.c
+Hide Recent	Hide Recent	settings.c
+Hide Most Played	Hide Most Played	settings.c
+Hide Long Songs	Hide Long Songs	settings.c
+Hide Podcasts	Hide Podcasts	settings.c
+Hide Audiobooks	Hide Audiobooks	settings.c
+Hide Upload Scrobbles	Hide Upload Scrobbles	settings.c
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	settings.c
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	settings.c
 Folder Root: %s	Folder Root: %s	settings.c
@@ -1053,6 +1063,7 @@ Get Started	Get Started	setup.c
 Skip	Skip	setup.c
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	setup.c
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	setup.c
+Tips are also in System settings → About	Tips are also in System settings → About	setup.c
 Sleep Timer: %d min	Sleep Timer: %d min	sleep_row.c
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	sleep_row.c
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	smart_wifi.c
@@ -1150,6 +1161,7 @@ Accent: Plum	Accent: Plum	theme_engine.c
 Accent: Ivory	Accent: Ivory	theme_engine.c
 Accent: Green	Accent: Green	theme_engine.c
 Accent: Pink	Accent: Pink	theme_engine.c
+Accent: Red	Accent: Red	theme_engine.c
 Rated Albums	Rated Albums	theme_engine.c
 Podcasts	Podcasts	theme_engine.c
 Audiobooks	Audiobooks	theme_engine.c

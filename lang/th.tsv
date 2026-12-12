@@ -969,6 +969,16 @@ Album Skip	Album Skip	ข้ามอัลบั้ม
 Disc Headings	Disc Headings	หัวข้อแผ่น
 24-Hour	24-Hour	24 ชั่วโมง
 Auto Reconnect	Auto Reconnect	เชื่อมต่อใหม่อัตโนมัติ
+Hide Genres	Hide Genres	ซ่อนแนวเพลง
+Hide Era	Hide Era	ซ่อนยุค
+Hide Ratings	Hide Ratings	ซ่อนการให้คะแนน
+Hide Recently Added	Hide Recently Added	ซ่อนที่เพิ่มล่าสุด
+Hide Recent	Hide Recent	ซ่อนที่เล่นล่าสุด
+Hide Most Played	Hide Most Played	ซ่อนที่เล่นบ่อยสุด
+Hide Long Songs	Hide Long Songs	ซ่อนเพลงยาว
+Hide Podcasts	Hide Podcasts	ซ่อนพอดแคสต์
+Hide Audiobooks	Hide Audiobooks	ซ่อนหนังสือเสียง
+Hide Upload Scrobbles	Hide Upload Scrobbles	ซ่อนการอัปโหลด Scrobble
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow จะสร้างภาพปกใหม่ครั้งถัดไป
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	ปิดแล้วเปิด Bluetooth ใหม่เพื่อใช้งาน
 Folder Root: %s	Folder Root: %s	โฟลเดอร์ราก: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	เริ่มต้นใช้งาน
 Skip	Skip	ข้าม
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	ต้องใช้ Wi-Fi เพื่อดาวน์โหลดภาษาเพิ่มเติม
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	เลือก Wi-Fi เชื่อมต่อเครือข่าย แล้วกดกลับ
+Tips are also in System settings → About	Tips are also in System settings → About	ดูเคล็ดลับได้อีกที่ การตั้งค่าระบบ → เกี่ยวกับ
 Sleep Timer: %d min	Sleep Timer: %d min	ตั้งเวลาปิด: %d นาที
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	ตั้งเวลาปิด: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	กำลังเชื่อมต่อ Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	สีเน้น: ม่วงพลัม
 Accent: Ivory	Accent: Ivory	สีเน้น: งาช้าง
 Accent: Green	Accent: Green	สีเน้น: เขียว
 Accent: Pink	Accent: Pink	สีเน้น: ชมพู
+Accent: Red	Accent: Red	สีเน้น: แดง
 Rated Albums	Rated Albums	อัลบั้มที่ให้คะแนน
 Podcasts	Podcasts	พอดแคสต์
 Audiobooks	Audiobooks	หนังสือเสียง

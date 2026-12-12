@@ -969,6 +969,16 @@ Album Skip	Album Skip	Album überspringen
 Disc Headings	Disc Headings	CD-Überschriften
 24-Hour	24-Hour	24-Stunden
 Auto Reconnect	Auto Reconnect	Automatisch neu verbinden
+Hide Genres	Hide Genres	Genres ausblenden
+Hide Era	Hide Era	Jahrzehnt ausblenden
+Hide Ratings	Hide Ratings	Bewertungen ausblenden
+Hide Recently Added	Hide Recently Added	Zuletzt hinzugefügt ausblenden
+Hide Recent	Hide Recent	Zuletzt gespielt ausblenden
+Hide Most Played	Hide Most Played	Meistgespielt ausblenden
+Hide Long Songs	Hide Long Songs	Lange Titel ausblenden
+Hide Podcasts	Hide Podcasts	Podcasts ausblenden
+Hide Audiobooks	Hide Audiobooks	Hörbücher ausblenden
+Hide Upload Scrobbles	Hide Upload Scrobbles	Scrobbles hochladen ausblenden
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow baut die Cover beim nächsten Mal neu auf
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Zum Anwenden Bluetooth aus- und einschalten
 Folder Root: %s	Folder Root: %s	Stammordner: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Los geht's
 Skip	Skip	Überspringen
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Für weitere Sprachen ist Wi-Fi nötig
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi wählen, verbinden, dann Zurück drücken
+Tips are also in System settings → About	Tips are also in System settings → About	Tipps gibt es auch in Systemeinstellungen → Über
 Sleep Timer: %d min	Sleep Timer: %d min	Einschlaf-Timer: %d Min.
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Einschlaf-Timer: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Verbindung mit Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Akzent: Pflaume
 Accent: Ivory	Accent: Ivory	Akzent: Elfenbein
 Accent: Green	Accent: Green	Akzent: Grün
 Accent: Pink	Accent: Pink	Akzent: Rosa
+Accent: Red	Accent: Red	Akzent: Rot
 Rated Albums	Rated Albums	Bewertete Alben
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Hörbücher

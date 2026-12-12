@@ -969,6 +969,16 @@ Album Skip	Album Skip	Albumy po kolei
 Disc Headings	Disc Headings	Nagłówki płyt
 24-Hour	24-Hour	24-godzinny
 Auto Reconnect	Auto Reconnect	Automatyczne łączenie
+Hide Genres	Hide Genres	Ukryj Gatunki
+Hide Era	Hide Era	Ukryj Dekady
+Hide Ratings	Hide Ratings	Ukryj Oceny
+Hide Recently Added	Hide Recently Added	Ukryj Ostatnio dodane
+Hide Recent	Hide Recent	Ukryj Ostatnie
+Hide Most Played	Hide Most Played	Ukryj Najczęściej odtwarzane
+Hide Long Songs	Hide Long Songs	Ukryj Długie utwory
+Hide Podcasts	Hide Podcasts	Ukryj Podcasty
+Hide Audiobooks	Hide Audiobooks	Ukryj Audiobooki
+Hide Upload Scrobbles	Hide Upload Scrobbles	Ukryj wysyłkę scrobbli
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow odbuduje okładki następnym razem
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Wyłącz i włącz Bluetooth, aby zastosować
 Folder Root: %s	Folder Root: %s	Folder główny: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Rozpocznij
 Skip	Skip	Pomiń
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi jest potrzebne do pobrania kolejnych języków
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wybierz Wi-Fi, połącz się z siecią i naciśnij Wstecz
+Tips are also in System settings → About	Tips are also in System settings → About	Wskazówki w Ustawieniach systemu → Informacje
 Sleep Timer: %d min	Sleep Timer: %d min	Wyłącznik czasowy: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Wyłącznik czasowy: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Łączenie z Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Akcent: Śliwka
 Accent: Ivory	Accent: Ivory	Akcent: Kość słoniowa
 Accent: Green	Accent: Green	Akcent: Zielony
 Accent: Pink	Accent: Pink	Akcent: Różowy
+Accent: Red	Accent: Red	Akcent: Czerwony
 Rated Albums	Rated Albums	Ocenione albumy
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audiobooki

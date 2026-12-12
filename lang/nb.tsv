@@ -969,6 +969,16 @@ Album Skip	Album Skip	Hopp over album
 Disc Headings	Disc Headings	Diskoverskrifter
 24-Hour	24-Hour	24-timers
 Auto Reconnect	Auto Reconnect	Koble til på nytt automatisk
+Hide Genres	Hide Genres	Skjul sjangre
+Hide Era	Hide Era	Skjul tiår
+Hide Ratings	Hide Ratings	Skjul vurderinger
+Hide Recently Added	Hide Recently Added	Skjul nylig lagt til
+Hide Recent	Hide Recent	Skjul nylig spilt
+Hide Most Played	Hide Most Played	Skjul mest spilt
+Hide Long Songs	Hide Long Songs	Skjul lange sanger
+Hide Podcasts	Hide Podcasts	Skjul podkaster
+Hide Audiobooks	Hide Audiobooks	Skjul lydbøker
+Hide Upload Scrobbles	Hide Upload Scrobbles	Skjul last opp scrobbles
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bygger omslagene på nytt neste gang
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Slå Bluetooth av og på for å bruke
 Folder Root: %s	Folder Root: %s	Mapperot: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Kom i gang
 Skip	Skip	Hopp over
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi trengs for å laste ned flere språk
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Velg Wi-Fi, koble til og trykk deretter Tilbake
+Tips are also in System settings → About	Tips are also in System settings → About	Tips finnes også under Systeminnstillinger → Om
 Sleep Timer: %d min	Sleep Timer: %d min	Sovetimer: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Sovetimer: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Kobler til Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Aksent: Plomme
 Accent: Ivory	Accent: Ivory	Aksent: Elfenben
 Accent: Green	Accent: Green	Aksent: Grønn
 Accent: Pink	Accent: Pink	Aksent: Rosa
+Accent: Red	Accent: Red	Aksent: Rød
 Rated Albums	Rated Albums	Vurderte album
 Podcasts	Podcasts	Podkaster
 Audiobooks	Audiobooks	Lydbøker

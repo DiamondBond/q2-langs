@@ -969,6 +969,16 @@ Album Skip	Album Skip	Albumų praleidimas
 Disc Headings	Disc Headings	Diskų antraštės
 24-Hour	24-Hour	24 val.
 Auto Reconnect	Auto Reconnect	Automatiškai jungtis iš naujo
+Hide Genres	Hide Genres	Slėpti žanrus
+Hide Era	Hide Era	Slėpti dešimtmečius
+Hide Ratings	Hide Ratings	Slėpti įvertinimus
+Hide Recently Added	Hide Recently Added	Slėpti neseniai pridėtas
+Hide Recent	Hide Recent	Slėpti neseniai grotas
+Hide Most Played	Hide Most Played	Slėpti dažniausiai grojamas
+Hide Long Songs	Hide Long Songs	Slėpti ilgas dainas
+Hide Podcasts	Hide Podcasts	Slėpti tinklalaides
+Hide Audiobooks	Hide Audiobooks	Slėpti audioknygas
+Hide Upload Scrobbles	Hide Upload Scrobbles	Slėpti scrobblų siuntimą
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow viršelius sukurs iš naujo kitą kartą
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Išjunkite ir vėl įjunkite Bluetooth, kad pritaikytumėte
 Folder Root: %s	Folder Root: %s	Aplankų šaknis: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Pradėti
 Skip	Skip	Praleisti
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Norint atsisiųsti daugiau kalbų, reikia Wi-Fi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pasirinkite Wi-Fi, prisijunkite ir spauskite „Atgal“
+Tips are also in System settings → About	Tips are also in System settings → About	Patarimai yra ir skiltyje Sistemos nustatymai → Apie
 Sleep Timer: %d min	Sleep Timer: %d min	Miego laikmatis: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Miego laikmatis: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Jungiamasi prie Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Akcentas: slyva
 Accent: Ivory	Accent: Ivory	Akcentas: dramblio kaulas
 Accent: Green	Accent: Green	Akcentas: žalia
 Accent: Pink	Accent: Pink	Akcentas: rožinė
+Accent: Red	Accent: Red	Akcentas: raudona
 Rated Albums	Rated Albums	Įvertinti albumai
 Podcasts	Podcasts	Tinklalaidės
 Audiobooks	Audiobooks	Audioknygos

@@ -969,6 +969,16 @@ Album Skip	Album Skip	Album overslaan
 Disc Headings	Disc Headings	Schijftitels
 24-Hour	24-Hour	24-uurs
 Auto Reconnect	Auto Reconnect	Automatisch verbinden
+Hide Genres	Hide Genres	Genres verbergen
+Hide Era	Hide Era	Decennium verbergen
+Hide Ratings	Hide Ratings	Beoordelingen verbergen
+Hide Recently Added	Hide Recently Added	Onlangs toegevoegd verbergen
+Hide Recent	Hide Recent	Recent verbergen
+Hide Most Played	Hide Most Played	Meest afgespeeld verbergen
+Hide Long Songs	Hide Long Songs	Lange nummers verbergen
+Hide Podcasts	Hide Podcasts	Podcasts verbergen
+Hide Audiobooks	Hide Audiobooks	Luisterboeken verbergen
+Hide Upload Scrobbles	Hide Upload Scrobbles	Scrobbles uploaden verbergen
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow bouwt de hoezen de volgende keer opnieuw op
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Zet Bluetooth uit en weer aan om toe te passen
 Folder Root: %s	Folder Root: %s	Hoofdmap: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Aan de slag
 Skip	Skip	Overslaan
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi is nodig om meer talen te downloaden
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Kies Wi-Fi, maak verbinding en druk dan op Terug
+Tips are also in System settings → About	Tips are also in System settings → About	Tips staan ook onder Systeeminstellingen → Info
 Sleep Timer: %d min	Sleep Timer: %d min	Slaaptimer: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Slaaptimer: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Verbinden met Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Accent: Pruim
 Accent: Ivory	Accent: Ivory	Accent: Ivoor
 Accent: Green	Accent: Green	Accent: Groen
 Accent: Pink	Accent: Pink	Accent: Roze
+Accent: Red	Accent: Red	Accent: Rood
 Rated Albums	Rated Albums	Beoordeelde albums
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Luisterboeken

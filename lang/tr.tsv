@@ -969,6 +969,16 @@ Album Skip	Album Skip	Albüm atlama
 Disc Headings	Disc Headings	Disk başlıkları
 24-Hour	24-Hour	24 saat
 Auto Reconnect	Auto Reconnect	Otomatik yeniden bağlanma
+Hide Genres	Hide Genres	Türleri gizle
+Hide Era	Hide Era	Dönemi gizle
+Hide Ratings	Hide Ratings	Puanları gizle
+Hide Recently Added	Hide Recently Added	Son eklenenleri gizle
+Hide Recent	Hide Recent	Son çalınanları gizle
+Hide Most Played	Hide Most Played	En çok çalınanları gizle
+Hide Long Songs	Hide Long Songs	Uzun şarkıları gizle
+Hide Podcasts	Hide Podcasts	Podcast'leri gizle
+Hide Audiobooks	Hide Audiobooks	Sesli kitapları gizle
+Hide Upload Scrobbles	Hide Upload Scrobbles	Scrobble gönderimini gizle
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow kapakları bir sonraki sefer yeniden oluşturur
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Uygulamak için Bluetooth'u kapatıp açın
 Folder Root: %s	Folder Root: %s	Klasör kökü: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Başlayın
 Skip	Skip	Atla
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Daha fazla dil indirmek için Wi-Fi gerekir
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi'yi seçin, ağa bağlanıp Geri tuşuna basın
+Tips are also in System settings → About	Tips are also in System settings → About	İpuçları Sistem ayarları → Hakkında bölümünde de
 Sleep Timer: %d min	Sleep Timer: %d min	Uyku zamanlayıcı: %d dk
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Uyku zamanlayıcı: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fi'ye bağlanılıyor…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Vurgu: Erik
 Accent: Ivory	Accent: Ivory	Vurgu: Fildişi
 Accent: Green	Accent: Green	Vurgu: Yeşil
 Accent: Pink	Accent: Pink	Vurgu: Pembe
+Accent: Red	Accent: Red	Vurgu: Kırmızı
 Rated Albums	Rated Albums	Puanlanan albümler
 Podcasts	Podcasts	Podcast'ler
 Audiobooks	Audiobooks	Sesli kitaplar

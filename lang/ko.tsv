@@ -969,6 +969,16 @@ Album Skip	Album Skip	다음 앨범 자동 재생
 Disc Headings	Disc Headings	디스크 머리글
 24-Hour	24-Hour	24시간제
 Auto Reconnect	Auto Reconnect	자동 재연결
+Hide Genres	Hide Genres	장르 숨기기
+Hide Era	Hide Era	연대 숨기기
+Hide Ratings	Hide Ratings	평점 숨기기
+Hide Recently Added	Hide Recently Added	최근 추가 숨기기
+Hide Recent	Hide Recent	최근 재생 숨기기
+Hide Most Played	Hide Most Played	가장 많이 재생 숨기기
+Hide Long Songs	Hide Long Songs	긴 노래 숨기기
+Hide Podcasts	Hide Podcasts	팟캐스트 숨기기
+Hide Audiobooks	Hide Audiobooks	오디오북 숨기기
+Hide Upload Scrobbles	Hide Upload Scrobbles	스크로블 업로드 숨기기
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	다음에 Cover Flow가 아트워크를 다시 만듭니다
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	블루투스를 껐다 켜면 적용됩니다
 Folder Root: %s	Folder Root: %s	폴더 루트: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	시작하기
 Skip	Skip	건너뛰기
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	언어를 더 다운로드하려면 Wi-Fi가 필요합니다
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fi를 선택해 네트워크에 연결 후 뒤로를 누르세요
+Tips are also in System settings → About	Tips are also in System settings → About	팁은 시스템 설정 → 정보에도 있습니다
 Sleep Timer: %d min	Sleep Timer: %d min	슬립 타이머: %d분
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	슬립 타이머: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fi에 연결 중…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	강조색: 플럼
 Accent: Ivory	Accent: Ivory	강조색: 아이보리
 Accent: Green	Accent: Green	강조색: 그린
 Accent: Pink	Accent: Pink	강조색: 핑크
+Accent: Red	Accent: Red	강조색: 레드
 Rated Albums	Rated Albums	평가한 앨범
 Podcasts	Podcasts	팟캐스트
 Audiobooks	Audiobooks	오디오북

@@ -969,6 +969,16 @@ Album Skip	Album Skip	Pular álbum
 Disc Headings	Disc Headings	Cabeçalhos de disco
 24-Hour	24-Hour	24 horas
 Auto Reconnect	Auto Reconnect	Reconexão automática
+Hide Genres	Hide Genres	Ocultar Gêneros
+Hide Era	Hide Era	Ocultar Década
+Hide Ratings	Hide Ratings	Ocultar Avaliações
+Hide Recently Added	Hide Recently Added	Ocultar Adicionadas recentemente
+Hide Recent	Hide Recent	Ocultar Recentes
+Hide Most Played	Hide Most Played	Ocultar Mais tocadas
+Hide Long Songs	Hide Long Songs	Ocultar Músicas longas
+Hide Podcasts	Hide Podcasts	Ocultar Podcasts
+Hide Audiobooks	Hide Audiobooks	Ocultar Audiolivros
+Hide Upload Scrobbles	Hide Upload Scrobbles	Ocultar Enviar scrobbles
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	O Cover Flow refaz as capas da próxima vez
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Desligue e ligue o Bluetooth para aplicar
 Folder Root: %s	Folder Root: %s	Pasta raiz: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Começar
 Skip	Skip	Pular
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	O Wi-Fi é necessário para baixar mais idiomas
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Escolha Wi-Fi, conecte-se à rede e pressione Voltar
+Tips are also in System settings → About	Tips are also in System settings → About	Também em Configurações do sistema → Sobre
 Sleep Timer: %d min	Sleep Timer: %d min	Timer de desligamento: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Timer de desligamento: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Conectando ao Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Cor de destaque: Ameixa
 Accent: Ivory	Accent: Ivory	Cor de destaque: Marfim
 Accent: Green	Accent: Green	Cor de destaque: Verde
 Accent: Pink	Accent: Pink	Cor de destaque: Rosa
+Accent: Red	Accent: Red	Cor de destaque: Vermelho
 Rated Albums	Rated Albums	Álbuns avaliados
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Audiolivros

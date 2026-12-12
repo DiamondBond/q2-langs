@@ -969,6 +969,16 @@ Album Skip	Album Skip	自动跳下一张专辑
 Disc Headings	Disc Headings	光盘标题
 24-Hour	24-Hour	24 小时制
 Auto Reconnect	Auto Reconnect	自动重连
+Hide Genres	Hide Genres	隐藏流派
+Hide Era	Hide Era	隐藏年代
+Hide Ratings	Hide Ratings	隐藏评分
+Hide Recently Added	Hide Recently Added	隐藏最近添加
+Hide Recent	Hide Recent	隐藏最近播放
+Hide Most Played	Hide Most Played	隐藏最常播放
+Hide Long Songs	Hide Long Songs	隐藏长歌曲
+Hide Podcasts	Hide Podcasts	隐藏播客
+Hide Audiobooks	Hide Audiobooks	隐藏有声书
+Hide Upload Scrobbles	Hide Upload Scrobbles	隐藏上传听歌记录
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow 将在下次重建封面
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	请关闭再打开蓝牙以生效
 Folder Root: %s	Folder Root: %s	文件夹根目录: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	开始使用
 Skip	Skip	跳过
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	下载更多语言需要连接 Wi-Fi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	选择 Wi-Fi，连接网络后按返回
+Tips are also in System settings → About	Tips are also in System settings → About	使用技巧也可在系统设置 → 关于中查看
 Sleep Timer: %d min	Sleep Timer: %d min	定时关机: %d 分钟
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	定时关机: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	正在连接 Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	强调色: 梅紫
 Accent: Ivory	Accent: Ivory	强调色: 象牙白
 Accent: Green	Accent: Green	强调色: 绿色
 Accent: Pink	Accent: Pink	强调色: 粉色
+Accent: Red	Accent: Red	强调色: 红色
 Rated Albums	Rated Albums	已评分专辑
 Podcasts	Podcasts	播客
 Audiobooks	Audiobooks	有声书

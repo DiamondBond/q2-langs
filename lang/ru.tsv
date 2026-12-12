@@ -969,6 +969,16 @@ Album Skip	Album Skip	Альбомы подряд
 Disc Headings	Disc Headings	Заголовки дисков
 24-Hour	24-Hour	24-часовой формат
 Auto Reconnect	Auto Reconnect	Автоподключение
+Hide Genres	Hide Genres	Скрыть «Жанры»
+Hide Era	Hide Era	Скрыть «Эпоха»
+Hide Ratings	Hide Ratings	Скрыть «Рейтинги»
+Hide Recently Added	Hide Recently Added	Скрыть «Недавно добавленные»
+Hide Recent	Hide Recent	Скрыть «Недавние»
+Hide Most Played	Hide Most Played	Скрыть «Часто слушаемые»
+Hide Long Songs	Hide Long Songs	Скрыть «Длинные песни»
+Hide Podcasts	Hide Podcasts	Скрыть «Подкасты»
+Hide Audiobooks	Hide Audiobooks	Скрыть «Аудиокниги»
+Hide Upload Scrobbles	Hide Upload Scrobbles	Скрыть «Отправить скробблы»
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow перестроит обложки в следующий раз
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Выключите и включите Bluetooth для применения
 Folder Root: %s	Folder Root: %s	Корень папок: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Начать
 Skip	Skip	Пропустить
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Для загрузки других языков нужен Wi-Fi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Выберите Wi-Fi и сеть, нажмите «Назад»
+Tips are also in System settings → About	Tips are also in System settings → About	Советы есть и в Настройках системы → О плеере
 Sleep Timer: %d min	Sleep Timer: %d min	Таймер сна: %d мин
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Таймер сна: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Подключение к Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Акцент: Слива
 Accent: Ivory	Accent: Ivory	Акцент: Слоновая кость
 Accent: Green	Accent: Green	Акцент: Зелёный
 Accent: Pink	Accent: Pink	Акцент: Розовый
+Accent: Red	Accent: Red	Акцент: Красный
 Rated Albums	Rated Albums	Альбомы с рейтингом
 Podcasts	Podcasts	Подкасты
 Audiobooks	Audiobooks	Аудиокниги

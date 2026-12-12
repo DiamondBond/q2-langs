@@ -969,6 +969,16 @@ Album Skip	Album Skip	Spring album over
 Disc Headings	Disc Headings	Diskoverskrifter
 24-Hour	24-Hour	24 timer
 Auto Reconnect	Auto Reconnect	Opret forbindelse automatisk
+Hide Genres	Hide Genres	Skjul Genrer
+Hide Era	Hide Era	Skjul Årti
+Hide Ratings	Hide Ratings	Skjul Vurderinger
+Hide Recently Added	Hide Recently Added	Skjul Senest tilføjet
+Hide Recent	Hide Recent	Skjul Senest afspillet
+Hide Most Played	Hide Most Played	Skjul Mest afspillede
+Hide Long Songs	Hide Long Songs	Skjul Lange sange
+Hide Podcasts	Hide Podcasts	Skjul Podcasts
+Hide Audiobooks	Hide Audiobooks	Skjul Lydbøger
+Hide Upload Scrobbles	Hide Upload Scrobbles	Skjul Upload scrobbles
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow genopbygger covers næste gang
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Slå Bluetooth fra og til for at anvende
 Folder Root: %s	Folder Root: %s	Rodmappe: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Kom i gang
 Skip	Skip	Spring over
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi er nødvendigt for at downloade flere sprog
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vælg Wi-Fi, opret forbindelse og tryk på Tilbage
+Tips are also in System settings → About	Tips are also in System settings → About	Tips findes også under Systemindstillinger → Om
 Sleep Timer: %d min	Sleep Timer: %d min	Sovetimer: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Sovetimer: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Opretter forbindelse til Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Accentfarve: Blomme
 Accent: Ivory	Accent: Ivory	Accentfarve: Elfenben
 Accent: Green	Accent: Green	Accentfarve: Grøn
 Accent: Pink	Accent: Pink	Accentfarve: Pink
+Accent: Red	Accent: Red	Accentfarve: Rød
 Rated Albums	Rated Albums	Bedømte albummer
 Podcasts	Podcasts	Podcasts
 Audiobooks	Audiobooks	Lydbøger

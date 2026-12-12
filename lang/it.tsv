@@ -969,6 +969,16 @@ Album Skip	Album Skip	Salto album
 Disc Headings	Disc Headings	Intestazioni dischi
 24-Hour	24-Hour	24 ore
 Auto Reconnect	Auto Reconnect	Riconnessione automatica
+Hide Genres	Hide Genres	Nascondi Generi
+Hide Era	Hide Era	Nascondi Decenni
+Hide Ratings	Hide Ratings	Nascondi Valutazioni
+Hide Recently Added	Hide Recently Added	Nascondi Aggiunti di recente
+Hide Recent	Hide Recent	Nascondi Recenti
+Hide Most Played	Hide Most Played	Nascondi Più ascoltati
+Hide Long Songs	Hide Long Songs	Nascondi Brani lunghi
+Hide Podcasts	Hide Podcasts	Nascondi Podcast
+Hide Audiobooks	Hide Audiobooks	Nascondi Audiolibri
+Hide Upload Scrobbles	Hide Upload Scrobbles	Nascondi Invia scrobble
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow ricrea le copertine la prossima volta
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Spegni e riaccendi il Bluetooth per applicare
 Folder Root: %s	Folder Root: %s	Cartella radice: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Inizia
 Skip	Skip	Salta
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Il Wi-Fi è necessario per scaricare altre lingue
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Seleziona Wi-Fi, collegati a una rete e premi Indietro
+Tips are also in System settings → About	Tips are also in System settings → About	Anche in Impostazioni di sistema → Info
 Sleep Timer: %d min	Sleep Timer: %d min	Timer di spegnimento: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Timer di spegnimento: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Connessione al Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Accento: Prugna
 Accent: Ivory	Accent: Ivory	Accento: Avorio
 Accent: Green	Accent: Green	Accento: Verde
 Accent: Pink	Accent: Pink	Accento: Rosa
+Accent: Red	Accent: Red	Accento: Rosso
 Rated Albums	Rated Albums	Album valutati
 Podcasts	Podcasts	Podcast
 Audiobooks	Audiobooks	Audiolibri

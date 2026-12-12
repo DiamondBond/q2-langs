@@ -969,6 +969,16 @@ Album Skip	Album Skip	تخطي الألبوم
 Disc Headings	Disc Headings	عناوين الأقراص
 24-Hour	24-Hour	24 ساعة
 Auto Reconnect	Auto Reconnect	إعادة الاتصال تلقائيا
+Hide Genres	Hide Genres	إخفاء الأنواع
+Hide Era	Hide Era	إخفاء العقد
+Hide Ratings	Hide Ratings	إخفاء التقييمات
+Hide Recently Added	Hide Recently Added	إخفاء المضافة مؤخرا
+Hide Recent	Hide Recent	إخفاء الأخيرة
+Hide Most Played	Hide Most Played	إخفاء الأكثر تشغيلا
+Hide Long Songs	Hide Long Songs	إخفاء أغان طويلة
+Hide Podcasts	Hide Podcasts	إخفاء البودكاست
+Hide Audiobooks	Hide Audiobooks	إخفاء الكتب الصوتية
+Hide Upload Scrobbles	Hide Upload Scrobbles	إخفاء رفع Scrobbles
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	سيعيد Cover Flow بناء الأغلفة في المرة القادمة
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	أوقف Bluetooth ثم شغله للتطبيق
 Folder Root: %s	Folder Root: %s	جذر المجلدات: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	ابدأ
 Skip	Skip	تخطي
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	يلزم Wi-Fi لتنزيل المزيد من اللغات
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	اختر Wi-Fi واتصل بشبكة ثم اضغط رجوع
+Tips are also in System settings → About	Tips are also in System settings → About	النصائح متوفرة أيضا في إعدادات النظام ← حول
 Sleep Timer: %d min	Sleep Timer: %d min	مؤقت النوم: %d د
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	مؤقت النوم: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	جار الاتصال بشبكة Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	اللون المميز: برقوقي
 Accent: Ivory	Accent: Ivory	اللون المميز: عاجي
 Accent: Green	Accent: Green	اللون المميز: أخضر
 Accent: Pink	Accent: Pink	اللون المميز: وردي
+Accent: Red	Accent: Red	اللون المميز: أحمر
 Rated Albums	Rated Albums	الألبومات المقيمة
 Podcasts	Podcasts	البودكاست
 Audiobooks	Audiobooks	الكتب الصوتية

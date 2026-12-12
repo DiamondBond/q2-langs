@@ -969,6 +969,16 @@ Album Skip	Album Skip	アルバム間スキップ
 Disc Headings	Disc Headings	ディスクの見出し
 24-Hour	24-Hour	24時間表示
 Auto Reconnect	Auto Reconnect	自動再接続
+Hide Genres	Hide Genres	ジャンルを非表示
+Hide Era	Hide Era	年代を非表示
+Hide Ratings	Hide Ratings	評価を非表示
+Hide Recently Added	Hide Recently Added	最近追加を非表示
+Hide Recent	Hide Recent	最近再生を非表示
+Hide Most Played	Hide Most Played	再生回数順を非表示
+Hide Long Songs	Hide Long Songs	長い曲を非表示
+Hide Podcasts	Hide Podcasts	ポッドキャストを非表示
+Hide Audiobooks	Hide Audiobooks	オーディオブックを非表示
+Hide Upload Scrobbles	Hide Upload Scrobbles	スクロブル送信を非表示
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	次回、Cover Flowがアートワークを作り直します
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	適用するにはBluetoothをオフ/オンしてください
 Folder Root: %s	Folder Root: %s	フォルダのルート: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	はじめる
 Skip	Skip	スキップ
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	言語を追加でダウンロードするにはWi-Fiが必要です
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Wi-Fiを選んでネットワークに接続し、戻るを押す
+Tips are also in System settings → About	Tips are also in System settings → About	ヒントはシステム設定 → 製品情報にもあります
 Sleep Timer: %d min	Sleep Timer: %d min	スリープタイマー: %d分
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	スリープタイマー: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Wi-Fiに接続中…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	アクセント: プラム
 Accent: Ivory	Accent: Ivory	アクセント: アイボリー
 Accent: Green	Accent: Green	アクセント: グリーン
 Accent: Pink	Accent: Pink	アクセント: ピンク
+Accent: Red	Accent: Red	アクセント: レッド
 Rated Albums	Rated Albums	評価済みアルバム
 Podcasts	Podcasts	ポッドキャスト
 Audiobooks	Audiobooks	オーディオブック

@@ -969,6 +969,16 @@ Album Skip	Album Skip	Lompat album
 Disc Headings	Disc Headings	Judul disk
 24-Hour	24-Hour	24 jam
 Auto Reconnect	Auto Reconnect	Sambung ulang otomatis
+Hide Genres	Hide Genres	Sembunyikan Genre
+Hide Era	Hide Era	Sembunyikan Dekade
+Hide Ratings	Hide Ratings	Sembunyikan Peringkat
+Hide Recently Added	Hide Recently Added	Sembunyikan Baru ditambahkan
+Hide Recent	Hide Recent	Sembunyikan Terbaru
+Hide Most Played	Hide Most Played	Sembunyikan Terbanyak diputar
+Hide Long Songs	Hide Long Songs	Sembunyikan Lagu panjang
+Hide Podcasts	Hide Podcasts	Sembunyikan Podcast
+Hide Audiobooks	Hide Audiobooks	Sembunyikan Buku audio
+Hide Upload Scrobbles	Hide Upload Scrobbles	Sembunyikan Unggah scrobble
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow akan membuat ulang sampul lain kali
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Matikan lalu nyalakan Bluetooth untuk menerapkan
 Folder Root: %s	Folder Root: %s	Folder utama: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Mulai
 Skip	Skip	Lewati
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Wi-Fi diperlukan untuk mengunduh bahasa lainnya
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Pilih Wi-Fi, sambungkan, lalu tekan Kembali
+Tips are also in System settings → About	Tips are also in System settings → About	Tips juga ada di Pengaturan sistem → Tentang
 Sleep Timer: %d min	Sleep Timer: %d min	Timer tidur: %d mnt
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Timer tidur: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Menyambung ke Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Aksen: Ungu plum
 Accent: Ivory	Accent: Ivory	Aksen: Gading
 Accent: Green	Accent: Green	Aksen: Hijau
 Accent: Pink	Accent: Pink	Aksen: Merah muda
+Accent: Red	Accent: Red	Aksen: Merah
 Rated Albums	Rated Albums	Album berperingkat
 Podcasts	Podcasts	Podcast
 Audiobooks	Audiobooks	Buku audio

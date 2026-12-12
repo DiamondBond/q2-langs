@@ -969,6 +969,16 @@ Album Skip	Album Skip	Prejsť na ďalší album
 Disc Headings	Disc Headings	Nadpisy diskov
 24-Hour	24-Hour	24-hodinový
 Auto Reconnect	Auto Reconnect	Automaticky znova pripájať
+Hide Genres	Hide Genres	Skryť žánre
+Hide Era	Hide Era	Skryť dekády
+Hide Ratings	Hide Ratings	Skryť hodnotenia
+Hide Recently Added	Hide Recently Added	Skryť nedávno pridané
+Hide Recent	Hide Recent	Skryť nedávne
+Hide Most Played	Hide Most Played	Skryť najhrávanejšie
+Hide Long Songs	Hide Long Songs	Skryť dlhé skladby
+Hide Podcasts	Hide Podcasts	Skryť podcasty
+Hide Audiobooks	Hide Audiobooks	Skryť audioknihy
+Hide Upload Scrobbles	Hide Upload Scrobbles	Skryť odoslanie scrobblov
 Cover Flow rebuilds artwork next time	Cover Flow rebuilds artwork next time	Cover Flow nabudúce obnoví obaly
 Turn Bluetooth off and on to apply	Turn Bluetooth off and on to apply	Použite vypnutím a zapnutím Bluetooth
 Folder Root: %s	Folder Root: %s	Koreňový priečinok: %s
@@ -1054,6 +1064,7 @@ Get Started	Get Started	Začať
 Skip	Skip	Preskočiť
 Wi-Fi is needed to download more languages	Wi-Fi is needed to download more languages	Na stiahnutie ďalších jazykov je potrebná Wi-Fi
 Select Wi-Fi, join a network, then push Return	Select Wi-Fi, join a network, then push Return	Vyberte Wi-Fi, pripojte sa k sieti a stlačte Späť
+Tips are also in System settings → About	Tips are also in System settings → About	Tipy sú aj v Nastaveniach systému → Informácie
 Sleep Timer: %d min	Sleep Timer: %d min	Časovač vypnutia: %d min
 Sleep Timer: %d:%02d	Sleep Timer: %d:%02d	Časovač vypnutia: %d:%02d
 Connecting to Wi-Fi…	Connecting to Wi-Fi…	Pripája sa k Wi-Fi…
@@ -1151,6 +1162,7 @@ Accent: Plum	Accent: Plum	Akcent: Slivka
 Accent: Ivory	Accent: Ivory	Akcent: Slonovina
 Accent: Green	Accent: Green	Akcent: Zelená
 Accent: Pink	Accent: Pink	Akcent: Ružová
+Accent: Red	Accent: Red	Akcent: Červená
 Rated Albums	Rated Albums	Hodnotené albumy
 Podcasts	Podcasts	Podcasty
 Audiobooks	Audiobooks	Audioknihy
