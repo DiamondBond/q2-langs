@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Mantén Enrere: Recents
 Hold Return: Home	Hold Return: Home	Mantén Enrere: Inici
 Standby Limit: Off	Standby Limit: Off	Límit d'espera: Desactivat
 Standby Limit: %u h	Standby Limit: %u h	Límit d'espera: %u h
+Standby Limit: Standby Off	Standby Limit: Standby Off	Límit d'espera: Sense espera
+Turn on Auto-standby first	Turn on Auto-standby first	Activa primer l'espera automàtica
 Control Device Volume	Control Device Volume	Controla el volum del dispositiu
 Refresh Cover Flow	Refresh Cover Flow	Actualitza Cover Flow
 Key Tone	Key Tone	So de tecles
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	No s'ha pogut 
 Startup animation saved	Startup animation saved	Animació d'arrencada desada
 Startup animation is too large	Startup animation is too large	L'animació d'arrencada és massa gran
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	El GIF d'arrencada ha de ser de 375x320, fins a 512 KB, 3 s i 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	El GIF d'arrencada ha de ser de 375x320, fins a 512 KB, 3 s i 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	No hi ha prou espai per a l'animació d'arrencada
 Preparing startup animation	Preparing startup animation	Preparant l'animació d'arrencada
 Default	Default	Estàndard

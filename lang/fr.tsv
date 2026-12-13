@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Maintenir Retour: Récents
 Hold Return: Home	Hold Return: Home	Maintenir Retour: Accueil
 Standby Limit: Off	Standby Limit: Off	Limite de veille: Aucune
 Standby Limit: %u h	Standby Limit: %u h	Limite de veille: %u h
+Standby Limit: Standby Off	Standby Limit: Standby Off	Limite de veille: Sans veille
+Turn on Auto-standby first	Turn on Auto-standby first	Activez d'abord la veille auto
 Control Device Volume	Control Device Volume	Piloter le volume de l'appareil
 Refresh Cover Flow	Refresh Cover Flow	Actualiser Cover Flow
 Key Tone	Key Tone	Son des touches
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Animation de d
 Startup animation saved	Startup animation saved	Animation de démarrage enregistrée
 Startup animation is too large	Startup animation is too large	L'animation de démarrage est trop volumineuse
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Le GIF de démarrage doit mesurer 375x320 et ne pas dépasser 512 Ko, 3 s et 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Le GIF de démarrage doit mesurer 375x320 et ne pas dépasser 512 Ko, 3 s et 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Pas assez d'espace pour l'animation de démarrage
 Preparing startup animation	Preparing startup animation	Préparation de l'animation de démarrage
 Default	Default	Par défaut

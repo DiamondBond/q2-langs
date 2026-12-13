@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	الضغط المطول على رجوع:
 Hold Return: Home	Hold Return: Home	الضغط المطول على رجوع: الرئيسية
 Standby Limit: Off	Standby Limit: Off	حد الاستعداد: إيقاف
 Standby Limit: %u h	Standby Limit: %u h	حد الاستعداد: %u س
+Standby Limit: Standby Off	Standby Limit: Standby Off	حد الاستعداد: بلا استعداد
+Turn on Auto-standby first	Turn on Auto-standby first	شغل الاستعداد التلقائي أولا
 Control Device Volume	Control Device Volume	التحكم في صوت الجهاز
 Refresh Cover Flow	Refresh Cover Flow	تحديث Cover Flow
 Key Tone	Key Tone	نغمة الأزرار
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	تعذر حف�
 Startup animation saved	Startup animation saved	تم حفظ الرسوم المتحركة لبدء التشغيل
 Startup animation is too large	Startup animation is too large	ملف الرسوم المتحركة لبدء التشغيل كبير جدا
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	يجب أن يكون GIF بدء التشغيل بحجم 375x320 وبحد أقصى 512 كيلوبايت و3 ث و15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	يجب أن يكون GIF بدء التشغيل بحجم 375x320 وبحد أقصى 512 كيلوبايت و3 ث و30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	مساحة التخزين غير كافية للرسوم المتحركة لبدء التشغيل
 Preparing startup animation	Preparing startup animation	جار تجهيز الرسوم المتحركة لبدء التشغيل
 Default	Default	افتراضي

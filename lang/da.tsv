@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Hold Tilbage: Senest afspillet
 Hold Return: Home	Hold Return: Home	Hold Tilbage: Hjem
 Standby Limit: Off	Standby Limit: Off	Standbygrænse: Fra
 Standby Limit: %u h	Standby Limit: %u h	Standbygrænse: %u t
+Standby Limit: Standby Off	Standby Limit: Standby Off	Standbygrænse: Standby fra
+Turn on Auto-standby first	Turn on Auto-standby first	Slå først auto-standby til
 Control Device Volume	Control Device Volume	Styr enhedens lydstyrke
 Refresh Cover Flow	Refresh Cover Flow	Opdatér Cover Flow
 Key Tone	Key Tone	Knaplyd
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Opstartsanimat
 Startup animation saved	Startup animation saved	Opstartsanimation gemt
 Startup animation is too large	Startup animation is too large	Opstartsanimationen er for stor
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Opstarts-GIF skal være 375x320 og højst 512 KB, 3 s og 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Opstarts-GIF skal være 375x320 og højst 512 KB, 3 s og 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Ikke nok plads til opstartsanimationen
 Preparing startup animation	Preparing startup animation	Klargør opstartsanimation
 Default	Default	Standard

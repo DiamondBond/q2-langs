@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Zurück halten: Zuletzt gespielt
 Hold Return: Home	Hold Return: Home	Zurück halten: Home
 Standby Limit: Off	Standby Limit: Off	Standby-Limit: Aus
 Standby Limit: %u h	Standby Limit: %u h	Standby-Limit: %u Std.
+Standby Limit: Standby Off	Standby Limit: Standby Off	Standby-Limit: Standby aus
+Turn on Auto-standby first	Turn on Auto-standby first	Zuerst Auto-Standby einschalten
 Control Device Volume	Control Device Volume	Gerätelautstärke steuern
 Refresh Cover Flow	Refresh Cover Flow	Cover Flow aktualisieren
 Key Tone	Key Tone	Tastenton
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Startanimation
 Startup animation saved	Startup animation saved	Startanimation gespeichert
 Startup animation is too large	Startup animation is too large	Startanimation ist zu groß
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Das Start-GIF muss 375x320 groß sein und höchstens 512 KB, 3 s und 15 fps haben
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Das Start-GIF muss 375x320 groß sein und höchstens 512 KB, 3 s und 30 fps haben
 Not enough room for the startup animation	Not enough room for the startup animation	Nicht genug Platz für die Startanimation
 Preparing startup animation	Preparing startup animation	Startanimation wird vorbereitet
 Default	Default	Standard

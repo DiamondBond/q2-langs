@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Утримання Назад: Нещо�
 Hold Return: Home	Hold Return: Home	Утримання Назад: Головна
 Standby Limit: Off	Standby Limit: Off	Ліміт очікування: Вимкнено
 Standby Limit: %u h	Standby Limit: %u h	Ліміт очікування: %u год
+Standby Limit: Standby Off	Standby Limit: Standby Off	Ліміт очікування: Без очікування
+Turn on Auto-standby first	Turn on Auto-standby first	Спершу увімкніть автоочікування
 Control Device Volume	Control Device Volume	Керування гучністю пристрою
 Refresh Cover Flow	Refresh Cover Flow	Оновити Cover Flow
 Key Tone	Key Tone	Звук кнопок
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Не вдал�
 Startup animation saved	Startup animation saved	Анімацію запуску збережено
 Startup animation is too large	Startup animation is too large	Анімація запуску надто велика
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF запуску має бути 375x320, до 512 КБ, 3 с і 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	GIF запуску має бути 375x320, до 512 КБ, 3 с і 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Недостатньо місця для анімації запуску
 Preparing startup animation	Preparing startup animation	Підготовка анімації запуску
 Default	Default	За замовчуванням

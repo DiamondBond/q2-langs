@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	뒤로 길게: 최근
 Hold Return: Home	Hold Return: Home	뒤로 길게: 홈
 Standby Limit: Off	Standby Limit: Off	대기 제한: 끔
 Standby Limit: %u h	Standby Limit: %u h	대기 제한: %u시간
+Standby Limit: Standby Off	Standby Limit: Standby Off	대기 제한: 대기 모드 꺼짐
+Turn on Auto-standby first	Turn on Auto-standby first	먼저 자동 대기를 켜세요
 Control Device Volume	Control Device Volume	기기 볼륨 제어
 Refresh Cover Flow	Refresh Cover Flow	Cover Flow 새로고침
 Key Tone	Key Tone	버튼음
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	부팅 애니�
 Startup animation saved	Startup animation saved	부팅 애니메이션을 저장했습니다
 Startup animation is too large	Startup animation is too large	부팅 애니메이션의 용량이 너무 큽니다
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	부팅 GIF는 375x320, 512 KB 이하, 3초 이하, 15 fps 이하여야 합니다
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	부팅 GIF는 375x320, 512 KB 이하, 3초 이하, 30 fps 이하여야 합니다
 Not enough room for the startup animation	Not enough room for the startup animation	부팅 애니메이션을 저장할 공간이 부족합니다
 Preparing startup animation	Preparing startup animation	부팅 애니메이션 준비 중
 Default	Default	기본

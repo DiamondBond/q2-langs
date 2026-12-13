@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	长按返回: 最近
 Hold Return: Home	Hold Return: Home	长按返回: 主页
 Standby Limit: Off	Standby Limit: Off	待机上限: 关
 Standby Limit: %u h	Standby Limit: %u h	待机上限: %u 小时
+Standby Limit: Standby Off	Standby Limit: Standby Off	待机上限: 待机已关
+Turn on Auto-standby first	Turn on Auto-standby first	请先开启自动待机
 Control Device Volume	Control Device Volume	控制设备音量
 Refresh Cover Flow	Refresh Cover Flow	刷新 Cover Flow
 Key Tone	Key Tone	按键音
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	无法保存�
 Startup animation saved	Startup animation saved	已保存开机动画
 Startup animation is too large	Startup animation is too large	开机动画文件太大
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	开机 GIF 必须是 375x320，不超过 512 KB、3 秒、15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	开机 GIF 必须是 375x320，不超过 512 KB、3 秒、30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	空间不足，无法保存开机动画
 Preparing startup animation	Preparing startup animation	正在准备开机动画
 Default	Default	默认

@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Podržanie Späť: Nedávne
 Hold Return: Home	Hold Return: Home	Podržanie Späť: Domov
 Standby Limit: Off	Standby Limit: Off	Limit pohotovosti: Vyp.
 Standby Limit: %u h	Standby Limit: %u h	Limit pohotovosti: %u h
+Standby Limit: Standby Off	Standby Limit: Standby Off	Limit pohotovosti: Bez pohotovosti
+Turn on Auto-standby first	Turn on Auto-standby first	Najprv zapnite auto-pohotovosť
 Control Device Volume	Control Device Volume	Ovládanie hlasitosti zariadenia
 Refresh Cover Flow	Refresh Cover Flow	Obnoviť Cover Flow
 Key Tone	Key Tone	Zvuk tlačidiel
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Úvodnú anim�
 Startup animation saved	Startup animation saved	Úvodná animácia bola uložená
 Startup animation is too large	Startup animation is too large	Úvodná animácia je príliš veľká
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Úvodný GIF musí mať 375x320, najviac 512 KB, 3 s a 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Úvodný GIF musí mať 375x320, najviac 512 KB, 3 s a 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Na úvodnú animáciu nie je dosť miesta
 Preparing startup animation	Preparing startup animation	Pripravuje sa úvodná animácia
 Default	Default	Predvolená

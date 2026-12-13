@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Hold Tilbake: Nylig
 Hold Return: Home	Hold Return: Home	Hold Tilbake: Hjem
 Standby Limit: Off	Standby Limit: Off	Hvilegrense: Av
 Standby Limit: %u h	Standby Limit: %u h	Hvilegrense: %u t
+Standby Limit: Standby Off	Standby Limit: Standby Off	Hvilegrense: Hvilemodus av
+Turn on Auto-standby first	Turn on Auto-standby first	Slå på auto-hvilemodus først
 Control Device Volume	Control Device Volume	Styr enhetens volum
 Refresh Cover Flow	Refresh Cover Flow	Oppdater Cover Flow
 Key Tone	Key Tone	Tastelyd
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Kunne ikke lag
 Startup animation saved	Startup animation saved	Oppstartsanimasjon lagret
 Startup animation is too large	Startup animation is too large	Oppstartsanimasjonen er for stor
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF-en for oppstart må være 375x320, maks. 512 KB, 3 s og 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	GIF-en for oppstart må være 375x320, maks. 512 KB, 3 s og 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Ikke nok plass til oppstartsanimasjonen
 Preparing startup animation	Preparing startup animation	Forbereder oppstartsanimasjonen
 Default	Default	Standard

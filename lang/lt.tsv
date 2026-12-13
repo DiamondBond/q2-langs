@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Laikyti „Atgal“: neseniai grotos
 Hold Return: Home	Hold Return: Home	Laikyti „Atgal“: pradžia
 Standby Limit: Off	Standby Limit: Off	Budėjimo riba: išjungta
 Standby Limit: %u h	Standby Limit: %u h	Budėjimo riba: %u val.
+Standby Limit: Standby Off	Standby Limit: Standby Off	Budėjimo riba: be budėjimo
+Turn on Auto-standby first	Turn on Auto-standby first	Pirmiausia įjunkite automatinį budėjimą
 Control Device Volume	Control Device Volume	Valdyti įrenginio garsumą
 Refresh Cover Flow	Refresh Cover Flow	Atnaujinti Cover Flow
 Key Tone	Key Tone	Mygtukų garsas
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Nepavyko išsa
 Startup animation saved	Startup animation saved	Paleidimo animacija išsaugota
 Startup animation is too large	Startup animation is too large	Paleidimo animacija per didelė
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Paleidimo GIF turi būti 375x320, iki 512 KB, 3 s ir 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Paleidimo GIF turi būti 375x320, iki 512 KB, 3 s ir 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Nepakanka vietos paleidimo animacijai
 Preparing startup animation	Preparing startup animation	Ruošiama paleidimo animacija
 Default	Default	Numatytasis

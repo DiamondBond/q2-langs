@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Menţinere Înapoi: Recente
 Hold Return: Home	Hold Return: Home	Menţinere Înapoi: Acasă
 Standby Limit: Off	Standby Limit: Off	Limită standby: Oprit
 Standby Limit: %u h	Standby Limit: %u h	Limită standby: %u h
+Standby Limit: Standby Off	Standby Limit: Standby Off	Limită standby: Standby oprit
+Turn on Auto-standby first	Turn on Auto-standby first	Activaţi mai întâi standby-ul automat
 Control Device Volume	Control Device Volume	Controlează volumul dispozitivului
 Refresh Cover Flow	Refresh Cover Flow	Reîmprospătează Cover Flow
 Key Tone	Key Tone	Sunet taste
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Animaţia de p
 Startup animation saved	Startup animation saved	Animaţia de pornire a fost salvată
 Startup animation is too large	Startup animation is too large	Animaţia de pornire este prea mare
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF-ul de pornire trebuie să aibă 375x320, cel mult 512 KB, 3 s şi 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	GIF-ul de pornire trebuie să aibă 375x320, cel mult 512 KB, 3 s şi 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Spaţiu insuficient pentru animaţia de pornire
 Preparing startup animation	Preparing startup animation	Se pregăteşte animaţia de pornire
 Default	Default	Implicit

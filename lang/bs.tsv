@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Držanje Nazad: Nedavno
 Hold Return: Home	Hold Return: Home	Držanje Nazad: Početni ekran
 Standby Limit: Off	Standby Limit: Off	Limit pripravnosti: Isklj.
 Standby Limit: %u h	Standby Limit: %u h	Limit pripravnosti: %u h
+Standby Limit: Standby Off	Standby Limit: Standby Off	Limit pripravnosti: Bez pripravnosti
+Turn on Auto-standby first	Turn on Auto-standby first	Prvo uključite automatsku pripravnost
 Control Device Volume	Control Device Volume	Upravljaj jačinom zvuka uređaja
 Refresh Cover Flow	Refresh Cover Flow	Osvježi Cover Flow
 Key Tone	Key Tone	Zvuk tipki
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Animacija pokr
 Startup animation saved	Startup animation saved	Animacija pokretanja spremljena
 Startup animation is too large	Startup animation is too large	Animacija pokretanja je prevelika
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF pri pokretanju mora biti 375x320, do 512 KB, 3 s i 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	GIF pri pokretanju mora biti 375x320, do 512 KB, 3 s i 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Nema dovoljno prostora za animaciju pokretanja
 Preparing startup animation	Preparing startup animation	Priprema animacije pokretanja
 Default	Default	Zadani

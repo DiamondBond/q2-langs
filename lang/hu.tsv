@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Vissza hosszan: Nemrég játszott
 Hold Return: Home	Hold Return: Home	Vissza hosszan: Kezdőlap
 Standby Limit: Off	Standby Limit: Off	Készenléti korlát: Ki
 Standby Limit: %u h	Standby Limit: %u h	Készenléti korlát: %u ó
+Standby Limit: Standby Off	Standby Limit: Standby Off	Készenléti korlát: Készenlét ki
+Turn on Auto-standby first	Turn on Auto-standby first	Előbb kapcsolja be az automatikus készenlétet
 Control Device Volume	Control Device Volume	Eszköz hangerejének vezérlése
 Refresh Cover Flow	Refresh Cover Flow	Cover Flow frissítése
 Key Tone	Key Tone	Gombhang
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Az indítóani
 Startup animation saved	Startup animation saved	Indítóanimáció mentve
 Startup animation is too large	Startup animation is too large	Az indítóanimáció túl nagy
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Az indító GIF legyen 375x320, legfeljebb 512 KB, 3 mp és 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Az indító GIF legyen 375x320, legfeljebb 512 KB, 3 mp és 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Nincs elég hely az indítóanimációhoz
 Preparing startup animation	Preparing startup animation	Indítóanimáció előkészítése
 Default	Default	Alap

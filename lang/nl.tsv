@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Terug vasthouden: Recent
 Hold Return: Home	Hold Return: Home	Terug vasthouden: Start
 Standby Limit: Off	Standby Limit: Off	Stand-by-limiet: Uit
 Standby Limit: %u h	Standby Limit: %u h	Stand-by-limiet: %u u
+Standby Limit: Standby Off	Standby Limit: Standby Off	Stand-by-limiet: Stand-by uit
+Turn on Auto-standby first	Turn on Auto-standby first	Zet eerst automatische stand-by aan
 Control Device Volume	Control Device Volume	Volume van apparaat regelen
 Refresh Cover Flow	Refresh Cover Flow	Cover Flow vernieuwen
 Key Tone	Key Tone	Toetsgeluid
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Opstartanimati
 Startup animation saved	Startup animation saved	Opstartanimatie opgeslagen
 Startup animation is too large	Startup animation is too large	Opstartanimatie is te groot
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Opstart-GIF moet 375x320 zijn en maximaal 512 KB, 3 s en 15 fps hebben
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Opstart-GIF moet 375x320 zijn en maximaal 512 KB, 3 s en 30 fps hebben
 Not enough room for the startup animation	Not enough room for the startup animation	Onvoldoende ruimte voor de opstartanimatie
 Preparing startup animation	Preparing startup animation	Opstartanimatie wordt voorbereid
 Default	Default	Standaard

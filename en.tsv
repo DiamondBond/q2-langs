@@ -921,6 +921,8 @@ Hold Return: Recent	Hold Return: Recent	settings.c
 Hold Return: Home	Hold Return: Home	settings.c
 Standby Limit: Off	Standby Limit: Off	settings.c
 Standby Limit: %u h	Standby Limit: %u h	settings.c
+Standby Limit: Standby Off	Standby Limit: Standby Off	settings.c
+Turn on Auto-standby first	Turn on Auto-standby first	settings.c
 Control Device Volume	Control Device Volume	settings.c
 Refresh Cover Flow	Refresh Cover Flow	settings.c
 Key Tone	Key Tone	settings.c
@@ -1130,6 +1132,7 @@ Could not save startup animation	Could not save startup animation	startup_pick.c
 Startup animation saved	Startup animation saved	startup_pick.c
 Startup animation is too large	Startup animation is too large	startup_pick.c
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	startup_pick.c
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	startup_pick.c
 Not enough room for the startup animation	Not enough room for the startup animation	startup_pick.c
 Preparing startup animation	Preparing startup animation	startup_pick.c
 Default	Default	startup_pick.c

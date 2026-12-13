@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	戻る長押し: 最近再生
 Hold Return: Home	Hold Return: Home	戻る長押し: ホーム
 Standby Limit: Off	Standby Limit: Off	スタンバイ上限: オフ
 Standby Limit: %u h	Standby Limit: %u h	スタンバイ上限: %u時間
+Standby Limit: Standby Off	Standby Limit: Standby Off	スタンバイ上限: スタンバイオフ
+Turn on Auto-standby first	Turn on Auto-standby first	先に自動スタンバイをオンにしてください
 Control Device Volume	Control Device Volume	機器の音量を操作
 Refresh Cover Flow	Refresh Cover Flow	Cover Flowを更新
 Key Tone	Key Tone	キー操作音
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	起動アニ�
 Startup animation saved	Startup animation saved	起動アニメーションを保存しました
 Startup animation is too large	Startup animation is too large	起動アニメーションの容量が大きすぎます
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	起動用GIFは375x320、512 KB以下、3秒以内、15 fps以下にしてください
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	起動用GIFは375x320、512 KB以下、3秒以内、30 fps以下にしてください
 Not enough room for the startup animation	Not enough room for the startup animation	起動アニメーション用の空き容量が足りません
 Preparing startup animation	Preparing startup animation	起動アニメーションを準備中
 Default	Default	標準

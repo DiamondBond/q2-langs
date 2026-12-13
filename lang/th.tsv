@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	กดค้างกลับ: ล่�
 Hold Return: Home	Hold Return: Home	กดค้างกลับ: หน้าหลัก
 Standby Limit: Off	Standby Limit: Off	จำกัดสแตนด์บาย: ปิด
 Standby Limit: %u h	Standby Limit: %u h	จำกัดสแตนด์บาย: %u ชม.
+Standby Limit: Standby Off	Standby Limit: Standby Off	จำกัดสแตนด์บาย: ปิดสแตนด์บาย
+Turn on Auto-standby first	Turn on Auto-standby first	เปิดสแตนด์บายอัตโนมัติก่อน
 Control Device Volume	Control Device Volume	ควบคุมระดับเสียงอุปกรณ์
 Refresh Cover Flow	Refresh Cover Flow	รีเฟรช Cover Flow
 Key Tone	Key Tone	เสียงปุ่ม
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	บันท�
 Startup animation saved	Startup animation saved	บันทึกแอนิเมชันตอนเปิดเครื่องแล้ว
 Startup animation is too large	Startup animation is too large	ไฟล์แอนิเมชันตอนเปิดเครื่องใหญ่เกินไป
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF ตอนเปิดเครื่องต้องมีขนาด 375x320 ไฟล์ไม่เกิน 512 KB ยาวไม่เกิน 3 วิ และไม่เกิน 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	GIF ตอนเปิดเครื่องต้องมีขนาด 375x320 ไฟล์ไม่เกิน 512 KB ยาวไม่เกิน 3 วิ และไม่เกิน 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	พื้นที่ไม่พอสำหรับแอนิเมชันตอนเปิดเครื่อง
 Preparing startup animation	Preparing startup animation	กำลังเตรียมแอนิเมชันตอนเปิดเครื่อง
 Default	Default	ค่าเริ่มต้น

@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Giữ nút Quay lại: Gần đây
 Hold Return: Home	Hold Return: Home	Giữ nút Quay lại: Màn hình chính
 Standby Limit: Off	Standby Limit: Off	Giới hạn chờ: Tắt
 Standby Limit: %u h	Standby Limit: %u h	Giới hạn chờ: %u giờ
+Standby Limit: Standby Off	Standby Limit: Standby Off	Giới hạn chờ: Chế độ chờ tắt
+Turn on Auto-standby first	Turn on Auto-standby first	Hãy bật tự động vào chế độ chờ trước
 Control Device Volume	Control Device Volume	Điều khiển âm lượng thiết bị
 Refresh Cover Flow	Refresh Cover Flow	Làm mới Cover Flow
 Key Tone	Key Tone	Âm phím
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Không lưu đ
 Startup animation saved	Startup animation saved	Đã lưu hoạt ảnh khởi động
 Startup animation is too large	Startup animation is too large	Dung lượng hoạt ảnh khởi động quá lớn
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	GIF khởi động phải có kích thước 375x320, tối đa 512 KB, 3 giây và 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	GIF khởi động phải có kích thước 375x320, tối đa 512 KB, 3 giây và 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Không đủ dung lượng cho hoạt ảnh khởi động
 Preparing startup animation	Preparing startup animation	Đang chuẩn bị hoạt ảnh khởi động
 Default	Default	Mặc định

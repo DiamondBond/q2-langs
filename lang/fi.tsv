@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Paluun pito: Äskettäin soitetut
 Hold Return: Home	Hold Return: Home	Paluun pito: Aloitus
 Standby Limit: Off	Standby Limit: Off	Valmiustilan raja: Pois
 Standby Limit: %u h	Standby Limit: %u h	Valmiustilan raja: %u h
+Standby Limit: Standby Off	Standby Limit: Standby Off	Valmiustilan raja: Ei valmiustilaa
+Turn on Auto-standby first	Turn on Auto-standby first	Ota ensin automaattinen valmiustila käyttöön
 Control Device Volume	Control Device Volume	Ohjaa laitteen äänenvoimakkuutta
 Refresh Cover Flow	Refresh Cover Flow	Päivitä Cover Flow
 Key Tone	Key Tone	Painikeääni
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Käynnistysani
 Startup animation saved	Startup animation saved	Käynnistysanimaatio tallennettu
 Startup animation is too large	Startup animation is too large	Käynnistysanimaatio on liian suuri
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Käynnistyksen GIF-kuvan on oltava 375x320, enintään 512 kt, 3 s ja 15 fps
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Käynnistyksen GIF-kuvan on oltava 375x320, enintään 512 kt, 3 s ja 30 fps
 Not enough room for the startup animation	Not enough room for the startup animation	Tallennustila ei riitä käynnistysanimaatiolle
 Preparing startup animation	Preparing startup animation	Valmistellaan käynnistysanimaatiota
 Default	Default	Oletus

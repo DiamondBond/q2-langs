@@ -922,6 +922,8 @@ Hold Return: Recent	Hold Return: Recent	Geri tuşunu basılı tut: Son çalınan
 Hold Return: Home	Hold Return: Home	Geri tuşunu basılı tut: Ana ekran
 Standby Limit: Off	Standby Limit: Off	Bekleme sınırı: Kapalı
 Standby Limit: %u h	Standby Limit: %u h	Bekleme sınırı: %u sa
+Standby Limit: Standby Off	Standby Limit: Standby Off	Bekleme sınırı: Bekleme kapalı
+Turn on Auto-standby first	Turn on Auto-standby first	Önce otomatik beklemeyi açın
 Control Device Volume	Control Device Volume	Cihaz sesini denetle
 Refresh Cover Flow	Refresh Cover Flow	Cover Flow'u yenile
 Key Tone	Key Tone	Tuş sesi
@@ -1131,6 +1133,7 @@ Could not save startup animation	Could not save startup animation	Açılış ani
 Startup animation saved	Startup animation saved	Açılış animasyonu kaydedildi
 Startup animation is too large	Startup animation is too large	Açılış animasyonu çok büyük
 Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 15 fps	Açılış GIF'i 375x320, en fazla 512 KB, 3 sn ve 15 fps olmalı
+Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Startup GIF must be 375x320, up to 512 KB, 3 s and 30 fps	Açılış GIF'i 375x320, en fazla 512 KB, 3 sn ve 30 fps olmalı
 Not enough room for the startup animation	Not enough room for the startup animation	Açılış animasyonu için yeterli yer yok
 Preparing startup animation	Preparing startup animation	Açılış animasyonu hazırlanıyor
 Default	Default	Varsayılan
