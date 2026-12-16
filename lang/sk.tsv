@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Playlisty
 local_recentadd	Recently Added	Nedávno pridané
 local_recentplay	Recent	Nedávne
+local_recentplay	Recently Played	Nedávno prehrané
 local_songer	Artists	Interpreti
 local_upmusic	Update Library	Aktualizovať knižnicu
 login_out	Logout	Odhlásiť sa
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Pohotovosť
 powerm_sleep	Sleep Timer	Časovač vypnutia
 recentadd	Recently Added	Nedávno pridané
 recentplay	Recent	Nedávne
+recentplay	Recently Played	Nedávno prehrané
 rename	Rename	Premenovať
 renamesuccess	Successfully renamed	Premenované
 replaygain_track	Song	Skladba
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tém
 Card theme file can't be used	Card theme file can't be used	Súbor témy z karty sa nedá použiť
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Téma z karty bola uložená. Použite reštartom
 Could not save card theme	Could not save card theme	Tému z karty sa nepodarilo uložiť
+Theme turned off after a failed start	Theme turned off after a failed start	Téma bola vypnutá po neúspešnom spustení
+Theme removed. Restart to finish	Theme removed. Restart to finish	Téma bola odstránená. Dokončite reštartom
+Theme file can't be used	Theme file can't be used	Súbor témy sa nedá použiť
+Theme saved. Restart to apply	Theme saved. Restart to apply	Téma bola uložená. Použite reštartom
+Could not save theme	Could not save theme	Tému sa nepodarilo uložiť
 Chapter %d	Chapter %d	Kapitola %d
 Chapters	Chapters	Kapitoly
 Could not read chapters	Could not read chapters	Kapitoly sa nepodarilo prečítať
@@ -508,6 +515,8 @@ Missing	Missing	Chýba
 Library	Library	Knižnica
 Settings	Settings	Nastavenia
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto od
+Auto Until	Auto Until	Auto do
 Crossfade: Off	Crossfade: Off	Crossfade: Vyp.
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Citlivosť kolieska: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Pokračovanie skladieb: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Dlhé skladby
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Odoslať scrobbly
 Tidal Downloads	Tidal Downloads	Stiahnuté z Tidal
+Recently Added	Recently Added	Nedávno pridané
 Configuration	Configuration	Konfigurácia
 Couldn't copy the language	Couldn't copy the language	Jazyk sa nepodarilo skopírovať
 Could not save to this card	Could not save to this card	Na túto kartu sa nedá uložiť
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Skryť dekády
 Hide Ratings	Hide Ratings	Skryť hodnotenia
 Hide Recently Added	Hide Recently Added	Skryť nedávno pridané
 Hide Recent	Hide Recent	Skryť nedávne
+Hide Recently Played	Hide Recently Played	Skryť nedávno prehrané
+Recently Added: Songs	Recently Added: Songs	Nedávno pridané: Skladby
+Recently Added: Albums	Recently Added: Albums	Nedávno pridané: Albumy
+Tidal Downloads: Newest	Tidal Downloads: Newest	Stiahnuté z Tidal: Najnovšie
+Tidal Downloads: Title	Tidal Downloads: Title	Stiahnuté z Tidal: Názov
+Animate Now Playing	Animate Now Playing	Animácia prehrávania
+Noise Cancellation	Noise Cancellation	Potlačenie hluku
+Transparency	Transparency	Priepustnosť
+Adaptive	Adaptive	Adaptívny
+L %s  R %s  Case %s	L %s  R %s  Case %s	Ľ %s  P %s  Puzdro %s
 Hide Most Played	Hide Most Played	Skryť najhrávanejšie
 Hide Long Songs	Hide Long Songs	Skryť dlhé skladby
 Hide Podcasts	Hide Podcasts	Skryť podcasty
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Svetlý režim: Auto
 Accent: Card Theme	Accent: Card Theme	Akcent: Téma z karty
 Battery: Card Theme	Battery: Card Theme	Batéria: Téma z karty
 Light Mode: Card Theme	Light Mode: Card Theme	Svetlý režim: Téma z karty
+Accent: Theme	Accent: Theme	Akcent: Téma
+Battery: Theme	Battery: Theme	Batéria: Téma
+Light Mode: Theme	Light Mode: Theme	Svetlý režim: Téma
 Accent: %s	Accent: %s	Akcent: %s
 Theme: %s	Theme: %s	Téma: %s
 Shortcut: None	Shortcut: None	Skratka: Žiadna
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Skratka: %s
 Rounded Corners	Rounded Corners	Zaoblené rohy
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Vycentrované Práve hrá
+Now Playing: Left	Now Playing: Left	Práve hrá: Vľavo
+Now Playing: Centred	Now Playing: Centred	Práve hrá: Na stred
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Práve hrá: Na stred 1.x
 Click With Headphones	Click With Headphones	Klik so slúchadlami
 Single Press Scrub	Single Press Scrub	Pretáčanie jedným stlačením
 Time in Title	Time in Title	Čas v nadpise
+Only on Home	Only on Home	Iba doma
 Set by the card theme	Set by the card theme	Nastavené témou z karty
+Set by theme	Set by theme	Nastavené témou
 Restart to apply?	Restart to apply?	Reštartovať a použiť?
 Restart	Restart	Reštartovať
 Controls	Controls	Ovládanie
 Theme	Theme	Téma
+Light Mode	Light Mode	Svetlý režim
+Listening Mode	Listening Mode	Režim počúvania
+Run Setup Again	Run Setup Again	Zopakovať úvodné nastavenie
+Export Settings	Export Settings	Exportovať nastavenia
+Import Settings	Import Settings	Importovať nastavenia
+SD card unavailable	SD card unavailable	Karta SD nie je dostupná
+No valid settings backup	No valid settings backup	Chýba platná záloha nastavení
+Import settings and restart?	Import settings and restart?	Importovať nastavenia a reštartovať?
+Import	Import	Importovať
+Could not import settings	Could not import settings	Nastavenia sa nepodarilo importovať
+Replace the settings backup?	Replace the settings backup?	Nahradiť zálohu nastavení?
+Replace	Replace	Nahradiť
+Settings saved to SD card	Settings saved to SD card	Nastavenia uložené na kartu SD
+Could not export settings	Could not export settings	Nastavenia sa nepodarilo exportovať
 Hide	Hide	Skryť
 Shortcut	Shortcut	Skratka
 Startup Screen	Startup Screen	Úvodná obrazovka

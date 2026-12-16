@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Playlist
 local_recentadd	Recently Added	Baru ditambahkan
 local_recentplay	Recent	Terbaru
+local_recentplay	Recently Played	Baru diputar
 local_songer	Artists	Artis
 local_upmusic	Update Library	Perbarui pustaka
 login_out	Logout	Keluar
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Siaga
 powerm_sleep	Sleep Timer	Timer tidur
 recentadd	Recently Added	Baru ditambahkan
 recentplay	Recent	Terbaru
+recentplay	Recently Played	Baru diputar
 rename	Rename	Ganti nama
 renamesuccess	Successfully renamed	Nama berhasil diganti
 replaygain_track	Song	Lagu
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	File tema kartu tidak dapat dipakai
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema kartu disimpan. Mulai ulang untuk menerapkan
 Could not save card theme	Could not save card theme	Tidak dapat menyimpan tema kartu
+Theme turned off after a failed start	Theme turned off after a failed start	Tema dimatikan setelah gagal dimulai
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema dihapus. Mulai ulang untuk menyelesaikan
+Theme file can't be used	Theme file can't be used	File tema tidak dapat dipakai
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema disimpan. Mulai ulang untuk menerapkan
+Could not save theme	Could not save theme	Tidak dapat menyimpan tema
 Chapter %d	Chapter %d	Bab %d
 Chapters	Chapters	Bab
 Could not read chapters	Could not read chapters	Tidak dapat membaca bab
@@ -508,6 +515,8 @@ Missing	Missing	Hilang
 Library	Library	Pustaka
 Settings	Settings	Pengaturan
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d dtk
+Auto From	Auto From	Otomatis dari
+Auto Until	Auto Until	Otomatis hingga
 Crossfade: Off	Crossfade: Off	Crossfade: Mati
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Sensitivitas roda: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Lanjutkan lagu: %d mnt
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Lagu panjang
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Unggah scrobble
 Tidal Downloads	Tidal Downloads	Unduhan Tidal
+Recently Added	Recently Added	Baru ditambahkan
 Configuration	Configuration	Konfigurasi
 Couldn't copy the language	Couldn't copy the language	Tidak dapat menyalin bahasa
 Could not save to this card	Could not save to this card	Tidak dapat menyimpan ke kartu ini
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Sembunyikan Dekade
 Hide Ratings	Hide Ratings	Sembunyikan Peringkat
 Hide Recently Added	Hide Recently Added	Sembunyikan Baru ditambahkan
 Hide Recent	Hide Recent	Sembunyikan Terbaru
+Hide Recently Played	Hide Recently Played	Sembunyikan yang baru diputar
+Recently Added: Songs	Recently Added: Songs	Baru ditambahkan: Lagu
+Recently Added: Albums	Recently Added: Albums	Baru ditambahkan: Album
+Tidal Downloads: Newest	Tidal Downloads: Newest	Unduhan Tidal: Terbaru
+Tidal Downloads: Title	Tidal Downloads: Title	Unduhan Tidal: Judul
+Animate Now Playing	Animate Now Playing	Animasi saat memutar
+Noise Cancellation	Noise Cancellation	Peredam bising
+Transparency	Transparency	Transparansi
+Adaptive	Adaptive	Adaptif
+L %s  R %s  Case %s	L %s  R %s  Case %s	Ki %s  Ka %s  Kotak %s
 Hide Most Played	Hide Most Played	Sembunyikan Terbanyak diputar
 Hide Long Songs	Hide Long Songs	Sembunyikan Lagu panjang
 Hide Podcasts	Hide Podcasts	Sembunyikan Podcast
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Mode terang: Otomatis
 Accent: Card Theme	Accent: Card Theme	Aksen: Tema kartu
 Battery: Card Theme	Battery: Card Theme	Baterai: Tema kartu
 Light Mode: Card Theme	Light Mode: Card Theme	Mode terang: Tema kartu
+Accent: Theme	Accent: Theme	Aksen: Tema
+Battery: Theme	Battery: Theme	Baterai: Tema
+Light Mode: Theme	Light Mode: Theme	Mode terang: Tema
 Accent: %s	Accent: %s	Aksen: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Pintasan: Tidak ada
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Pintasan: %s
 Rounded Corners	Rounded Corners	Sudut membulat
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Sedang diputar di tengah
+Now Playing: Left	Now Playing: Left	Sedang diputar: Kiri
+Now Playing: Centred	Now Playing: Centred	Sedang diputar: Tengah
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Sedang diputar: Tengah 1.x
 Click With Headphones	Click With Headphones	Klik dengan headphone
 Single Press Scrub	Single Press Scrub	Geser dengan sekali tekan
 Time in Title	Time in Title	Jam di judul
+Only on Home	Only on Home	Hanya di Beranda
 Set by the card theme	Set by the card theme	Diatur oleh tema kartu
+Set by theme	Set by theme	Diatur oleh tema
 Restart to apply?	Restart to apply?	Mulai ulang untuk menerapkan?
 Restart	Restart	Mulai ulang
 Controls	Controls	Kontrol
 Theme	Theme	Tema
+Light Mode	Light Mode	Mode terang
+Listening Mode	Listening Mode	Mode dengar
+Run Setup Again	Run Setup Again	Ulangi penyiapan
+Export Settings	Export Settings	Ekspor pengaturan
+Import Settings	Import Settings	Impor pengaturan
+SD card unavailable	SD card unavailable	Kartu SD tidak tersedia
+No valid settings backup	No valid settings backup	Tidak ada cadangan pengaturan yang valid
+Import settings and restart?	Import settings and restart?	Impor pengaturan dan mulai ulang?
+Import	Import	Impor
+Could not import settings	Could not import settings	Gagal mengimpor pengaturan
+Replace the settings backup?	Replace the settings backup?	Ganti cadangan pengaturan?
+Replace	Replace	Ganti
+Settings saved to SD card	Settings saved to SD card	Pengaturan disimpan ke kartu SD
+Could not export settings	Could not export settings	Gagal mengekspor pengaturan
 Hide	Hide	Sembunyikan
 Shortcut	Shortcut	Pintasan
 Startup Screen	Startup Screen	Layar boot

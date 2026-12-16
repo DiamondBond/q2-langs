@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Spellistor
 local_recentadd	Recently Added	Nyligen tillagda
 local_recentplay	Recent	Senast spelat
+local_recentplay	Recently Played	Senast spelat
 local_songer	Artists	Artister
 local_upmusic	Update Library	Uppdatera biblioteket
 login_out	Logout	Logga ut
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Standby
 powerm_sleep	Sleep Timer	Insomningstimer
 recentadd	Recently Added	Nyligen tillagda
 recentplay	Recent	Senast spelat
+recentplay	Recently Played	Senast spelat
 rename	Rename	Byt namn
 renamesuccess	Successfully renamed	Namnet har ändrats
 replaygain_track	Song	Låt
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Korttemafilen kan inte användas
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Korttemat har sparats. Starta om för att använda det
 Could not save card theme	Could not save card theme	Det gick inte att spara korttemat
+Theme turned off after a failed start	Theme turned off after a failed start	Temat stängdes av efter en misslyckad start
+Theme removed. Restart to finish	Theme removed. Restart to finish	Temat har tagits bort. Starta om för att slutföra
+Theme file can't be used	Theme file can't be used	Temafilen kan inte användas
+Theme saved. Restart to apply	Theme saved. Restart to apply	Temat har sparats. Starta om för att använda det
+Could not save theme	Could not save theme	Det gick inte att spara temat
 Chapter %d	Chapter %d	Kapitel %d
 Chapters	Chapters	Kapitel
 Could not read chapters	Could not read chapters	Det gick inte att läsa kapitlen
@@ -508,6 +515,8 @@ Missing	Missing	Saknas
 Library	Library	Bibliotek
 Settings	Settings	Inställningar
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto från
+Auto Until	Auto Until	Auto till
 Crossfade: Off	Crossfade: Off	Crossfade: Av
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Hjulkänslighet: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Återuppta låtar: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Långa låtar
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Ladda upp scrobblar
 Tidal Downloads	Tidal Downloads	Tidal-nedladdningar
+Recently Added	Recently Added	Nyligen tillagda
 Configuration	Configuration	Konfiguration
 Couldn't copy the language	Couldn't copy the language	Det gick inte att kopiera språket
 Could not save to this card	Could not save to this card	Kunde inte spara på det här kortet
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Dölj Årtionde
 Hide Ratings	Hide Ratings	Dölj Betyg
 Hide Recently Added	Hide Recently Added	Dölj Nyligen tillagda
 Hide Recent	Hide Recent	Dölj Senast spelat
+Hide Recently Played	Hide Recently Played	Dölj Senast spelat
+Recently Added: Songs	Recently Added: Songs	Nyligen tillagda: Låtar
+Recently Added: Albums	Recently Added: Albums	Nyligen tillagda: Album
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal-nedladdningar: Senaste
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal-nedladdningar: Titel
+Animate Now Playing	Animate Now Playing	Animera Nu spelas
+Noise Cancellation	Noise Cancellation	Brusreducering
+Transparency	Transparency	Transparens
+Adaptive	Adaptive	Adaptivt
+L %s  R %s  Case %s	L %s  R %s  Case %s	V %s  H %s  Etui %s
 Hide Most Played	Hide Most Played	Dölj Mest spelade
 Hide Long Songs	Hide Long Songs	Dölj Långa låtar
 Hide Podcasts	Hide Podcasts	Dölj Poddar
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Ljust läge: Auto
 Accent: Card Theme	Accent: Card Theme	Accent: Korttema
 Battery: Card Theme	Battery: Card Theme	Batteri: Korttema
 Light Mode: Card Theme	Light Mode: Card Theme	Ljust läge: Korttema
+Accent: Theme	Accent: Theme	Accent: Tema
+Battery: Theme	Battery: Theme	Batteri: Tema
+Light Mode: Theme	Light Mode: Theme	Ljust läge: Tema
 Accent: %s	Accent: %s	Accent: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Genväg: Ingen
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Genväg: %s
 Rounded Corners	Rounded Corners	Rundade hörn
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Centrerad Nu spelas
+Now Playing: Left	Now Playing: Left	Nu spelas: Vänster
+Now Playing: Centred	Now Playing: Centred	Nu spelas: Centrerad
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Nu spelas: Centrerad 1.x
 Click With Headphones	Click With Headphones	Klick med hörlurar
 Single Press Scrub	Single Press Scrub	Spola med ett tryck
 Time in Title	Time in Title	Tid i titeln
+Only on Home	Only on Home	Bara på Hem
 Set by the card theme	Set by the card theme	Bestäms av korttemat
+Set by theme	Set by theme	Bestäms av temat
 Restart to apply?	Restart to apply?	Starta om för att tillämpa?
 Restart	Restart	Starta om
 Controls	Controls	Kontroller
 Theme	Theme	Tema
+Light Mode	Light Mode	Ljust läge
+Listening Mode	Listening Mode	Lyssningsläge
+Run Setup Again	Run Setup Again	Kör inställningen igen
+Export Settings	Export Settings	Exportera inställningar
+Import Settings	Import Settings	Importera inställningar
+SD card unavailable	SD card unavailable	SD-kortet är inte tillgängligt
+No valid settings backup	No valid settings backup	Ingen giltig kopia av inställningarna
+Import settings and restart?	Import settings and restart?	Importera inställningar och starta om?
+Import	Import	Importera
+Could not import settings	Could not import settings	Kunde inte importera inställningar
+Replace the settings backup?	Replace the settings backup?	Ersätta kopian av inställningarna?
+Replace	Replace	Ersätt
+Settings saved to SD card	Settings saved to SD card	Inställningar sparade på SD-kortet
+Could not export settings	Could not export settings	Kunde inte exportera inställningar
 Hide	Hide	Dölj
 Shortcut	Shortcut	Genväg
 Startup Screen	Startup Screen	Uppstartsskärm

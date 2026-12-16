@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Çalma listeleri
 local_recentadd	Recently Added	Son eklenenler
 local_recentplay	Recent	Son çalınanlar
+local_recentplay	Recently Played	Son çalınanlar
 local_songer	Artists	Sanatçılar
 local_upmusic	Update Library	Kitaplığı güncelle
 login_out	Logout	Çıkış
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Bekleme
 powerm_sleep	Sleep Timer	Uyku zamanlayıcı
 recentadd	Recently Added	Son eklenenler
 recentplay	Recent	Son çalınanlar
+recentplay	Recently Played	Son çalınanlar
 rename	Rename	Yeniden adlandır
 renamesuccess	Successfully renamed	Yeniden adlandırıldı
 replaygain_track	Song	Şarkı
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kart
 Card theme file can't be used	Card theme file can't be used	Kart teması dosyası kullanılamıyor
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kart teması kaydedildi. Uygulamak için yeniden başlatın
 Could not save card theme	Could not save card theme	Kart teması kaydedilemedi
+Theme turned off after a failed start	Theme turned off after a failed start	Başarısız açılıştan sonra tema kapatıldı
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema kaldırıldı. Tamamlamak için yeniden başlatın
+Theme file can't be used	Theme file can't be used	Tema dosyası kullanılamıyor
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema kaydedildi. Uygulamak için yeniden başlatın
+Could not save theme	Could not save theme	Tema kaydedilemedi
 Chapter %d	Chapter %d	Bölüm %d
 Chapters	Chapters	Bölümler
 Could not read chapters	Could not read chapters	Bölümler okunamadı
@@ -508,6 +515,8 @@ Missing	Missing	Eksik
 Library	Library	Kitaplık
 Settings	Settings	Ayarlar
 Crossfade: %d s	Crossfade: %d s	Çapraz geçiş: %d sn
+Auto From	Auto From	Oto. başlangıç
+Auto Until	Auto Until	Oto. bitiş
 Crossfade: Off	Crossfade: Off	Çapraz geçiş: Kapalı
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Tekerlek duyarlılığı: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Şarkılara devam et: %d dk
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Uzun şarkılar
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobble'ları gönder
 Tidal Downloads	Tidal Downloads	Tidal indirmeleri
+Recently Added	Recently Added	Son eklenenler
 Configuration	Configuration	Yapılandırma
 Couldn't copy the language	Couldn't copy the language	Dil kopyalanamadı
 Could not save to this card	Could not save to this card	Bu karta kaydedilemedi
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Dönemi gizle
 Hide Ratings	Hide Ratings	Puanları gizle
 Hide Recently Added	Hide Recently Added	Son eklenenleri gizle
 Hide Recent	Hide Recent	Son çalınanları gizle
+Hide Recently Played	Hide Recently Played	Son çalınanları gizle
+Recently Added: Songs	Recently Added: Songs	Son eklenenler: Şarkılar
+Recently Added: Albums	Recently Added: Albums	Son eklenenler: Albümler
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal indirmeleri: En yeni
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal indirmeleri: Başlık
+Animate Now Playing	Animate Now Playing	Çalma ekranını canlandır
+Noise Cancellation	Noise Cancellation	Gürültü engelleme
+Transparency	Transparency	Şeffaflık
+Adaptive	Adaptive	Uyarlanabilir
+L %s  R %s  Case %s	L %s  R %s  Case %s	Sol %s  Sağ %s  Kutu %s
 Hide Most Played	Hide Most Played	En çok çalınanları gizle
 Hide Long Songs	Hide Long Songs	Uzun şarkıları gizle
 Hide Podcasts	Hide Podcasts	Podcast'leri gizle
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Aydınlık mod: Otomatik
 Accent: Card Theme	Accent: Card Theme	Vurgu: Kart teması
 Battery: Card Theme	Battery: Card Theme	Pil: Kart teması
 Light Mode: Card Theme	Light Mode: Card Theme	Aydınlık mod: Kart teması
+Accent: Theme	Accent: Theme	Vurgu: Tema
+Battery: Theme	Battery: Theme	Pil: Tema
+Light Mode: Theme	Light Mode: Theme	Aydınlık mod: Tema
 Accent: %s	Accent: %s	Vurgu: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Kısayol: Yok
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Kısayol: %s
 Rounded Corners	Rounded Corners	Yuvarlak köşeler
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Ortalanmış Şimdi çalıyor
+Now Playing: Left	Now Playing: Left	Şimdi çalıyor: Solda
+Now Playing: Centred	Now Playing: Centred	Şimdi çalıyor: Ortada
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Şimdi çalıyor: Ortada 1.x
 Click With Headphones	Click With Headphones	Kulaklıkla tık sesi
 Single Press Scrub	Single Press Scrub	Tek basışla ilerletme
 Time in Title	Time in Title	Başlıkta saat
+Only on Home	Only on Home	Ana menü
 Set by the card theme	Set by the card theme	Kart temasıyla belirlendi
+Set by theme	Set by theme	Temayla belirlendi
 Restart to apply?	Restart to apply?	Yeniden başlatılsın mı?
 Restart	Restart	Yeniden başlat
 Controls	Controls	Denetimler
 Theme	Theme	Tema
+Light Mode	Light Mode	Aydınlık mod
+Listening Mode	Listening Mode	Dinleme modu
+Run Setup Again	Run Setup Again	Kurulumu yeniden çalıştır
+Export Settings	Export Settings	Ayarları dışa aktar
+Import Settings	Import Settings	Ayarları içe aktar
+SD card unavailable	SD card unavailable	SD kart kullanılamıyor
+No valid settings backup	No valid settings backup	Geçerli ayar yedeği yok
+Import settings and restart?	Import settings and restart?	Ayarlar içe aktarılsın ve cihaz yeniden başlatılsın mı?
+Import	Import	İçe aktar
+Could not import settings	Could not import settings	Ayarlar içe aktarılamadı
+Replace the settings backup?	Replace the settings backup?	Ayar yedeği değiştirilsin mi?
+Replace	Replace	Değiştir
+Settings saved to SD card	Settings saved to SD card	Ayarlar SD karta kaydedildi
+Could not export settings	Could not export settings	Ayarlar dışa aktarılamadı
 Hide	Hide	Gizle
 Shortcut	Shortcut	Kısayol
 Startup Screen	Startup Screen	Açılış ekranı

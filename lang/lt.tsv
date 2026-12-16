@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Grojaraščiai
 local_recentadd	Recently Added	Neseniai pridėta
 local_recentplay	Recent	Neseniai grotos
+local_recentplay	Recently Played	Neseniai grotos
 local_songer	Artists	Atlikėjai
 local_upmusic	Update Library	Atnaujinti biblioteką
 login_out	Logout	Atsijungti
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Budėjimas
 powerm_sleep	Sleep Timer	Miego laikmatis
 recentadd	Recently Added	Neseniai pridėta
 recentplay	Recent	Neseniai grotos
+recentplay	Recently Played	Neseniai grotos
 rename	Rename	Pervardyti
 renamesuccess	Successfully renamed	Pervardyta
 replaygain_track	Song	Daina
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Kortelės temos failo naudoti negalima
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kortelės tema išsaugota. Paleiskite iš naujo, kad pritaikytumėte
 Could not save card theme	Could not save card theme	Nepavyko išsaugoti kortelės temos
+Theme turned off after a failed start	Theme turned off after a failed start	Tema išjungta po nesėkmingo paleidimo
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema pašalinta. Paleiskite iš naujo, kad užbaigtumėte
+Theme file can't be used	Theme file can't be used	Temos failo naudoti negalima
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema išsaugota. Paleiskite iš naujo, kad pritaikytumėte
+Could not save theme	Could not save theme	Nepavyko išsaugoti temos
 Chapter %d	Chapter %d	Skyrius %d
 Chapters	Chapters	Skyriai
 Could not read chapters	Could not read chapters	Nepavyko nuskaityti skyrių
@@ -508,6 +515,8 @@ Missing	Missing	Trūksta
 Library	Library	Biblioteka
 Settings	Settings	Nustatymai
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto nuo
+Auto Until	Auto Until	Auto iki
 Crossfade: Off	Crossfade: Off	Crossfade: išjungta
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Ratuko jautrumas: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Dainų tęsimas: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Ilgos dainos
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Išsiųsti scrobblus
 Tidal Downloads	Tidal Downloads	Tidal atsisiuntimai
+Recently Added	Recently Added	Neseniai pridėta
 Configuration	Configuration	Konfigūracija
 Couldn't copy the language	Couldn't copy the language	Nepavyko nukopijuoti kalbos
 Could not save to this card	Could not save to this card	Nepavyko įrašyti į šią kortelę
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Slėpti dešimtmečius
 Hide Ratings	Hide Ratings	Slėpti įvertinimus
 Hide Recently Added	Hide Recently Added	Slėpti neseniai pridėtas
 Hide Recent	Hide Recent	Slėpti neseniai grotas
+Hide Recently Played	Hide Recently Played	Slėpti neseniai grotas
+Recently Added: Songs	Recently Added: Songs	Neseniai pridėta: Dainos
+Recently Added: Albums	Recently Added: Albums	Neseniai pridėta: Albumai
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal atsisiuntimai: Naujausi
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal atsisiuntimai: Pavadinimas
+Animate Now Playing	Animate Now Playing	Atkūrimo animacija
+Noise Cancellation	Noise Cancellation	Triukšmo slopinimas
+Transparency	Transparency	Pralaidumas
+Adaptive	Adaptive	Adaptyvus
+L %s  R %s  Case %s	L %s  R %s  Case %s	K %s  D %s  Dėklas %s
 Hide Most Played	Hide Most Played	Slėpti dažniausiai grojamas
 Hide Long Songs	Hide Long Songs	Slėpti ilgas dainas
 Hide Podcasts	Hide Podcasts	Slėpti tinklalaides
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Šviesus režimas: auto
 Accent: Card Theme	Accent: Card Theme	Akcentas: kortelės tema
 Battery: Card Theme	Battery: Card Theme	Baterija: kortelės tema
 Light Mode: Card Theme	Light Mode: Card Theme	Šviesus režimas: kortelės tema
+Accent: Theme	Accent: Theme	Akcentas: tema
+Battery: Theme	Battery: Theme	Baterija: tema
+Light Mode: Theme	Light Mode: Theme	Šviesus režimas: tema
 Accent: %s	Accent: %s	Akcentas: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Nuoroda: nėra
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Nuoroda: %s
 Rounded Corners	Rounded Corners	Suapvalinti kampai
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	„Groja dabar“ centre
+Now Playing: Left	Now Playing: Left	Groja dabar: Kairėje
+Now Playing: Centred	Now Playing: Centred	Groja dabar: Centre
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Groja dabar: Centre 1.x
 Click With Headphones	Click With Headphones	Spragtelėjimas su ausinėmis
 Single Press Scrub	Single Press Scrub	Prasukimas vienu paspaudimu
 Time in Title	Time in Title	Laikas antraštėje
+Only on Home	Only on Home	Tik pradžioje
 Set by the card theme	Set by the card theme	Nustatyta pagal kortelės temą
+Set by theme	Set by theme	Nustatyta pagal temą
 Restart to apply?	Restart to apply?	Paleisti iš naujo ir pritaikyti?
 Restart	Restart	Paleisti iš naujo
 Controls	Controls	Valdymas
 Theme	Theme	Tema
+Light Mode	Light Mode	Šviesus režimas
+Listening Mode	Listening Mode	Klausymo režimas
+Run Setup Again	Run Setup Again	Kartoti pradinę sąranką
+Export Settings	Export Settings	Eksportuoti nustatymus
+Import Settings	Import Settings	Importuoti nustatymus
+SD card unavailable	SD card unavailable	SD kortelė nepasiekiama
+No valid settings backup	No valid settings backup	Nėra tinkamos nustatymų kopijos
+Import settings and restart?	Import settings and restart?	Importuoti nustatymus ir paleisti iš naujo?
+Import	Import	Importuoti
+Could not import settings	Could not import settings	Nepavyko importuoti nustatymų
+Replace the settings backup?	Replace the settings backup?	Pakeisti nustatymų atsarginę kopiją?
+Replace	Replace	Pakeisti
+Settings saved to SD card	Settings saved to SD card	Nustatymai įrašyti į SD kortelę
+Could not export settings	Could not export settings	Nepavyko eksportuoti nustatymų
 Hide	Hide	Slėpti
 Shortcut	Shortcut	Nuoroda
 Startup Screen	Startup Screen	Paleidimo ekranas

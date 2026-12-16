@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Llistes
 local_recentadd	Recently Added	Afegits recentment
 local_recentplay	Recent	Recents
+local_recentplay	Recently Played	Reproduïts fa poc
 local_songer	Artists	Artistes
 local_upmusic	Update Library	Actualitza la biblioteca
 login_out	Logout	Tanca la sessió
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	En espera
 powerm_sleep	Sleep Timer	Temporitzador d'apagada
 recentadd	Recently Added	Afegits recentment
 recentplay	Recent	Recents
+recentplay	Recently Played	Reproduïts fa poc
 rename	Rename	Canvia el nom
 renamesuccess	Successfully renamed	S'ha canviat el nom correctament
 replaygain_track	Song	Cançó
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	No es pot usar el fitxer del tema de la targeta
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema de la targeta desat. Reinicia per aplicar-lo
 Could not save card theme	Could not save card theme	No s'ha pogut desar el tema de la targeta
+Theme turned off after a failed start	Theme turned off after a failed start	Tema desactivat després d'un inici fallit
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema eliminat. Reinicia per acabar
+Theme file can't be used	Theme file can't be used	No es pot usar el fitxer del tema
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema desat. Reinicia per aplicar-lo
+Could not save theme	Could not save theme	No s'ha pogut desar el tema
 Chapter %d	Chapter %d	Capítol %d
 Chapters	Chapters	Capítols
 Could not read chapters	Could not read chapters	No s'han pogut llegir els capítols
@@ -508,6 +515,8 @@ Missing	Missing	Manca
 Library	Library	Biblioteca
 Settings	Settings	Ajustos
 Crossfade: %d s	Crossfade: %d s	Fosa creuada: %d s
+Auto From	Auto From	Auto des de
+Auto Until	Auto Until	Auto fins a
 Crossfade: Off	Crossfade: Off	Fosa creuada: Desactivada
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Sensibilitat de la roda: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Reprèn cançons: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Cançons llargues
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Envia els scrobbles
 Tidal Downloads	Tidal Downloads	Baixades de Tidal
+Recently Added	Recently Added	Afegits recentment
 Configuration	Configuration	Configuració
 Couldn't copy the language	Couldn't copy the language	No s'ha pogut copiar l'idioma
 Could not save to this card	Could not save to this card	No s'ha pogut desar a aquesta targeta
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Amaga Dècada
 Hide Ratings	Hide Ratings	Amaga Valoracions
 Hide Recently Added	Hide Recently Added	Amaga Afegits recentment
 Hide Recent	Hide Recent	Amaga Recents
+Hide Recently Played	Hide Recently Played	Amaga els reproduïts fa poc
+Recently Added: Songs	Recently Added: Songs	Afegits recentment: Cançons
+Recently Added: Albums	Recently Added: Albums	Afegits recentment: Àlbums
+Tidal Downloads: Newest	Tidal Downloads: Newest	Baixades de Tidal: Més recents
+Tidal Downloads: Title	Tidal Downloads: Title	Baixades de Tidal: Títol
+Animate Now Playing	Animate Now Playing	Anima la reproducció
+Noise Cancellation	Noise Cancellation	Reducció de soroll
+Transparency	Transparency	Transparència
+Adaptive	Adaptive	Adaptatiu
+L %s  R %s  Case %s	L %s  R %s  Case %s	E %s  D %s  Estoig %s
 Hide Most Played	Hide Most Played	Amaga Més reproduïdes
 Hide Long Songs	Hide Long Songs	Amaga Cançons llargues
 Hide Podcasts	Hide Podcasts	Amaga Podcasts
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Mode clar: Auto
 Accent: Card Theme	Accent: Card Theme	Accent: Tema de la targeta
 Battery: Card Theme	Battery: Card Theme	Bateria: Tema de la targeta
 Light Mode: Card Theme	Light Mode: Card Theme	Mode clar: Tema de la targeta
+Accent: Theme	Accent: Theme	Accent: Tema
+Battery: Theme	Battery: Theme	Bateria: Tema
+Light Mode: Theme	Light Mode: Theme	Mode clar: Tema
 Accent: %s	Accent: %s	Accent: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Drecera: Cap
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Drecera: %s
 Rounded Corners	Rounded Corners	Cantonades arrodonides
 Smart Awake	Smart Awake	Pantalla intel·ligent
 Centred Now Playing	Centred Now Playing	Ara sona centrat
+Now Playing: Left	Now Playing: Left	Ara sona: Esquerra
+Now Playing: Centred	Now Playing: Centred	Ara sona: Centrat
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Ara sona: Centrat 1.x
 Click With Headphones	Click With Headphones	Clic amb auriculars connectats
 Single Press Scrub	Single Press Scrub	Desplaça amb una pulsació
 Time in Title	Time in Title	Hora al títol
+Only on Home	Only on Home	Només a l'inici
 Set by the card theme	Set by the card theme	Definit pel tema de la targeta
+Set by theme	Set by theme	Definit pel tema
 Restart to apply?	Restart to apply?	Vols reiniciar per aplicar-ho?
 Restart	Restart	Reinicia
 Controls	Controls	Controls
 Theme	Theme	Tema
+Light Mode	Light Mode	Mode clar
+Listening Mode	Listening Mode	Mode d'escolta
+Run Setup Again	Run Setup Again	Repeteix la configuració
+Export Settings	Export Settings	Exporta els ajustos
+Import Settings	Import Settings	Importa els ajustos
+SD card unavailable	SD card unavailable	Targeta SD no disponible
+No valid settings backup	No valid settings backup	Cap còpia vàlida dels ajustos
+Import settings and restart?	Import settings and restart?	Vols importar els ajustos i reiniciar?
+Import	Import	Importa
+Could not import settings	Could not import settings	No s'han pogut importar els ajustos
+Replace the settings backup?	Replace the settings backup?	Vols substituir la còpia dels ajustos?
+Replace	Replace	Substitueix
+Settings saved to SD card	Settings saved to SD card	Ajustos desats a la targeta SD
+Could not export settings	Could not export settings	No s'han pogut exportar els ajustos
 Hide	Hide	Amaga
 Shortcut	Shortcut	Drecera
 Startup Screen	Startup Screen	Pantalla d'arrencada

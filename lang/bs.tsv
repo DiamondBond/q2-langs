@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Plejliste
 local_recentadd	Recently Added	Nedavno dodano
 local_recentplay	Recent	Nedavno
+local_recentplay	Recently Played	Nedavno slušano
 local_songer	Artists	Izvođači
 local_upmusic	Update Library	Ažuriraj biblioteku
 login_out	Logout	Odjava
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Pripravnost
 powerm_sleep	Sleep Timer	Tajmer za spavanje
 recentadd	Recently Added	Nedavno dodano
 recentplay	Recent	Nedavno
+recentplay	Recently Played	Nedavno slušano
 rename	Rename	Preimenuj
 renamesuccess	Successfully renamed	Preimenovano
 replaygain_track	Song	Pjesma
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	Datoteka teme s kartice se ne može koristiti
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema s kartice spremljena. Ponovo pokrenite da se primijeni
 Could not save card theme	Could not save card theme	Spremanje teme s kartice nije uspjelo
+Theme turned off after a failed start	Theme turned off after a failed start	Tema isključena nakon neuspjelog pokretanja
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema uklonjena. Ponovo pokrenite da završite
+Theme file can't be used	Theme file can't be used	Datoteka teme se ne može koristiti
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema spremljena. Ponovo pokrenite da se primijeni
+Could not save theme	Could not save theme	Spremanje teme nije uspjelo
 Chapter %d	Chapter %d	Poglavlje %d
 Chapters	Chapters	Poglavlja
 Could not read chapters	Could not read chapters	Poglavlja se nisu mogla pročitati
@@ -508,6 +515,8 @@ Missing	Missing	Nedostaje
 Library	Library	Biblioteka
 Settings	Settings	Postavke
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto od
+Auto Until	Auto Until	Auto do
 Crossfade: Off	Crossfade: Off	Crossfade: Isklj.
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Osjetljivost točkića: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Nastavak pjesama: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Duge pjesme
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Pošalji scrobbleove
 Tidal Downloads	Tidal Downloads	Tidal preuzimanja
+Recently Added	Recently Added	Nedavno dodano
 Configuration	Configuration	Konfiguracija
 Couldn't copy the language	Couldn't copy the language	Jezik se nije mogao kopirati
 Could not save to this card	Could not save to this card	Nije moguće spremiti na ovu karticu
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Sakrij Decenije
 Hide Ratings	Hide Ratings	Sakrij Ocjene
 Hide Recently Added	Hide Recently Added	Sakrij Nedavno dodano
 Hide Recent	Hide Recent	Sakrij Nedavno
+Hide Recently Played	Hide Recently Played	Sakrij nedavno slušano
+Recently Added: Songs	Recently Added: Songs	Nedavno dodano: Pjesme
+Recently Added: Albums	Recently Added: Albums	Nedavno dodano: Albumi
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal preuzimanja: Najnovije
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal preuzimanja: Naslov
+Animate Now Playing	Animate Now Playing	Animacija reprodukcije
+Noise Cancellation	Noise Cancellation	Poništavanje buke
+Transparency	Transparency	Propusnost
+Adaptive	Adaptive	Prilagodljivi
+L %s  R %s  Case %s	L %s  R %s  Case %s	L %s  D %s  Kutija %s
 Hide Most Played	Hide Most Played	Sakrij Najviše slušano
 Hide Long Songs	Hide Long Songs	Sakrij Duge pjesme
 Hide Podcasts	Hide Podcasts	Sakrij Podcaste
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Svijetli način: Auto
 Accent: Card Theme	Accent: Card Theme	Akcent: Tema s kartice
 Battery: Card Theme	Battery: Card Theme	Baterija: Tema s kartice
 Light Mode: Card Theme	Light Mode: Card Theme	Svijetli način: Tema s kartice
+Accent: Theme	Accent: Theme	Akcent: Tema
+Battery: Theme	Battery: Theme	Baterija: Tema
+Light Mode: Theme	Light Mode: Theme	Svijetli način: Tema
 Accent: %s	Accent: %s	Akcent: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Prečica: Nijedna
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Prečica: %s
 Rounded Corners	Rounded Corners	Zaobljeni uglovi
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Centriran ekran Trenutno svira
+Now Playing: Left	Now Playing: Left	Trenutno svira: Lijevo
+Now Playing: Centred	Now Playing: Centred	Trenutno svira: U sredini
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Trenutno svira: U sredini 1.x
 Click With Headphones	Click With Headphones	Klik sa slušalicama
 Single Press Scrub	Single Press Scrub	Premotavanje jednim pritiskom
 Time in Title	Time in Title	Vrijeme u naslovu
+Only on Home	Only on Home	Početna
 Set by the card theme	Set by the card theme	Određeno temom s kartice
+Set by theme	Set by theme	Određeno temom
 Restart to apply?	Restart to apply?	Ponovo pokrenuti da se primijeni?
 Restart	Restart	Ponovo pokreni
 Controls	Controls	Kontrole
 Theme	Theme	Tema
+Light Mode	Light Mode	Svijetli način
+Listening Mode	Listening Mode	Način slušanja
+Run Setup Again	Run Setup Again	Ponovi podešavanje
+Export Settings	Export Settings	Izvezi postavke
+Import Settings	Import Settings	Uvezi postavke
+SD card unavailable	SD card unavailable	SD kartica nije dostupna
+No valid settings backup	No valid settings backup	Nema ispravne kopije postavki
+Import settings and restart?	Import settings and restart?	Uvesti postavke i ponovo pokrenuti?
+Import	Import	Uvezi
+Could not import settings	Could not import settings	Uvoz postavki nije uspio
+Replace the settings backup?	Replace the settings backup?	Zamijeniti kopiju postavki?
+Replace	Replace	Zamijeni
+Settings saved to SD card	Settings saved to SD card	Postavke spremljene na SD karticu
+Could not export settings	Could not export settings	Izvoz postavki nije uspio
 Hide	Hide	Sakrij
 Shortcut	Shortcut	Prečica
 Startup Screen	Startup Screen	Ekran pokretanja

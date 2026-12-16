@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Afspeellijsten
 local_recentadd	Recently Added	Onlangs toegevoegd
 local_recentplay	Recent	Recent
+local_recentplay	Recently Played	Onlangs afgespeeld
 local_songer	Artists	Artiesten
 local_upmusic	Update Library	Bibliotheek bijwerken
 login_out	Logout	Uitloggen
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Stand-by
 powerm_sleep	Sleep Timer	Slaaptimer
 recentadd	Recently Added	Onlangs toegevoegd
 recentplay	Recent	Recent
+recentplay	Recently Played	Onlangs afgespeeld
 rename	Rename	Hernoemen
 renamesuccess	Successfully renamed	Hernoemen gelukt
 replaygain_track	Song	Nummer
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kaar
 Card theme file can't be used	Card theme file can't be used	Kaartthemabestand is onbruikbaar
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kaartthema opgeslagen. Start opnieuw op om toe te passen
 Could not save card theme	Could not save card theme	Kaartthema kon niet worden opgeslagen
+Theme turned off after a failed start	Theme turned off after a failed start	Thema uitgeschakeld na een mislukte start
+Theme removed. Restart to finish	Theme removed. Restart to finish	Thema verwijderd. Start opnieuw op om af te ronden
+Theme file can't be used	Theme file can't be used	Themabestand is onbruikbaar
+Theme saved. Restart to apply	Theme saved. Restart to apply	Thema opgeslagen. Start opnieuw op om toe te passen
+Could not save theme	Could not save theme	Thema kon niet worden opgeslagen
 Chapter %d	Chapter %d	Hoofdstuk %d
 Chapters	Chapters	Hoofdstukken
 Could not read chapters	Could not read chapters	Hoofdstukken konden niet worden gelezen
@@ -508,6 +515,8 @@ Missing	Missing	Ontbreekt
 Library	Library	Bibliotheek
 Settings	Settings	Instellingen
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto vanaf
+Auto Until	Auto Until	Auto tot
 Crossfade: Off	Crossfade: Off	Crossfade: Uit
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Wielgevoeligheid: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Nummers hervatten: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Lange nummers
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobbles uploaden
 Tidal Downloads	Tidal Downloads	Tidal-downloads
+Recently Added	Recently Added	Onlangs toegevoegd
 Configuration	Configuration	Configuratie
 Couldn't copy the language	Couldn't copy the language	Taal kopiëren mislukt
 Could not save to this card	Could not save to this card	Opslaan op deze kaart mislukt
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Decennium verbergen
 Hide Ratings	Hide Ratings	Beoordelingen verbergen
 Hide Recently Added	Hide Recently Added	Onlangs toegevoegd verbergen
 Hide Recent	Hide Recent	Recent verbergen
+Hide Recently Played	Hide Recently Played	Verberg onlangs afgespeeld
+Recently Added: Songs	Recently Added: Songs	Onlangs toegevoegd: Nummers
+Recently Added: Albums	Recently Added: Albums	Onlangs toegevoegd: Albums
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal-downloads: Nieuwste
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal-downloads: Titel
+Animate Now Playing	Animate Now Playing	Afspelen animeren
+Noise Cancellation	Noise Cancellation	Ruisonderdrukking
+Transparency	Transparency	Transparantie
+Adaptive	Adaptive	Adaptief
+L %s  R %s  Case %s	L %s  R %s  Case %s	L %s  R %s  Doosje %s
 Hide Most Played	Hide Most Played	Meest afgespeeld verbergen
 Hide Long Songs	Hide Long Songs	Lange nummers verbergen
 Hide Podcasts	Hide Podcasts	Podcasts verbergen
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Lichte modus: Auto
 Accent: Card Theme	Accent: Card Theme	Accent: Kaartthema
 Battery: Card Theme	Battery: Card Theme	Batterij: Kaartthema
 Light Mode: Card Theme	Light Mode: Card Theme	Lichte modus: Kaartthema
+Accent: Theme	Accent: Theme	Accent: Thema
+Battery: Theme	Battery: Theme	Batterij: Thema
+Light Mode: Theme	Light Mode: Theme	Lichte modus: Thema
 Accent: %s	Accent: %s	Accent: %s
 Theme: %s	Theme: %s	Thema: %s
 Shortcut: None	Shortcut: None	Snelkoppeling: Geen
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Snelkoppeling: %s
 Rounded Corners	Rounded Corners	Afgeronde hoeken
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Huidig nummer gecentreerd
+Now Playing: Left	Now Playing: Left	Huidig nummer: Links
+Now Playing: Centred	Now Playing: Centred	Huidig nummer: Midden
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Huidig nummer: Midden 1.x
 Click With Headphones	Click With Headphones	Klik met koptelefoon
 Single Press Scrub	Single Press Scrub	Spoelen met één druk
 Time in Title	Time in Title	Tijd in titelbalk
+Only on Home	Only on Home	Alleen op Home
 Set by the card theme	Set by the card theme	Ingesteld door het kaartthema
+Set by theme	Set by theme	Ingesteld door het thema
 Restart to apply?	Restart to apply?	Herstarten om toe te passen?
 Restart	Restart	Herstarten
 Controls	Controls	Bediening
 Theme	Theme	Thema
+Light Mode	Light Mode	Lichte modus
+Listening Mode	Listening Mode	Luistermodus
+Run Setup Again	Run Setup Again	Opnieuw instellen
+Export Settings	Export Settings	Instellingen exporteren
+Import Settings	Import Settings	Instellingen importeren
+SD card unavailable	SD card unavailable	SD-kaart niet beschikbaar
+No valid settings backup	No valid settings backup	Geen geldige back-up van instellingen
+Import settings and restart?	Import settings and restart?	Instellingen importeren en herstarten?
+Import	Import	Importeren
+Could not import settings	Could not import settings	Importeren van instellingen mislukt
+Replace the settings backup?	Replace the settings backup?	Back-up van instellingen vervangen?
+Replace	Replace	Vervangen
+Settings saved to SD card	Settings saved to SD card	Instellingen op SD-kaart opgeslagen
+Could not export settings	Could not export settings	Exporteren van instellingen mislukt
 Hide	Hide	Verbergen
 Shortcut	Shortcut	Snelkoppeling
 Startup Screen	Startup Screen	Opstartscherm

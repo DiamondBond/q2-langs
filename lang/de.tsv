@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Playlists
 local_recentadd	Recently Added	Zuletzt hinzugefügt
 local_recentplay	Recent	Zuletzt gespielt
+local_recentplay	Recently Played	Zuletzt gespielt
 local_songer	Artists	Interpreten
 local_upmusic	Update Library	Bibliothek aktualisieren
 login_out	Logout	Abmelden
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Standby
 powerm_sleep	Sleep Timer	Einschlaf-Timer
 recentadd	Recently Added	Zuletzt hinzugefügt
 recentplay	Recent	Zuletzt gespielt
+recentplay	Recently Played	Zuletzt gespielt
 rename	Rename	Umbenennen
 renamesuccess	Successfully renamed	Erfolgreich umbenannt
 replaygain_track	Song	Titel
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kart
 Card theme file can't be used	Card theme file can't be used	Kartendesign-Datei nicht verwendbar
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kartendesign gespeichert. Zum Anwenden neu starten
 Could not save card theme	Could not save card theme	Kartendesign konnte nicht gespeichert werden
+Theme turned off after a failed start	Theme turned off after a failed start	Design nach fehlgeschlagenem Start ausgeschaltet
+Theme removed. Restart to finish	Theme removed. Restart to finish	Design entfernt. Zum Abschließen neu starten
+Theme file can't be used	Theme file can't be used	Designdatei nicht verwendbar
+Theme saved. Restart to apply	Theme saved. Restart to apply	Design gespeichert. Zum Anwenden neu starten
+Could not save theme	Could not save theme	Design konnte nicht gespeichert werden
 Chapter %d	Chapter %d	Kapitel %d
 Chapters	Chapters	Kapitel
 Could not read chapters	Could not read chapters	Kapitel konnten nicht gelesen werden
@@ -508,6 +515,8 @@ Missing	Missing	Fehlt
 Library	Library	Bibliothek
 Settings	Settings	Einstellungen
 Crossfade: %d s	Crossfade: %d s	Überblenden: %d s
+Auto From	Auto From	Auto ab
+Auto Until	Auto Until	Auto bis
 Crossfade: Off	Crossfade: Off	Überblenden: Aus
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Radempfindlichkeit: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Titel fortsetzen: %d Min.
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Lange Titel
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobbles hochladen
 Tidal Downloads	Tidal Downloads	Tidal-Downloads
+Recently Added	Recently Added	Zuletzt hinzugefügt
 Configuration	Configuration	Konfiguration
 Couldn't copy the language	Couldn't copy the language	Sprache konnte nicht kopiert werden
 Could not save to this card	Could not save to this card	Speichern auf der Karte nicht möglich
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Jahrzehnt ausblenden
 Hide Ratings	Hide Ratings	Bewertungen ausblenden
 Hide Recently Added	Hide Recently Added	Zuletzt hinzugefügt ausblenden
 Hide Recent	Hide Recent	Zuletzt gespielt ausblenden
+Hide Recently Played	Hide Recently Played	Zuletzt gespielt ausblenden
+Recently Added: Songs	Recently Added: Songs	Zuletzt hinzugefügt: Titel
+Recently Added: Albums	Recently Added: Albums	Zuletzt hinzugefügt: Alben
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal-Downloads: Neueste
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal-Downloads: Titel
+Animate Now Playing	Animate Now Playing	Wiedergabe animieren
+Noise Cancellation	Noise Cancellation	Lärmminderung
+Transparency	Transparency	Transparenz
+Adaptive	Adaptive	Adaptiv
+L %s  R %s  Case %s	L %s  R %s  Case %s	L %s  R %s  Ladecase %s
 Hide Most Played	Hide Most Played	Meistgespielt ausblenden
 Hide Long Songs	Hide Long Songs	Lange Titel ausblenden
 Hide Podcasts	Hide Podcasts	Podcasts ausblenden
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Hellmodus: Auto
 Accent: Card Theme	Accent: Card Theme	Akzent: Kartendesign
 Battery: Card Theme	Battery: Card Theme	Akku: Kartendesign
 Light Mode: Card Theme	Light Mode: Card Theme	Hellmodus: Kartendesign
+Accent: Theme	Accent: Theme	Akzent: Design
+Battery: Theme	Battery: Theme	Akku: Design
+Light Mode: Theme	Light Mode: Theme	Hellmodus: Design
 Accent: %s	Accent: %s	Akzent: %s
 Theme: %s	Theme: %s	Design: %s
 Shortcut: None	Shortcut: None	Kurzbefehl: Keiner
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Kurzbefehl: %s
 Rounded Corners	Rounded Corners	Runde Ecken
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Wiedergabe zentriert
+Now Playing: Left	Now Playing: Left	Wiedergabe: Links
+Now Playing: Centred	Now Playing: Centred	Wiedergabe: Zentriert
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Wiedergabe: Zentriert 1.x
 Click With Headphones	Click With Headphones	Klicken mit Kopfhörern
 Single Press Scrub	Single Press Scrub	Spulen per Einmaldruck
 Time in Title	Time in Title	Uhrzeit in Titelleiste
+Only on Home	Only on Home	Nur Home
 Set by the card theme	Set by the card theme	Vom Kartendesign festgelegt
+Set by theme	Set by theme	Vom Design festgelegt
 Restart to apply?	Restart to apply?	Zum Anwenden neu starten?
 Restart	Restart	Neu starten
 Controls	Controls	Bedienung
 Theme	Theme	Design
+Light Mode	Light Mode	Hellmodus
+Listening Mode	Listening Mode	Hörmodus
+Run Setup Again	Run Setup Again	Einrichtung wiederholen
+Export Settings	Export Settings	Einstellungen exportieren
+Import Settings	Import Settings	Einstellungen importieren
+SD card unavailable	SD card unavailable	SD-Karte nicht verfügbar
+No valid settings backup	No valid settings backup	Keine gültige Einstellungssicherung
+Import settings and restart?	Import settings and restart?	Einstellungen importieren und neu starten?
+Import	Import	Importieren
+Could not import settings	Could not import settings	Einstellungen konnten nicht importiert werden
+Replace the settings backup?	Replace the settings backup?	Sicherung der Einstellungen ersetzen?
+Replace	Replace	Ersetzen
+Settings saved to SD card	Settings saved to SD card	Einstellungen auf SD-Karte gespeichert
+Could not export settings	Could not export settings	Einstellungen konnten nicht exportiert werden
 Hide	Hide	Ausblenden
 Shortcut	Shortcut	Kurzbefehl
 Startup Screen	Startup Screen	Startbildschirm

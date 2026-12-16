@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	เพลย์ลิสต์
 local_recentadd	Recently Added	เพิ่มล่าสุด
 local_recentplay	Recent	เล่นล่าสุด
+local_recentplay	Recently Played	เล่นล่าสุด
 local_songer	Artists	ศิลปิน
 local_upmusic	Update Library	อัปเดตคลังเพลง
 login_out	Logout	ออกจากระบบ
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	สแตนด์บาย
 powerm_sleep	Sleep Timer	ตั้งเวลาปิด
 recentadd	Recently Added	เพิ่มล่าสุด
 recentplay	Recent	เล่นล่าสุด
+recentplay	Recently Played	เล่นล่าสุด
 rename	Rename	เปลี่ยนชื่อ
 renamesuccess	Successfully renamed	เปลี่ยนชื่อสำเร็จ
 replaygain_track	Song	เพลง
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	ล�
 Card theme file can't be used	Card theme file can't be used	ใช้ไฟล์ธีมจากการ์ดไม่ได้
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	บันทึกธีมจากการ์ดแล้ว รีสตาร์ตเพื่อใช้งาน
 Could not save card theme	Could not save card theme	บันทึกธีมจากการ์ดไม่ได้
+Theme turned off after a failed start	Theme turned off after a failed start	ปิดธีมแล้ว เพราะเริ่มระบบไม่สำเร็จ
+Theme removed. Restart to finish	Theme removed. Restart to finish	ลบธีมแล้ว รีสตาร์ตเพื่อให้เสร็จสิ้น
+Theme file can't be used	Theme file can't be used	ใช้ไฟล์ธีมไม่ได้
+Theme saved. Restart to apply	Theme saved. Restart to apply	บันทึกธีมแล้ว รีสตาร์ตเพื่อใช้งาน
+Could not save theme	Could not save theme	บันทึกธีมไม่ได้
 Chapter %d	Chapter %d	บทที่ %d
 Chapters	Chapters	บท
 Could not read chapters	Could not read chapters	อ่านบทไม่ได้
@@ -508,6 +515,8 @@ Missing	Missing	ไม่พบ
 Library	Library	คลังเพลง
 Settings	Settings	ตั้งค่า
 Crossfade: %d s	Crossfade: %d s	ครอสเฟด: %d วิ
+Auto From	Auto From	อัตโนมัติตั้งแต่
+Auto Until	Auto Until	อัตโนมัติถึง
 Crossfade: Off	Crossfade: Off	ครอสเฟด: ปิด
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	ความไววงล้อ: %d%%
 Resume Songs: %d min	Resume Songs: %d min	เล่นเพลงต่อ: %d นาที
@@ -535,6 +544,7 @@ Long Songs	Long Songs	เพลงยาว
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	อัปโหลด Scrobble
 Tidal Downloads	Tidal Downloads	ดาวน์โหลด Tidal
+Recently Added	Recently Added	เพิ่มล่าสุด
 Configuration	Configuration	การกำหนดค่า
 Couldn't copy the language	Couldn't copy the language	คัดลอกภาษาไม่ได้
 Could not save to this card	Could not save to this card	บันทึกลงการ์ดนี้ไม่ได้
@@ -976,6 +986,16 @@ Hide Era	Hide Era	ซ่อนยุค
 Hide Ratings	Hide Ratings	ซ่อนการให้คะแนน
 Hide Recently Added	Hide Recently Added	ซ่อนที่เพิ่มล่าสุด
 Hide Recent	Hide Recent	ซ่อนที่เล่นล่าสุด
+Hide Recently Played	Hide Recently Played	ซ่อนที่เล่นล่าสุด
+Recently Added: Songs	Recently Added: Songs	เพิ่มล่าสุด: เพลง
+Recently Added: Albums	Recently Added: Albums	เพิ่มล่าสุด: อัลบั้ม
+Tidal Downloads: Newest	Tidal Downloads: Newest	ดาวน์โหลด Tidal: ใหม่สุด
+Tidal Downloads: Title	Tidal Downloads: Title	ดาวน์โหลด Tidal: ชื่อเพลง
+Animate Now Playing	Animate Now Playing	ภาพเคลื่อนไหวขณะเล่น
+Noise Cancellation	Noise Cancellation	ตัดเสียงรบกวน
+Transparency	Transparency	ฟังเสียงภายนอก
+Adaptive	Adaptive	ปรับตามสภาพแวดล้อม
+L %s  R %s  Case %s	L %s  R %s  Case %s	ซ %s  ข %s  เคส %s
 Hide Most Played	Hide Most Played	ซ่อนที่เล่นบ่อยสุด
 Hide Long Songs	Hide Long Songs	ซ่อนเพลงยาว
 Hide Podcasts	Hide Podcasts	ซ่อนพอดแคสต์
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	โหมดสว่าง: อัตโน�
 Accent: Card Theme	Accent: Card Theme	สีเน้น: ธีมจากการ์ด
 Battery: Card Theme	Battery: Card Theme	แบตเตอรี่: ธีมจากการ์ด
 Light Mode: Card Theme	Light Mode: Card Theme	โหมดสว่าง: ธีมจากการ์ด
+Accent: Theme	Accent: Theme	สีเน้น: ธีม
+Battery: Theme	Battery: Theme	แบตเตอรี่: ธีม
+Light Mode: Theme	Light Mode: Theme	โหมดสว่าง: ธีม
 Accent: %s	Accent: %s	สีเน้น: %s
 Theme: %s	Theme: %s	ธีม: %s
 Shortcut: None	Shortcut: None	ทางลัด: ไม่มี
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	ทางลัด: %s
 Rounded Corners	Rounded Corners	มุมโค้งมน
 Smart Awake	Smart Awake	ตื่นอัจฉริยะ
 Centred Now Playing	Centred Now Playing	กำลังเล่นแบบกึ่งกลาง
+Now Playing: Left	Now Playing: Left	กำลังเล่น: ซ้าย
+Now Playing: Centred	Now Playing: Centred	กำลังเล่น: กึ่งกลาง
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	กำลังเล่น: กึ่งกลาง 1.x
 Click With Headphones	Click With Headphones	เสียงปุ่มแม้ใช้หูฟัง
 Single Press Scrub	Single Press Scrub	กรอด้วยการกดครั้งเดียว
 Time in Title	Time in Title	เวลาในชื่อเรื่อง
+Only on Home	Only on Home	เฉพาะหน้าแรก
 Set by the card theme	Set by the card theme	ตั้งค่าโดยธีมจากการ์ด
+Set by theme	Set by theme	ตั้งค่าโดยธีม
 Restart to apply?	Restart to apply?	รีสตาร์ตเพื่อใช้งานหรือไม่
 Restart	Restart	รีสตาร์ต
 Controls	Controls	การควบคุม
 Theme	Theme	ธีม
+Light Mode	Light Mode	โหมดสว่าง
+Listening Mode	Listening Mode	โหมดการฟัง
+Run Setup Again	Run Setup Again	ตั้งค่าเริ่มต้นอีกครั้ง
+Export Settings	Export Settings	ส่งออกการตั้งค่า
+Import Settings	Import Settings	นำเข้าการตั้งค่า
+SD card unavailable	SD card unavailable	ไม่สามารถใช้การ์ด SD ได้
+No valid settings backup	No valid settings backup	ไม่พบข้อมูลสำรองการตั้งค่าที่ใช้ได้
+Import settings and restart?	Import settings and restart?	นำเข้าการตั้งค่าแล้วรีสตาร์ตไหม
+Import	Import	นำเข้า
+Could not import settings	Could not import settings	นำเข้าการตั้งค่าไม่ได้
+Replace the settings backup?	Replace the settings backup?	แทนที่ข้อมูลสำรองการตั้งค่าไหม
+Replace	Replace	แทนที่
+Settings saved to SD card	Settings saved to SD card	บันทึกการตั้งค่าลงการ์ด SD แล้ว
+Could not export settings	Could not export settings	ส่งออกการตั้งค่าไม่ได้
 Hide	Hide	ซ่อน
 Shortcut	Shortcut	ทางลัด
 Startup Screen	Startup Screen	หน้าจอตอนเปิดเครื่อง

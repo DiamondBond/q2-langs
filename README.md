@@ -12,6 +12,12 @@ With Q2 Pod 1.9.7 or later, the font also shows Tamil and Hindi lyrics on Now Pl
 
 With Q2 Pod 2.0.0 or later, it also carries every Chinese, Japanese and Korean character (`lang/cjk.ttf`, 8.9 MB, copied to the Q2 too). Q2 Pod's own font keeps the common ones; the pack's shows the rarer ones in titles, artists, albums, lyrics and the pinyin keyboard, in any language. Without it they are blank.
 
+### Using a custom CJK font
+
+On Q2 Pod firmware that lists `cjkcustom` in `/tmp/q2-addon.caps`, font tools can use `/mnt/data/q2-cjk-custom.ttf`. The player tries that font first. Updates to Languages and removal of the app leave it in place. Remove the custom font and restart to use the pack’s font again.
+
+If your tool still writes `/mnt/data/q2-cjk.ttf`, move `.langs/lang/cjk.ttf` off the card, then apply your custom font again and restart. Keep the rest of `.langs` for translations and the other scripts. Repeat after a Languages update, which puts `cjk.ttf` back on the card.
+
 ## Languages
 
 | Language | Table |

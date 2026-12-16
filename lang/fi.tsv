@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Soittolistat
 local_recentadd	Recently Added	Äskettäin lisätyt
 local_recentplay	Recent	Äskettäin soitetut
+local_recentplay	Recently Played	Äskettäin soitetut
 local_songer	Artists	Esittäjät
 local_upmusic	Update Library	Päivitä kirjasto
 login_out	Logout	Kirjaudu ulos
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Valmiustila
 powerm_sleep	Sleep Timer	Uniajastin
 recentadd	Recently Added	Äskettäin lisätyt
 recentplay	Recent	Äskettäin soitetut
+recentplay	Recently Played	Äskettäin soitetut
 rename	Rename	Nimeä uudelleen
 renamesuccess	Successfully renamed	Nimetty uudelleen
 replaygain_track	Song	Kappale
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Kortin teematiedostoa ei voi käyttää
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kortin teema tallennettu. Ota käyttöön käynnistämällä uudelleen
 Could not save card theme	Could not save card theme	Kortin teeman tallennus epäonnistui
+Theme turned off after a failed start	Theme turned off after a failed start	Teema poistettu käytöstä epäonnistuneen käynnistyksen jälkeen
+Theme removed. Restart to finish	Theme removed. Restart to finish	Teema poistettu. Viimeistele käynnistämällä uudelleen
+Theme file can't be used	Theme file can't be used	Teematiedostoa ei voi käyttää
+Theme saved. Restart to apply	Theme saved. Restart to apply	Teema tallennettu. Ota käyttöön käynnistämällä uudelleen
+Could not save theme	Could not save theme	Teeman tallennus epäonnistui
 Chapter %d	Chapter %d	Luku %d
 Chapters	Chapters	Luvut
 Could not read chapters	Could not read chapters	Lukujen lukeminen epäonnistui
@@ -508,6 +515,8 @@ Missing	Missing	Puuttuu
 Library	Library	Kirjasto
 Settings	Settings	Asetukset
 Crossfade: %d s	Crossfade: %d s	Ristiinhäivytys: %d s
+Auto From	Auto From	Auto alkaa
+Auto Until	Auto Until	Auto päättyy
 Crossfade: Off	Crossfade: Off	Ristiinhäivytys: Pois
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Kiekon herkkyys: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Kappaleiden jatko: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Pitkät kappaleet
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Lähetä scrobblet
 Tidal Downloads	Tidal Downloads	Tidal-lataukset
+Recently Added	Recently Added	Äskettäin lisätyt
 Configuration	Configuration	Määritykset
 Couldn't copy the language	Couldn't copy the language	Kielen kopiointi epäonnistui
 Could not save to this card	Could not save to this card	Tälle kortille ei voitu tallentaa
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Piilota vuosikymmen
 Hide Ratings	Hide Ratings	Piilota arvosanat
 Hide Recently Added	Hide Recently Added	Piilota äskettäin lisätyt
 Hide Recent	Hide Recent	Piilota äskettäin soitetut
+Hide Recently Played	Hide Recently Played	Piilota äskettäin soitetut
+Recently Added: Songs	Recently Added: Songs	Äskettäin lisätyt: Kappaleet
+Recently Added: Albums	Recently Added: Albums	Äskettäin lisätyt: Albumit
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal-lataukset: Uusimmat
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal-lataukset: Nimi
+Animate Now Playing	Animate Now Playing	Animoi Nyt soi
+Noise Cancellation	Noise Cancellation	Melunvaimennus
+Transparency	Transparency	Läpikuuluvuus
+Adaptive	Adaptive	Mukautuva
+L %s  R %s  Case %s	L %s  R %s  Case %s	V %s  O %s  Kotelo %s
 Hide Most Played	Hide Most Played	Piilota soitetuimmat
 Hide Long Songs	Hide Long Songs	Piilota pitkät kappaleet
 Hide Podcasts	Hide Podcasts	Piilota podcastit
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Vaalea tila: Auto
 Accent: Card Theme	Accent: Card Theme	Korostusväri: Kortin teema
 Battery: Card Theme	Battery: Card Theme	Akku: Kortin teema
 Light Mode: Card Theme	Light Mode: Card Theme	Vaalea tila: Kortin teema
+Accent: Theme	Accent: Theme	Korostusväri: Teema
+Battery: Theme	Battery: Theme	Akku: Teema
+Light Mode: Theme	Light Mode: Theme	Vaalea tila: Teema
 Accent: %s	Accent: %s	Korostusväri: %s
 Theme: %s	Theme: %s	Teema: %s
 Shortcut: None	Shortcut: None	Pikavalinta: Ei mitään
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Pikavalinta: %s
 Rounded Corners	Rounded Corners	Pyöristetyt kulmat
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Keskitetty Nyt soi
+Now Playing: Left	Now Playing: Left	Nyt soi: Vasen
+Now Playing: Centred	Now Playing: Centred	Nyt soi: Keskellä
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Nyt soi: Keskellä 1.x
 Click With Headphones	Click With Headphones	Napsahdus kuulokkeilla
 Single Press Scrub	Single Press Scrub	Kelaus yhdellä painalluksella
 Time in Title	Time in Title	Kellonaika otsikossa
+Only on Home	Only on Home	Aloitus
 Set by the card theme	Set by the card theme	Kortin teeman asettama
+Set by theme	Set by theme	Teeman asettama
 Restart to apply?	Restart to apply?	Käynnistetäänkö uudelleen?
 Restart	Restart	Käynnistä uudelleen
 Controls	Controls	Ohjaus
 Theme	Theme	Teema
+Light Mode	Light Mode	Vaalea tila
+Listening Mode	Listening Mode	Kuuntelutila
+Run Setup Again	Run Setup Again	Tee alkuasetukset uudelleen
+Export Settings	Export Settings	Vie asetukset
+Import Settings	Import Settings	Tuo asetukset
+SD card unavailable	SD card unavailable	SD-kortti ei ole käytettävissä
+No valid settings backup	No valid settings backup	Asetuksista ei ole kelvollista kopiota
+Import settings and restart?	Import settings and restart?	Tuodaanko asetukset ja käynnistetäänkö uudelleen?
+Import	Import	Tuo
+Could not import settings	Could not import settings	Asetusten tuonti epäonnistui
+Replace the settings backup?	Replace the settings backup?	Korvataanko asetusten varmuuskopio?
+Replace	Replace	Korvaa
+Settings saved to SD card	Settings saved to SD card	Asetukset tallennettu SD-kortille
+Could not export settings	Could not export settings	Asetusten vienti epäonnistui
 Hide	Hide	Piilota
 Shortcut	Shortcut	Pikavalinta
 Startup Screen	Startup Screen	Käynnistysnäyttö

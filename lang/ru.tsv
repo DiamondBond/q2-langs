@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Плейлисты
 local_recentadd	Recently Added	Недавно добавленные
 local_recentplay	Recent	Недавние
+local_recentplay	Recently Played	Недавно прослушанные
 local_songer	Artists	Исполнители
 local_upmusic	Update Library	Обновить библиотеку
 login_out	Logout	Выйти
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Ожидание
 powerm_sleep	Sleep Timer	Таймер сна
 recentadd	Recently Added	Недавно добавленные
 recentplay	Recent	Недавние
+recentplay	Recently Played	Недавно прослушанные
 rename	Rename	Переименовать
 renamesuccess	Successfully renamed	Переименовано
 replaygain_track	Song	Песня
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Те
 Card theme file can't be used	Card theme file can't be used	Не удаётся использовать файл темы с карты
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Тема с карты сохранена. Перезапустите, чтобы применить
 Could not save card theme	Could not save card theme	Не удалось сохранить тему с карты
+Theme turned off after a failed start	Theme turned off after a failed start	Тема отключена после неудачного запуска
+Theme removed. Restart to finish	Theme removed. Restart to finish	Тема удалена. Перезапустите, чтобы завершить
+Theme file can't be used	Theme file can't be used	Не удаётся использовать файл темы
+Theme saved. Restart to apply	Theme saved. Restart to apply	Тема сохранена. Перезапустите, чтобы применить
+Could not save theme	Could not save theme	Не удалось сохранить тему
 Chapter %d	Chapter %d	Глава %d
 Chapters	Chapters	Главы
 Could not read chapters	Could not read chapters	Не удалось прочитать главы
@@ -508,6 +515,8 @@ Missing	Missing	Нет файла
 Library	Library	Библиотека
 Settings	Settings	Настройки
 Crossfade: %d s	Crossfade: %d s	Кроссфейд: %d с
+Auto From	Auto From	Авто с
+Auto Until	Auto Until	Авто до
 Crossfade: Off	Crossfade: Off	Кроссфейд: Выкл.
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Чувствительность колеса: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Продолжение песен: %d мин
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Длинные песни
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Отправить скробблы
 Tidal Downloads	Tidal Downloads	Загрузки Tidal
+Recently Added	Recently Added	Недавно добавленные
 Configuration	Configuration	Настройка
 Couldn't copy the language	Couldn't copy the language	Не удалось скопировать язык
 Could not save to this card	Could not save to this card	Не удалось сохранить на карту
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Скрыть «Эпоха»
 Hide Ratings	Hide Ratings	Скрыть «Рейтинги»
 Hide Recently Added	Hide Recently Added	Скрыть «Недавно добавленные»
 Hide Recent	Hide Recent	Скрыть «Недавние»
+Hide Recently Played	Hide Recently Played	Скрыть недавние треки
+Recently Added: Songs	Recently Added: Songs	Недавно добавл.: Песни
+Recently Added: Albums	Recently Added: Albums	Недавно добавл.: Альбомы
+Tidal Downloads: Newest	Tidal Downloads: Newest	Загрузки Tidal: Новые
+Tidal Downloads: Title	Tidal Downloads: Title	Загрузки Tidal: Название
+Animate Now Playing	Animate Now Playing	Анимация плеера
+Noise Cancellation	Noise Cancellation	Шумоподавление
+Transparency	Transparency	Прозрачность
+Adaptive	Adaptive	Адаптивный
+L %s  R %s  Case %s	L %s  R %s  Case %s	Л %s  П %s  Футляр %s
 Hide Most Played	Hide Most Played	Скрыть «Часто слушаемые»
 Hide Long Songs	Hide Long Songs	Скрыть «Длинные песни»
 Hide Podcasts	Hide Podcasts	Скрыть «Подкасты»
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Светлый режим: Авто
 Accent: Card Theme	Accent: Card Theme	Акцент: Тема с карты
 Battery: Card Theme	Battery: Card Theme	Батарея: Тема с карты
 Light Mode: Card Theme	Light Mode: Card Theme	Светлый режим: Тема с карты
+Accent: Theme	Accent: Theme	Акцент: Тема
+Battery: Theme	Battery: Theme	Батарея: Тема
+Light Mode: Theme	Light Mode: Theme	Светлый режим: Тема
 Accent: %s	Accent: %s	Акцент: %s
 Theme: %s	Theme: %s	Тема: %s
 Shortcut: None	Shortcut: None	Ярлык: Нет
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Ярлык: %s
 Rounded Corners	Rounded Corners	Скруглённые углы
 Smart Awake	Smart Awake	Не гасить экран
 Centred Now Playing	Centred Now Playing	Сейчас играет по центру
+Now Playing: Left	Now Playing: Left	Сейчас играет: Слева
+Now Playing: Centred	Now Playing: Centred	Сейчас играет: По центру
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Сейчас играет: По центру 1.x
 Click With Headphones	Click With Headphones	Щелчок в наушниках
 Single Press Scrub	Single Press Scrub	Перемотка одним нажатием
 Time in Title	Time in Title	Время в заголовке
+Only on Home	Only on Home	Главная
 Set by the card theme	Set by the card theme	Задано темой с карты
+Set by theme	Set by theme	Задано темой
 Restart to apply?	Restart to apply?	Перезапустить для применения?
 Restart	Restart	Перезапустить
 Controls	Controls	Управление
 Theme	Theme	Тема
+Light Mode	Light Mode	Светлый режим
+Listening Mode	Listening Mode	Режим прослушивания
+Run Setup Again	Run Setup Again	Повторить настройку
+Export Settings	Export Settings	Экспорт настроек
+Import Settings	Import Settings	Импорт настроек
+SD card unavailable	SD card unavailable	SD-карта недоступна
+No valid settings backup	No valid settings backup	Нет подходящей копии настроек
+Import settings and restart?	Import settings and restart?	Импортировать настройки и перезапустить?
+Import	Import	Импортировать
+Could not import settings	Could not import settings	Не удалось импортировать настройки
+Replace the settings backup?	Replace the settings backup?	Заменить резервную копию настроек?
+Replace	Replace	Заменить
+Settings saved to SD card	Settings saved to SD card	Настройки сохранены на SD-карте
+Could not export settings	Could not export settings	Не удалось экспортировать настройки
 Hide	Hide	Скрыть
 Shortcut	Shortcut	Ярлык
 Startup Screen	Startup Screen	Экран загрузки

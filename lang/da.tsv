@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Afspilningslister
 local_recentadd	Recently Added	Senest tilføjet
 local_recentplay	Recent	Senest afspillet
+local_recentplay	Recently Played	Senest afspillet
 local_songer	Artists	Kunstnere
 local_upmusic	Update Library	Opdatér bibliotek
 login_out	Logout	Log ud
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Standby
 powerm_sleep	Sleep Timer	Sovetimer
 recentadd	Recently Added	Senest tilføjet
 recentplay	Recent	Senest afspillet
+recentplay	Recently Played	Senest afspillet
 rename	Rename	Omdøb
 renamesuccess	Successfully renamed	Omdøbt
 replaygain_track	Song	Sang
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kort
 Card theme file can't be used	Card theme file can't be used	Korttemafilen kan ikke bruges
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Korttema gemt. Genstart for at anvende
 Could not save card theme	Could not save card theme	Korttemaet kunne ikke gemmes
+Theme turned off after a failed start	Theme turned off after a failed start	Tema slået fra efter mislykket start
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema fjernet. Genstart for at afslutte
+Theme file can't be used	Theme file can't be used	Temafilen kan ikke bruges
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema gemt. Genstart for at anvende
+Could not save theme	Could not save theme	Temaet kunne ikke gemmes
 Chapter %d	Chapter %d	Kapitel %d
 Chapters	Chapters	Kapitler
 Could not read chapters	Could not read chapters	Kapitler kunne ikke læses
@@ -508,6 +515,8 @@ Missing	Missing	Mangler
 Library	Library	Bibliotek
 Settings	Settings	Indstillinger
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto fra
+Auto Until	Auto Until	Auto til
 Crossfade: Off	Crossfade: Off	Crossfade: Fra
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Hjulfølsomhed: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Genoptag sange: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Lange sange
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Upload scrobbles
 Tidal Downloads	Tidal Downloads	Tidal-downloads
+Recently Added	Recently Added	Senest tilføjet
 Configuration	Configuration	Konfiguration
 Couldn't copy the language	Couldn't copy the language	Sproget kunne ikke kopieres
 Could not save to this card	Could not save to this card	Kunne ikke gemme på dette kort
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Skjul Årti
 Hide Ratings	Hide Ratings	Skjul Vurderinger
 Hide Recently Added	Hide Recently Added	Skjul Senest tilføjet
 Hide Recent	Hide Recent	Skjul Senest afspillet
+Hide Recently Played	Hide Recently Played	Skjul Senest afspillet
+Recently Added: Songs	Recently Added: Songs	Senest tilføjet: Sange
+Recently Added: Albums	Recently Added: Albums	Senest tilføjet: Albummer
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal-downloads: Nyeste
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal-downloads: Titel
+Animate Now Playing	Animate Now Playing	Animér Afspilles nu
+Noise Cancellation	Noise Cancellation	Støjreduktion
+Transparency	Transparency	Transparent lyd
+Adaptive	Adaptive	Adaptiv
+L %s  R %s  Case %s	L %s  R %s  Case %s	V %s  H %s  Etui %s
 Hide Most Played	Hide Most Played	Skjul Mest afspillede
 Hide Long Songs	Hide Long Songs	Skjul Lange sange
 Hide Podcasts	Hide Podcasts	Skjul Podcasts
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Lys tilstand: Auto
 Accent: Card Theme	Accent: Card Theme	Accentfarve: Korttema
 Battery: Card Theme	Battery: Card Theme	Batteri: Korttema
 Light Mode: Card Theme	Light Mode: Card Theme	Lys tilstand: Korttema
+Accent: Theme	Accent: Theme	Accentfarve: Tema
+Battery: Theme	Battery: Theme	Batteri: Tema
+Light Mode: Theme	Light Mode: Theme	Lys tilstand: Tema
 Accent: %s	Accent: %s	Accentfarve: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Genvej: Ingen
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Genvej: %s
 Rounded Corners	Rounded Corners	Afrundede hjørner
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Afspilles nu centreret
+Now Playing: Left	Now Playing: Left	Afspilles nu: Venstre
+Now Playing: Centred	Now Playing: Centred	Afspilles nu: Centreret
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Afspilles nu: Centreret 1.x
 Click With Headphones	Click With Headphones	Klik med hovedtelefoner
 Single Press Scrub	Single Press Scrub	Spoling med enkelt tryk
 Time in Title	Time in Title	Tid i titel
+Only on Home	Only on Home	Kun på Hjem
 Set by the card theme	Set by the card theme	Indstillet af korttemaet
+Set by theme	Set by theme	Indstillet af temaet
 Restart to apply?	Restart to apply?	Genstart for at anvende?
 Restart	Restart	Genstart
 Controls	Controls	Betjening
 Theme	Theme	Tema
+Light Mode	Light Mode	Lys tilstand
+Listening Mode	Listening Mode	Lyttefunktion
+Run Setup Again	Run Setup Again	Kør opsætning igen
+Export Settings	Export Settings	Eksportér indstillinger
+Import Settings	Import Settings	Importér indstillinger
+SD card unavailable	SD card unavailable	SD-kort ikke tilgængeligt
+No valid settings backup	No valid settings backup	Ingen gyldig kopi af indstillinger
+Import settings and restart?	Import settings and restart?	Importér indstillinger og genstart?
+Import	Import	Importér
+Could not import settings	Could not import settings	Kunne ikke importere indstillinger
+Replace the settings backup?	Replace the settings backup?	Erstat kopien af indstillingerne?
+Replace	Replace	Erstat
+Settings saved to SD card	Settings saved to SD card	Indstillinger gemt på SD-kort
+Could not export settings	Could not export settings	Kunne ikke eksportere indstillinger
 Hide	Hide	Skjul
 Shortcut	Shortcut	Genvej
 Startup Screen	Startup Screen	Opstartsskærm

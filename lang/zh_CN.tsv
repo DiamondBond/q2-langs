@@ -107,6 +107,7 @@ local_hr	Hi-Res	高解析
 local_playlist	Playlists	歌单
 local_recentadd	Recently Added	最近添加
 local_recentplay	Recent	最近播放
+local_recentplay	Recently Played	最近播放
 local_songer	Artists	歌手
 local_upmusic	Update Library	更新曲库
 login_out	Logout	退出登录
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	待机
 powerm_sleep	Sleep Timer	定时关机
 recentadd	Recently Added	最近添加
 recentplay	Recent	最近播放
+recentplay	Recently Played	最近播放
 rename	Rename	重命名
 renamesuccess	Successfully renamed	改名成功
 replaygain_track	Song	歌曲
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	已�
 Card theme file can't be used	Card theme file can't be used	存储卡主题文件无法使用
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	已保存存储卡主题，重启后生效
 Could not save card theme	Could not save card theme	无法保存存储卡主题
+Theme turned off after a failed start	Theme turned off after a failed start	启动失败，已关闭主题
+Theme removed. Restart to finish	Theme removed. Restart to finish	已移除主题，重启后完成
+Theme file can't be used	Theme file can't be used	主题文件无法使用
+Theme saved. Restart to apply	Theme saved. Restart to apply	已保存主题，重启后生效
+Could not save theme	Could not save theme	无法保存主题
 Chapter %d	Chapter %d	第 %d 章
 Chapters	Chapters	章节
 Could not read chapters	Could not read chapters	无法读取章节
@@ -508,6 +515,8 @@ Missing	Missing	丢失
 Library	Library	曲库
 Settings	Settings	设置
 Crossfade: %d s	Crossfade: %d s	淡入淡出: %d 秒
+Auto From	Auto From	自动开始
+Auto Until	Auto Until	自动结束
 Crossfade: Off	Crossfade: Off	淡入淡出: 关
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	转盘灵敏度: %d%%
 Resume Songs: %d min	Resume Songs: %d min	续播歌曲: %d 分钟
@@ -535,6 +544,7 @@ Long Songs	Long Songs	长歌曲
 App Store	App Store	应用商店
 Upload Scrobbles	Upload Scrobbles	上传听歌记录
 Tidal Downloads	Tidal Downloads	Tidal 下载
+Recently Added	Recently Added	最近添加
 Configuration	Configuration	流媒体设置
 Couldn't copy the language	Couldn't copy the language	无法复制语言
 Could not save to this card	Could not save to this card	无法保存到这张存储卡
@@ -976,6 +986,16 @@ Hide Era	Hide Era	隐藏年代
 Hide Ratings	Hide Ratings	隐藏评分
 Hide Recently Added	Hide Recently Added	隐藏最近添加
 Hide Recent	Hide Recent	隐藏最近播放
+Hide Recently Played	Hide Recently Played	隐藏最近播放
+Recently Added: Songs	Recently Added: Songs	最近添加: 歌曲
+Recently Added: Albums	Recently Added: Albums	最近添加: 专辑
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal 下载: 最新
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal 下载: 标题
+Animate Now Playing	Animate Now Playing	播放页动画
+Noise Cancellation	Noise Cancellation	降噪
+Transparency	Transparency	通透
+Adaptive	Adaptive	自适应
+L %s  R %s  Case %s	L %s  R %s  Case %s	左 %s  右 %s  充电盒 %s
 Hide Most Played	Hide Most Played	隐藏最常播放
 Hide Long Songs	Hide Long Songs	隐藏长歌曲
 Hide Podcasts	Hide Podcasts	隐藏播客
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	亮色模式: 自动
 Accent: Card Theme	Accent: Card Theme	强调色: 存储卡主题
 Battery: Card Theme	Battery: Card Theme	电池: 存储卡主题
 Light Mode: Card Theme	Light Mode: Card Theme	亮色模式: 存储卡主题
+Accent: Theme	Accent: Theme	强调色: 主题
+Battery: Theme	Battery: Theme	电池: 主题
+Light Mode: Theme	Light Mode: Theme	亮色模式: 主题
 Accent: %s	Accent: %s	强调色: %s
 Theme: %s	Theme: %s	主题: %s
 Shortcut: None	Shortcut: None	快捷键: 无
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	快捷键: %s
 Rounded Corners	Rounded Corners	圆角
 Smart Awake	Smart Awake	智能常亮
 Centred Now Playing	Centred Now Playing	居中播放页
+Now Playing: Left	Now Playing: Left	正在播放: 靠左
+Now Playing: Centred	Now Playing: Centred	正在播放: 居中
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	正在播放: 居中 1.x
 Click With Headphones	Click With Headphones	耳机按键音
 Single Press Scrub	Single Press Scrub	单击调节进度
 Time in Title	Time in Title	标题显示时间
+Only on Home	Only on Home	仅主屏幕
 Set by the card theme	Set by the card theme	由存储卡主题设置
+Set by theme	Set by theme	由主题设置
 Restart to apply?	Restart to apply?	重启后生效？
 Restart	Restart	重启
 Controls	Controls	控制
 Theme	Theme	主题
+Light Mode	Light Mode	亮色模式
+Listening Mode	Listening Mode	聆听模式
+Run Setup Again	Run Setup Again	重新运行设置向导
+Export Settings	Export Settings	导出设置
+Import Settings	Import Settings	导入设置
+SD card unavailable	SD card unavailable	SD 卡不可用
+No valid settings backup	No valid settings backup	没有有效的设置备份
+Import settings and restart?	Import settings and restart?	导入设置并重启？
+Import	Import	导入
+Could not import settings	Could not import settings	无法导入设置
+Replace the settings backup?	Replace the settings backup?	替换设置备份？
+Replace	Replace	替换
+Settings saved to SD card	Settings saved to SD card	设置已保存到 SD 卡
+Could not export settings	Could not export settings	无法导出设置
 Hide	Hide	隐藏
 Shortcut	Shortcut	快捷键
 Startup Screen	Startup Screen	开机画面

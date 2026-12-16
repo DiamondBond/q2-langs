@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Lejátszási listák
 local_recentadd	Recently Added	Nemrég hozzáadott
 local_recentplay	Recent	Nemrég játszott
+local_recentplay	Recently Played	Nemrég játszott
 local_songer	Artists	Előadók
 local_upmusic	Update Library	Könyvtár frissítése
 login_out	Logout	Kijelentkezés
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Készenlét
 powerm_sleep	Sleep Timer	Alvásidőzítő
 recentadd	Recently Added	Nemrég hozzáadott
 recentplay	Recent	Nemrég játszott
+recentplay	Recently Played	Nemrég játszott
 rename	Rename	Átnevezés
 renamesuccess	Successfully renamed	Sikeres átnevezés
 replaygain_track	Song	Dal
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Kár
 Card theme file can't be used	Card theme file can't be used	A kártyatéma-fájl nem használható
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Kártyatéma mentve. Indítsa újra az alkalmazáshoz
 Could not save card theme	Could not save card theme	A kártyatéma nem menthető
+Theme turned off after a failed start	Theme turned off after a failed start	A téma ki lett kapcsolva egy sikertelen indítás után
+Theme removed. Restart to finish	Theme removed. Restart to finish	Téma eltávolítva. Indítsa újra a befejezéshez
+Theme file can't be used	Theme file can't be used	A témafájl nem használható
+Theme saved. Restart to apply	Theme saved. Restart to apply	Téma mentve. Indítsa újra az alkalmazáshoz
+Could not save theme	Could not save theme	A téma nem menthető
 Chapter %d	Chapter %d	%d. fejezet
 Chapters	Chapters	Fejezetek
 Could not read chapters	Could not read chapters	A fejezetek nem olvashatók
@@ -508,6 +515,8 @@ Missing	Missing	Hiányzik
 Library	Library	Könyvtár
 Settings	Settings	Beállítások
 Crossfade: %d s	Crossfade: %d s	Átúsztatás: %d mp
+Auto From	Auto From	Auto kezdete
+Auto Until	Auto Until	Auto vége
 Crossfade: Off	Crossfade: Off	Átúsztatás: Ki
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Tárcsa érzékenysége: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Dalok folytatása: %d perc
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Hosszú dalok
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Scrobble-feltöltés
 Tidal Downloads	Tidal Downloads	Tidal-letöltések
+Recently Added	Recently Added	Nemrég hozzáadott
 Configuration	Configuration	Konfiguráció
 Couldn't copy the language	Couldn't copy the language	A nyelv másolása sikertelen
 Could not save to this card	Could not save to this card	Nem sikerült menteni erre a kártyára
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Évtized elrejtése
 Hide Ratings	Hide Ratings	Értékelések elrejtése
 Hide Recently Added	Hide Recently Added	Nemrég hozzáadott elrejtése
 Hide Recent	Hide Recent	Nemrég játszott elrejtése
+Hide Recently Played	Hide Recently Played	Nemrég játszott elrejtése
+Recently Added: Songs	Recently Added: Songs	Nemrég hozzáadott: Dalok
+Recently Added: Albums	Recently Added: Albums	Nemrég hozzáadott: Albumok
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal-letöltések: Legújabb
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal-letöltések: Cím
+Animate Now Playing	Animate Now Playing	Lejátszás animálása
+Noise Cancellation	Noise Cancellation	Zajkioltás
+Transparency	Transparency	Átengedés
+Adaptive	Adaptive	Adaptív
+L %s  R %s  Case %s	L %s  R %s  Case %s	B %s  J %s  Tok %s
 Hide Most Played	Hide Most Played	Legtöbbet játszott elrejtése
 Hide Long Songs	Hide Long Songs	Hosszú dalok elrejtése
 Hide Podcasts	Hide Podcasts	Podcastok elrejtése
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Világos mód: Auto
 Accent: Card Theme	Accent: Card Theme	Kiemelőszín: Kártyatéma
 Battery: Card Theme	Battery: Card Theme	Akku: Kártyatéma
 Light Mode: Card Theme	Light Mode: Card Theme	Világos mód: Kártyatéma
+Accent: Theme	Accent: Theme	Kiemelőszín: Téma
+Battery: Theme	Battery: Theme	Akku: Téma
+Light Mode: Theme	Light Mode: Theme	Világos mód: Téma
 Accent: %s	Accent: %s	Kiemelőszín: %s
 Theme: %s	Theme: %s	Téma: %s
 Shortcut: None	Shortcut: None	Gyorsgomb: Nincs
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Gyorsgomb: %s
 Rounded Corners	Rounded Corners	Kerek sarkok
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Középre igazított lejátszó
+Now Playing: Left	Now Playing: Left	Most szól: Balra
+Now Playing: Centred	Now Playing: Centred	Most szól: Középen
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Most szól: Középen 1.x
 Click With Headphones	Click With Headphones	Kattintás fejhallgatóval
 Single Press Scrub	Single Press Scrub	Léptetés egy nyomással
 Time in Title	Time in Title	Idő a címsorban
+Only on Home	Only on Home	Csak otthon
 Set by the card theme	Set by the card theme	A kártyatéma állítja be
+Set by theme	Set by theme	A téma állítja be
 Restart to apply?	Restart to apply?	Újraindítja a módosításhoz?
 Restart	Restart	Újraindítás
 Controls	Controls	Vezérlés
 Theme	Theme	Téma
+Light Mode	Light Mode	Világos mód
+Listening Mode	Listening Mode	Hallgatási mód
+Run Setup Again	Run Setup Again	Kezdeti beállítás újra
+Export Settings	Export Settings	Beállítások exportálása
+Import Settings	Import Settings	Beállítások importálása
+SD card unavailable	SD card unavailable	Az SD-kártya nem érhető el
+No valid settings backup	No valid settings backup	Nincs érvényes beállításmentés
+Import settings and restart?	Import settings and restart?	Beállítások importálása és újraindítás?
+Import	Import	Importálás
+Could not import settings	Could not import settings	A beállítások importálása sikertelen
+Replace the settings backup?	Replace the settings backup?	Lecseréli a beállítások mentését?
+Replace	Replace	Csere
+Settings saved to SD card	Settings saved to SD card	Beállítások az SD-kártyára mentve
+Could not export settings	Could not export settings	A beállítások exportálása sikertelen
 Hide	Hide	Elrejtés
 Shortcut	Shortcut	Gyorsgomb
 Startup Screen	Startup Screen	Indítóképernyő

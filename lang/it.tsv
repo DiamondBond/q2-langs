@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Playlist
 local_recentadd	Recently Added	Aggiunti di recente
 local_recentplay	Recent	Recenti
+local_recentplay	Recently Played	Riprodotti di recente
 local_songer	Artists	Artisti
 local_upmusic	Update Library	Aggiorna libreria
 login_out	Logout	Esci
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Standby
 powerm_sleep	Sleep Timer	Timer di spegnimento
 recentadd	Recently Added	Aggiunti di recente
 recentplay	Recent	Recenti
+recentplay	Recently Played	Riprodotti di recente
 rename	Rename	Rinomina
 renamesuccess	Successfully renamed	Rinominato
 replaygain_track	Song	Brano
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	File del tema della scheda non utilizzabile
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema della scheda salvato. Riavvia per applicarlo
 Could not save card theme	Could not save card theme	Impossibile salvare il tema della scheda
+Theme turned off after a failed start	Theme turned off after a failed start	Tema disattivato dopo un avvio non riuscito
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema rimosso. Riavvia per completare
+Theme file can't be used	Theme file can't be used	File del tema non utilizzabile
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema salvato. Riavvia per applicarlo
+Could not save theme	Could not save theme	Impossibile salvare il tema
 Chapter %d	Chapter %d	Capitolo %d
 Chapters	Chapters	Capitoli
 Could not read chapters	Could not read chapters	Impossibile leggere i capitoli
@@ -508,6 +515,8 @@ Missing	Missing	Mancante
 Library	Library	Libreria
 Settings	Settings	Impostazioni
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto dalle
+Auto Until	Auto Until	Auto fino alle
 Crossfade: Off	Crossfade: Off	Crossfade: Off
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Sensibilità ghiera: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Riprendi brani: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Brani lunghi
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Invia scrobble
 Tidal Downloads	Tidal Downloads	Download Tidal
+Recently Added	Recently Added	Aggiunti di recente
 Configuration	Configuration	Configurazione
 Couldn't copy the language	Couldn't copy the language	Impossibile copiare la lingua
 Could not save to this card	Could not save to this card	Impossibile salvare su questa scheda
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Nascondi Decenni
 Hide Ratings	Hide Ratings	Nascondi Valutazioni
 Hide Recently Added	Hide Recently Added	Nascondi Aggiunti di recente
 Hide Recent	Hide Recent	Nascondi Recenti
+Hide Recently Played	Hide Recently Played	Nascondi riprodotti recenti
+Recently Added: Songs	Recently Added: Songs	Aggiunti di recente: Brani
+Recently Added: Albums	Recently Added: Albums	Aggiunti di recente: Album
+Tidal Downloads: Newest	Tidal Downloads: Newest	Download Tidal: Recenti
+Tidal Downloads: Title	Tidal Downloads: Title	Download Tidal: Titolo
+Animate Now Playing	Animate Now Playing	Anima la riproduzione
+Noise Cancellation	Noise Cancellation	Riduzione rumore
+Transparency	Transparency	Trasparenza
+Adaptive	Adaptive	Adattiva
+L %s  R %s  Case %s	L %s  R %s  Case %s	S %s  D %s  Custodia %s
 Hide Most Played	Hide Most Played	Nascondi Più ascoltati
 Hide Long Songs	Hide Long Songs	Nascondi Brani lunghi
 Hide Podcasts	Hide Podcasts	Nascondi Podcast
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Modalità chiara: Auto
 Accent: Card Theme	Accent: Card Theme	Accento: Tema della scheda
 Battery: Card Theme	Battery: Card Theme	Batteria: Tema della scheda
 Light Mode: Card Theme	Light Mode: Card Theme	Modalità chiara: Tema della scheda
+Accent: Theme	Accent: Theme	Accento: Tema
+Battery: Theme	Battery: Theme	Batteria: Tema
+Light Mode: Theme	Light Mode: Theme	Modalità chiara: Tema
 Accent: %s	Accent: %s	Accento: %s
 Theme: %s	Theme: %s	Tema: %s
 Shortcut: None	Shortcut: None	Scorciatoia: Nessuna
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Scorciatoia: %s
 Rounded Corners	Rounded Corners	Angoli arrotondati
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	In riproduzione centrata
+Now Playing: Left	Now Playing: Left	In riproduzione: Sinistra
+Now Playing: Centred	Now Playing: Centred	In riproduzione: Centrato
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	In riproduzione: Centrato 1.x
 Click With Headphones	Click With Headphones	Clic con le cuffie
 Single Press Scrub	Single Press Scrub	Scrub a pressione singola
 Time in Title	Time in Title	Ora nel titolo
+Only on Home	Only on Home	Solo in Home
 Set by the card theme	Set by the card theme	Impostato dal tema della scheda
+Set by theme	Set by theme	Impostato dal tema
 Restart to apply?	Restart to apply?	Riavviare per applicare?
 Restart	Restart	Riavvia
 Controls	Controls	Controlli
 Theme	Theme	Tema
+Light Mode	Light Mode	Modalità chiara
+Listening Mode	Listening Mode	Modalità di ascolto
+Run Setup Again	Run Setup Again	Ripeti configurazione
+Export Settings	Export Settings	Esporta impostazioni
+Import Settings	Import Settings	Importa impostazioni
+SD card unavailable	SD card unavailable	Scheda SD non disponibile
+No valid settings backup	No valid settings backup	Nessun backup valido delle impostazioni
+Import settings and restart?	Import settings and restart?	Importare le impostazioni e riavviare?
+Import	Import	Importa
+Could not import settings	Could not import settings	Impossibile importare le impostazioni
+Replace the settings backup?	Replace the settings backup?	Sostituire il backup delle impostazioni?
+Replace	Replace	Sostituisci
+Settings saved to SD card	Settings saved to SD card	Impostazioni salvate sulla scheda SD
+Could not export settings	Could not export settings	Impossibile esportare le impostazioni
 Hide	Hide	Nascondi
 Shortcut	Shortcut	Scorciatoia
 Startup Screen	Startup Screen	Schermata di avvio

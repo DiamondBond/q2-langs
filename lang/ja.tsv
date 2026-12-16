@@ -107,6 +107,7 @@ local_hr	Hi-Res	ハイレゾ
 local_playlist	Playlists	プレイリスト
 local_recentadd	Recently Added	最近追加
 local_recentplay	Recent	最近再生
+local_recentplay	Recently Played	最近再生
 local_songer	Artists	アーティスト
 local_upmusic	Update Library	ライブラリを更新
 login_out	Logout	ログアウト
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	スタンバイ
 powerm_sleep	Sleep Timer	スリープタイマー
 recentadd	Recently Added	最近追加
 recentplay	Recent	最近再生
+recentplay	Recently Played	最近再生
 rename	Rename	名前を変更
 renamesuccess	Successfully renamed	名前を変更しました
 replaygain_track	Song	曲
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	カ�
 Card theme file can't be used	Card theme file can't be used	カードのテーマファイルを使用できません
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	カードのテーマを保存しました。再起動すると適用されます
 Could not save card theme	Could not save card theme	カードのテーマを保存できませんでした
+Theme turned off after a failed start	Theme turned off after a failed start	起動に失敗したためテーマをオフにしました
+Theme removed. Restart to finish	Theme removed. Restart to finish	テーマを削除しました。再起動すると完了します
+Theme file can't be used	Theme file can't be used	テーマファイルを使用できません
+Theme saved. Restart to apply	Theme saved. Restart to apply	テーマを保存しました。再起動すると適用されます
+Could not save theme	Could not save theme	テーマを保存できませんでした
 Chapter %d	Chapter %d	チャプター %d
 Chapters	Chapters	チャプター
 Could not read chapters	Could not read chapters	チャプターを読み込めません
@@ -508,6 +515,8 @@ Missing	Missing	欠落
 Library	Library	ライブラリ
 Settings	Settings	設定
 Crossfade: %d s	Crossfade: %d s	クロスフェード: %d秒
+Auto From	Auto From	自動開始
+Auto Until	Auto Until	自動終了
 Crossfade: Off	Crossfade: Off	クロスフェード: オフ
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	ホイール感度: %d%%
 Resume Songs: %d min	Resume Songs: %d min	続きから再生: %d分以上
@@ -535,6 +544,7 @@ Long Songs	Long Songs	長い曲
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	スクロブルを送信
 Tidal Downloads	Tidal Downloads	Tidalダウンロード
+Recently Added	Recently Added	最近追加
 Configuration	Configuration	ストリーミング設定
 Couldn't copy the language	Couldn't copy the language	言語をコピーできませんでした
 Could not save to this card	Could not save to this card	このカードに保存できませんでした
@@ -976,6 +986,16 @@ Hide Era	Hide Era	年代を非表示
 Hide Ratings	Hide Ratings	評価を非表示
 Hide Recently Added	Hide Recently Added	最近追加を非表示
 Hide Recent	Hide Recent	最近再生を非表示
+Hide Recently Played	Hide Recently Played	最近再生を非表示
+Recently Added: Songs	Recently Added: Songs	最近追加: 曲
+Recently Added: Albums	Recently Added: Albums	最近追加: アルバム
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidalダウンロード: 新しい順
+Tidal Downloads: Title	Tidal Downloads: Title	Tidalダウンロード: タイトル
+Animate Now Playing	Animate Now Playing	再生画面のアニメーション
+Noise Cancellation	Noise Cancellation	ノイズ除去
+Transparency	Transparency	外部音取り込み
+Adaptive	Adaptive	適応型
+L %s  R %s  Case %s	L %s  R %s  Case %s	左 %s  右 %s  ケース %s
 Hide Most Played	Hide Most Played	再生回数順を非表示
 Hide Long Songs	Hide Long Songs	長い曲を非表示
 Hide Podcasts	Hide Podcasts	ポッドキャストを非表示
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	ライトモード: 自動
 Accent: Card Theme	Accent: Card Theme	アクセント: カードのテーマ
 Battery: Card Theme	Battery: Card Theme	バッテリー: カードのテーマ
 Light Mode: Card Theme	Light Mode: Card Theme	ライトモード: カードのテーマ
+Accent: Theme	Accent: Theme	アクセント: テーマ
+Battery: Theme	Battery: Theme	バッテリー: テーマ
+Light Mode: Theme	Light Mode: Theme	ライトモード: テーマ
 Accent: %s	Accent: %s	アクセント: %s
 Theme: %s	Theme: %s	テーマ: %s
 Shortcut: None	Shortcut: None	ショートカット: なし
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	ショートカット: %s
 Rounded Corners	Rounded Corners	角丸
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	再生中を中央揃え
+Now Playing: Left	Now Playing: Left	再生中: 左寄せ
+Now Playing: Centred	Now Playing: Centred	再生中: 中央
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	再生中: 中央 1.x
 Click With Headphones	Click With Headphones	ヘッドホンでクリック音
 Single Press Scrub	Single Press Scrub	1回押しでシーク
 Time in Title	Time in Title	タイトルに時刻
+Only on Home	Only on Home	ホームのみ
 Set by the card theme	Set by the card theme	カードのテーマで設定されています
+Set by theme	Set by theme	テーマで設定されています
 Restart to apply?	Restart to apply?	再起動して適用しますか？
 Restart	Restart	再起動
 Controls	Controls	操作
 Theme	Theme	テーマ
+Light Mode	Light Mode	ライトモード
+Listening Mode	Listening Mode	リスニングモード
+Run Setup Again	Run Setup Again	初期設定をやり直す
+Export Settings	Export Settings	設定をエクスポート
+Import Settings	Import Settings	設定をインポート
+SD card unavailable	SD card unavailable	SDカードを使用できません
+No valid settings backup	No valid settings backup	有効な設定のバックアップがありません
+Import settings and restart?	Import settings and restart?	設定をインポートして再起動しますか？
+Import	Import	インポート
+Could not import settings	Could not import settings	設定をインポートできませんでした
+Replace the settings backup?	Replace the settings backup?	設定のバックアップを上書きしますか？
+Replace	Replace	上書き
+Settings saved to SD card	Settings saved to SD card	設定をSDカードに保存しました
+Could not export settings	Could not export settings	設定をエクスポートできませんでした
 Hide	Hide	非表示
 Shortcut	Shortcut	ショートカット
 Startup Screen	Startup Screen	起動画面

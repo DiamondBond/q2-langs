@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Playlisturi
 local_recentadd	Recently Added	Adăugate recent
 local_recentplay	Recent	Recente
+local_recentplay	Recently Played	Redate recent
 local_songer	Artists	Artişti
 local_upmusic	Update Library	Actualizează biblioteca
 login_out	Logout	Deconectare
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Standby
 powerm_sleep	Sleep Timer	Temporizator de oprire
 recentadd	Recently Added	Adăugate recent
 recentplay	Recent	Recente
+recentplay	Recently Played	Redate recent
 rename	Rename	Redenumeşte
 renamesuccess	Successfully renamed	Redenumit
 replaygain_track	Song	Melodie
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Tema
 Card theme file can't be used	Card theme file can't be used	Fişierul temei de pe card nu poate fi folosit
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Tema de pe card a fost salvată. Reporniţi pentru a o aplica
 Could not save card theme	Could not save card theme	Tema de pe card nu a putut fi salvată
+Theme turned off after a failed start	Theme turned off after a failed start	Tema a fost dezactivată după o pornire eşuată
+Theme removed. Restart to finish	Theme removed. Restart to finish	Tema a fost eliminată. Reporniţi pentru a termina
+Theme file can't be used	Theme file can't be used	Fişierul temei nu poate fi folosit
+Theme saved. Restart to apply	Theme saved. Restart to apply	Tema a fost salvată. Reporniţi pentru a o aplica
+Could not save theme	Could not save theme	Tema nu a putut fi salvată
 Chapter %d	Chapter %d	Capitolul %d
 Chapters	Chapters	Capitole
 Could not read chapters	Could not read chapters	Capitolele nu au putut fi citite
@@ -508,6 +515,8 @@ Missing	Missing	Lipsă
 Library	Library	Bibliotecă
 Settings	Settings	Setări
 Crossfade: %d s	Crossfade: %d s	Crossfade: %d s
+Auto From	Auto From	Auto de la
+Auto Until	Auto Until	Auto până la
 Crossfade: Off	Crossfade: Off	Crossfade: Oprit
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Sensibilitate rotiţă: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Reluare melodii: %d min
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Melodii lungi
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Trimite scrobble-uri
 Tidal Downloads	Tidal Downloads	Descărcări Tidal
+Recently Added	Recently Added	Adăugate recent
 Configuration	Configuration	Configurare
 Couldn't copy the language	Couldn't copy the language	Limba nu a putut fi copiată
 Could not save to this card	Could not save to this card	Nu s-a putut salva pe acest card
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Ascunde deceniul
 Hide Ratings	Hide Ratings	Ascunde evaluările
 Hide Recently Added	Hide Recently Added	Ascunde adăugate recent
 Hide Recent	Hide Recent	Ascunde recentele
+Hide Recently Played	Hide Recently Played	Ascunde redările recente
+Recently Added: Songs	Recently Added: Songs	Adăugate recent: Melodii
+Recently Added: Albums	Recently Added: Albums	Adăugate recent: Albume
+Tidal Downloads: Newest	Tidal Downloads: Newest	Descărcări Tidal: Cele mai noi
+Tidal Downloads: Title	Tidal Downloads: Title	Descărcări Tidal: Titlu
+Animate Now Playing	Animate Now Playing	Animare redare
+Noise Cancellation	Noise Cancellation	Anulare zgomot
+Transparency	Transparency	Transparenţă
+Adaptive	Adaptive	Adaptiv
+L %s  R %s  Case %s	L %s  R %s  Case %s	S %s  D %s  Cutie %s
 Hide Most Played	Hide Most Played	Ascunde cele mai ascultate
 Hide Long Songs	Hide Long Songs	Ascunde melodiile lungi
 Hide Podcasts	Hide Podcasts	Ascunde podcasturile
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Mod luminos: Auto
 Accent: Card Theme	Accent: Card Theme	Accent: Tema cardului
 Battery: Card Theme	Battery: Card Theme	Baterie: Tema cardului
 Light Mode: Card Theme	Light Mode: Card Theme	Mod luminos: Tema cardului
+Accent: Theme	Accent: Theme	Accent: Temă
+Battery: Theme	Battery: Theme	Baterie: Temă
+Light Mode: Theme	Light Mode: Theme	Mod luminos: Temă
 Accent: %s	Accent: %s	Accent: %s
 Theme: %s	Theme: %s	Temă: %s
 Shortcut: None	Shortcut: None	Comandă rapidă: Niciuna
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Comandă rapidă: %s
 Rounded Corners	Rounded Corners	Colţuri rotunjite
 Smart Awake	Smart Awake	Smart Awake
 Centred Now Playing	Centred Now Playing	Se redă acum centrat
+Now Playing: Left	Now Playing: Left	Se redă acum: Stânga
+Now Playing: Centred	Now Playing: Centred	Se redă acum: Centrat
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Se redă acum: Centrat 1.x
 Click With Headphones	Click With Headphones	Clic cu căşti
 Single Press Scrub	Single Press Scrub	Derulare cu o apăsare
 Time in Title	Time in Title	Ora în titlu
+Only on Home	Only on Home	Doar pe Acasă
 Set by the card theme	Set by the card theme	Stabilit de tema cardului
+Set by theme	Set by theme	Stabilit de temă
 Restart to apply?	Restart to apply?	Reporniţi pentru a aplica?
 Restart	Restart	Reporneşte
 Controls	Controls	Comenzi
 Theme	Theme	Temă
+Light Mode	Light Mode	Mod luminos
+Listening Mode	Listening Mode	Mod de ascultare
+Run Setup Again	Run Setup Again	Reluare configurare
+Export Settings	Export Settings	Exportă setările
+Import Settings	Import Settings	Importă setările
+SD card unavailable	SD card unavailable	Card SD indisponibil
+No valid settings backup	No valid settings backup	Nicio copie validă a setărilor
+Import settings and restart?	Import settings and restart?	Importaţi setările şi reporniţi?
+Import	Import	Importă
+Could not import settings	Could not import settings	Nu s-au putut importa setările
+Replace the settings backup?	Replace the settings backup?	Înlocuiţi copia setărilor?
+Replace	Replace	Înlocuieşte
+Settings saved to SD card	Settings saved to SD card	Setări salvate pe cardul SD
+Could not export settings	Could not export settings	Nu s-au putut exporta setările
 Hide	Hide	Ascunde
 Shortcut	Shortcut	Comandă rapidă
 Startup Screen	Startup Screen	Ecran de pornire

@@ -106,6 +106,7 @@ local_hr	Hi-Res	stock
 local_playlist	Playlists	stock
 local_recentadd	Recently Added	stock
 local_recentplay	Recent	stock
+local_recentplay	Recently Played	stock
 local_songer	Artists	stock
 local_upmusic	Update Library	stock
 login_out	Logout	stock
@@ -266,6 +267,7 @@ powerm_deep_off	Standby	stock
 powerm_sleep	Sleep Timer	stock
 recentadd	Recently Added	stock
 recentplay	Recent	stock
+recentplay	Recently Played	stock
 rename	Rename	stock
 renamesuccess	Successfully renamed	stock
 replaygain_track	Song	stock
@@ -443,6 +445,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	card
 Card theme file can't be used	Card theme file can't be used	card_theme.c
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	card_theme.c
 Could not save card theme	Could not save card theme	card_theme.c
+Theme turned off after a failed start	Theme turned off after a failed start	card_theme.c
+Theme removed. Restart to finish	Theme removed. Restart to finish	card_theme.c
+Theme file can't be used	Theme file can't be used	card_theme.c
+Theme saved. Restart to apply	Theme saved. Restart to apply	card_theme.c
+Could not save theme	Could not save theme	card_theme.c
 Chapter %d	Chapter %d	chapters_page.c
 Chapters	Chapters	chapters_page.c
 Could not read chapters	Could not read chapters	chapters_page.c
@@ -507,6 +514,8 @@ Missing	Missing	coverflow.c
 Library	Library	coverflow_home.c
 Settings	Settings	coverflow_home.c
 Crossfade: %d s	Crossfade: %d s	crossfade.c
+Auto From	Auto From	crossfade.c
+Auto Until	Auto Until	crossfade.c
 Crossfade: Off	Crossfade: Off	crossfade.c
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	crossfade.c
 Resume Songs: %d min	Resume Songs: %d min	crossfade.c
@@ -534,6 +543,7 @@ Long Songs	Long Songs	home.c
 App Store	App Store	home.c
 Upload Scrobbles	Upload Scrobbles	home.c
 Tidal Downloads	Tidal Downloads	home.c
+Recently Added	Recently Added	home.c
 Configuration	Configuration	home.c
 Couldn't copy the language	Couldn't copy the language	language.c
 Could not save to this card	Could not save to this card	lastfm_link.c
@@ -975,6 +985,16 @@ Hide Era	Hide Era	settings.c
 Hide Ratings	Hide Ratings	settings.c
 Hide Recently Added	Hide Recently Added	settings.c
 Hide Recent	Hide Recent	settings.c
+Hide Recently Played	Hide Recently Played	settings.c
+Recently Added: Songs	Recently Added: Songs	settings.c
+Recently Added: Albums	Recently Added: Albums	settings.c
+Tidal Downloads: Newest	Tidal Downloads: Newest	settings.c
+Tidal Downloads: Title	Tidal Downloads: Title	settings.c
+Animate Now Playing	Animate Now Playing	settings.c
+Noise Cancellation	Noise Cancellation	settings.c
+Transparency	Transparency	settings.c
+Adaptive	Adaptive	settings.c
+L %s  R %s  Case %s	L %s  R %s  Case %s	settings.c
 Hide Most Played	Hide Most Played	settings.c
 Hide Long Songs	Hide Long Songs	settings.c
 Hide Podcasts	Hide Podcasts	settings.c
@@ -998,6 +1018,9 @@ Light Mode: Auto	Light Mode: Auto	settings.c
 Accent: Card Theme	Accent: Card Theme	settings.c
 Battery: Card Theme	Battery: Card Theme	settings.c
 Light Mode: Card Theme	Light Mode: Card Theme	settings.c
+Accent: Theme	Accent: Theme	settings.c
+Battery: Theme	Battery: Theme	settings.c
+Light Mode: Theme	Light Mode: Theme	settings.c
 Accent: %s	Accent: %s	settings.c
 Theme: %s	Theme: %s	settings.c
 Shortcut: None	Shortcut: None	settings.c
@@ -1005,14 +1028,33 @@ Shortcut: %s	Shortcut: %s	settings.c
 Rounded Corners	Rounded Corners	settings.c
 Smart Awake	Smart Awake	settings.c
 Centred Now Playing	Centred Now Playing	settings.c
+Now Playing: Left	Now Playing: Left	settings.c
+Now Playing: Centred	Now Playing: Centred	settings.c
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	settings.c
 Click With Headphones	Click With Headphones	settings.c
 Single Press Scrub	Single Press Scrub	settings.c
 Time in Title	Time in Title	settings.c
+Only on Home	Only on Home	settings.c
 Set by the card theme	Set by the card theme	settings.c
+Set by theme	Set by theme	settings.c
 Restart to apply?	Restart to apply?	settings.c
 Restart	Restart	settings.c
 Controls	Controls	settings.c
 Theme	Theme	settings.c
+Light Mode	Light Mode	settings.c
+Listening Mode	Listening Mode	settings.c
+Run Setup Again	Run Setup Again	settings.c
+Export Settings	Export Settings	settings.c
+Import Settings	Import Settings	settings.c
+SD card unavailable	SD card unavailable	settings_backup.c
+No valid settings backup	No valid settings backup	settings_backup.c
+Import settings and restart?	Import settings and restart?	settings_backup.c
+Import	Import	settings_backup.c
+Could not import settings	Could not import settings	settings_backup.c
+Replace the settings backup?	Replace the settings backup?	settings_backup.c
+Replace	Replace	settings_backup.c
+Settings saved to SD card	Settings saved to SD card	settings_backup.c
+Could not export settings	Could not export settings	settings_backup.c
 Hide	Hide	settings.c
 Shortcut	Shortcut	settings.c
 Startup Screen	Startup Screen	settings.c

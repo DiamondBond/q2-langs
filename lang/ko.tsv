@@ -107,6 +107,7 @@ local_hr	Hi-Res	하이레스
 local_playlist	Playlists	재생목록
 local_recentadd	Recently Added	최근 추가
 local_recentplay	Recent	최근 재생
+local_recentplay	Recently Played	최근 재생
 local_songer	Artists	아티스트
 local_upmusic	Update Library	라이브러리 업데이트
 login_out	Logout	로그아웃
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	대기 모드
 powerm_sleep	Sleep Timer	슬립 타이머
 recentadd	Recently Added	최근 추가
 recentplay	Recent	최근 재생
+recentplay	Recently Played	최근 재생
 rename	Rename	이름 바꾸기
 renamesuccess	Successfully renamed	이름을 바꿨습니다
 replaygain_track	Song	노래
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	카�
 Card theme file can't be used	Card theme file can't be used	카드 테마 파일을 사용할 수 없습니다
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	카드 테마를 저장했습니다. 다시 시작하면 적용됩니다
 Could not save card theme	Could not save card theme	카드 테마를 저장하지 못했습니다
+Theme turned off after a failed start	Theme turned off after a failed start	시작에 실패해 테마를 껐습니다
+Theme removed. Restart to finish	Theme removed. Restart to finish	테마를 삭제했습니다. 다시 시작하면 완료됩니다
+Theme file can't be used	Theme file can't be used	테마 파일을 사용할 수 없습니다
+Theme saved. Restart to apply	Theme saved. Restart to apply	테마를 저장했습니다. 다시 시작하면 적용됩니다
+Could not save theme	Could not save theme	테마를 저장하지 못했습니다
 Chapter %d	Chapter %d	챕터 %d
 Chapters	Chapters	챕터
 Could not read chapters	Could not read chapters	챕터를 읽지 못했습니다
@@ -508,6 +515,8 @@ Missing	Missing	누락
 Library	Library	라이브러리
 Settings	Settings	설정
 Crossfade: %d s	Crossfade: %d s	크로스페이드: %d초
+Auto From	Auto From	자동 시작
+Auto Until	Auto Until	자동 종료
 Crossfade: Off	Crossfade: Off	크로스페이드: 끔
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	휠 감도: %d%%
 Resume Songs: %d min	Resume Songs: %d min	이어 재생: %d분
@@ -535,6 +544,7 @@ Long Songs	Long Songs	긴 노래
 App Store	App Store	앱 스토어
 Upload Scrobbles	Upload Scrobbles	스크로블 업로드
 Tidal Downloads	Tidal Downloads	Tidal 다운로드
+Recently Added	Recently Added	최근 추가
 Configuration	Configuration	구성
 Couldn't copy the language	Couldn't copy the language	언어를 복사하지 못했습니다
 Could not save to this card	Could not save to this card	이 카드에 저장할 수 없음
@@ -976,6 +986,16 @@ Hide Era	Hide Era	연대 숨기기
 Hide Ratings	Hide Ratings	평점 숨기기
 Hide Recently Added	Hide Recently Added	최근 추가 숨기기
 Hide Recent	Hide Recent	최근 재생 숨기기
+Hide Recently Played	Hide Recently Played	최근 재생 숨기기
+Recently Added: Songs	Recently Added: Songs	최근 추가: 노래
+Recently Added: Albums	Recently Added: Albums	최근 추가: 앨범
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tidal 다운로드: 최신순
+Tidal Downloads: Title	Tidal Downloads: Title	Tidal 다운로드: 제목순
+Animate Now Playing	Animate Now Playing	재생 화면 애니메이션
+Noise Cancellation	Noise Cancellation	소음 제거
+Transparency	Transparency	주변음 허용
+Adaptive	Adaptive	적응형
+L %s  R %s  Case %s	L %s  R %s  Case %s	좌 %s  우 %s  케이스 %s
 Hide Most Played	Hide Most Played	가장 많이 재생 숨기기
 Hide Long Songs	Hide Long Songs	긴 노래 숨기기
 Hide Podcasts	Hide Podcasts	팟캐스트 숨기기
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	라이트 모드: 자동
 Accent: Card Theme	Accent: Card Theme	강조색: 카드 테마
 Battery: Card Theme	Battery: Card Theme	배터리: 카드 테마
 Light Mode: Card Theme	Light Mode: Card Theme	라이트 모드: 카드 테마
+Accent: Theme	Accent: Theme	강조색: 테마
+Battery: Theme	Battery: Theme	배터리: 테마
+Light Mode: Theme	Light Mode: Theme	라이트 모드: 테마
 Accent: %s	Accent: %s	강조색: %s
 Theme: %s	Theme: %s	테마: %s
 Shortcut: None	Shortcut: None	바로가기: 없음
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	바로가기: %s
 Rounded Corners	Rounded Corners	둥근 모서리
 Smart Awake	Smart Awake	스마트 화면 유지
 Centred Now Playing	Centred Now Playing	중앙 정렬 재생 화면
+Now Playing: Left	Now Playing: Left	지금 재생 중: 왼쪽
+Now Playing: Centred	Now Playing: Centred	지금 재생 중: 가운데
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	지금 재생 중: 가운데 1.x
 Click With Headphones	Click With Headphones	헤드폰 연결 시 클릭음
 Single Press Scrub	Single Press Scrub	한 번 눌러 탐색
 Time in Title	Time in Title	제목에 시간 표시
+Only on Home	Only on Home	홈에서만
 Set by the card theme	Set by the card theme	카드 테마에서 설정됨
+Set by theme	Set by theme	테마에서 설정됨
 Restart to apply?	Restart to apply?	다시 시작해서 적용할까요?
 Restart	Restart	다시 시작
 Controls	Controls	컨트롤
 Theme	Theme	테마
+Light Mode	Light Mode	라이트 모드
+Listening Mode	Listening Mode	듣기 모드
+Run Setup Again	Run Setup Again	초기 설정 다시 실행
+Export Settings	Export Settings	설정 내보내기
+Import Settings	Import Settings	설정 가져오기
+SD card unavailable	SD card unavailable	SD 카드를 사용할 수 없습니다
+No valid settings backup	No valid settings backup	유효한 설정 백업이 없습니다
+Import settings and restart?	Import settings and restart?	설정을 가져오고 다시 시작할까요?
+Import	Import	가져오기
+Could not import settings	Could not import settings	설정을 가져올 수 없습니다
+Replace the settings backup?	Replace the settings backup?	설정 백업을 덮어쓸까요?
+Replace	Replace	덮어쓰기
+Settings saved to SD card	Settings saved to SD card	SD 카드에 설정을 저장했습니다
+Could not export settings	Could not export settings	설정을 내보낼 수 없습니다
 Hide	Hide	숨기기
 Shortcut	Shortcut	바로가기
 Startup Screen	Startup Screen	부팅 화면

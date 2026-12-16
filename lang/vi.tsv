@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Danh sách phát
 local_recentadd	Recently Added	Mới thêm
 local_recentplay	Recent	Gần đây
+local_recentplay	Recently Played	Đã phát gần đây
 local_songer	Artists	Nghệ sĩ
 local_upmusic	Update Library	Cập nhật thư viện
 login_out	Logout	Đăng xuất
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Chế độ chờ
 powerm_sleep	Sleep Timer	Hẹn giờ tắt nhạc
 recentadd	Recently Added	Mới thêm
 recentplay	Recent	Gần đây
+recentplay	Recently Played	Đã phát gần đây
 rename	Rename	Đổi tên
 renamesuccess	Successfully renamed	Đã đổi tên
 replaygain_track	Song	Bài hát
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Đã
 Card theme file can't be used	Card theme file can't be used	Không dùng được tệp giao diện thẻ
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Đã lưu giao diện thẻ. Khởi động lại để áp dụng
 Could not save card theme	Could not save card theme	Không lưu được giao diện thẻ
+Theme turned off after a failed start	Theme turned off after a failed start	Đã tắt giao diện sau lần khởi động lỗi
+Theme removed. Restart to finish	Theme removed. Restart to finish	Đã gỡ giao diện. Khởi động lại để hoàn tất
+Theme file can't be used	Theme file can't be used	Không dùng được tệp giao diện
+Theme saved. Restart to apply	Theme saved. Restart to apply	Đã lưu giao diện. Khởi động lại để áp dụng
+Could not save theme	Could not save theme	Không lưu được giao diện
 Chapter %d	Chapter %d	Chương %d
 Chapters	Chapters	Chương
 Could not read chapters	Could not read chapters	Không đọc được chương
@@ -508,6 +515,8 @@ Missing	Missing	Thiếu
 Library	Library	Thư viện
 Settings	Settings	Cài đặt
 Crossfade: %d s	Crossfade: %d s	Chuyển bài mượt: %d giây
+Auto From	Auto From	Tự động từ
+Auto Until	Auto Until	Tự động đến
 Crossfade: Off	Crossfade: Off	Chuyển bài mượt: Tắt
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Độ nhạy vòng xoay: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Phát tiếp bài hát: %d phút
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Bài hát dài
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Gửi scrobble
 Tidal Downloads	Tidal Downloads	Tải xuống từ Tidal
+Recently Added	Recently Added	Mới thêm
 Configuration	Configuration	Cấu hình
 Couldn't copy the language	Couldn't copy the language	Không sao chép được ngôn ngữ
 Could not save to this card	Could not save to this card	Không thể lưu vào thẻ này
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Ẩn Thập niên
 Hide Ratings	Hide Ratings	Ẩn Xếp hạng
 Hide Recently Added	Hide Recently Added	Ẩn Mới thêm
 Hide Recent	Hide Recent	Ẩn Gần đây
+Hide Recently Played	Hide Recently Played	Ẩn bài đã phát gần đây
+Recently Added: Songs	Recently Added: Songs	Mới thêm: Bài hát
+Recently Added: Albums	Recently Added: Albums	Mới thêm: Album
+Tidal Downloads: Newest	Tidal Downloads: Newest	Tải xuống từ Tidal: Mới nhất
+Tidal Downloads: Title	Tidal Downloads: Title	Tải xuống từ Tidal: Tiêu đề
+Animate Now Playing	Animate Now Playing	Hiệu ứng màn hình phát
+Noise Cancellation	Noise Cancellation	Khử tiếng ồn
+Transparency	Transparency	Xuyên âm
+Adaptive	Adaptive	Thích ứng
+L %s  R %s  Case %s	L %s  R %s  Case %s	T %s  P %s  Hộp %s
 Hide Most Played	Hide Most Played	Ẩn Nghe nhiều nhất
 Hide Long Songs	Hide Long Songs	Ẩn Bài hát dài
 Hide Podcasts	Hide Podcasts	Ẩn Podcast
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Chế độ sáng: Tự động
 Accent: Card Theme	Accent: Card Theme	Màu nhấn: Giao diện thẻ
 Battery: Card Theme	Battery: Card Theme	Pin: Giao diện thẻ
 Light Mode: Card Theme	Light Mode: Card Theme	Chế độ sáng: Giao diện thẻ
+Accent: Theme	Accent: Theme	Màu nhấn: Giao diện
+Battery: Theme	Battery: Theme	Pin: Giao diện
+Light Mode: Theme	Light Mode: Theme	Chế độ sáng: Giao diện
 Accent: %s	Accent: %s	Màu nhấn: %s
 Theme: %s	Theme: %s	Giao diện: %s
 Shortcut: None	Shortcut: None	Lối tắt: Không
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Lối tắt: %s
 Rounded Corners	Rounded Corners	Bo tròn góc
 Smart Awake	Smart Awake	Giữ sáng thông minh
 Centred Now Playing	Centred Now Playing	Căn giữa ảnh bìa đang phát
+Now Playing: Left	Now Playing: Left	Đang phát: Trái
+Now Playing: Centred	Now Playing: Centred	Đang phát: Giữa
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Đang phát: Giữa 1.x
 Click With Headphones	Click With Headphones	Âm phím khi có tai nghe
 Single Press Scrub	Single Press Scrub	Nhấn giữa để tua
 Time in Title	Time in Title	Giờ trên tiêu đề
+Only on Home	Only on Home	Chỉ trang chủ
 Set by the card theme	Set by the card theme	Do giao diện thẻ đặt
+Set by theme	Set by theme	Do giao diện đặt
 Restart to apply?	Restart to apply?	Khởi động lại để áp dụng?
 Restart	Restart	Khởi động lại
 Controls	Controls	Điều khiển
 Theme	Theme	Giao diện
+Light Mode	Light Mode	Chế độ sáng
+Listening Mode	Listening Mode	Chế độ nghe
+Run Setup Again	Run Setup Again	Thiết lập lại từ đầu
+Export Settings	Export Settings	Xuất cài đặt
+Import Settings	Import Settings	Nhập cài đặt
+SD card unavailable	SD card unavailable	Không dùng được thẻ SD
+No valid settings backup	No valid settings backup	Không có bản sao cài đặt hợp lệ
+Import settings and restart?	Import settings and restart?	Nhập cài đặt và khởi động lại?
+Import	Import	Nhập
+Could not import settings	Could not import settings	Không thể nhập cài đặt
+Replace the settings backup?	Replace the settings backup?	Thay bản sao lưu cài đặt?
+Replace	Replace	Thay thế
+Settings saved to SD card	Settings saved to SD card	Đã lưu cài đặt vào thẻ SD
+Could not export settings	Could not export settings	Không thể xuất cài đặt
 Hide	Hide	Ẩn
 Shortcut	Shortcut	Lối tắt
 Startup Screen	Startup Screen	Màn hình khởi động

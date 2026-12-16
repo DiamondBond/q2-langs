@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	Плейлисти
 local_recentadd	Recently Added	Нещодавно додані
 local_recentplay	Recent	Нещодавні
+local_recentplay	Recently Played	Нещодавно прослухані
 local_songer	Artists	Виконавці
 local_upmusic	Update Library	Оновити медіатеку
 login_out	Logout	Вийти
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	Очікування
 powerm_sleep	Sleep Timer	Таймер сну
 recentadd	Recently Added	Нещодавно додані
 recentplay	Recent	Нещодавні
+recentplay	Recently Played	Нещодавно прослухані
 rename	Rename	Перейменувати
 renamesuccess	Successfully renamed	Перейменовано
 replaygain_track	Song	Пісня
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	Те
 Card theme file can't be used	Card theme file can't be used	Не вдалося використати файл теми з картки
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	Тему з картки збережено. Перезапустіть, щоб застосувати
 Could not save card theme	Could not save card theme	Не вдалося зберегти тему з картки
+Theme turned off after a failed start	Theme turned off after a failed start	Тему вимкнено після невдалого запуску
+Theme removed. Restart to finish	Theme removed. Restart to finish	Тему видалено. Перезапустіть, щоб завершити
+Theme file can't be used	Theme file can't be used	Не вдалося використати файл теми
+Theme saved. Restart to apply	Theme saved. Restart to apply	Тему збережено. Перезапустіть, щоб застосувати
+Could not save theme	Could not save theme	Не вдалося зберегти тему
 Chapter %d	Chapter %d	Розділ %d
 Chapters	Chapters	Розділи
 Could not read chapters	Could not read chapters	Не вдалося прочитати розділи
@@ -508,6 +515,8 @@ Missing	Missing	Відсутній
 Library	Library	Медіатека
 Settings	Settings	Налаштування
 Crossfade: %d s	Crossfade: %d s	Кросфейд: %d с
+Auto From	Auto From	Авто з
+Auto Until	Auto Until	Авто до
 Crossfade: Off	Crossfade: Off	Кросфейд: Вимкнено
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	Чутливість колеса: %d%%
 Resume Songs: %d min	Resume Songs: %d min	Відновлення позиції: %d хв
@@ -535,6 +544,7 @@ Long Songs	Long Songs	Довгі пісні
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	Надіслати скробли
 Tidal Downloads	Tidal Downloads	Завантаження Tidal
+Recently Added	Recently Added	Нещодавно додані
 Configuration	Configuration	Конфігурація
 Couldn't copy the language	Couldn't copy the language	Не вдалося скопіювати мову
 Could not save to this card	Could not save to this card	Не вдалося зберегти на картку
@@ -976,6 +986,16 @@ Hide Era	Hide Era	Сховати десятиліття
 Hide Ratings	Hide Ratings	Сховати оцінки
 Hide Recently Added	Hide Recently Added	Сховати нещодавно додані
 Hide Recent	Hide Recent	Сховати нещодавні
+Hide Recently Played	Hide Recently Played	Сховати недавно прослухані
+Recently Added: Songs	Recently Added: Songs	Нещодавно додані: Пісні
+Recently Added: Albums	Recently Added: Albums	Нещодавно додані: Альбоми
+Tidal Downloads: Newest	Tidal Downloads: Newest	Завантаження Tidal: Нові
+Tidal Downloads: Title	Tidal Downloads: Title	Завантаження Tidal: Назва
+Animate Now Playing	Animate Now Playing	Анімація програвача
+Noise Cancellation	Noise Cancellation	Шумозаглушення
+Transparency	Transparency	Прозорість
+Adaptive	Adaptive	Адаптивний
+L %s  R %s  Case %s	L %s  R %s  Case %s	Л %s  П %s  Футляр %s
 Hide Most Played	Hide Most Played	Сховати найбільш відтворювані
 Hide Long Songs	Hide Long Songs	Сховати довгі пісні
 Hide Podcasts	Hide Podcasts	Сховати подкасти
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	Світлий режим: Авто
 Accent: Card Theme	Accent: Card Theme	Акцент: Тема з картки
 Battery: Card Theme	Battery: Card Theme	Батарея: Тема з картки
 Light Mode: Card Theme	Light Mode: Card Theme	Світлий режим: Тема з картки
+Accent: Theme	Accent: Theme	Акцент: Тема
+Battery: Theme	Battery: Theme	Батарея: Тема
+Light Mode: Theme	Light Mode: Theme	Світлий режим: Тема
 Accent: %s	Accent: %s	Акцент: %s
 Theme: %s	Theme: %s	Тема: %s
 Shortcut: None	Shortcut: None	Ярлик: Немає
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	Ярлик: %s
 Rounded Corners	Rounded Corners	Округлі кути
 Smart Awake	Smart Awake	Розумне пробудження
 Centred Now Playing	Centred Now Playing	Зараз грає по центру
+Now Playing: Left	Now Playing: Left	Зараз грає: Ліворуч
+Now Playing: Centred	Now Playing: Centred	Зараз грає: По центру
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	Зараз грає: По центру 1.x
 Click With Headphones	Click With Headphones	Клік із навушниками
 Single Press Scrub	Single Press Scrub	Перемотування одним натисканням
 Time in Title	Time in Title	Час у заголовку
+Only on Home	Only on Home	Головна
 Set by the card theme	Set by the card theme	Задано темою з картки
+Set by theme	Set by theme	Задано темою
 Restart to apply?	Restart to apply?	Перезапустити, щоб застосувати?
 Restart	Restart	Перезапустити
 Controls	Controls	Керування
 Theme	Theme	Тема
+Light Mode	Light Mode	Світлий режим
+Listening Mode	Listening Mode	Режим прослуховування
+Run Setup Again	Run Setup Again	Повторити налаштування
+Export Settings	Export Settings	Експорт налаштувань
+Import Settings	Import Settings	Імпорт налаштувань
+SD card unavailable	SD card unavailable	SD-картка недоступна
+No valid settings backup	No valid settings backup	Немає дійсної копії налаштувань
+Import settings and restart?	Import settings and restart?	Імпортувати налаштування й перезапустити?
+Import	Import	Імпортувати
+Could not import settings	Could not import settings	Не вдалося імпортувати налаштування
+Replace the settings backup?	Replace the settings backup?	Замінити резервну копію налаштувань?
+Replace	Replace	Замінити
+Settings saved to SD card	Settings saved to SD card	Налаштування збережено на SD-картці
+Could not export settings	Could not export settings	Не вдалося експортувати налаштування
 Hide	Hide	Сховати
 Shortcut	Shortcut	Ярлик
 Startup Screen	Startup Screen	Екран запуску

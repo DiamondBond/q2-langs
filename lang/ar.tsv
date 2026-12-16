@@ -107,6 +107,7 @@ local_hr	Hi-Res	Hi-Res
 local_playlist	Playlists	قوائم التشغيل
 local_recentadd	Recently Added	أضيفت مؤخرا
 local_recentplay	Recent	الأخيرة
+local_recentplay	Recently Played	تم تشغيلها مؤخرا
 local_songer	Artists	الفنانون
 local_upmusic	Update Library	تحديث المكتبة
 login_out	Logout	تسجيل الخروج
@@ -267,6 +268,7 @@ powerm_deep_off	Standby	الاستعداد
 powerm_sleep	Sleep Timer	مؤقت النوم
 recentadd	Recently Added	أضيفت مؤخرا
 recentplay	Recent	الأخيرة
+recentplay	Recently Played	تم تشغيلها مؤخرا
 rename	Rename	إعادة التسمية
 renamesuccess	Successfully renamed	تمت إعادة التسمية
 replaygain_track	Song	الأغنية
@@ -444,6 +446,11 @@ Card theme removed. Restart to finish	Card theme removed. Restart to finish	تم
 Card theme file can't be used	Card theme file can't be used	لا يمكن استخدام ملف سمة البطاقة
 Card theme saved. Restart to apply	Card theme saved. Restart to apply	تم حفظ سمة البطاقة. أعد التشغيل للتطبيق
 Could not save card theme	Could not save card theme	تعذر حفظ سمة البطاقة
+Theme turned off after a failed start	Theme turned off after a failed start	تم إيقاف السمة بعد فشل التشغيل
+Theme removed. Restart to finish	Theme removed. Restart to finish	تمت إزالة السمة. أعد التشغيل للإنهاء
+Theme file can't be used	Theme file can't be used	لا يمكن استخدام ملف السمة
+Theme saved. Restart to apply	Theme saved. Restart to apply	تم حفظ السمة. أعد التشغيل للتطبيق
+Could not save theme	Could not save theme	تعذر حفظ السمة
 Chapter %d	Chapter %d	الفصل %d
 Chapters	Chapters	الفصول
 Could not read chapters	Could not read chapters	تعذرت قراءة الفصول
@@ -508,6 +515,8 @@ Missing	Missing	مفقود
 Library	Library	المكتبة
 Settings	Settings	الإعدادات
 Crossfade: %d s	Crossfade: %d s	المزج التدريجي: %d ث
+Auto From	Auto From	تلقائي من
+Auto Until	Auto Until	تلقائي حتى
 Crossfade: Off	Crossfade: Off	المزج التدريجي: إيقاف
 Wheel Sensitivity: %d%%	Wheel Sensitivity: %d%%	حساسية العجلة: %d%%
 Resume Songs: %d min	Resume Songs: %d min	استئناف الأغاني: %d د
@@ -535,6 +544,7 @@ Long Songs	Long Songs	أغان طويلة
 App Store	App Store	App Store
 Upload Scrobbles	Upload Scrobbles	رفع Scrobbles
 Tidal Downloads	Tidal Downloads	تنزيلات Tidal
+Recently Added	Recently Added	أضيفت مؤخرا
 Configuration	Configuration	التهيئة
 Couldn't copy the language	Couldn't copy the language	تعذر نسخ اللغة
 Could not save to this card	Could not save to this card	تعذر الحفظ على هذه البطاقة
@@ -976,6 +986,16 @@ Hide Era	Hide Era	إخفاء العقد
 Hide Ratings	Hide Ratings	إخفاء التقييمات
 Hide Recently Added	Hide Recently Added	إخفاء المضافة مؤخرا
 Hide Recent	Hide Recent	إخفاء الأخيرة
+Hide Recently Played	Hide Recently Played	إخفاء ما شُغّل مؤخرا
+Recently Added: Songs	Recently Added: Songs	أضيفت مؤخرا: الأغاني
+Recently Added: Albums	Recently Added: Albums	أضيفت مؤخرا: الألبومات
+Tidal Downloads: Newest	Tidal Downloads: Newest	تنزيلات Tidal: الأحدث
+Tidal Downloads: Title	Tidal Downloads: Title	تنزيلات Tidal: العنوان
+Animate Now Playing	Animate Now Playing	تحريك شاشة التشغيل
+Noise Cancellation	Noise Cancellation	إلغاء الضوضاء
+Transparency	Transparency	الشفافية
+Adaptive	Adaptive	تكيّفي
+L %s  R %s  Case %s	L %s  R %s  Case %s	يس %s يم %s علبة %s
 Hide Most Played	Hide Most Played	إخفاء الأكثر تشغيلا
 Hide Long Songs	Hide Long Songs	إخفاء أغان طويلة
 Hide Podcasts	Hide Podcasts	إخفاء البودكاست
@@ -999,6 +1019,9 @@ Light Mode: Auto	Light Mode: Auto	الوضع الفاتح: تلقائي
 Accent: Card Theme	Accent: Card Theme	اللون المميز: سمة البطاقة
 Battery: Card Theme	Battery: Card Theme	البطارية: سمة البطاقة
 Light Mode: Card Theme	Light Mode: Card Theme	الوضع الفاتح: سمة البطاقة
+Accent: Theme	Accent: Theme	اللون المميز: السمة
+Battery: Theme	Battery: Theme	البطارية: السمة
+Light Mode: Theme	Light Mode: Theme	الوضع الفاتح: السمة
 Accent: %s	Accent: %s	اللون المميز: %s
 Theme: %s	Theme: %s	السمة: %s
 Shortcut: None	Shortcut: None	الاختصار: بلا
@@ -1006,14 +1029,33 @@ Shortcut: %s	Shortcut: %s	الاختصار: %s
 Rounded Corners	Rounded Corners	زوايا مستديرة
 Smart Awake	Smart Awake	إبقاء الشاشة ذكيا
 Centred Now Playing	Centred Now Playing	قيد التشغيل بتوسيط
+Now Playing: Left	Now Playing: Left	قيد التشغيل: يسار
+Now Playing: Centred	Now Playing: Centred	قيد التشغيل: وسط
+Now Playing: Centred 1.x	Now Playing: Centred 1.x	قيد التشغيل: وسط 1.x
 Click With Headphones	Click With Headphones	النقر مع السماعات
 Single Press Scrub	Single Press Scrub	التقديم بضغطة واحدة
 Time in Title	Time in Title	الوقت في العنوان
+Only on Home	Only on Home	الرئيسية
 Set by the card theme	Set by the card theme	تحدده سمة البطاقة
+Set by theme	Set by theme	تحدده السمة
 Restart to apply?	Restart to apply?	إعادة التشغيل للتطبيق؟
 Restart	Restart	إعادة التشغيل
 Controls	Controls	عناصر التحكم
 Theme	Theme	السمة
+Light Mode	Light Mode	الوضع الفاتح
+Listening Mode	Listening Mode	نمط الاستماع
+Run Setup Again	Run Setup Again	إعادة الإعداد الأولي
+Export Settings	Export Settings	تصدير الإعدادات
+Import Settings	Import Settings	استيراد الإعدادات
+SD card unavailable	SD card unavailable	بطاقة SD غير متاحة
+No valid settings backup	No valid settings backup	لا توجد نسخة صالحة للإعدادات
+Import settings and restart?	Import settings and restart?	استيراد الإعدادات وإعادة التشغيل؟
+Import	Import	استيراد
+Could not import settings	Could not import settings	تعذر استيراد الإعدادات
+Replace the settings backup?	Replace the settings backup?	استبدال نسخة الإعدادات الاحتياطية؟
+Replace	Replace	استبدال
+Settings saved to SD card	Settings saved to SD card	تم حفظ الإعدادات على بطاقة SD
+Could not export settings	Could not export settings	تعذر تصدير الإعدادات
 Hide	Hide	إخفاء
 Shortcut	Shortcut	الاختصار
 Startup Screen	Startup Screen	شاشة بدء التشغيل
