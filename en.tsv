@@ -1438,3 +1438,8 @@ Accent: Custom	Accent: Custom	theme_engine.c
 Could not read paused downloads	Could not read paused downloads	tidal.c
 Finish Paused Downloads	Finish Paused Downloads	tidal.c
 Show EQ	Show EQ	assets
+On the last song, hold Play/Pause	On the last song, hold Play/Pause	playlist_range.c
+Start Selection	Start Selection	queue_menu.c
+Add Selection to Playlist	Add Selection to Playlist	queue_menu.c
+Cancel Selection	Cancel Selection	queue_menu.c
+Variant	Variant	settings.c
