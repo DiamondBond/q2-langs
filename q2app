@@ -1,3 +1,4 @@
 name=Languages
 hidden=1
 lang=1
+relocatable=1
