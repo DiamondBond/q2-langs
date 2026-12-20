@@ -1393,3 +1393,49 @@ No favourites	No favourites	لا توجد مفضلة
 Favorites	Favorites	المفضلة
 Groovebox can't start from the card	Groovebox can't start from the card	لا يمكن تشغيل Groovebox من البطاقة
 Groovebox is not on the card	Groovebox is not on the card	Groovebox غير موجود على البطاقة
+fav	Favourites	المفضلة
+local_fav	Favourites	المفضلة
+Hue	Hue	درجة اللون
+Strength	Strength	الشدة
+Hex	Hex	رمز HEX
+Apply	Apply	تطبيق
+About %u min to %u%%	About %u min to %u%%	نحو %u دقيقة للوصول إلى %u%%
+Hide Track Info	Hide Track Info	إخفاء معلومات المقطع
+Receive Bluetooth audio?	Receive Bluetooth audio?	استقبال الصوت عبر Bluetooth؟
+%d new above	%d new above	%d جديدة في الأعلى
+Private	Private	خاص
+Hold the last song	Hold the last song	اضغط مطولا على آخر أغنية
+List changed	List changed	تغيرت القائمة
+Start Range	Start Range	بدء تحديد النطاق
+Add Range to Playlist	Add Range to Playlist	إضافة النطاق إلى قائمة تشغيل
+Cancel Range	Cancel Range	إلغاء تحديد النطاق
+Song Options	Song Options	خيارات الأغنية
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	أعد إضافة بيانات الدخول في إعدادات Scrobble
+Couldn't save scrobble settings	Couldn't save scrobble settings	تعذر حفظ إعدادات Scrobble
+Full Charge Once	Full Charge Once	شحن كامل لمرة واحدة
+Private Session	Private Session	جلسة خاصة
+Hide Favourites	Hide Favourites	إخفاء المفضلة
+Night Listening: Off	Night Listening: Off	الاستماع الليلي: إيقاف
+Night Listening: Low	Night Listening: Low	الاستماع الليلي: منخفض
+Night Listening: High	Night Listening: High	الاستماع الليلي: مرتفع
+Reduce Motion	Reduce Motion	تقليل الحركة
+Turn on Charge Limit first	Turn on Charge Limit first	شغل حد الشحن أولا
+Connect a charger first	Connect a charger first	صل الشاحن أولا
+Press a headset button	Press a headset button	اضغط على زر في سماعة الرأس
+Headset Button Test	Headset Button Test	اختبار أزرار سماعة الرأس
+Previous	Previous	السابق
+Play/Pause	Play/Pause	تشغيل/إيقاف مؤقت
+Play	Play	تشغيل
+Stop	Stop	إيقاف
+Volume up	Volume up	رفع الصوت
+Volume down	Volume down	خفض الصوت
+Key	Key	زر
+Pinned App	Pinned App	التطبيق المثبت
+Pinned App: %s	Pinned App: %s	التطبيق المثبت: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	أكمل التنزيلات المتوقفة مؤقتا في تنزيلات Tidal
+Accent: Burgundy	Accent: Burgundy	اللون المميز: عنابي
+Accent: Mountain Green	Accent: Mountain Green	اللون المميز: أخضر جبلي
+Accent: Custom	Accent: Custom	اللون المميز: مخصص
+Could not read paused downloads	Could not read paused downloads	تعذرت قراءة التنزيلات المتوقفة مؤقتا
+Finish Paused Downloads	Finish Paused Downloads	إكمال التنزيلات المتوقفة مؤقتا
+Show EQ	Show EQ	إظهار المعادل

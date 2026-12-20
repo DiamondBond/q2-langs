@@ -1393,3 +1393,49 @@ No favourites	No favourites	沒有最愛
 Favorites	Favorites	我的最愛
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox 無法從存儲卡啟動
 Groovebox is not on the card	Groovebox is not on the card	存儲卡中沒有 Groovebox
+fav	Favourites	我的最愛
+local_fav	Favourites	我的最愛
+Hue	Hue	色相
+Strength	Strength	強度
+Hex	Hex	十六進制
+Apply	Apply	套用
+About %u min to %u%%	About %u min to %u%%	約 %u 分鐘後充至 %u%%
+Hide Track Info	Hide Track Info	隱藏歌曲資訊
+Receive Bluetooth audio?	Receive Bluetooth audio?	是否接收藍牙音訊？
+%d new above	%d new above	上方有 %d 個新項目
+Private	Private	私人
+Hold the last song	Hold the last song	長按所選範圍的最後一首歌
+List changed	List changed	列表已變更
+Start Range	Start Range	開始選取範圍
+Add Range to Playlist	Add Range to Playlist	將所選範圍添加到歌單
+Cancel Range	Cancel Range	取消選取範圍
+Song Options	Song Options	歌曲選項
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	請在 Scrobble 設定中重新添加登入資料
+Couldn't save scrobble settings	Couldn't save scrobble settings	無法儲存 Scrobble 設定
+Full Charge Once	Full Charge Once	僅此一次充滿電
+Private Session	Private Session	私人聆聽
+Hide Favourites	Hide Favourites	隱藏我的最愛
+Night Listening: Off	Night Listening: Off	夜間聆聽: 關閉
+Night Listening: Low	Night Listening: Low	夜間聆聽: 低
+Night Listening: High	Night Listening: High	夜間聆聽: 高
+Reduce Motion	Reduce Motion	減少動態效果
+Turn on Charge Limit first	Turn on Charge Limit first	請先開啟充電上限
+Connect a charger first	Connect a charger first	請先連接充電器
+Press a headset button	Press a headset button	請按耳機上的按鈕
+Headset Button Test	Headset Button Test	耳機按鍵測試
+Previous	Previous	上一步
+Play/Pause	Play/Pause	播放/暫停
+Play	Play	播放
+Stop	Stop	停止
+Volume up	Volume up	提高音量
+Volume down	Volume down	降低音量
+Key	Key	按鍵
+Pinned App	Pinned App	已固定的應用
+Pinned App: %s	Pinned App: %s	已固定的應用: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	請在 Tidal 下載中完成已暫停的下載
+Accent: Burgundy	Accent: Burgundy	強調色: 酒紅色
+Accent: Mountain Green	Accent: Mountain Green	強調色: 山綠色
+Accent: Custom	Accent: Custom	強調色: 自定義
+Could not read paused downloads	Could not read paused downloads	無法讀取已暫停的下載
+Finish Paused Downloads	Finish Paused Downloads	完成已暫停的下載
+Show EQ	Show EQ	顯示 EQ

@@ -1393,3 +1393,49 @@ No favourites	No favourites	Nincs kedvenc
 Favorites	Favorites	Kedvencek
 Groovebox can't start from the card	Groovebox can't start from the card	A Groovebox nem indítható a kártyáról
 Groovebox is not on the card	Groovebox is not on the card	A Groovebox nincs a kártyán
+fav	Favourites	Kedvencek
+local_fav	Favourites	Kedvencek
+Hue	Hue	Árnyalat
+Strength	Strength	Erősség
+Hex	Hex	HEX
+Apply	Apply	Alkalmaz
+About %u min to %u%%	About %u min to %u%%	Kb. %u perc a(z) %u%% eléréséig
+Hide Track Info	Hide Track Info	Szám adatainak elrejtése
+Receive Bluetooth audio?	Receive Bluetooth audio?	Hang fogadása Bluetooth-on?
+%d new above	%d new above	Új elemek fent: %d
+Private	Private	Privát
+Hold the last song	Hold the last song	Tartsa nyomva az utolsó dalt
+List changed	List changed	A lista megváltozott
+Start Range	Start Range	Kijelölés kezdete
+Add Range to Playlist	Add Range to Playlist	Kijelöltek hozzáadása a lejátszási listához
+Cancel Range	Cancel Range	Kijelölés törlése
+Song Options	Song Options	Dalbeállítások
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Adja meg újra a bejelentkezési adatokat a scrobble-beállításokban
+Couldn't save scrobble settings	Couldn't save scrobble settings	A scrobble-beállítások mentése sikertelen
+Full Charge Once	Full Charge Once	Egyszeri teljes töltés
+Private Session	Private Session	Privát munkamenet
+Hide Favourites	Hide Favourites	Kedvencek elrejtése
+Night Listening: Off	Night Listening: Off	Éjszakai zenehallgatás: Ki
+Night Listening: Low	Night Listening: Low	Éjszakai zenehallgatás: Alacsony
+Night Listening: High	Night Listening: High	Éjszakai zenehallgatás: Magas
+Reduce Motion	Reduce Motion	Animációk csökkentése
+Turn on Charge Limit first	Turn on Charge Limit first	Előbb kapcsolja be a töltési korlátot
+Connect a charger first	Connect a charger first	Előbb csatlakoztasson töltőt
+Press a headset button	Press a headset button	Nyomjon meg egy gombot a fejhallgatón
+Headset Button Test	Headset Button Test	Fejhallgató gombjainak tesztje
+Previous	Previous	Előző
+Play/Pause	Play/Pause	Lejátszás/Szünet
+Play	Play	Lejátszás
+Stop	Stop	Leállítás
+Volume up	Volume up	Hangerő növelése
+Volume down	Volume down	Hangerő csökkentése
+Key	Key	Gomb
+Pinned App	Pinned App	Kitűzött alkalmazás
+Pinned App: %s	Pinned App: %s	Kitűzött alkalmazás: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Fejezze be a szüneteltetett letöltéseket a Tidal-letöltések alatt
+Accent: Burgundy	Accent: Burgundy	Kiemelőszín: Bordó
+Accent: Mountain Green	Accent: Mountain Green	Kiemelőszín: Hegyi zöld
+Accent: Custom	Accent: Custom	Kiemelőszín: Egyéni
+Could not read paused downloads	Could not read paused downloads	A szüneteltetett letöltések nem olvashatók
+Finish Paused Downloads	Finish Paused Downloads	Szüneteltetett letöltések befejezése
+Show EQ	Show EQ	EQ megjelenítése

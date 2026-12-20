@@ -1393,3 +1393,49 @@ No favourites	No favourites	Вибраного немає
 Favorites	Favorites	Вибране
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не можна запустити з картки
 Groovebox is not on the card	Groovebox is not on the card	Groovebox немає на картці
+fav	Favourites	Вибране
+local_fav	Favourites	Вибране
+Hue	Hue	Відтінок
+Strength	Strength	Інтенсивність
+Hex	Hex	HEX
+Apply	Apply	Застосувати
+About %u min to %u%%	About %u min to %u%%	Близько %u хв до %u%%
+Hide Track Info	Hide Track Info	Сховати дані треку
+Receive Bluetooth audio?	Receive Bluetooth audio?	Приймати звук через Bluetooth?
+%d new above	%d new above	Нових вище: %d
+Private	Private	Приватно
+Hold the last song	Hold the last song	Утримуйте останню пісню
+List changed	List changed	Список змінився
+Start Range	Start Range	Почати виділення
+Add Range to Playlist	Add Range to Playlist	Додати виділене до плейлиста
+Cancel Range	Cancel Range	Скасувати виділення
+Song Options	Song Options	Параметри пісні
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Знову введіть дані для входу в налаштуваннях скроблінгу
+Couldn't save scrobble settings	Couldn't save scrobble settings	Не вдалося зберегти налаштування скроблінгу
+Full Charge Once	Full Charge Once	Разове повне заряджання
+Private Session	Private Session	Приватний сеанс
+Hide Favourites	Hide Favourites	Сховати вибране
+Night Listening: Off	Night Listening: Off	Нічний звук: Вимкнено
+Night Listening: Low	Night Listening: Low	Нічний звук: Низький
+Night Listening: High	Night Listening: High	Нічний звук: Високий
+Reduce Motion	Reduce Motion	Менше анімації
+Turn on Charge Limit first	Turn on Charge Limit first	Спершу увімкніть ліміт заряду
+Connect a charger first	Connect a charger first	Спершу підключіть зарядний пристрій
+Press a headset button	Press a headset button	Натисніть кнопку гарнітури
+Headset Button Test	Headset Button Test	Перевірка кнопок гарнітури
+Previous	Previous	Попередній
+Play/Pause	Play/Pause	Грати/Пауза
+Play	Play	Грати
+Stop	Stop	Стоп
+Volume up	Volume up	Гучніше
+Volume down	Volume down	Тихіше
+Key	Key	Клавіша
+Pinned App	Pinned App	Закріплений застосунок
+Pinned App: %s	Pinned App: %s	Закріплений застосунок: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Завершіть призупинені завантаження в розділі «Завантаження Tidal»
+Accent: Burgundy	Accent: Burgundy	Акцент: Бордовий
+Accent: Mountain Green	Accent: Mountain Green	Акцент: Гірська зелень
+Accent: Custom	Accent: Custom	Акцент: Власний
+Could not read paused downloads	Could not read paused downloads	Не вдалося прочитати список призупинених завантажень
+Finish Paused Downloads	Finish Paused Downloads	Завершити призупинені завантаження
+Show EQ	Show EQ	Показувати EQ

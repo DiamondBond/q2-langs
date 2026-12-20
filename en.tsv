@@ -1392,3 +1392,49 @@ No favourites	No favourites	radio.c
 Favorites	Favorites	theme_engine.c
 Groovebox can't start from the card	Groovebox can't start from the card	theme_engine.c
 Groovebox is not on the card	Groovebox is not on the card	theme_engine.c
+fav	Favourites	stock
+local_fav	Favourites	stock
+Hue	Hue	accent_pick.c
+Strength	Strength	accent_pick.c
+Hex	Hex	accent_pick.c
+Apply	Apply	accent_pick.c
+About %u min to %u%%	About %u min to %u%%	battery.c
+Hide Track Info	Hide Track Info	btmeta.c
+Receive Bluetooth audio?	Receive Bluetooth audio?	headset.c
+%d new above	%d new above	list_position.c
+Private	Private	np_bar.c
+Hold the last song	Hold the last song	playlist_range.c
+List changed	List changed	playlist_range.c
+Start Range	Start Range	queue_menu.c
+Add Range to Playlist	Add Range to Playlist	queue_menu.c
+Cancel Range	Cancel Range	queue_menu.c
+Song Options	Song Options	queue_menu.c
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	scrobble_ui.c
+Couldn't save scrobble settings	Couldn't save scrobble settings	scrobble_ui.c
+Full Charge Once	Full Charge Once	settings.c
+Private Session	Private Session	settings.c
+Hide Favourites	Hide Favourites	settings.c
+Night Listening: Off	Night Listening: Off	settings.c
+Night Listening: Low	Night Listening: Low	settings.c
+Night Listening: High	Night Listening: High	settings.c
+Reduce Motion	Reduce Motion	settings.c
+Turn on Charge Limit first	Turn on Charge Limit first	settings.c
+Connect a charger first	Connect a charger first	settings.c
+Press a headset button	Press a headset button	settings.c
+Headset Button Test	Headset Button Test	settings.c
+Previous	Previous	settings.c
+Play/Pause	Play/Pause	settings.c
+Play	Play	settings.c
+Stop	Stop	settings.c
+Volume up	Volume up	settings.c
+Volume down	Volume down	settings.c
+Key	Key	settings.c
+Pinned App	Pinned App	settings.c
+Pinned App: %s	Pinned App: %s	settings.c
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	system.c
+Accent: Burgundy	Accent: Burgundy	theme_engine.c
+Accent: Mountain Green	Accent: Mountain Green	theme_engine.c
+Accent: Custom	Accent: Custom	theme_engine.c
+Could not read paused downloads	Could not read paused downloads	tidal.c
+Finish Paused Downloads	Finish Paused Downloads	tidal.c
+Show EQ	Show EQ	assets

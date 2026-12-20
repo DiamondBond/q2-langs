@@ -1393,3 +1393,49 @@ No favourites	No favourites	没有收藏
 Favorites	Favorites	我的最爱
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox 无法从存储卡启动
 Groovebox is not on the card	Groovebox is not on the card	存储卡里没有 Groovebox
+fav	Favourites	收藏
+local_fav	Favourites	收藏
+Hue	Hue	色相
+Strength	Strength	强度
+Hex	Hex	十六进制
+Apply	Apply	应用
+About %u min to %u%%	About %u min to %u%%	约 %u 分钟后充至 %u%%
+Hide Track Info	Hide Track Info	隐藏歌曲信息
+Receive Bluetooth audio?	Receive Bluetooth audio?	接收蓝牙音频吗？
+%d new above	%d new above	上方有 %d 个新项目
+Private	Private	私密
+Hold the last song	Hold the last song	长按所选范围的最后一首歌
+List changed	List changed	列表已更改
+Start Range	Start Range	开始选择范围
+Add Range to Playlist	Add Range to Playlist	将所选范围加入歌单
+Cancel Range	Cancel Range	取消范围选择
+Song Options	Song Options	歌曲选项
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	请在听歌记录设置中重新添加登录信息
+Couldn't save scrobble settings	Couldn't save scrobble settings	无法保存听歌记录设置
+Full Charge Once	Full Charge Once	仅本次充满
+Private Session	Private Session	私密会话
+Hide Favourites	Hide Favourites	隐藏收藏
+Night Listening: Off	Night Listening: Off	夜间听歌: 关
+Night Listening: Low	Night Listening: Low	夜间听歌: 低
+Night Listening: High	Night Listening: High	夜间听歌: 高
+Reduce Motion	Reduce Motion	减少动态效果
+Turn on Charge Limit first	Turn on Charge Limit first	请先开启充电上限
+Connect a charger first	Connect a charger first	请先连接充电器
+Press a headset button	Press a headset button	请按耳机上的按钮
+Headset Button Test	Headset Button Test	耳机按键测试
+Previous	Previous	上一个
+Play/Pause	Play/Pause	播放/暂停
+Play	Play	播放
+Stop	Stop	停止
+Volume up	Volume up	增大音量
+Volume down	Volume down	减小音量
+Key	Key	按键
+Pinned App	Pinned App	固定的应用
+Pinned App: %s	Pinned App: %s	固定的应用: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	请在 Tidal 下载中完成已暂停的下载
+Accent: Burgundy	Accent: Burgundy	强调色: 酒红色
+Accent: Mountain Green	Accent: Mountain Green	强调色: 山绿色
+Accent: Custom	Accent: Custom	强调色: 自定义
+Could not read paused downloads	Could not read paused downloads	无法读取已暂停的下载
+Finish Paused Downloads	Finish Paused Downloads	完成已暂停的下载
+Show EQ	Show EQ	显示 EQ

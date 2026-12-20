@@ -1393,3 +1393,49 @@ No favourites	No favourites	Không có mục yêu thích
 Favorites	Favorites	Yêu thích
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox không khởi động được từ thẻ
 Groovebox is not on the card	Groovebox is not on the card	Không có Groovebox trên thẻ
+fav	Favourites	Yêu thích
+local_fav	Favourites	Yêu thích
+Hue	Hue	Sắc độ
+Strength	Strength	Cường độ
+Hex	Hex	Mã Hex
+Apply	Apply	Áp dụng
+About %u min to %u%%	About %u min to %u%%	Khoảng %u phút nữa đạt %u%%
+Hide Track Info	Hide Track Info	Ẩn thông tin bài hát
+Receive Bluetooth audio?	Receive Bluetooth audio?	Nhận âm thanh qua Bluetooth?
+%d new above	%d new above	Có %d mục mới ở trên
+Private	Private	Riêng tư
+Hold the last song	Hold the last song	Nhấn giữ bài cuối của dãy
+List changed	List changed	Danh sách đã thay đổi
+Start Range	Start Range	Bắt đầu chọn dãy
+Add Range to Playlist	Add Range to Playlist	Thêm dãy vào danh sách phát
+Cancel Range	Cancel Range	Hủy chọn dãy
+Song Options	Song Options	Tùy chọn bài hát
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Thêm lại thông tin đăng nhập vào cài đặt scrobble
+Couldn't save scrobble settings	Couldn't save scrobble settings	Không thể lưu cài đặt scrobble
+Full Charge Once	Full Charge Once	Sạc đầy một lần
+Private Session	Private Session	Phiên riêng tư
+Hide Favourites	Hide Favourites	Ẩn Yêu thích
+Night Listening: Off	Night Listening: Off	Nghe ban đêm: Tắt
+Night Listening: Low	Night Listening: Low	Nghe ban đêm: Thấp
+Night Listening: High	Night Listening: High	Nghe ban đêm: Cao
+Reduce Motion	Reduce Motion	Giảm chuyển động
+Turn on Charge Limit first	Turn on Charge Limit first	Hãy bật Giới hạn sạc trước
+Connect a charger first	Connect a charger first	Hãy kết nối bộ sạc trước
+Press a headset button	Press a headset button	Nhấn một nút trên tai nghe
+Headset Button Test	Headset Button Test	Kiểm tra nút tai nghe
+Previous	Previous	Trước
+Play/Pause	Play/Pause	Phát/Tạm dừng
+Play	Play	Phát
+Stop	Stop	Dừng
+Volume up	Volume up	Tăng âm lượng
+Volume down	Volume down	Giảm âm lượng
+Key	Key	Phím
+Pinned App	Pinned App	Ứng dụng đã ghim
+Pinned App: %s	Pinned App: %s	Ứng dụng đã ghim: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Tải nốt các mục đã tạm dừng trong Tải xuống từ Tidal
+Accent: Burgundy	Accent: Burgundy	Màu nhấn: Đỏ rượu vang
+Accent: Mountain Green	Accent: Mountain Green	Màu nhấn: Xanh núi
+Accent: Custom	Accent: Custom	Màu nhấn: Tùy chỉnh
+Could not read paused downloads	Could not read paused downloads	Không đọc được các lượt tải đã tạm dừng
+Finish Paused Downloads	Finish Paused Downloads	Tải nốt các mục đã tạm dừng
+Show EQ	Show EQ	Hiện EQ

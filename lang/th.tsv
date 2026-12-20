@@ -1393,3 +1393,49 @@ No favourites	No favourites	ไม่มีรายการโปรด
 Favorites	Favorites	รายการโปรด
 Groovebox can't start from the card	Groovebox can't start from the card	เริ่ม Groovebox จากการ์ดไม่ได้
 Groovebox is not on the card	Groovebox is not on the card	ไม่มี Groovebox ในการ์ด
+fav	Favourites	รายการโปรด
+local_fav	Favourites	รายการโปรด
+Hue	Hue	เฉดสี
+Strength	Strength	ความเข้ม
+Hex	Hex	รหัสสี Hex
+Apply	Apply	ใช้
+About %u min to %u%%	About %u min to %u%%	อีกประมาณ %u นาทีถึง %u%%
+Hide Track Info	Hide Track Info	ซ่อนข้อมูลเพลง
+Receive Bluetooth audio?	Receive Bluetooth audio?	รับเสียงผ่าน Bluetooth หรือไม่
+%d new above	%d new above	มีรายการใหม่ %d รายการด้านบน
+Private	Private	ส่วนตัว
+Hold the last song	Hold the last song	กดเพลงสุดท้ายในช่วงค้างไว้
+List changed	List changed	รายการเปลี่ยนไป
+Start Range	Start Range	เริ่มเลือกช่วง
+Add Range to Playlist	Add Range to Playlist	เพิ่มช่วงที่เลือกในเพลย์ลิสต์
+Cancel Range	Cancel Range	ยกเลิกการเลือกช่วง
+Song Options	Song Options	ตัวเลือกเพลง
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	เพิ่มข้อมูลเข้าสู่ระบบอีกครั้งในการตั้งค่า Scrobble
+Couldn't save scrobble settings	Couldn't save scrobble settings	บันทึกการตั้งค่า Scrobble ไม่ได้
+Full Charge Once	Full Charge Once	ชาร์จเต็มครั้งเดียว
+Private Session	Private Session	เซสชันส่วนตัว
+Hide Favourites	Hide Favourites	ซ่อนรายการโปรด
+Night Listening: Off	Night Listening: Off	ฟังตอนกลางคืน: ปิด
+Night Listening: Low	Night Listening: Low	ฟังตอนกลางคืน: ต่ำ
+Night Listening: High	Night Listening: High	ฟังตอนกลางคืน: สูง
+Reduce Motion	Reduce Motion	ลดการเคลื่อนไหว
+Turn on Charge Limit first	Turn on Charge Limit first	เปิดจำกัดการชาร์จก่อน
+Connect a charger first	Connect a charger first	ต่อที่ชาร์จก่อน
+Press a headset button	Press a headset button	กดปุ่มบนหูฟัง
+Headset Button Test	Headset Button Test	ทดสอบปุ่มหูฟัง
+Previous	Previous	ก่อนหน้า
+Play/Pause	Play/Pause	เล่น/พัก
+Play	Play	เล่น
+Stop	Stop	หยุด
+Volume up	Volume up	เพิ่มเสียง
+Volume down	Volume down	ลดเสียง
+Key	Key	ปุ่ม
+Pinned App	Pinned App	แอปที่ปักหมุด
+Pinned App: %s	Pinned App: %s	แอปที่ปักหมุด: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	ดาวน์โหลดรายการที่พักไว้ให้เสร็จในดาวน์โหลด Tidal
+Accent: Burgundy	Accent: Burgundy	สีเน้น: แดงเบอร์กันดี
+Accent: Mountain Green	Accent: Mountain Green	สีเน้น: เขียวภูเขา
+Accent: Custom	Accent: Custom	สีเน้น: กำหนดเอง
+Could not read paused downloads	Could not read paused downloads	อ่านรายการดาวน์โหลดที่พักไว้ไม่ได้
+Finish Paused Downloads	Finish Paused Downloads	ดาวน์โหลดรายการที่พักไว้ให้เสร็จ
+Show EQ	Show EQ	แสดง EQ

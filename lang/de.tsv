@@ -1393,3 +1393,49 @@ No favourites	No favourites	Keine Favoriten
 Favorites	Favorites	Favoriten
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox startet nicht von der Karte
 Groovebox is not on the card	Groovebox is not on the card	Groovebox ist nicht auf der Karte
+fav	Favourites	Favoriten
+local_fav	Favourites	Favoriten
+Hue	Hue	Farbton
+Strength	Strength	Stärke
+Hex	Hex	Hex
+Apply	Apply	Anwenden
+About %u min to %u%%	About %u min to %u%%	Noch ca. %u Min. bis %u %%
+Hide Track Info	Hide Track Info	Titelinfos ausblenden
+Receive Bluetooth audio?	Receive Bluetooth audio?	Bluetooth-Audio empfangen?
+%d new above	%d new above	%d neue weiter oben
+Private	Private	Privat
+Hold the last song	Hold the last song	Letzten Titel gedrückt halten
+List changed	List changed	Liste geändert
+Start Range	Start Range	Bereichsanfang setzen
+Add Range to Playlist	Add Range to Playlist	Bereich zur Playlist hinzufügen
+Cancel Range	Cancel Range	Bereichsauswahl abbrechen
+Song Options	Song Options	Titeloptionen
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Anmeldedaten in den Scrobble-Einstellungen erneut eingeben
+Couldn't save scrobble settings	Couldn't save scrobble settings	Scrobble-Einstellungen konnten nicht gespeichert werden
+Full Charge Once	Full Charge Once	Einmal voll laden
+Private Session	Private Session	Private Sitzung
+Hide Favourites	Hide Favourites	Favoriten ausblenden
+Night Listening: Off	Night Listening: Off	Nachtmodus: Aus
+Night Listening: Low	Night Listening: Low	Nachtmodus: Niedrig
+Night Listening: High	Night Listening: High	Nachtmodus: Hoch
+Reduce Motion	Reduce Motion	Bewegung reduzieren
+Turn on Charge Limit first	Turn on Charge Limit first	Zuerst Ladelimit einschalten
+Connect a charger first	Connect a charger first	Zuerst Ladegerät anschließen
+Press a headset button	Press a headset button	Eine Taste am Headset drücken
+Headset Button Test	Headset Button Test	Headset-Tastentest
+Previous	Previous	Vorheriger Titel
+Play/Pause	Play/Pause	Wiedergabe/Pause
+Play	Play	Wiedergabe
+Stop	Stop	Stopp
+Volume up	Volume up	Lauter
+Volume down	Volume down	Leiser
+Key	Key	Taste
+Pinned App	Pinned App	Angeheftete App
+Pinned App: %s	Pinned App: %s	Angeheftete App: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Pausierte Downloads unter Tidal-Downloads abschließen
+Accent: Burgundy	Accent: Burgundy	Akzent: Burgunderrot
+Accent: Mountain Green	Accent: Mountain Green	Akzent: Berggrün
+Accent: Custom	Accent: Custom	Akzent: Benutzerdefiniert
+Could not read paused downloads	Could not read paused downloads	Pausierte Downloads konnten nicht gelesen werden
+Finish Paused Downloads	Finish Paused Downloads	Pausierte Downloads abschließen
+Show EQ	Show EQ	EQ anzeigen

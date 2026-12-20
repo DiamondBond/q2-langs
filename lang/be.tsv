@@ -1393,3 +1393,49 @@ No favourites	No favourites	Няма абранага
 Favorites	Favorites	Абранае
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не запускаецца з карты
 Groovebox is not on the card	Groovebox is not on the card	Groovebox няма на карце
+fav	Favourites	Абранае
+local_fav	Favourites	Абранае
+Hue	Hue	Адценне
+Strength	Strength	Інтэнсіўнасць
+Hex	Hex	HEX
+Apply	Apply	Ужыць
+About %u min to %u%%	About %u min to %u%%	Каля %u хв да %u%%
+Hide Track Info	Hide Track Info	Схаваць звесткі пра трэк
+Receive Bluetooth audio?	Receive Bluetooth audio?	Прымаць гук праз Bluetooth?
+%d new above	%d new above	Новых вышэй: %d
+Private	Private	Прыватна
+Hold the last song	Hold the last song	Утрымлівайце апошнюю песню
+List changed	List changed	Спіс змяніўся
+Start Range	Start Range	Пачаць выбар
+Add Range to Playlist	Add Range to Playlist	Дадаць выбранае ў плэйліст
+Cancel Range	Cancel Range	Скасаваць выбар
+Song Options	Song Options	Параметры песні
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Зноў дадайце даныя ўваходу ў налады скроблінгу
+Couldn't save scrobble settings	Couldn't save scrobble settings	Не ўдалося захаваць налады скроблінгу
+Full Charge Once	Full Charge Once	Разава зарадзіць цалкам
+Private Session	Private Session	Прыватны сеанс
+Hide Favourites	Hide Favourites	Схаваць «Абранае»
+Night Listening: Off	Night Listening: Off	Начны рэжым: Выкл.
+Night Listening: Low	Night Listening: Low	Начны рэжым: Нізкі
+Night Listening: High	Night Listening: High	Начны рэжым: Высокі
+Reduce Motion	Reduce Motion	Менш анімацыі
+Turn on Charge Limit first	Turn on Charge Limit first	Спачатку ўключыце ліміт зараду
+Connect a charger first	Connect a charger first	Спачатку падключыце зарадную прыладу
+Press a headset button	Press a headset button	Націсніце кнопку гарнітуры
+Headset Button Test	Headset Button Test	Тэст кнопак гарнітуры
+Previous	Previous	Папярэдні
+Play/Pause	Play/Pause	Прайграванне/Паўза
+Play	Play	Прайграць
+Stop	Stop	Стоп
+Volume up	Volume up	Гучней
+Volume down	Volume down	Цішэй
+Key	Key	Клавіша
+Pinned App	Pinned App	Замацаваная праграма
+Pinned App: %s	Pinned App: %s	Замацаваная праграма: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Завяршыце прыпыненыя спампоўкі ў «Спампоўкі Tidal»
+Accent: Burgundy	Accent: Burgundy	Акцэнт: Бардовы
+Accent: Mountain Green	Accent: Mountain Green	Акцэнт: Горная зеляніна
+Accent: Custom	Accent: Custom	Акцэнт: Свой
+Could not read paused downloads	Could not read paused downloads	Не ўдалося прачытаць спіс прыпыненых спамповак
+Finish Paused Downloads	Finish Paused Downloads	Завяршыць прыпыненыя спампоўкі
+Show EQ	Show EQ	Паказваць эквалайзер

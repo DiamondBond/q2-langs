@@ -1393,3 +1393,49 @@ No favourites	No favourites	Aucun favori
 Favorites	Favorites	Favoris
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ne peut pas démarrer depuis la carte
 Groovebox is not on the card	Groovebox is not on the card	Groovebox n'est pas sur la carte
+fav	Favourites	Favoris
+local_fav	Favourites	Favoris
+Hue	Hue	Teinte
+Strength	Strength	Intensité
+Hex	Hex	Hex
+Apply	Apply	Appliquer
+About %u min to %u%%	About %u min to %u%%	Environ %u min pour atteindre %u %%
+Hide Track Info	Hide Track Info	Masquer les infos du morceau
+Receive Bluetooth audio?	Receive Bluetooth audio?	Recevoir le son Bluetooth ?
+%d new above	%d new above	Nouveautés au-dessus: %d
+Private	Private	Privée
+Hold the last song	Hold the last song	Appui long sur le dernier morceau
+List changed	List changed	La liste a changé
+Start Range	Start Range	Début de sélection
+Add Range to Playlist	Add Range to Playlist	Ajouter la sélection à une playlist
+Cancel Range	Cancel Range	Annuler la sélection
+Song Options	Song Options	Options du morceau
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Ressaisissez vos identifiants dans les réglages du scrobbling
+Couldn't save scrobble settings	Couldn't save scrobble settings	Impossible d'enregistrer les réglages du scrobbling
+Full Charge Once	Full Charge Once	Charge complète une seule fois
+Private Session	Private Session	Session privée
+Hide Favourites	Hide Favourites	Masquer Favoris
+Night Listening: Off	Night Listening: Off	Écoute nocturne: Désactivée
+Night Listening: Low	Night Listening: Low	Écoute nocturne: Faible
+Night Listening: High	Night Listening: High	Écoute nocturne: Élevée
+Reduce Motion	Reduce Motion	Réduire les animations
+Turn on Charge Limit first	Turn on Charge Limit first	Activez d'abord la limite de charge
+Connect a charger first	Connect a charger first	Branchez d'abord un chargeur
+Press a headset button	Press a headset button	Appuyez sur un bouton du casque
+Headset Button Test	Headset Button Test	Test des boutons du casque
+Previous	Previous	Précédent
+Play/Pause	Play/Pause	Lecture/Pause
+Play	Play	Lecture
+Stop	Stop	Arrêt
+Volume up	Volume up	Augmenter le volume
+Volume down	Volume down	Baisser le volume
+Key	Key	Touche
+Pinned App	Pinned App	App épinglée
+Pinned App: %s	Pinned App: %s	App épinglée: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Terminez les téléchargements en pause dans Téléchargements Tidal
+Accent: Burgundy	Accent: Burgundy	Accent: Bordeaux
+Accent: Mountain Green	Accent: Mountain Green	Accent: Vert montagne
+Accent: Custom	Accent: Custom	Accent: Personnalisé
+Could not read paused downloads	Could not read paused downloads	Lecture des téléchargements en pause impossible
+Finish Paused Downloads	Finish Paused Downloads	Terminer les téléchargements en pause
+Show EQ	Show EQ	Afficher l'EQ

@@ -1393,3 +1393,49 @@ No favourites	No favourites	Mėgstamiausių nėra
 Favorites	Favorites	Mėgstamiausi
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox negali pasileisti iš kortelės
 Groovebox is not on the card	Groovebox is not on the card	Groovebox nėra kortelėje
+fav	Favourites	Mėgstamiausi
+local_fav	Favourites	Mėgstamiausi
+Hue	Hue	Atspalvis
+Strength	Strength	Intensyvumas
+Hex	Hex	HEX
+Apply	Apply	Taikyti
+About %u min to %u%%	About %u min to %u%%	Apie %u min. iki %u %%
+Hide Track Info	Hide Track Info	Slėpti dainos informaciją
+Receive Bluetooth audio?	Receive Bluetooth audio?	Priimti garsą per „Bluetooth“?
+%d new above	%d new above	Naujų viršuje: %d
+Private	Private	Privačiai
+Hold the last song	Hold the last song	Palaikykite nuspaudę paskutinę dainą
+List changed	List changed	Sąrašas pasikeitė
+Start Range	Start Range	Pradėti žymėti
+Add Range to Playlist	Add Range to Playlist	Pridėti pažymėtas dainas prie grojaraščio
+Cancel Range	Cancel Range	Atšaukti žymėjimą
+Song Options	Song Options	Dainos parinktys
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	„Scrobbling“ nuostatose iš naujo įveskite prisijungimo duomenis
+Couldn't save scrobble settings	Couldn't save scrobble settings	Nepavyko įrašyti „Scrobbling“ nuostatų
+Full Charge Once	Full Charge Once	Vieną kartą visiškai įkrauti
+Private Session	Private Session	Privatus seansas
+Hide Favourites	Hide Favourites	Slėpti mėgstamiausius
+Night Listening: Off	Night Listening: Off	Naktinis klausymas: išjungta
+Night Listening: Low	Night Listening: Low	Naktinis klausymas: žemas
+Night Listening: High	Night Listening: High	Naktinis klausymas: aukštas
+Reduce Motion	Reduce Motion	Sumažinti animacijų
+Turn on Charge Limit first	Turn on Charge Limit first	Pirmiausia įjunkite įkrovos ribą
+Connect a charger first	Connect a charger first	Pirmiausia prijunkite įkroviklį
+Press a headset button	Press a headset button	Paspauskite ausinių mygtuką
+Headset Button Test	Headset Button Test	Ausinių mygtukų testas
+Previous	Previous	Ankstesnis
+Play/Pause	Play/Pause	Groti/Pauzė
+Play	Play	Groti
+Stop	Stop	Stabdyti
+Volume up	Volume up	Garsinti
+Volume down	Volume down	Tildyti
+Key	Key	Klavišas
+Pinned App	Pinned App	Prisegta programa
+Pinned App: %s	Pinned App: %s	Prisegta programa: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Užbaikite pristabdytus atsisiuntimus skiltyje „Tidal atsisiuntimai“
+Accent: Burgundy	Accent: Burgundy	Akcentas: bordo
+Accent: Mountain Green	Accent: Mountain Green	Akcentas: kalnų žalia
+Accent: Custom	Accent: Custom	Akcentas: pasirinktinė
+Could not read paused downloads	Could not read paused downloads	Nepavyko nuskaityti pristabdytų atsisiuntimų
+Finish Paused Downloads	Finish Paused Downloads	Užbaigti pristabdytus atsisiuntimus
+Show EQ	Show EQ	Rodyti ekvalaizerį

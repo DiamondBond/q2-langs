@@ -1393,3 +1393,49 @@ No favourites	No favourites	No hi ha preferits
 Favorites	Favorites	Preferits
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox no es pot iniciar des de la targeta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox no és a la targeta
+fav	Favourites	Preferits
+local_fav	Favourites	Preferits
+Hue	Hue	To
+Strength	Strength	Intensitat
+Hex	Hex	Hex
+Apply	Apply	Aplica
+About %u min to %u%%	About %u min to %u%%	Uns %u min fins al %u%%
+Hide Track Info	Hide Track Info	Amaga la informació de la pista
+Receive Bluetooth audio?	Receive Bluetooth audio?	Vols rebre àudio per Bluetooth?
+%d new above	%d new above	Nous elements a dalt: %d
+Private	Private	Privada
+Hold the last song	Hold the last song	Mantén premuda l'última cançó
+List changed	List changed	La llista ha canviat
+Start Range	Start Range	Inicia la selecció
+Add Range to Playlist	Add Range to Playlist	Afegeix la selecció a una llista
+Cancel Range	Cancel Range	Cancel·la la selecció
+Song Options	Song Options	Opcions de la cançó
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Torna a posar les dades d'accés als ajustos de scrobbling
+Couldn't save scrobble settings	Couldn't save scrobble settings	No s'han pogut desar els ajustos de scrobbling
+Full Charge Once	Full Charge Once	Càrrega completa un sol cop
+Private Session	Private Session	Sessió privada
+Hide Favourites	Hide Favourites	Amaga Preferits
+Night Listening: Off	Night Listening: Off	Escolta nocturna: Desactivada
+Night Listening: Low	Night Listening: Low	Escolta nocturna: Baixa
+Night Listening: High	Night Listening: High	Escolta nocturna: Alta
+Reduce Motion	Reduce Motion	Redueix el moviment
+Turn on Charge Limit first	Turn on Charge Limit first	Activa primer el límit de càrrega
+Connect a charger first	Connect a charger first	Connecta primer un carregador
+Press a headset button	Press a headset button	Prem un botó dels auriculars
+Headset Button Test	Headset Button Test	Prova de botons dels auriculars
+Previous	Previous	Anterior
+Play/Pause	Play/Pause	Reprodueix/Pausa
+Play	Play	Reprodueix
+Stop	Stop	Atura
+Volume up	Volume up	Apuja el volum
+Volume down	Volume down	Abaixa el volum
+Key	Key	Tecla
+Pinned App	Pinned App	Aplicació fixada
+Pinned App: %s	Pinned App: %s	Aplicació fixada: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Acaba les baixades en pausa a Baixades de Tidal
+Accent: Burgundy	Accent: Burgundy	Accent: Bordeus
+Accent: Mountain Green	Accent: Mountain Green	Accent: Verd muntanya
+Accent: Custom	Accent: Custom	Accent: Personalitzat
+Could not read paused downloads	Could not read paused downloads	No s'han pogut llegir les baixades en pausa
+Finish Paused Downloads	Finish Paused Downloads	Acaba les baixades en pausa
+Show EQ	Show EQ	Mostra l'EQ

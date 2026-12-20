@@ -1393,3 +1393,49 @@ No favourites	No favourites	Нет избранного
 Favorites	Favorites	Избранное
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox не запускается с карты
 Groovebox is not on the card	Groovebox is not on the card	Groovebox нет на карте
+fav	Favourites	Избранное
+local_fav	Favourites	Избранное
+Hue	Hue	Оттенок
+Strength	Strength	Интенсивность
+Hex	Hex	HEX
+Apply	Apply	Применить
+About %u min to %u%%	About %u min to %u%%	Около %u мин до %u%%
+Hide Track Info	Hide Track Info	Скрыть данные о треке
+Receive Bluetooth audio?	Receive Bluetooth audio?	Принимать звук по Bluetooth?
+%d new above	%d new above	Новых выше: %d
+Private	Private	Приватно
+Hold the last song	Hold the last song	Удерживайте последнюю песню
+List changed	List changed	Список изменился
+Start Range	Start Range	Начать выделение
+Add Range to Playlist	Add Range to Playlist	Добавить выделенное в плейлист
+Cancel Range	Cancel Range	Отменить выделение
+Song Options	Song Options	Параметры песни
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Заново введите данные для входа в настройках скробблинга
+Couldn't save scrobble settings	Couldn't save scrobble settings	Не удалось сохранить настройки скробблинга
+Full Charge Once	Full Charge Once	Разовая полная зарядка
+Private Session	Private Session	Приватный сеанс
+Hide Favourites	Hide Favourites	Скрыть «Избранное»
+Night Listening: Off	Night Listening: Off	Ночной режим: Выкл.
+Night Listening: Low	Night Listening: Low	Ночной режим: Низкий
+Night Listening: High	Night Listening: High	Ночной режим: Высокий
+Reduce Motion	Reduce Motion	Меньше анимации
+Turn on Charge Limit first	Turn on Charge Limit first	Сначала включите лимит заряда
+Connect a charger first	Connect a charger first	Сначала подключите зарядное устройство
+Press a headset button	Press a headset button	Нажмите кнопку гарнитуры
+Headset Button Test	Headset Button Test	Проверка кнопок гарнитуры
+Previous	Previous	Предыдущий
+Play/Pause	Play/Pause	Воспроизведение/Пауза
+Play	Play	Воспроизвести
+Stop	Stop	Стоп
+Volume up	Volume up	Громче
+Volume down	Volume down	Тише
+Key	Key	Клавиша
+Pinned App	Pinned App	Закреплённое приложение
+Pinned App: %s	Pinned App: %s	Закреплённое приложение: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Завершите приостановленные загрузки в разделе «Загрузки Tidal»
+Accent: Burgundy	Accent: Burgundy	Акцент: Бордовый
+Accent: Mountain Green	Accent: Mountain Green	Акцент: Горная зелень
+Accent: Custom	Accent: Custom	Акцент: Свой
+Could not read paused downloads	Could not read paused downloads	Не удалось прочитать список приостановленных загрузок
+Finish Paused Downloads	Finish Paused Downloads	Завершить приостановленные загрузки
+Show EQ	Show EQ	Показывать эквалайзер

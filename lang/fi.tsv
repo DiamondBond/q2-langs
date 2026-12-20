@@ -1393,3 +1393,49 @@ No favourites	No favourites	Ei suosikkeja
 Favorites	Favorites	Suosikit
 Groovebox can't start from the card	Groovebox can't start from the card	Groovebox ei voi käynnistyä kortilta
 Groovebox is not on the card	Groovebox is not on the card	Groovebox ei ole kortilla
+fav	Favourites	Suosikit
+local_fav	Favourites	Suosikit
+Hue	Hue	Sävy
+Strength	Strength	Voimakkuus
+Hex	Hex	Heksakoodi
+Apply	Apply	Käytä
+About %u min to %u%%	About %u min to %u%%	Noin %u min tasoon %u %%
+Hide Track Info	Hide Track Info	Piilota kappaleen tiedot
+Receive Bluetooth audio?	Receive Bluetooth audio?	Vastaanotetaanko Bluetooth-ääntä?
+%d new above	%d new above	Yllä %d uutta
+Private	Private	Yksityinen
+Hold the last song	Hold the last song	Pidä viimeistä kappaletta painettuna
+List changed	List changed	Lista muuttui
+Start Range	Start Range	Aloita alueen valinta
+Add Range to Playlist	Add Range to Playlist	Lisää alue soittolistaan
+Cancel Range	Cancel Range	Peru alueen valinta
+Song Options	Song Options	Kappaleen valinnat
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	Lisää kirjautumistiedot uudelleen scrobble-asetuksiin
+Couldn't save scrobble settings	Couldn't save scrobble settings	Scrobble-asetusten tallennus epäonnistui
+Full Charge Once	Full Charge Once	Lataa täyteen kerran
+Private Session	Private Session	Yksityinen istunto
+Hide Favourites	Hide Favourites	Piilota suosikit
+Night Listening: Off	Night Listening: Off	Yökuuntelu: Pois
+Night Listening: Low	Night Listening: Low	Yökuuntelu: Matala
+Night Listening: High	Night Listening: High	Yökuuntelu: Korkea
+Reduce Motion	Reduce Motion	Vähennä liikettä
+Turn on Charge Limit first	Turn on Charge Limit first	Ota ensin latausraja käyttöön
+Connect a charger first	Connect a charger first	Kytke ensin laturi
+Press a headset button	Press a headset button	Paina kuulokkeiden painiketta
+Headset Button Test	Headset Button Test	Kuulokkeiden painiketesti
+Previous	Previous	Edellinen
+Play/Pause	Play/Pause	Toisto/Tauko
+Play	Play	Toisto
+Stop	Stop	Pysäytä
+Volume up	Volume up	Lisää ääntä
+Volume down	Volume down	Vähennä ääntä
+Key	Key	Painike
+Pinned App	Pinned App	Kiinnitetty sovellus
+Pinned App: %s	Pinned App: %s	Kiinnitetty sovellus: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Viimeistele keskeytetyt lataukset kohdassa Tidal-lataukset
+Accent: Burgundy	Accent: Burgundy	Korostusväri: Viininpunainen
+Accent: Mountain Green	Accent: Mountain Green	Korostusväri: Vuorenvihreä
+Accent: Custom	Accent: Custom	Korostusväri: Oma
+Could not read paused downloads	Could not read paused downloads	Keskeytettyjen latausten luku epäonnistui
+Finish Paused Downloads	Finish Paused Downloads	Viimeistele keskeytetyt lataukset
+Show EQ	Show EQ	Näytä taajuuskorjain

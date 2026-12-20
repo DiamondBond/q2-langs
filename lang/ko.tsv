@@ -1393,3 +1393,49 @@ No favourites	No favourites	즐겨찾기 없음
 Favorites	Favorites	즐겨찾기
 Groovebox can't start from the card	Groovebox can't start from the card	카드에서 Groovebox를 시작할 수 없습니다
 Groovebox is not on the card	Groovebox is not on the card	카드에 Groovebox가 없습니다
+fav	Favourites	즐겨찾기
+local_fav	Favourites	즐겨찾기
+Hue	Hue	색상
+Strength	Strength	강도
+Hex	Hex	16진수
+Apply	Apply	적용
+About %u min to %u%%	About %u min to %u%%	약 %u분 후 %u%% 도달
+Hide Track Info	Hide Track Info	곡 정보 숨기기
+Receive Bluetooth audio?	Receive Bluetooth audio?	블루투스 오디오를 수신할까요?
+%d new above	%d new above	위에 새 항목 %d개
+Private	Private	비공개
+Hold the last song	Hold the last song	범위의 마지막 곡을 길게 누르세요
+List changed	List changed	목록이 변경되었습니다
+Start Range	Start Range	범위 선택 시작
+Add Range to Playlist	Add Range to Playlist	선택 범위를 재생목록에 추가
+Cancel Range	Cancel Range	범위 선택 취소
+Song Options	Song Options	노래 옵션
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	스크로블 설정에 로그인 정보를 다시 추가하세요
+Couldn't save scrobble settings	Couldn't save scrobble settings	스크로블 설정을 저장할 수 없습니다
+Full Charge Once	Full Charge Once	이번만 완전 충전
+Private Session	Private Session	비공개 세션
+Hide Favourites	Hide Favourites	즐겨찾기 숨기기
+Night Listening: Off	Night Listening: Off	야간 감상: 끔
+Night Listening: Low	Night Listening: Low	야간 감상: 낮음
+Night Listening: High	Night Listening: High	야간 감상: 높음
+Reduce Motion	Reduce Motion	동작 줄이기
+Turn on Charge Limit first	Turn on Charge Limit first	먼저 충전 한도를 켜세요
+Connect a charger first	Connect a charger first	먼저 충전기를 연결하세요
+Press a headset button	Press a headset button	헤드셋 버튼을 누르세요
+Headset Button Test	Headset Button Test	헤드셋 버튼 테스트
+Previous	Previous	이전
+Play/Pause	Play/Pause	재생/일시정지
+Play	Play	재생
+Stop	Stop	정지
+Volume up	Volume up	볼륨 높이기
+Volume down	Volume down	볼륨 낮추기
+Key	Key	버튼
+Pinned App	Pinned App	고정 앱
+Pinned App: %s	Pinned App: %s	고정 앱: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Tidal 다운로드에서 일시정지한 다운로드를 완료하세요
+Accent: Burgundy	Accent: Burgundy	강조색: 버건디
+Accent: Mountain Green	Accent: Mountain Green	강조색: 마운틴 그린
+Accent: Custom	Accent: Custom	강조색: 사용자 설정
+Could not read paused downloads	Could not read paused downloads	일시정지한 다운로드를 읽을 수 없습니다
+Finish Paused Downloads	Finish Paused Downloads	일시정지한 다운로드 완료
+Show EQ	Show EQ	EQ 표시

@@ -1393,3 +1393,49 @@ No favourites	No favourites	お気に入りなし
 Favorites	Favorites	お気に入り
 Groovebox can't start from the card	Groovebox can't start from the card	Grooveboxをカードから起動できません
 Groovebox is not on the card	Groovebox is not on the card	Grooveboxがカードにありません
+fav	Favourites	お気に入り
+local_fav	Favourites	お気に入り
+Hue	Hue	色相
+Strength	Strength	強さ
+Hex	Hex	16進数
+Apply	Apply	適用
+About %u min to %u%%	About %u min to %u%%	約%u分で%u%%に到達
+Hide Track Info	Hide Track Info	曲情報を非表示
+Receive Bluetooth audio?	Receive Bluetooth audio?	Bluetoothで音声を受信しますか？
+%d new above	%d new above	上に新着%d件
+Private	Private	非公開
+Hold the last song	Hold the last song	範囲の最後の曲を長押し
+List changed	List changed	リストが変更されました
+Start Range	Start Range	範囲選択を開始
+Add Range to Playlist	Add Range to Playlist	選択範囲をプレイリストに追加
+Cancel Range	Cancel Range	範囲選択を解除
+Song Options	Song Options	曲のオプション
+Add your logins back to scrobble settings	Add your logins back to scrobble settings	スクロブル設定にログイン情報を再登録してください
+Couldn't save scrobble settings	Couldn't save scrobble settings	スクロブル設定を保存できませんでした
+Full Charge Once	Full Charge Once	今回のみ満充電
+Private Session	Private Session	プライベートセッション
+Hide Favourites	Hide Favourites	お気に入りを非表示
+Night Listening: Off	Night Listening: Off	夜間リスニング: オフ
+Night Listening: Low	Night Listening: Low	夜間リスニング: 低
+Night Listening: High	Night Listening: High	夜間リスニング: 高
+Reduce Motion	Reduce Motion	動きを減らす
+Turn on Charge Limit first	Turn on Charge Limit first	先に充電上限をオンにしてください
+Connect a charger first	Connect a charger first	先に充電器を接続してください
+Press a headset button	Press a headset button	ヘッドセットのボタンを押してください
+Headset Button Test	Headset Button Test	ヘッドセットのボタンテスト
+Previous	Previous	前へ
+Play/Pause	Play/Pause	再生/一時停止
+Play	Play	再生
+Stop	Stop	停止
+Volume up	Volume up	音量を上げる
+Volume down	Volume down	音量を下げる
+Key	Key	キー
+Pinned App	Pinned App	固定アプリ
+Pinned App: %s	Pinned App: %s	固定アプリ: %s
+Finish paused downloads in Tidal Downloads	Finish paused downloads in Tidal Downloads	Tidalダウンロードで一時停止中のダウンロードを完了してください
+Accent: Burgundy	Accent: Burgundy	アクセント: バーガンディ
+Accent: Mountain Green	Accent: Mountain Green	アクセント: マウンテングリーン
+Accent: Custom	Accent: Custom	アクセント: カスタム
+Could not read paused downloads	Could not read paused downloads	一時停止中のダウンロードを読み込めませんでした
+Finish Paused Downloads	Finish Paused Downloads	一時停止中のダウンロードを完了
+Show EQ	Show EQ	EQを表示
