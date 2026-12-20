@@ -1443,3 +1443,9 @@ Start Selection	Start Selection	queue_menu.c
 Add Selection to Playlist	Add Selection to Playlist	queue_menu.c
 Cancel Selection	Cancel Selection	queue_menu.c
 Variant	Variant	settings.c
+Quick Settings	Quick Settings	centre_return.c
+System Settings	System Settings	centre_return.c
+Bluetooth Options	Bluetooth Options	settings.c
+Centre+Return	Centre+Return	settings.c
+BT Options	BT Options	settings.c
+Shortcut Gesture	Shortcut Gesture	settings.c
