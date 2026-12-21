@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	블루투스 옵션
 Centre+Return	Centre+Return	가운데+뒤로
 BT Options	BT Options	BT 옵션
 Shortcut Gesture	Shortcut Gesture	버튼 바로가기
+system_netservice	Network Services	네트워크 서비스
+system_reset	Backup & Reset	백업 및 초기화
+Network Services	Network Services	네트워크 서비스
+Importing…	Importing…	가져오는 중…
+Check backup in .q2/store	Check backup in .q2/store	.q2/store에서 백업 확인
+Could not verify playlist	Could not verify playlist	재생목록을 확인할 수 없습니다
+%d of %d songs in playlist	%d of %d songs in playlist	재생목록에 있는 곡 %d/%d
+Show Status Bar	Show Status Bar	상태 표시줄 표시
+Fade Buttons	Fade Buttons	버튼 서서히 숨기기
+Coloured Background	Coloured Background	컬러 배경
+Show Streaming	Show Streaming	스트리밍 표시
+Show Folder	Show Folder	폴더 표시
+Show in Library	Show in Library	라이브러리에 표시
+Home Screen	Home Screen	홈 화면
+Battery & Charging	Battery & Charging	배터리 및 충전
+Tags & Sorting	Tags & Sorting	태그 및 정렬
+Resume & Skip	Resume & Skip	이어 재생 및 건너뛰기
+Volume	Volume	볼륨
+Audio Output	Audio Output	오디오 출력
+Layout: Split	Layout: Split	레이아웃: 분할
+Layout: Full	Layout: Full	레이아웃: 전체
+Layout: Carousel	Layout: Carousel	레이아웃: 캐러셀
+Layout: Centred	Layout: Centred	레이아웃: 가운데
+Layout: Left	Layout: Left	레이아웃: 왼쪽
+Style	Style	스타일

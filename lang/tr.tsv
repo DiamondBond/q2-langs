@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Bluetooth seçenekleri
 Centre+Return	Centre+Return	Orta+Geri
 BT Options	BT Options	BT seçenekleri
 Shortcut Gesture	Shortcut Gesture	Tuş kısayolu
+system_netservice	Network Services	Ağ hizmetleri
+system_reset	Backup & Reset	Yedekleme ve sıfırlama
+Network Services	Network Services	Ağ hizmetleri
+Importing…	Importing…	İçe aktarılıyor…
+Check backup in .q2/store	Check backup in .q2/store	.q2/store içindeki yedeği denetle
+Could not verify playlist	Could not verify playlist	Çalma listesi doğrulanamadı
+%d of %d songs in playlist	%d of %d songs in playlist	Listede %d/%d şarkı
+Show Status Bar	Show Status Bar	Durum çubuğunu göster
+Fade Buttons	Fade Buttons	Tuşları yavaşça gizle
+Coloured Background	Coloured Background	Renkli arka plan
+Show Streaming	Show Streaming	Akışı göster
+Show Folder	Show Folder	Klasörü göster
+Show in Library	Show in Library	Kitaplıkta göster
+Home Screen	Home Screen	Ana ekran
+Battery & Charging	Battery & Charging	Pil ve şarj
+Tags & Sorting	Tags & Sorting	Etiketler ve sıralama
+Resume & Skip	Resume & Skip	Devam et ve atla
+Volume	Volume	Ses düzeyi
+Audio Output	Audio Output	Ses çıkışı
+Layout: Split	Layout: Split	Düzen: Bölünmüş
+Layout: Full	Layout: Full	Düzen: Tam
+Layout: Carousel	Layout: Carousel	Düzen: Döner
+Layout: Centred	Layout: Centred	Düzen: Ortada
+Layout: Left	Layout: Left	Düzen: Solda
+Style	Style	Stil

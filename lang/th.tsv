@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	ตัวเลือกบลูทูธ
 Centre+Return	Centre+Return	กลาง+กลับ
 BT Options	BT Options	ตัวเลือก BT
 Shortcut Gesture	Shortcut Gesture	ปุ่มลัด
+system_netservice	Network Services	บริการเครือข่าย
+system_reset	Backup & Reset	สำรองข้อมูลและรีเซ็ต
+Network Services	Network Services	บริการเครือข่าย
+Importing…	Importing…	กำลังนำเข้า…
+Check backup in .q2/store	Check backup in .q2/store	ตรวจข้อมูลสำรองใน .q2/store
+Could not verify playlist	Could not verify playlist	ตรวจสอบเพลย์ลิสต์ไม่ได้
+%d of %d songs in playlist	%d of %d songs in playlist	ในเพลย์ลิสต์ %d จาก %d เพลง
+Show Status Bar	Show Status Bar	แสดงแถบสถานะ
+Fade Buttons	Fade Buttons	ค่อย ๆ ซ่อนปุ่ม
+Coloured Background	Coloured Background	พื้นหลังสี
+Show Streaming	Show Streaming	แสดงสตรีมมิง
+Show Folder	Show Folder	แสดงโฟลเดอร์
+Show in Library	Show in Library	แสดงในคลังเพลง
+Home Screen	Home Screen	หน้าจอหลัก
+Battery & Charging	Battery & Charging	แบตเตอรี่และการชาร์จ
+Tags & Sorting	Tags & Sorting	แท็กและการเรียงลำดับ
+Resume & Skip	Resume & Skip	เล่นต่อและข้าม
+Volume	Volume	ระดับเสียง
+Audio Output	Audio Output	เอาต์พุตเสียง
+Layout: Split	Layout: Split	การจัดวาง: แยกจอ
+Layout: Full	Layout: Full	การจัดวาง: เต็มจอ
+Layout: Carousel	Layout: Carousel	การจัดวาง: หมุนวน
+Layout: Centred	Layout: Centred	การจัดวาง: กึ่งกลาง
+Layout: Left	Layout: Left	การจัดวาง: ซ้าย
+Style	Style	รูปแบบ

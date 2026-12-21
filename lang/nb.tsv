@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Bluetooth-valg
 Centre+Return	Centre+Return	Midten+Tilbake
 BT Options	BT Options	BT-valg
 Shortcut Gesture	Shortcut Gesture	Knappesnarvei
+system_netservice	Network Services	Nettverkstjenester
+system_reset	Backup & Reset	Sikkerhetskopi og nullstilling
+Network Services	Network Services	Nettverkstjenester
+Importing…	Importing…	Importerer…
+Check backup in .q2/store	Check backup in .q2/store	Sjekk kopien i .q2/store
+Could not verify playlist	Could not verify playlist	Kunne ikke sjekke spillelisten
+%d of %d songs in playlist	%d of %d songs in playlist	%d av %d sanger på listen
+Show Status Bar	Show Status Bar	Vis statuslinje
+Fade Buttons	Fade Buttons	Ton ut knappene
+Coloured Background	Coloured Background	Farget bakgrunn
+Show Streaming	Show Streaming	Vis strømming
+Show Folder	Show Folder	Vis mappe
+Show in Library	Show in Library	Vis i biblioteket
+Home Screen	Home Screen	Hjemskjerm
+Battery & Charging	Battery & Charging	Batteri og lading
+Tags & Sorting	Tags & Sorting	Tagger og sortering
+Resume & Skip	Resume & Skip	Gjenoppta og hopp over
+Volume	Volume	Volum
+Audio Output	Audio Output	Lydutgang
+Layout: Split	Layout: Split	Oppsett: Delt
+Layout: Full	Layout: Full	Oppsett: Full
+Layout: Carousel	Layout: Carousel	Oppsett: Karusell
+Layout: Centred	Layout: Centred	Oppsett: Midtstilt
+Layout: Left	Layout: Left	Oppsett: Venstre
+Style	Style	Stil

@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	خيارات Bluetooth
 Centre+Return	Centre+Return	المركز+رجوع
 BT Options	BT Options	خيارات BT
 Shortcut Gesture	Shortcut Gesture	اختصار الأزرار
+system_netservice	Network Services	خدمات الشبكة
+system_reset	Backup & Reset	نسخ احتياطي وإعادة ضبط
+Network Services	Network Services	خدمات الشبكة
+Importing…	Importing…	جار الاستيراد…
+Check backup in .q2/store	Check backup in .q2/store	تحقق من النسخة في ‎.q2/store‎
+Could not verify playlist	Could not verify playlist	تعذر التحقق من قائمة التشغيل
+%d of %d songs in playlist	%d of %d songs in playlist	في القائمة %d من %d
+Show Status Bar	Show Status Bar	إظهار شريط الحالة
+Fade Buttons	Fade Buttons	إخفاء الأزرار تدريجيا
+Coloured Background	Coloured Background	خلفية ملونة
+Show Streaming	Show Streaming	إظهار البث
+Show Folder	Show Folder	إظهار المجلد
+Show in Library	Show in Library	إظهار في المكتبة
+Home Screen	Home Screen	الشاشة الرئيسية
+Battery & Charging	Battery & Charging	البطارية والشحن
+Tags & Sorting	Tags & Sorting	الوسوم والفرز
+Resume & Skip	Resume & Skip	الاستئناف والتخطي
+Volume	Volume	مستوى الصوت
+Audio Output	Audio Output	إخراج الصوت
+Layout: Split	Layout: Split	التخطيط: مقسم
+Layout: Full	Layout: Full	التخطيط: كامل
+Layout: Carousel	Layout: Carousel	التخطيط: دوار
+Layout: Centred	Layout: Centred	التخطيط: وسط
+Layout: Left	Layout: Left	التخطيط: يسار
+Style	Style	النمط

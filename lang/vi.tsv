@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Tùy chọn Bluetooth
 Centre+Return	Centre+Return	Giữa+Quay lại
 BT Options	BT Options	Tùy chọn BT
 Shortcut Gesture	Shortcut Gesture	Tổ hợp phím tắt
+system_netservice	Network Services	Dịch vụ mạng
+system_reset	Backup & Reset	Sao lưu và đặt lại
+Network Services	Network Services	Dịch vụ mạng
+Importing…	Importing…	Đang nhập…
+Check backup in .q2/store	Check backup in .q2/store	Kiểm tra bản sao ở .q2/store
+Could not verify playlist	Could not verify playlist	Không thể kiểm tra danh sách phát
+%d of %d songs in playlist	%d of %d songs in playlist	Có %d/%d bài trong danh sách
+Show Status Bar	Show Status Bar	Hiện thanh trạng thái
+Fade Buttons	Fade Buttons	Làm mờ dần các nút
+Coloured Background	Coloured Background	Nền màu
+Show Streaming	Show Streaming	Hiện Streaming
+Show Folder	Show Folder	Hiện Thư mục
+Show in Library	Show in Library	Hiện trong thư viện
+Home Screen	Home Screen	Màn hình chính
+Battery & Charging	Battery & Charging	Pin và sạc
+Tags & Sorting	Tags & Sorting	Thẻ và sắp xếp
+Resume & Skip	Resume & Skip	Phát tiếp và bỏ qua
+Volume	Volume	Âm lượng
+Audio Output	Audio Output	Đầu ra âm thanh
+Layout: Split	Layout: Split	Bố cục: Chia đôi
+Layout: Full	Layout: Full	Bố cục: Đầy đủ
+Layout: Carousel	Layout: Carousel	Bố cục: Vòng xoay
+Layout: Centred	Layout: Centred	Bố cục: Giữa
+Layout: Left	Layout: Left	Bố cục: Trái
+Style	Style	Kiểu

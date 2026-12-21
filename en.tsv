@@ -1449,3 +1449,28 @@ Bluetooth Options	Bluetooth Options	settings.c
 Centre+Return	Centre+Return	settings.c
 BT Options	BT Options	settings.c
 Shortcut Gesture	Shortcut Gesture	settings.c
+system_netservice	Network Services	stock
+system_reset	Backup & Reset	stock
+Network Services	Network Services	addon.c
+Importing…	Importing…	addon_library.c
+Check backup in .q2/store	Check backup in .q2/store	netupdate.c
+Could not verify playlist	Could not verify playlist	playlists.c
+%d of %d songs in playlist	%d of %d songs in playlist	playlists.c
+Show Status Bar	Show Status Bar	settings.c
+Fade Buttons	Fade Buttons	settings.c
+Coloured Background	Coloured Background	settings.c
+Show Streaming	Show Streaming	settings.c
+Show Folder	Show Folder	settings.c
+Show in Library	Show in Library	settings.c
+Home Screen	Home Screen	settings.c
+Battery & Charging	Battery & Charging	settings.c
+Tags & Sorting	Tags & Sorting	settings.c
+Resume & Skip	Resume & Skip	settings.c
+Volume	Volume	settings.c
+Audio Output	Audio Output	settings.c
+Layout: Split	Layout: Split	settings.c
+Layout: Full	Layout: Full	settings.c
+Layout: Carousel	Layout: Carousel	settings.c
+Layout: Centred	Layout: Centred	settings.c
+Layout: Left	Layout: Left	settings.c
+Style	Style	assets

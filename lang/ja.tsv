@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Bluetoothオプション
 Centre+Return	Centre+Return	センター+戻る
 BT Options	BT Options	BT設定
 Shortcut Gesture	Shortcut Gesture	ボタンショートカット
+system_netservice	Network Services	ネットワークサービス
+system_reset	Backup & Reset	バックアップとリセット
+Network Services	Network Services	ネットワークサービス
+Importing…	Importing…	インポート中…
+Check backup in .q2/store	Check backup in .q2/store	.q2/store のバックアップを確認
+Could not verify playlist	Could not verify playlist	プレイリストを確認できません
+%d of %d songs in playlist	%d of %d songs in playlist	プレイリスト内の曲数 %d/%d
+Show Status Bar	Show Status Bar	ステータスバーを表示
+Fade Buttons	Fade Buttons	ボタンをフェードアウト
+Coloured Background	Coloured Background	カラー背景
+Show Streaming	Show Streaming	ストリーミングを表示
+Show Folder	Show Folder	フォルダを表示
+Show in Library	Show in Library	ライブラリに表示
+Home Screen	Home Screen	ホーム画面
+Battery & Charging	Battery & Charging	バッテリーと充電
+Tags & Sorting	Tags & Sorting	タグと並べ替え
+Resume & Skip	Resume & Skip	再開とスキップ
+Volume	Volume	音量
+Audio Output	Audio Output	オーディオ出力
+Layout: Split	Layout: Split	レイアウト: 分割
+Layout: Full	Layout: Full	レイアウト: フル
+Layout: Carousel	Layout: Carousel	レイアウト: カルーセル
+Layout: Centred	Layout: Centred	レイアウト: 中央
+Layout: Left	Layout: Left	レイアウト: 左寄せ
+Style	Style	スタイル

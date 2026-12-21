@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	蓝牙选项
 Centre+Return	Centre+Return	中键+返回
 BT Options	BT Options	蓝牙选项
 Shortcut Gesture	Shortcut Gesture	快捷组合键
+system_netservice	Network Services	网络服务
+system_reset	Backup & Reset	备份与重置
+Network Services	Network Services	网络服务
+Importing…	Importing…	正在导入…
+Check backup in .q2/store	Check backup in .q2/store	请检查 .q2/store 中的备份
+Could not verify playlist	Could not verify playlist	无法验证歌单
+%d of %d songs in playlist	%d of %d songs in playlist	歌单中已有 %d/%d 首歌
+Show Status Bar	Show Status Bar	显示状态栏
+Fade Buttons	Fade Buttons	按钮淡出
+Coloured Background	Coloured Background	彩色背景
+Show Streaming	Show Streaming	显示流媒体
+Show Folder	Show Folder	显示文件夹
+Show in Library	Show in Library	在曲库中显示
+Home Screen	Home Screen	主屏幕
+Battery & Charging	Battery & Charging	电池与充电
+Tags & Sorting	Tags & Sorting	标签与排序
+Resume & Skip	Resume & Skip	续播与跳转
+Volume	Volume	音量
+Audio Output	Audio Output	音频输出
+Layout: Split	Layout: Split	布局: 分栏
+Layout: Full	Layout: Full	布局: 全屏
+Layout: Carousel	Layout: Carousel	布局: 轮播
+Layout: Centred	Layout: Centred	布局: 居中
+Layout: Left	Layout: Left	布局: 靠左
+Style	Style	样式

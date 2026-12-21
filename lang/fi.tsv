@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Bluetooth-asetukset
 Centre+Return	Centre+Return	Keski+Paluu
 BT Options	BT Options	BT-asetukset
 Shortcut Gesture	Shortcut Gesture	Painikeyhdistelmä
+system_netservice	Network Services	Verkkopalvelut
+system_reset	Backup & Reset	Varmuuskopiointi ja nollaus
+Network Services	Network Services	Verkkopalvelut
+Importing…	Importing…	Tuodaan…
+Check backup in .q2/store	Check backup in .q2/store	Tarkista kopio (.q2/store)
+Could not verify playlist	Could not verify playlist	Soittolistaa ei voitu tarkistaa
+%d of %d songs in playlist	%d of %d songs in playlist	Soittolistalla %d/%d kappaletta
+Show Status Bar	Show Status Bar	Näytä tilapalkki
+Fade Buttons	Fade Buttons	Häivytä painikkeet
+Coloured Background	Coloured Background	Värillinen tausta
+Show Streaming	Show Streaming	Näytä suoratoisto
+Show Folder	Show Folder	Näytä kansio
+Show in Library	Show in Library	Näytä kirjastossa
+Home Screen	Home Screen	Aloitusnäyttö
+Battery & Charging	Battery & Charging	Akku ja lataus
+Tags & Sorting	Tags & Sorting	Tunnisteet ja lajittelu
+Resume & Skip	Resume & Skip	Jatkaminen ja ohitus
+Volume	Volume	Äänenvoimakkuus
+Audio Output	Audio Output	Äänilähtö
+Layout: Split	Layout: Split	Asettelu: Jaettu
+Layout: Full	Layout: Full	Asettelu: Koko näyttö
+Layout: Carousel	Layout: Carousel	Asettelu: Karuselli
+Layout: Centred	Layout: Centred	Asettelu: Keskellä
+Layout: Left	Layout: Left	Asettelu: Vasen
+Style	Style	Tyyli

@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Bluetooth-beállítások
 Centre+Return	Centre+Return	Közép+Vissza
 BT Options	BT Options	BT-beállítás
 Shortcut Gesture	Shortcut Gesture	Gombkombináció
+system_netservice	Network Services	Hálózati szolgáltatások
+system_reset	Backup & Reset	Mentés és visszaállítás
+Network Services	Network Services	Hálózati szolgáltatások
+Importing…	Importing…	Importálás…
+Check backup in .q2/store	Check backup in .q2/store	Másolat ellenőrzése itt: .q2/store
+Could not verify playlist	Could not verify playlist	A lista nem ellenőrizhető
+%d of %d songs in playlist	%d of %d songs in playlist	A listán %d/%d dal
+Show Status Bar	Show Status Bar	Állapotsor megjelenítése
+Fade Buttons	Fade Buttons	Gombok elhalványítása
+Coloured Background	Coloured Background	Színes háttér
+Show Streaming	Show Streaming	Streaming megjelenítése
+Show Folder	Show Folder	Mappa megjelenítése
+Show in Library	Show in Library	Megjelenítés a könyvtárban
+Home Screen	Home Screen	Kezdőképernyő
+Battery & Charging	Battery & Charging	Akku és töltés
+Tags & Sorting	Tags & Sorting	Címkék és rendezés
+Resume & Skip	Resume & Skip	Folytatás és átugrás
+Volume	Volume	Hangerő
+Audio Output	Audio Output	Hangkimenet
+Layout: Split	Layout: Split	Elrendezés: Osztott
+Layout: Full	Layout: Full	Elrendezés: Teljes
+Layout: Carousel	Layout: Carousel	Elrendezés: Körhinta
+Layout: Centred	Layout: Centred	Elrendezés: Középen
+Layout: Left	Layout: Left	Elrendezés: Balra
+Style	Style	Stílus

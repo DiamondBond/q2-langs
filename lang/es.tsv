@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Opciones de Bluetooth
 Centre+Return	Centre+Return	Centro+Atrás
 BT Options	BT Options	Opciones BT
 Shortcut Gesture	Shortcut Gesture	Atajo de botones
+system_netservice	Network Services	Servicios de red
+system_reset	Backup & Reset	Copia y restablecimiento
+Network Services	Network Services	Servicios de red
+Importing…	Importing…	Importando…
+Check backup in .q2/store	Check backup in .q2/store	Revisa la copia en .q2/store
+Could not verify playlist	Could not verify playlist	No se pudo verificar la lista
+%d of %d songs in playlist	%d of %d songs in playlist	Lista: %d de %d canciones
+Show Status Bar	Show Status Bar	Mostrar barra de estado
+Fade Buttons	Fade Buttons	Desvanecer botones
+Coloured Background	Coloured Background	Fondo de color
+Show Streaming	Show Streaming	Mostrar Streaming
+Show Folder	Show Folder	Mostrar Carpetas
+Show in Library	Show in Library	Mostrar en la biblioteca
+Home Screen	Home Screen	Pantalla de inicio
+Battery & Charging	Battery & Charging	Batería y carga
+Tags & Sorting	Tags & Sorting	Etiquetas y orden
+Resume & Skip	Resume & Skip	Reanudación y saltos
+Volume	Volume	Volumen
+Audio Output	Audio Output	Salida de audio
+Layout: Split	Layout: Split	Disposición: Dividida
+Layout: Full	Layout: Full	Disposición: Completa
+Layout: Carousel	Layout: Carousel	Disposición: Carrusel
+Layout: Centred	Layout: Centred	Disposición: Centrada
+Layout: Left	Layout: Left	Disposición: Izquierda
+Style	Style	Estilo

@@ -1450,3 +1450,28 @@ Bluetooth Options	Bluetooth Options	Параметры Bluetooth
 Centre+Return	Centre+Return	Центр+Назад
 BT Options	BT Options	Опции BT
 Shortcut Gesture	Shortcut Gesture	Сочетание кнопок
+system_netservice	Network Services	Сетевые службы
+system_reset	Backup & Reset	Резервная копия и сброс
+Network Services	Network Services	Сетевые службы
+Importing…	Importing…	Импорт…
+Check backup in .q2/store	Check backup in .q2/store	Проверьте копию в .q2/store
+Could not verify playlist	Could not verify playlist	Не удалось проверить плейлист
+%d of %d songs in playlist	%d of %d songs in playlist	В плейлисте %d из %d
+Show Status Bar	Show Status Bar	Показать строку состояния
+Fade Buttons	Fade Buttons	Плавно скрывать кнопки
+Coloured Background	Coloured Background	Цветной фон
+Show Streaming	Show Streaming	Показывать «Стриминг»
+Show Folder	Show Folder	Показывать «Папки»
+Show in Library	Show in Library	Показывать в библиотеке
+Home Screen	Home Screen	Главный экран
+Battery & Charging	Battery & Charging	Батарея и зарядка
+Tags & Sorting	Tags & Sorting	Теги и сортировка
+Resume & Skip	Resume & Skip	Продолжение и переход
+Volume	Volume	Громкость
+Audio Output	Audio Output	Вывод звука
+Layout: Split	Layout: Split	Макет: Разделённый
+Layout: Full	Layout: Full	Макет: Полный
+Layout: Carousel	Layout: Carousel	Макет: Карусель
+Layout: Centred	Layout: Centred	Макет: По центру
+Layout: Left	Layout: Left	Макет: Слева
+Style	Style	Стиль
