@@ -1474,3 +1474,4 @@ Layout: Carousel	Layout: Carousel	settings.c
 Layout: Centred	Layout: Centred	settings.c
 Layout: Left	Layout: Left	settings.c
 Style	Style	assets
+Show Both Ends	Show Both Ends	settings.c
