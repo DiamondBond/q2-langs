@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	Asettelu: Keskellä
 Layout: Left	Layout: Left	Asettelu: Vasen
 Style	Style	Tyyli
 Show Both Ends	Show Both Ends	Näytä molemmat päät
+Russian	Russian	Venäjä
+Arabic	Arabic	Arabia
+Belarusian	Belarusian	Valkovenäjä
+Bosnian / Croatian	Bosnian / Croatian	Bosnia / Kroatia
+Bulgarian	Bulgarian	Bulgaria
+Catalan	Catalan	Katalaani
+Chinese (Pinyin)	Chinese (Pinyin)	Kiina (Pinyin)
+Colemak	Colemak	Colemak
+Czech	Czech	Tšekki
+Danish	Danish	Tanska
+Dutch	Dutch	Hollanti
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	Suomi
+French (AZERTY)	French (AZERTY)	Ranska (AZERTY)
+German (QWERTZ)	German (QWERTZ)	Saksa (QWERTZ)
+Greek	Greek	Kreikka
+Hungarian	Hungarian	Unkari
+Icelandic	Icelandic	Islanti
+Italian	Italian	Italia
+Japanese (Kana)	Japanese (Kana)	Japani (Kana)
+Korean (2-set)	Korean (2-set)	Korea (2-set)
+Lithuanian	Lithuanian	Liettua
+Norwegian	Norwegian	Norja
+Persian	Persian	Persia
+Polish	Polish	Puola
+Portuguese	Portuguese	Portugali
+Romanian	Romanian	Romania
+Slovak	Slovak	Slovakki
+Slovenian	Slovenian	Sloveeni
+Spanish	Spanish	Espanja
+Swedish	Swedish	Ruotsi
+Thai	Thai	Thai
+Turkish	Turkish	Turkki
+Ukrainian	Ukrainian	Ukraina
+Vietnamese	Vietnamese	Vietnam
+Language fonts installed	Language fonts installed	Kielten fontit asennettu
+Install Languages from the App Store	Install Languages from the App Store	Asenna Languages App Storesta
+Updating %d/%d	Updating %d/%d	Päivitetään %d/%d
+Press again to delete app and data	Press again to delete app and data	Poista sovellus ja sen tiedot painamalla uudelleen
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	Päivitetty %d, epäonnistui %d, ohitettu %d
+Removal incomplete. Try again	Removal incomplete. Try again	Poisto jäi kesken. Yritä uudelleen
+Full Keyboard	Full Keyboard	Täysi näppäimistö
+Wheel Typing	Wheel Typing	Kirjoita kiekolla
+Extra Layout	Extra Layout	Lisäasettelu
+Keyboard	Keyboard	Näppäimistö
+Keyboard Fonts	Keyboard Fonts	Näppäimistön fontit

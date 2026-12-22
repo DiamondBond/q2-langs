@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	佈局: 置中
 Layout: Left	Layout: Left	佈局: 靠左
 Style	Style	樣式
 Show Both Ends	Show Both Ends	顯示首尾
+Russian	Russian	俄文
+Arabic	Arabic	阿拉伯文
+Belarusian	Belarusian	白俄羅斯文
+Bosnian / Croatian	Bosnian / Croatian	波斯尼亞文 / 克羅地亞文
+Bulgarian	Bulgarian	保加利亞文
+Catalan	Catalan	加泰隆尼亞文
+Chinese (Pinyin)	Chinese (Pinyin)	中文（拼音）
+Colemak	Colemak	Colemak
+Czech	Czech	捷克文
+Danish	Danish	丹麥文
+Dutch	Dutch	荷蘭文
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	芬蘭文
+French (AZERTY)	French (AZERTY)	法文（AZERTY）
+German (QWERTZ)	German (QWERTZ)	德文（QWERTZ）
+Greek	Greek	希臘文
+Hungarian	Hungarian	匈牙利文
+Icelandic	Icelandic	冰島文
+Italian	Italian	意大利文
+Japanese (Kana)	Japanese (Kana)	日文（假名）
+Korean (2-set)	Korean (2-set)	韓文（兩套式）
+Lithuanian	Lithuanian	立陶宛文
+Norwegian	Norwegian	挪威文
+Persian	Persian	波斯文
+Polish	Polish	波蘭文
+Portuguese	Portuguese	葡萄牙文
+Romanian	Romanian	羅馬尼亞文
+Slovak	Slovak	斯洛伐克文
+Slovenian	Slovenian	斯洛文尼亞文
+Spanish	Spanish	西班牙文
+Swedish	Swedish	瑞典文
+Thai	Thai	泰文
+Turkish	Turkish	土耳其文
+Ukrainian	Ukrainian	烏克蘭文
+Vietnamese	Vietnamese	越南文
+Language fonts installed	Language fonts installed	已安裝語言字體
+Install Languages from the App Store	Install Languages from the App Store	請從 App Store 安裝 Languages
+Updating %d/%d	Updating %d/%d	正在更新 %d/%d
+Press again to delete app and data	Press again to delete app and data	再按一次刪除應用程式及其資料
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	已更新 %d 個，失敗 %d 個，略過 %d 個
+Removal incomplete. Try again	Removal incomplete. Try again	未完全移除，請再試
+Full Keyboard	Full Keyboard	完整鍵盤
+Wheel Typing	Wheel Typing	轉盤輸入
+Extra Layout	Extra Layout	額外佈局
+Keyboard	Keyboard	鍵盤
+Keyboard Fonts	Keyboard Fonts	鍵盤字體

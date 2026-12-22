@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	การจัดวาง: กึ่งกล�
 Layout: Left	Layout: Left	การจัดวาง: ซ้าย
 Style	Style	รูปแบบ
 Show Both Ends	Show Both Ends	แสดงต้นและท้าย
+Russian	Russian	รัสเซีย
+Arabic	Arabic	อาหรับ
+Belarusian	Belarusian	เบลารุส
+Bosnian / Croatian	Bosnian / Croatian	บอสเนีย / โครเอเชีย
+Bulgarian	Bulgarian	บัลแกเรีย
+Catalan	Catalan	คาตาลัน
+Chinese (Pinyin)	Chinese (Pinyin)	จีน (พินอิน)
+Colemak	Colemak	Colemak
+Czech	Czech	เช็ก
+Danish	Danish	เดนมาร์ก
+Dutch	Dutch	ดัตช์
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	ฟินแลนด์
+French (AZERTY)	French (AZERTY)	ฝรั่งเศส (AZERTY)
+German (QWERTZ)	German (QWERTZ)	เยอรมัน (QWERTZ)
+Greek	Greek	กรีก
+Hungarian	Hungarian	ฮังการี
+Icelandic	Icelandic	ไอซ์แลนด์
+Italian	Italian	อิตาลี
+Japanese (Kana)	Japanese (Kana)	ญี่ปุ่น (คานะ)
+Korean (2-set)	Korean (2-set)	เกาหลี (2 ชุด)
+Lithuanian	Lithuanian	ลิทัวเนีย
+Norwegian	Norwegian	นอร์เวย์
+Persian	Persian	เปอร์เซีย
+Polish	Polish	โปแลนด์
+Portuguese	Portuguese	โปรตุเกส
+Romanian	Romanian	โรมาเนีย
+Slovak	Slovak	สโลวัก
+Slovenian	Slovenian	สโลวีเนีย
+Spanish	Spanish	สเปน
+Swedish	Swedish	สวีเดน
+Thai	Thai	ไทย
+Turkish	Turkish	ตุรกี
+Ukrainian	Ukrainian	ยูเครน
+Vietnamese	Vietnamese	เวียดนาม
+Language fonts installed	Language fonts installed	ติดตั้งแบบอักษรภาษาแล้ว
+Install Languages from the App Store	Install Languages from the App Store	ติดตั้ง Languages จาก App Store
+Updating %d/%d	Updating %d/%d	กำลังอัปเดต %d/%d
+Press again to delete app and data	Press again to delete app and data	กดอีกครั้งเพื่อลบแอปและข้อมูล
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	อัปเดต %d ล้มเหลว %d ข้าม %d
+Removal incomplete. Try again	Removal incomplete. Try again	ลบไม่ครบ ลองอีกครั้ง
+Full Keyboard	Full Keyboard	แป้นพิมพ์เต็ม
+Wheel Typing	Wheel Typing	พิมพ์ด้วยวงล้อ
+Extra Layout	Extra Layout	ผังแป้นพิมพ์เสริม
+Keyboard	Keyboard	แป้นพิมพ์
+Keyboard Fonts	Keyboard Fonts	แบบอักษรแป้นพิมพ์

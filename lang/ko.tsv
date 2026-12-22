@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	레이아웃: 가운데
 Layout: Left	Layout: Left	레이아웃: 왼쪽
 Style	Style	스타일
 Show Both Ends	Show Both Ends	처음과 끝 표시
+Russian	Russian	러시아어
+Arabic	Arabic	아랍어
+Belarusian	Belarusian	벨라루스어
+Bosnian / Croatian	Bosnian / Croatian	보스니아어 / 크로아티아어
+Bulgarian	Bulgarian	불가리아어
+Catalan	Catalan	카탈로니아어
+Chinese (Pinyin)	Chinese (Pinyin)	중국어(병음)
+Colemak	Colemak	Colemak
+Czech	Czech	체코어
+Danish	Danish	덴마크어
+Dutch	Dutch	네덜란드어
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	핀란드어
+French (AZERTY)	French (AZERTY)	프랑스어(AZERTY)
+German (QWERTZ)	German (QWERTZ)	독일어(QWERTZ)
+Greek	Greek	그리스어
+Hungarian	Hungarian	헝가리어
+Icelandic	Icelandic	아이슬란드어
+Italian	Italian	이탈리아어
+Japanese (Kana)	Japanese (Kana)	일본어(가나)
+Korean (2-set)	Korean (2-set)	한국어(두벌식)
+Lithuanian	Lithuanian	리투아니아어
+Norwegian	Norwegian	노르웨이어
+Persian	Persian	페르시아어
+Polish	Polish	폴란드어
+Portuguese	Portuguese	포르투갈어
+Romanian	Romanian	루마니아어
+Slovak	Slovak	슬로바키아어
+Slovenian	Slovenian	슬로베니아어
+Spanish	Spanish	스페인어
+Swedish	Swedish	스웨덴어
+Thai	Thai	태국어
+Turkish	Turkish	튀르키예어
+Ukrainian	Ukrainian	우크라이나어
+Vietnamese	Vietnamese	베트남어
+Language fonts installed	Language fonts installed	언어 글꼴 설치됨
+Install Languages from the App Store	Install Languages from the App Store	앱 스토어에서 Languages를 설치하세요
+Updating %d/%d	Updating %d/%d	업데이트 중 %d/%d
+Press again to delete app and data	Press again to delete app and data	다시 누르면 앱과 데이터가 삭제됩니다
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	업데이트 %d개, 실패 %d개, 건너뜀 %d개
+Removal incomplete. Try again	Removal incomplete. Try again	삭제가 완료되지 않았습니다. 다시 시도하세요
+Full Keyboard	Full Keyboard	전체 키보드
+Wheel Typing	Wheel Typing	휠로 입력
+Extra Layout	Extra Layout	추가 자판
+Keyboard	Keyboard	키보드
+Keyboard Fonts	Keyboard Fonts	키보드 글꼴

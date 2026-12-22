@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	レイアウト: 中央
 Layout: Left	Layout: Left	レイアウト: 左寄せ
 Style	Style	スタイル
 Show Both Ends	Show Both Ends	先頭と末尾を表示
+Russian	Russian	ロシア語
+Arabic	Arabic	アラビア語
+Belarusian	Belarusian	ベラルーシ語
+Bosnian / Croatian	Bosnian / Croatian	ボスニア語 / クロアチア語
+Bulgarian	Bulgarian	ブルガリア語
+Catalan	Catalan	カタロニア語
+Chinese (Pinyin)	Chinese (Pinyin)	中国語（ピンイン）
+Colemak	Colemak	Colemak
+Czech	Czech	チェコ語
+Danish	Danish	デンマーク語
+Dutch	Dutch	オランダ語
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	フィンランド語
+French (AZERTY)	French (AZERTY)	フランス語（AZERTY）
+German (QWERTZ)	German (QWERTZ)	ドイツ語（QWERTZ）
+Greek	Greek	ギリシャ語
+Hungarian	Hungarian	ハンガリー語
+Icelandic	Icelandic	アイスランド語
+Italian	Italian	イタリア語
+Japanese (Kana)	Japanese (Kana)	日本語（かな）
+Korean (2-set)	Korean (2-set)	韓国語（2ボル式）
+Lithuanian	Lithuanian	リトアニア語
+Norwegian	Norwegian	ノルウェー語
+Persian	Persian	ペルシア語
+Polish	Polish	ポーランド語
+Portuguese	Portuguese	ポルトガル語
+Romanian	Romanian	ルーマニア語
+Slovak	Slovak	スロバキア語
+Slovenian	Slovenian	スロベニア語
+Spanish	Spanish	スペイン語
+Swedish	Swedish	スウェーデン語
+Thai	Thai	タイ語
+Turkish	Turkish	トルコ語
+Ukrainian	Ukrainian	ウクライナ語
+Vietnamese	Vietnamese	ベトナム語
+Language fonts installed	Language fonts installed	言語フォントをインストール済み
+Install Languages from the App Store	Install Languages from the App Store	App Store から Languages をインストールしてください
+Updating %d/%d	Updating %d/%d	更新中 %d/%d
+Press again to delete app and data	Press again to delete app and data	もう一度押すとアプリとデータを削除
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	更新 %d 件、失敗 %d 件、スキップ %d 件
+Removal incomplete. Try again	Removal incomplete. Try again	削除が未完了です。もう一度お試しください
+Full Keyboard	Full Keyboard	フルキーボード
+Wheel Typing	Wheel Typing	ホイール入力
+Extra Layout	Extra Layout	追加の配列
+Keyboard	Keyboard	キーボード
+Keyboard Fonts	Keyboard Fonts	キーボードのフォント

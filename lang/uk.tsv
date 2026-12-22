@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	Макет: По центру
 Layout: Left	Layout: Left	Макет: Ліворуч
 Style	Style	Стиль
 Show Both Ends	Show Both Ends	Початок і кінець
+Russian	Russian	Російська
+Arabic	Arabic	Арабська
+Belarusian	Belarusian	Білоруська
+Bosnian / Croatian	Bosnian / Croatian	Боснійська / Хорватська
+Bulgarian	Bulgarian	Болгарська
+Catalan	Catalan	Каталонська
+Chinese (Pinyin)	Chinese (Pinyin)	Китайська (піньїнь)
+Colemak	Colemak	Colemak
+Czech	Czech	Чеська
+Danish	Danish	Данська
+Dutch	Dutch	Нідерландська
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	Фінська
+French (AZERTY)	French (AZERTY)	Французька (AZERTY)
+German (QWERTZ)	German (QWERTZ)	Німецька (QWERTZ)
+Greek	Greek	Грецька
+Hungarian	Hungarian	Угорська
+Icelandic	Icelandic	Ісландська
+Italian	Italian	Італійська
+Japanese (Kana)	Japanese (Kana)	Японська (кана)
+Korean (2-set)	Korean (2-set)	Корейська (2-set)
+Lithuanian	Lithuanian	Литовська
+Norwegian	Norwegian	Норвезька
+Persian	Persian	Перська
+Polish	Polish	Польська
+Portuguese	Portuguese	Португальська
+Romanian	Romanian	Румунська
+Slovak	Slovak	Словацька
+Slovenian	Slovenian	Словенська
+Spanish	Spanish	Іспанська
+Swedish	Swedish	Шведська
+Thai	Thai	Тайська
+Turkish	Turkish	Турецька
+Ukrainian	Ukrainian	Українська
+Vietnamese	Vietnamese	В’єтнамська
+Language fonts installed	Language fonts installed	Мовні шрифти встановлено
+Install Languages from the App Store	Install Languages from the App Store	Установіть Languages з App Store
+Updating %d/%d	Updating %d/%d	Оновлення %d/%d
+Press again to delete app and data	Press again to delete app and data	Натисніть ще раз, щоб видалити застосунок і дані
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	Оновлено %d, помилок %d, пропущено %d
+Removal incomplete. Try again	Removal incomplete. Try again	Видалено не все. Спробуйте ще раз
+Full Keyboard	Full Keyboard	Повна клавіатура
+Wheel Typing	Wheel Typing	Введення колесом
+Extra Layout	Extra Layout	Додаткова розкладка
+Keyboard	Keyboard	Клавіатура
+Keyboard Fonts	Keyboard Fonts	Шрифти клавіатури

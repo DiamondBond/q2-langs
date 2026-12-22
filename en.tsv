@@ -1475,3 +1475,49 @@ Layout: Centred	Layout: Centred	settings.c
 Layout: Left	Layout: Left	settings.c
 Style	Style	assets
 Show Both Ends	Show Both Ends	settings.c
+Russian	Russian	language.c
+Arabic	Arabic	language.c
+Belarusian	Belarusian	language.c
+Bosnian / Croatian	Bosnian / Croatian	language.c
+Bulgarian	Bulgarian	language.c
+Catalan	Catalan	language.c
+Chinese (Pinyin)	Chinese (Pinyin)	language.c
+Colemak	Colemak	language.c
+Czech	Czech	language.c
+Danish	Danish	language.c
+Dutch	Dutch	language.c
+Dvorak	Dvorak	language.c
+Finnish	Finnish	language.c
+French (AZERTY)	French (AZERTY)	language.c
+German (QWERTZ)	German (QWERTZ)	language.c
+Greek	Greek	language.c
+Hungarian	Hungarian	language.c
+Icelandic	Icelandic	language.c
+Italian	Italian	language.c
+Japanese (Kana)	Japanese (Kana)	language.c
+Korean (2-set)	Korean (2-set)	language.c
+Lithuanian	Lithuanian	language.c
+Norwegian	Norwegian	language.c
+Persian	Persian	language.c
+Polish	Polish	language.c
+Portuguese	Portuguese	language.c
+Romanian	Romanian	language.c
+Slovak	Slovak	language.c
+Slovenian	Slovenian	language.c
+Spanish	Spanish	language.c
+Swedish	Swedish	language.c
+Thai	Thai	language.c
+Turkish	Turkish	language.c
+Ukrainian	Ukrainian	language.c
+Vietnamese	Vietnamese	language.c
+Language fonts installed	Language fonts installed	language.c
+Install Languages from the App Store	Install Languages from the App Store	language.c
+Updating %d/%d	Updating %d/%d	netupdate.c
+Press again to delete app and data	Press again to delete app and data	netupdate.c
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	netupdate.c
+Removal incomplete. Try again	Removal incomplete. Try again	netupdate.c
+Full Keyboard	Full Keyboard	settings.c
+Wheel Typing	Wheel Typing	settings.c
+Extra Layout	Extra Layout	settings.c
+Keyboard	Keyboard	settings.c
+Keyboard Fonts	Keyboard Fonts	settings.c

@@ -1476,3 +1476,49 @@ Layout: Centred	Layout: Centred	Макет: По центру
 Layout: Left	Layout: Left	Макет: Слева
 Style	Style	Стиль
 Show Both Ends	Show Both Ends	Начало и конец
+Russian	Russian	Русский
+Arabic	Arabic	Арабский
+Belarusian	Belarusian	Белорусский
+Bosnian / Croatian	Bosnian / Croatian	Боснийский / Хорватский
+Bulgarian	Bulgarian	Болгарский
+Catalan	Catalan	Каталанский
+Chinese (Pinyin)	Chinese (Pinyin)	Китайский (пиньинь)
+Colemak	Colemak	Colemak
+Czech	Czech	Чешский
+Danish	Danish	Датский
+Dutch	Dutch	Нидерландский
+Dvorak	Dvorak	Dvorak
+Finnish	Finnish	Финский
+French (AZERTY)	French (AZERTY)	Французский (AZERTY)
+German (QWERTZ)	German (QWERTZ)	Немецкий (QWERTZ)
+Greek	Greek	Греческий
+Hungarian	Hungarian	Венгерский
+Icelandic	Icelandic	Исландский
+Italian	Italian	Итальянский
+Japanese (Kana)	Japanese (Kana)	Японский (кана)
+Korean (2-set)	Korean (2-set)	Корейский (2-set)
+Lithuanian	Lithuanian	Литовский
+Norwegian	Norwegian	Норвежский
+Persian	Persian	Персидский
+Polish	Polish	Польский
+Portuguese	Portuguese	Португальский
+Romanian	Romanian	Румынский
+Slovak	Slovak	Словацкий
+Slovenian	Slovenian	Словенский
+Spanish	Spanish	Испанский
+Swedish	Swedish	Шведский
+Thai	Thai	Тайский
+Turkish	Turkish	Турецкий
+Ukrainian	Ukrainian	Украинский
+Vietnamese	Vietnamese	Вьетнамский
+Language fonts installed	Language fonts installed	Языковые шрифты установлены
+Install Languages from the App Store	Install Languages from the App Store	Установите Languages из App Store
+Updating %d/%d	Updating %d/%d	Обновление %d/%d
+Press again to delete app and data	Press again to delete app and data	Нажмите снова для удаления приложения и данных
+%d updated, %d failed, %d skipped	%d updated, %d failed, %d skipped	Обновлено %d, ошибок %d, пропущено %d
+Removal incomplete. Try again	Removal incomplete. Try again	Удалено не всё. Повторите попытку
+Full Keyboard	Full Keyboard	Полная клавиатура
+Wheel Typing	Wheel Typing	Ввод колесом
+Extra Layout	Extra Layout	Доп. раскладка
+Keyboard	Keyboard	Клавиатура
+Keyboard Fonts	Keyboard Fonts	Шрифты клавиатуры
