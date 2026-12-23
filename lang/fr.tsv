@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Gain toujours élevé. Seul l'EQ est appliqué
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ appliqué. Gain non enregistré
 EQ applied. Gain still High	EQ applied. Gain still High	EQ appliqué. Gain toujours élevé
+Stereo Width	Stereo Width	Largeur stéréo
+Realistic Surround	Realistic Surround	Son surround réaliste
+EQ applied. Check output settings	EQ applied. Check output settings	EQ appliqué. Vérifiez les réglages de sortie
+Stereo Width: %d%%	Stereo Width: %d%%	Largeur stéréo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Son surround réaliste: Désactivé
+Realistic Surround: On	Realistic Surround: On	Son surround réaliste: Activé
+Realistic Surround: Paused	Realistic Surround: Paused	Son surround réaliste: Pause
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pause

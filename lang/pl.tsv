@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Wzmocnienie nadal wysokie. Zastosowano tylko EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	Zastosowano EQ. Nie udało się zapisać wzmocnienia
 EQ applied. Gain still High	EQ applied. Gain still High	Zastosowano EQ. Wzmocnienie nadal wysokie
+Stereo Width	Stereo Width	Szerokość stereo
+Realistic Surround	Realistic Surround	Realistyczny dźwięk przestrzenny
+EQ applied. Check output settings	EQ applied. Check output settings	Zastosowano EQ. Sprawdź ustawienia wyjścia
+Stereo Width: %d%%	Stereo Width: %d%%	Szerokość stereo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Realistyczny dźwięk przestrzenny: Wył.
+Realistic Surround: On	Realistic Surround: On	Realistyczny dźwięk przestrzenny: Wł.
+Realistic Surround: Paused	Realistic Surround: Paused	Realistyczny dźwięk przestrzenny: Wstrzymano
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Wstrzymano

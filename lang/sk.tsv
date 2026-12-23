@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Zosilnenie je stále vysoké. Použitý len EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ použitý. Zosilnenie sa nepodarilo uložiť
 EQ applied. Gain still High	EQ applied. Gain still High	EQ použitý. Zosilnenie je stále vysoké
+Stereo Width	Stereo Width	Šírka sterea
+Realistic Surround	Realistic Surround	Realistický priestorový zvuk
+EQ applied. Check output settings	EQ applied. Check output settings	EQ použitý. Skontrolujte nastavenia výstupu
+Stereo Width: %d%%	Stereo Width: %d%%	Šírka sterea: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Realistický priestorový zvuk: Vyp.
+Realistic Surround: On	Realistic Surround: On	Realistický priestorový zvuk: Zap.
+Realistic Surround: Paused	Realistic Surround: Paused	Realistický priestorový zvuk: Pozastavené
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pozastavené

@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Підсилення досі високе. Застосовано лише EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ застосовано. Не вдалося зберегти підсилення
 EQ applied. Gain still High	EQ applied. Gain still High	EQ застосовано. Підсилення досі високе
+Stereo Width	Stereo Width	Ширина стерео
+Realistic Surround	Realistic Surround	Реалістичний об'ємний звук
+EQ applied. Check output settings	EQ applied. Check output settings	EQ застосовано. Перевірте налаштування виходу
+Stereo Width: %d%%	Stereo Width: %d%%	Ширина стерео: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Реалістичний об'ємний звук: Вимкнено
+Realistic Surround: On	Realistic Surround: On	Реалістичний об'ємний звук: Увімкнено
+Realistic Surround: Paused	Realistic Surround: Paused	Реалістичний об'ємний звук: Пауза
+Crossfeed: Paused	Crossfeed: Paused	Кросфід: Пауза

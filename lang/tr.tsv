@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Kazanç hâlâ yüksek. Yalnızca EQ uygulandı
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ uygulandı. Kazanç kaydedilemedi
 EQ applied. Gain still High	EQ applied. Gain still High	EQ uygulandı. Kazanç hâlâ yüksek
+Stereo Width	Stereo Width	Stereo genişliği
+Realistic Surround	Realistic Surround	Gerçekçi çevresel ses
+EQ applied. Check output settings	EQ applied. Check output settings	EQ uygulandı. Çıkış ayarlarını kontrol edin
+Stereo Width: %d%%	Stereo Width: %d%%	Stereo genişliği: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Gerçekçi çevresel ses: Kapalı
+Realistic Surround: On	Realistic Surround: On	Gerçekçi çevresel ses: Açık
+Realistic Surround: Paused	Realistic Surround: Paused	Gerçekçi çevresel ses: Duraklatıldı
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Duraklatıldı

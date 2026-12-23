@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	เกนยังสูงอยู่ ใช้เฉพาะ EQ แล้ว
 EQ applied. Could not save gain	EQ applied. Could not save gain	ใช้ EQ แล้ว บันทึกเกนไม่ได้
 EQ applied. Gain still High	EQ applied. Gain still High	ใช้ EQ แล้ว เกนยังสูงอยู่
+Stereo Width	Stereo Width	ความกว้างสเตอริโอ
+Realistic Surround	Realistic Surround	เสียงรอบทิศทางสมจริง
+EQ applied. Check output settings	EQ applied. Check output settings	ใช้ EQ แล้ว ตรวจสอบการตั้งค่าเอาต์พุต
+Stereo Width: %d%%	Stereo Width: %d%%	ความกว้างสเตอริโอ: %d%%
+Realistic Surround: Off	Realistic Surround: Off	เสียงรอบทิศทางสมจริง: ปิด
+Realistic Surround: On	Realistic Surround: On	เสียงรอบทิศทางสมจริง: เปิด
+Realistic Surround: Paused	Realistic Surround: Paused	เสียงรอบทิศทางสมจริง: หยุดชั่วคราว
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: หยุดชั่วคราว

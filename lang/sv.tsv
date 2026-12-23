@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Förstärkningen är fortfarande hög. Endast EQ tillämpades
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ tillämpad. Det gick inte att spara förstärkningen
 EQ applied. Gain still High	EQ applied. Gain still High	EQ tillämpad. Förstärkningen är fortfarande hög
+Stereo Width	Stereo Width	Stereobredd
+Realistic Surround	Realistic Surround	Realistiskt surroundljud
+EQ applied. Check output settings	EQ applied. Check output settings	EQ tillämpad. Kontrollera utgångsinställningarna
+Stereo Width: %d%%	Stereo Width: %d%%	Stereobredd: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Realistiskt surroundljud: Av
+Realistic Surround: On	Realistic Surround: On	Realistiskt surroundljud: På
+Realistic Surround: Paused	Realistic Surround: Paused	Realistiskt surroundljud: Pausad
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pausad

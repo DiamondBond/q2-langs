@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	El guany continua alt. Només s'ha aplicat l'EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicat. No s'ha pogut guardar el guany
 EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicat. El guany continua alt
+Stereo Width	Stereo Width	Amplària estèreo
+Realistic Surround	Realistic Surround	So envoltant realista
+EQ applied. Check output settings	EQ applied. Check output settings	EQ aplicat. Comprova els ajustos d'eixida
+Stereo Width: %d%%	Stereo Width: %d%%	Amplària estèreo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	So envoltant realista: Desactivat
+Realistic Surround: On	Realistic Surround: On	So envoltant realista: Activat
+Realistic Surround: Paused	Realistic Surround: Paused	So envoltant realista: En pausa
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: En pausa

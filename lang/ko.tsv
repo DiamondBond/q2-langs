@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	게인은 여전히 높음. EQ만 적용됨
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ 적용됨. 게인을 저장하지 못했습니다
 EQ applied. Gain still High	EQ applied. Gain still High	EQ 적용됨. 게인은 여전히 높음
+Stereo Width	Stereo Width	스테레오 폭
+Realistic Surround	Realistic Surround	실감형 서라운드
+EQ applied. Check output settings	EQ applied. Check output settings	EQ 적용됨. 출력 설정을 확인하세요
+Stereo Width: %d%%	Stereo Width: %d%%	스테레오 폭: %d%%
+Realistic Surround: Off	Realistic Surround: Off	실감형 서라운드: 끔
+Realistic Surround: On	Realistic Surround: On	실감형 서라운드: 켬
+Realistic Surround: Paused	Realistic Surround: Paused	실감형 서라운드: 일시정지
+Crossfeed: Paused	Crossfeed: Paused	크로스피드: 일시정지

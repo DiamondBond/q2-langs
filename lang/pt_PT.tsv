@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	O ganho continua alto. Só o EQ foi aplicado
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicado. Não foi possível guardar o ganho
 EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicado. O ganho continua alto
+Stereo Width	Stereo Width	Largura estéreo
+Realistic Surround	Realistic Surround	Surround realista
+EQ applied. Check output settings	EQ applied. Check output settings	EQ aplicado. Verifique as definições de saída
+Stereo Width: %d%%	Stereo Width: %d%%	Largura estéreo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Surround realista: Desativado
+Realistic Surround: On	Realistic Surround: On	Surround realista: Ativado
+Realistic Surround: Paused	Realistic Surround: Paused	Surround realista: Em pausa
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Em pausa

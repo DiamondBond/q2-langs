@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	增益仍為高；僅套用了 EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ 已套用；無法儲存增益
 EQ applied. Gain still High	EQ applied. Gain still High	EQ 已套用；增益仍為高
+Stereo Width	Stereo Width	立體聲寬度
+Realistic Surround	Realistic Surround	逼真環繞聲
+EQ applied. Check output settings	EQ applied. Check output settings	EQ 已套用，請檢查輸出設定
+Stereo Width: %d%%	Stereo Width: %d%%	立體聲寬度: %d%%
+Realistic Surround: Off	Realistic Surround: Off	逼真環繞聲: 關閉
+Realistic Surround: On	Realistic Surround: On	逼真環繞聲: 開啟
+Realistic Surround: Paused	Realistic Surround: Paused	逼真環繞聲: 已暫停
+Crossfeed: Paused	Crossfeed: Paused	交叉饋送: 已暫停

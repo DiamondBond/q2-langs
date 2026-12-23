@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Khuếch đại vẫn ở mức cao. Chỉ áp dụng EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	Đã áp dụng EQ. Không lưu được mức khuếch đại
 EQ applied. Gain still High	EQ applied. Gain still High	Đã áp dụng EQ. Khuếch đại vẫn ở mức cao
+Stereo Width	Stereo Width	Độ rộng stereo
+Realistic Surround	Realistic Surround	Âm thanh vòm chân thực
+EQ applied. Check output settings	EQ applied. Check output settings	Đã áp dụng EQ. Kiểm tra cài đặt đầu ra
+Stereo Width: %d%%	Stereo Width: %d%%	Độ rộng stereo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Âm thanh vòm chân thực: Tắt
+Realistic Surround: On	Realistic Surround: On	Âm thanh vòm chân thực: Bật
+Realistic Surround: Paused	Realistic Surround: Paused	Âm thanh vòm chân thực: Đã tạm dừng
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Đã tạm dừng

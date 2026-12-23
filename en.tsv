@@ -1552,3 +1552,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	settings.c
 EQ applied. Could not save gain	EQ applied. Could not save gain	settings.c
 EQ applied. Gain still High	EQ applied. Gain still High	settings.c
+Stereo Width	Stereo Width	crossfade.c
+Realistic Surround	Realistic Surround	peq_ui.c
+EQ applied. Check output settings	EQ applied. Check output settings	settings.c
+Stereo Width: %d%%	Stereo Width: %d%%	settings.c
+Realistic Surround: Off	Realistic Surround: Off	settings.c
+Realistic Surround: On	Realistic Surround: On	settings.c
+Realistic Surround: Paused	Realistic Surround: Paused	settings.c
+Crossfeed: Paused	Crossfeed: Paused	settings.c

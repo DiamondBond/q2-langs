@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Stiprinimas vis dar didelis. Pritaikytas tik EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ pritaikytas. Nepavyko išsaugoti stiprinimo
 EQ applied. Gain still High	EQ applied. Gain still High	EQ pritaikytas. Stiprinimas vis dar didelis
+Stereo Width	Stereo Width	Stereo plotis
+Realistic Surround	Realistic Surround	Tikroviškas erdvinis garsas
+EQ applied. Check output settings	EQ applied. Check output settings	EQ pritaikytas. Patikrinkite išvesties nustatymus
+Stereo Width: %d%%	Stereo Width: %d%%	Stereo plotis: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Tikroviškas erdvinis garsas: Išjungta
+Realistic Surround: On	Realistic Surround: On	Tikroviškas erdvinis garsas: Įjungta
+Realistic Surround: Paused	Realistic Surround: Paused	Tikroviškas erdvinis garsas: Pristabdyta
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pristabdyta

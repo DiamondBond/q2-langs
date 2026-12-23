@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	ما زال الكسب مرتفعا. تم تطبيق المعادل فقط
 EQ applied. Could not save gain	EQ applied. Could not save gain	تم تطبيق المعادل. تعذر حفظ الكسب
 EQ applied. Gain still High	EQ applied. Gain still High	تم تطبيق المعادل. ما زال الكسب مرتفعا
+Stereo Width	Stereo Width	عرض الستيريو
+Realistic Surround	Realistic Surround	صوت محيطي واقعي
+EQ applied. Check output settings	EQ applied. Check output settings	تم تطبيق المعادل. تحقق من إعدادات الخرج
+Stereo Width: %d%%	Stereo Width: %d%%	عرض الستيريو: %d%%
+Realistic Surround: Off	Realistic Surround: Off	صوت محيطي واقعي: إيقاف
+Realistic Surround: On	Realistic Surround: On	صوت محيطي واقعي: تشغيل
+Realistic Surround: Paused	Realistic Surround: Paused	صوت محيطي واقعي: متوقف مؤقتا
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: متوقف مؤقتا

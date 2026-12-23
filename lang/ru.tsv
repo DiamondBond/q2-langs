@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Усиление всё ещё высокое. Применён только эквалайзер
 EQ applied. Could not save gain	EQ applied. Could not save gain	Эквалайзер применён. Не удалось сохранить усиление
 EQ applied. Gain still High	EQ applied. Gain still High	Эквалайзер применён. Усиление всё ещё высокое
+Stereo Width	Stereo Width	Ширина стерео
+Realistic Surround	Realistic Surround	Реалистичный объёмный звук
+EQ applied. Check output settings	EQ applied. Check output settings	Эквалайзер применён. Проверьте настройки выхода
+Stereo Width: %d%%	Stereo Width: %d%%	Ширина стерео: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Реалистичный объёмный звук: Выкл.
+Realistic Surround: On	Realistic Surround: On	Реалистичный объёмный звук: Вкл.
+Realistic Surround: Paused	Realistic Surround: Paused	Реалистичный объёмный звук: Пауза
+Crossfeed: Paused	Crossfeed: Paused	Кроссфид: Пауза

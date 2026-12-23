@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Gain masih tinggi. Hanya EQ yang diterapkan
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ diterapkan. Tidak dapat menyimpan gain
 EQ applied. Gain still High	EQ applied. Gain still High	EQ diterapkan. Gain masih tinggi
+Stereo Width	Stereo Width	Lebar stereo
+Realistic Surround	Realistic Surround	Surround realistis
+EQ applied. Check output settings	EQ applied. Check output settings	EQ diterapkan. Periksa pengaturan output
+Stereo Width: %d%%	Stereo Width: %d%%	Lebar stereo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Surround realistis: Mati
+Realistic Surround: On	Realistic Surround: On	Surround realistis: Nyala
+Realistic Surround: Paused	Realistic Surround: Paused	Surround realistis: Dijeda
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Dijeda

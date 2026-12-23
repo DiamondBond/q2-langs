@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Az erősítés még magas. Csak az EQ lett alkalmazva
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ alkalmazva. Az erősítés mentése nem sikerült
 EQ applied. Gain still High	EQ applied. Gain still High	EQ alkalmazva. Az erősítés még magas
+Stereo Width	Stereo Width	Sztereó szélesség
+Realistic Surround	Realistic Surround	Valósághű térhangzás
+EQ applied. Check output settings	EQ applied. Check output settings	EQ alkalmazva. Ellenőrizd a kimenet beállításait
+Stereo Width: %d%%	Stereo Width: %d%%	Sztereó szélesség: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Valósághű térhangzás: Ki
+Realistic Surround: On	Realistic Surround: On	Valósághű térhangzás: Be
+Realistic Surround: Paused	Realistic Surround: Paused	Valósághű térhangzás: Szünet
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Szünet

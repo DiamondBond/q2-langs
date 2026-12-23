@@ -1553,3 +1553,11 @@ EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchange
 Gain still High. Only EQ applied	Gain still High. Only EQ applied	Câştigul este încă mare. S-a aplicat doar EQ
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicat. Câştigul nu a putut fi salvat
 EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicat. Câştigul este încă mare
+Stereo Width	Stereo Width	Lăţime stereo
+Realistic Surround	Realistic Surround	Surround realist
+EQ applied. Check output settings	EQ applied. Check output settings	EQ aplicat. Verificaţi setările de ieşire
+Stereo Width: %d%%	Stereo Width: %d%%	Lăţime stereo: %d%%
+Realistic Surround: Off	Realistic Surround: Off	Surround realist: Oprit
+Realistic Surround: On	Realistic Surround: On	Surround realist: Pornit
+Realistic Surround: Paused	Realistic Surround: Paused	Surround realist: Pauză
+Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pauză
