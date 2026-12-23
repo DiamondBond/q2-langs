@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	الترتيب: السنة
 Also Appears On…	Also Appears On…	يظهر أيضا في…
 Favourites	Favourites	المفضلة
 All albums	All albums	كل الألبومات
+All Albums	All Albums	كل الألبومات
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	جار تجهيز الأغلفة… %d/%d
 Update Library first	Update Library first	حدث المكتبة أولا
 File not found	File not found	الملف غير موجود
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	حجم الصورة يت
 Pick a JPEG or PNG	Pick a JPEG or PNG	اختر صورة JPEG أو PNG
 This picture is over 720x540	This picture is over 720x540	دقة الصورة تتجاوز 720x540
 Preparing startup screen	Preparing startup screen	جار تجهيز شاشة بدء التشغيل
+Apply will select High gain	Apply will select High gain	التطبيق سيختار الكسب المرتفع
+Retry preset settings	Retry preset settings	إعادة تطبيق الإعداد المسبق
+Keep current	Keep current	إبقاء الحالي
+Output gain	Output gain	كسب الخرج
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	تحديث
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	تم تطبيق المعادل. تعذر حفظ Crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	تم تطبيق المعادل. الكسب مقفل. لم يحفظ Crossfeed
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	تم تطبيق المعادل. الكسب مقفل على Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	تم تطبيق المعادل. لم يتغير الكسب ولا Crossfeed
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	ما زال الكسب مرتفعا. تم تطبيق المعادل فقط
+EQ applied. Could not save gain	EQ applied. Could not save gain	تم تطبيق المعادل. تعذر حفظ الكسب
+EQ applied. Gain still High	EQ applied. Gain still High	تم تطبيق المعادل. ما زال الكسب مرتفعا

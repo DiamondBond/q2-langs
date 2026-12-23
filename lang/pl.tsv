@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sortuj: Rok
 Also Appears On…	Also Appears On…	Także występuje na…
 Favourites	Favourites	Ulubione
 All albums	All albums	Wszystkie albumy
+All Albums	All Albums	Wszystkie albumy
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Przygotowywanie okładek… %d/%d
 Update Library first	Update Library first	Najpierw zaktualizuj bibliotekę
 File not found	File not found	Nie znaleziono pliku
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Obraz zajmuje ponad 2,5 
 Pick a JPEG or PNG	Pick a JPEG or PNG	Wybierz JPEG lub PNG
 This picture is over 720x540	This picture is over 720x540	Rozdzielczość obrazu przekracza 720x540
 Preparing startup screen	Preparing startup screen	Przygotowywanie ekranu startowego
+Apply will select High gain	Apply will select High gain	Zastosuj wybierze wysokie wzmocnienie
+Retry preset settings	Retry preset settings	Ponów ustawienia presetu
+Keep current	Keep current	Bez zmian
+Output gain	Output gain	Wzmocnienie wyjścia
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Aktualizuj
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	Zastosowano EQ. Nie udało się zapisać crossfeedu
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	Zastosowano EQ. Wzmocnienie zablokowane. Nie zapisano crossfeedu
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	Zastosowano EQ. Wzmocnienie zablokowane na wyjściu liniowym
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	Zastosowano EQ. Wzmocnienie i crossfeed bez zmian
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Wzmocnienie nadal wysokie. Zastosowano tylko EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	Zastosowano EQ. Nie udało się zapisać wzmocnienia
+EQ applied. Gain still High	EQ applied. Gain still High	Zastosowano EQ. Wzmocnienie nadal wysokie

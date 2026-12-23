@@ -498,6 +498,7 @@ Sort: Year	Sort: Year	coverflow.c
 Also Appears On…	Also Appears On…	coverflow.c
 Favourites	Favourites	coverflow.c
 All albums	All albums	coverflow.c
+All Albums	All Albums	coverflow.c
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	coverflow.c
 Update Library first	Update Library first	coverflow.c
 File not found	File not found	coverflow.c
@@ -1538,3 +1539,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	startup_pick.c
 Pick a JPEG or PNG	Pick a JPEG or PNG	startup_pick.c
 This picture is over 720x540	This picture is over 720x540	startup_pick.c
 Preparing startup screen	Preparing startup screen	startup_pick.c
+Apply will select High gain	Apply will select High gain	peq_ui.c
+Retry preset settings	Retry preset settings	peq_ui.c
+Keep current	Keep current	peq_ui.c
+Output gain	Output gain	peq_ui.c
+Crossfeed	Crossfeed	peq_ui.c
+Update	Update	peq_ui.c
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	settings.c
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	settings.c
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	settings.c
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	settings.c
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	settings.c
+EQ applied. Could not save gain	EQ applied. Could not save gain	settings.c
+EQ applied. Gain still High	EQ applied. Gain still High	settings.c

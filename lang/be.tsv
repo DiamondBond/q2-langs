@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Сартаванне: Год
 Also Appears On…	Also Appears On…	Таксама ўдзельнічае ў…
 Favourites	Favourites	Абранае
 All albums	All albums	Усе альбомы
+All Albums	All Albums	Усе альбомы
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Падрыхтоўка вокладак… %d/%d
 Update Library first	Update Library first	Спачатку абнавіце медыятэку
 File not found	File not found	Файл не знойдзены
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Памер выявы б
 Pick a JPEG or PNG	Pick a JPEG or PNG	Выберыце JPEG або PNG
 This picture is over 720x540	This picture is over 720x540	Памер выявы перавышае 720x540
 Preparing startup screen	Preparing startup screen	Падрыхтоўка экрана загрузкі
+Apply will select High gain	Apply will select High gain	«Ужыць» уключыць высокае ўзмацненне
+Retry preset settings	Retry preset settings	Паўтарыць налады прэсета
+Keep current	Keep current	Не змяняць
+Output gain	Output gain	Узмацненне выхаду
+Crossfeed	Crossfeed	Кросфід
+Update	Update	Абнавіць
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	Эквалайзер ужыты. Не ўдалося захаваць кросфід
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	Эквалайзер ужыты. Узмацненне заблакавана. Кросфід не захаваны
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	Эквалайзер ужыты. З Line Out узмацненне заблакавана
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	Эквалайзер ужыты. Узмацненне і кросфід не змяніліся
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Узмацненне ўсё яшчэ высокае. Ужыты толькі эквалайзер
+EQ applied. Could not save gain	EQ applied. Could not save gain	Эквалайзер ужыты. Не ўдалося захаваць узмацненне
+EQ applied. Gain still High	EQ applied. Gain still High	Эквалайзер ужыты. Узмацненне ўсё яшчэ высокае

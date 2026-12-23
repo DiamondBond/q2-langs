@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	排序: 年份
 Also Appears On…	Also Appears On…	其他參與專輯…
 Favourites	Favourites	我的最愛
 All albums	All albums	所有專輯
+All Albums	All Albums	所有專輯
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	正在準備封面… %d/%d
 Update Library first	Update Library first	請先更新曲庫
 File not found	File not found	找不到文件
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	圖片大小超過 2.5 M
 Pick a JPEG or PNG	Pick a JPEG or PNG	請選擇 JPEG 或 PNG 圖片
 This picture is over 720x540	This picture is over 720x540	圖片解像度超過 720x540
 Preparing startup screen	Preparing startup screen	正在準備開機畫面
+Apply will select High gain	Apply will select High gain	套用後將切換為高增益
+Retry preset settings	Retry preset settings	重試預設設置
+Keep current	Keep current	保持不變
+Output gain	Output gain	輸出增益
+Crossfeed	Crossfeed	交叉饋送
+Update	Update	更新
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ 已套用；無法儲存交叉饋送
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ 已套用；增益已鎖定；交叉饋送未儲存
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ 已套用；Line Out 下增益已鎖定
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ 已套用；增益和交叉饋送未變
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	增益仍為高；僅套用了 EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ 已套用；無法儲存增益
+EQ applied. Gain still High	EQ applied. Gain still High	EQ 已套用；增益仍為高

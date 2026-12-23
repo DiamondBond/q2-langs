@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Razvrsti: Leto
 Also Appears On…	Also Appears On…	Pojavlja se tudi na…
 Favourites	Favourites	Priljubljene
 All albums	All albums	Vsi albumi
+All Albums	All Albums	Vsi albumi
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Priprava ovitkov… %d/%d
 Update Library first	Update Library first	Najprej posodobite knjižnico
 File not found	File not found	Datoteke ni mogoče najti
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Slika je večja od 2,5 M
 Pick a JPEG or PNG	Pick a JPEG or PNG	Izberite JPEG ali PNG
 This picture is over 720x540	This picture is over 720x540	Ločljivost slike presega 720x540
 Preparing startup screen	Preparing startup screen	Priprava zagonskega zaslona
+Apply will select High gain	Apply will select High gain	Uveljavi bo izbral visoko ojačenje
+Retry preset settings	Retry preset settings	Znova poskusi prednastavitev
+Keep current	Keep current	Ohrani trenutno
+Output gain	Output gain	Izhodno ojačenje
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Posodobi
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ uveljavljen. Crossfeeda ni bilo mogoče shraniti
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ uveljavljen. Ojačenje zaklenjeno. Crossfeed ni shranjen
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ uveljavljen. Ojačenje je na linijskem izhodu zaklenjeno
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ uveljavljen. Ojačenje in crossfeed nespremenjena
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Ojačenje je še vedno visoko. Uveljavljen je le EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ uveljavljen. Ojačenja ni bilo mogoče shraniti
+EQ applied. Gain still High	EQ applied. Gain still High	EQ uveljavljen. Ojačenje je še vedno visoko

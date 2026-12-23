@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Сортування: Рік
 Also Appears On…	Also Appears On…	Також бере участь у…
 Favourites	Favourites	Вибране
 All albums	All albums	Усі альбоми
+All Albums	All Albums	Усі альбоми
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Підготовка обкладинок… %d/%d
 Update Library first	Update Library first	Спершу оновіть медіатеку
 File not found	File not found	Файл не знайдено
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Розмір зобра�
 Pick a JPEG or PNG	Pick a JPEG or PNG	Виберіть JPEG або PNG
 This picture is over 720x540	This picture is over 720x540	Роздільність зображення перевищує 720x540
 Preparing startup screen	Preparing startup screen	Підготовка екрана запуску
+Apply will select High gain	Apply will select High gain	«Застосувати» ввімкне високе підсилення
+Retry preset settings	Retry preset settings	Повторити пресет
+Keep current	Keep current	Без змін
+Output gain	Output gain	Підсилення виходу
+Crossfeed	Crossfeed	Кросфід
+Update	Update	Оновити
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ застосовано. Не вдалося зберегти кросфід
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ застосовано. Підсилення заблоковано. Кросфід не збережено
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ застосовано. З Line Out підсилення заблоковано
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ застосовано. Підсилення і кросфід без змін
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Підсилення досі високе. Застосовано лише EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ застосовано. Не вдалося зберегти підсилення
+EQ applied. Gain still High	EQ applied. Gain still High	EQ застосовано. Підсилення досі високе

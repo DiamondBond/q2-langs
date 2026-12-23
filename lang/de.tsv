@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sortierung: Jahr
 Also Appears On…	Also Appears On…	Erscheint auch auf…
 Favourites	Favourites	Favoriten
 All albums	All albums	Alle Alben
+All Albums	All Albums	Alle Alben
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Cover werden vorbereitet… %d/%d
 Update Library first	Update Library first	Zuerst Bibliothek aktualisieren
 File not found	File not found	Datei nicht gefunden
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Das Bild ist größer al
 Pick a JPEG or PNG	Pick a JPEG or PNG	JPEG oder PNG wählen
 This picture is over 720x540	This picture is over 720x540	Das Bild ist größer als 720x540 Pixel
 Preparing startup screen	Preparing startup screen	Startbildschirm wird vorbereitet
+Apply will select High gain	Apply will select High gain	Anwenden wählt hohe Verstärkung
+Retry preset settings	Retry preset settings	Preset erneut versuchen
+Keep current	Keep current	Beibehalten
+Output gain	Output gain	Ausgangsverstärkung
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Update
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ angewendet. Crossfeed konnte nicht gespeichert werden
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ angewendet. Verstärkung gesperrt. Crossfeed nicht gespeichert
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ angewendet. Verstärkung bei Line Out gesperrt
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ angewendet. Verstärkung und Crossfeed unverändert
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Verstärkung noch hoch. Nur EQ angewendet
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ angewendet. Verstärkung konnte nicht gespeichert werden
+EQ applied. Gain still High	EQ applied. Gain still High	EQ angewendet. Verstärkung noch hoch

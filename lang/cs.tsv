@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Řadit: Rok
 Also Appears On…	Also Appears On…	Objevuje se také na…
 Favourites	Favourites	Oblíbené
 All albums	All albums	Všechna alba
+All Albums	All Albums	Všechna alba
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Příprava obalů… %d/%d
 Update Library first	Update Library first	Nejprve aktualizujte knihovnu
 File not found	File not found	Soubor nenalezen
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Obrázek je větší ne�
 Pick a JPEG or PNG	Pick a JPEG or PNG	Vyberte JPEG nebo PNG
 This picture is over 720x540	This picture is over 720x540	Rozlišení obrázku přesahuje 720x540
 Preparing startup screen	Preparing startup screen	Příprava spouštěcí obrazovky
+Apply will select High gain	Apply will select High gain	Použít zvolí vysoké zesílení
+Retry preset settings	Retry preset settings	Zkusit předvolbu znovu
+Keep current	Keep current	Ponechat
+Output gain	Output gain	Výstupní zesílení
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Přepsat
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ použit. Crossfeed se nepodařilo uložit
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ použit. Zesílení uzamčeno. Crossfeed neuložen
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ použit. Zesílení je na Line Out uzamčeno
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ použit. Zesílení a crossfeed beze změny
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Zesílení je stále vysoké. Použit jen EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ použit. Zesílení se nepodařilo uložit
+EQ applied. Gain still High	EQ applied. Gain still High	EQ použit. Zesílení je stále vysoké

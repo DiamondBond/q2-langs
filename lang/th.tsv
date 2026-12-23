@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	เรียง: ปี
 Also Appears On…	Also Appears On…	ปรากฏในอัลบั้มอื่น…
 Favourites	Favourites	รายการโปรด
 All albums	All albums	อัลบั้มทั้งหมด
+All Albums	All Albums	อัลบั้มทั้งหมด
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	กำลังเตรียมภาพปก… %d/%d
 Update Library first	Update Library first	อัปเดตคลังเพลงก่อน
 File not found	File not found	ไม่พบไฟล์
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	รูปภาพนี
 Pick a JPEG or PNG	Pick a JPEG or PNG	เลือกรูปภาพ JPEG หรือ PNG
 This picture is over 720x540	This picture is over 720x540	รูปภาพนี้มีขนาดเกิน 720x540 พิกเซล
 Preparing startup screen	Preparing startup screen	กำลังเตรียมหน้าจอตอนเปิดเครื่อง
+Apply will select High gain	Apply will select High gain	เมื่อกดใช้ จะเลือกเกนสูง
+Retry preset settings	Retry preset settings	ลองตั้งค่าพรีเซ็ตใหม่
+Keep current	Keep current	คงค่าเดิม
+Output gain	Output gain	เกนเอาต์พุต
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	อัปเดต
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	ใช้ EQ แล้ว บันทึก Crossfeed ไม่ได้
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	ใช้ EQ แล้ว เกนถูกล็อก ไม่ได้บันทึก Crossfeed
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	ใช้ EQ แล้ว เกนถูกล็อกเมื่อใช้ Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	ใช้ EQ แล้ว เกนและ Crossfeed ไม่เปลี่ยน
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	เกนยังสูงอยู่ ใช้เฉพาะ EQ แล้ว
+EQ applied. Could not save gain	EQ applied. Could not save gain	ใช้ EQ แล้ว บันทึกเกนไม่ได้
+EQ applied. Gain still High	EQ applied. Gain still High	ใช้ EQ แล้ว เกนยังสูงอยู่

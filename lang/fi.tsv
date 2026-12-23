@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Lajittelu: Vuosi
 Also Appears On…	Also Appears On…	Esiintyy myös…
 Favourites	Favourites	Suosikit
 All albums	All albums	Kaikki albumit
+All Albums	All Albums	Kaikki albumit
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Valmistellaan kansikuvia… %d/%d
 Update Library first	Update Library first	Päivitä kirjasto ensin
 File not found	File not found	Tiedostoa ei löydy
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Kuvan koko on yli 2,5 Mt
 Pick a JPEG or PNG	Pick a JPEG or PNG	Valitse JPEG- tai PNG-kuva
 This picture is over 720x540	This picture is over 720x540	Kuva on suurempi kuin 720x540 pikseliä
 Preparing startup screen	Preparing startup screen	Valmistellaan käynnistysnäyttöä
+Apply will select High gain	Apply will select High gain	Käyttöönotto valitsee suuren vahvistuksen
+Retry preset settings	Retry preset settings	Yritä esiasetusta uudelleen
+Keep current	Keep current	Pidä nykyinen
+Output gain	Output gain	Lähdön vahvistus
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Päivitä
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ otettu käyttöön. Crossfeedin tallennus epäonnistui
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ otettu käyttöön. Vahvistus lukittu. Crossfeediä ei tallennettu
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ otettu käyttöön. Vahvistus on lukittu Line Out -lähdössä
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ otettu käyttöön. Vahvistus ja crossfeed ennallaan
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Vahvistus on yhä suuri. Vain EQ otettu käyttöön
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ otettu käyttöön. Vahvistuksen tallennus epäonnistui
+EQ applied. Gain still High	EQ applied. Gain still High	EQ otettu käyttöön. Vahvistus on yhä suuri

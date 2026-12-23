@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Urut: Tahun
 Also Appears On…	Also Appears On…	Juga muncul di…
 Favourites	Favourites	Favorit
 All albums	All albums	Semua album
+All Albums	All Albums	Semua album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Menyiapkan sampul… %d/%d
 Update Library first	Update Library first	Perbarui pustaka dulu
 File not found	File not found	File tidak ditemukan
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Ukuran gambar melebihi 2
 Pick a JPEG or PNG	Pick a JPEG or PNG	Pilih JPEG atau PNG
 This picture is over 720x540	This picture is over 720x540	Resolusi gambar melebihi 720x540
 Preparing startup screen	Preparing startup screen	Menyiapkan layar boot
+Apply will select High gain	Apply will select High gain	Terapkan akan memilih gain tinggi
+Retry preset settings	Retry preset settings	Coba lagi pengaturan preset
+Keep current	Keep current	Pertahankan
+Output gain	Output gain	Gain output
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Perbarui
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ diterapkan. Tidak dapat menyimpan crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ diterapkan. Gain terkunci. Crossfeed tidak disimpan
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ diterapkan. Gain terkunci di Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ diterapkan. Gain dan crossfeed tidak berubah
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Gain masih tinggi. Hanya EQ yang diterapkan
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ diterapkan. Tidak dapat menyimpan gain
+EQ applied. Gain still High	EQ applied. Gain still High	EQ diterapkan. Gain masih tinggi

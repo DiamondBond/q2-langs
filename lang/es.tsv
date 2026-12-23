@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Orden: Año
 Also Appears On…	Also Appears On…	También aparece en…
 Favourites	Favourites	Favoritos
 All albums	All albums	Todos los álbumes
+All Albums	All Albums	Todos los álbumes
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Preparando portadas… %d/%d
 Update Library first	Update Library first	Primero actualiza la biblioteca
 File not found	File not found	Archivo no encontrado
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	La imagen supera los 2,5
 Pick a JPEG or PNG	Pick a JPEG or PNG	Elige un JPEG o un PNG
 This picture is over 720x540	This picture is over 720x540	La imagen supera los 720x540 píxeles
 Preparing startup screen	Preparing startup screen	Preparando la pantalla de arranque
+Apply will select High gain	Apply will select High gain	Aplicar seleccionará la ganancia alta
+Retry preset settings	Retry preset settings	Reintentar el preajuste
+Keep current	Keep current	Mantener actual
+Output gain	Output gain	Ganancia de salida
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Actualizar
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ aplicado. No se pudo guardar el crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ aplicado. Ganancia bloqueada. Crossfeed no guardado
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ aplicado. Ganancia bloqueada en la salida de línea
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ aplicado. Ganancia y crossfeed sin cambios
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	La ganancia sigue alta. Solo se aplicó el EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicado. No se pudo guardar la ganancia
+EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicado. La ganancia sigue alta

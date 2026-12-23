@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	並べ替え: 年
 Also Appears On…	Also Appears On…	参加アルバム…
 Favourites	Favourites	お気に入り
 All albums	All albums	すべてのアルバム
+All Albums	All Albums	すべてのアルバム
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	アートワークを準備中… %d/%d
 Update Library first	Update Library first	先にライブラリを更新してください
 File not found	File not found	ファイルが見つかりません
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	画像が2.5 MBを超え
 Pick a JPEG or PNG	Pick a JPEG or PNG	JPEGまたはPNGを選んでください
 This picture is over 720x540	This picture is over 720x540	画像が720x540を超えています
 Preparing startup screen	Preparing startup screen	起動画面を準備中
+Apply will select High gain	Apply will select High gain	適用すると高ゲインに切り替わります
+Retry preset settings	Retry preset settings	プリセットの設定を再試行
+Keep current	Keep current	変更しない
+Output gain	Output gain	出力ゲイン
+Crossfeed	Crossfeed	クロスフィード
+Update	Update	更新
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQを適用しました。クロスフィードを保存できませんでした
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQを適用しました。ゲインは固定です。クロスフィードは未保存です
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQを適用しました。ライン出力ではゲインが固定されます
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQを適用しました。ゲインとクロスフィードは変わりません
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	ゲインは高のままです。EQのみ適用しました
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQを適用しました。ゲインを保存できませんでした
+EQ applied. Gain still High	EQ applied. Gain still High	EQを適用しました。ゲインは高のままです

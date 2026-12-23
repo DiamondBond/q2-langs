@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Rikiuoti: metai
 Also Appears On…	Also Appears On…	Taip pat dalyvauja…
 Favourites	Favourites	Mėgstamiausi
 All albums	All albums	Visi albumai
+All Albums	All Albums	Visi albumai
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Ruošiami viršeliai… %d/%d
 Update Library first	Update Library first	Pirmiausia atnaujinkite biblioteką
 File not found	File not found	Failas nerastas
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Paveikslėlis didesnis n
 Pick a JPEG or PNG	Pick a JPEG or PNG	Pasirinkite JPEG arba PNG
 This picture is over 720x540	This picture is over 720x540	Paveikslėlio raiška viršija 720x540
 Preparing startup screen	Preparing startup screen	Ruošiamas paleidimo ekranas
+Apply will select High gain	Apply will select High gain	Taikyti parinks didelį stiprinimą
+Retry preset settings	Retry preset settings	Kartoti išankstinį nustatymą
+Keep current	Keep current	Nekeisti
+Output gain	Output gain	Išvesties stiprinimas
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Atnaujinti
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ pritaikytas. Nepavyko išsaugoti crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ pritaikytas. Stiprinimas užrakintas. Crossfeed neišsaugotas
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ pritaikytas. Stiprinimas užrakintas su Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ pritaikytas. Stiprinimas ir crossfeed nepakeisti
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Stiprinimas vis dar didelis. Pritaikytas tik EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ pritaikytas. Nepavyko išsaugoti stiprinimo
+EQ applied. Gain still High	EQ applied. Gain still High	EQ pritaikytas. Stiprinimas vis dar didelis

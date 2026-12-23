@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sắp xếp: Năm
 Also Appears On…	Also Appears On…	Cũng xuất hiện trong…
 Favourites	Favourites	Yêu thích
 All albums	All albums	Tất cả album
+All Albums	All Albums	Tất cả album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Đang chuẩn bị ảnh bìa… %d/%d
 Update Library first	Update Library first	Hãy cập nhật thư viện trước
 File not found	File not found	Không tìm thấy tệp
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Ảnh này lớn hơn 2,
 Pick a JPEG or PNG	Pick a JPEG or PNG	Chọn ảnh JPEG hoặc PNG
 This picture is over 720x540	This picture is over 720x540	Độ phân giải ảnh vượt quá 720x540
 Preparing startup screen	Preparing startup screen	Đang chuẩn bị màn hình khởi động
+Apply will select High gain	Apply will select High gain	Áp dụng sẽ chọn khuếch đại cao
+Retry preset settings	Retry preset settings	Thử lại cài đặt sẵn
+Keep current	Keep current	Giữ nguyên
+Output gain	Output gain	Khuếch đại đầu ra
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Cập nhật
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	Đã áp dụng EQ. Không lưu được crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	Đã áp dụng EQ. Khuếch đại bị khóa. Chưa lưu crossfeed
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	Đã áp dụng EQ. Khuếch đại bị khóa khi dùng Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	Đã áp dụng EQ. Khuếch đại và crossfeed không đổi
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Khuếch đại vẫn ở mức cao. Chỉ áp dụng EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	Đã áp dụng EQ. Không lưu được mức khuếch đại
+EQ applied. Gain still High	EQ applied. Gain still High	Đã áp dụng EQ. Khuếch đại vẫn ở mức cao

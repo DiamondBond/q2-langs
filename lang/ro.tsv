@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sortare: An
 Also Appears On…	Also Appears On…	Apare şi pe…
 Favourites	Favourites	Favorite
 All albums	All albums	Toate albumele
+All Albums	All Albums	Toate albumele
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Se pregătesc copertele… %d/%d
 Update Library first	Update Library first	Actualizaţi mai întâi biblioteca
 File not found	File not found	Fişier negăsit
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Imaginea depăşeşte 2,
 Pick a JPEG or PNG	Pick a JPEG or PNG	Alegeţi JPEG sau PNG
 This picture is over 720x540	This picture is over 720x540	Imaginea depăşeşte 720x540 pixeli
 Preparing startup screen	Preparing startup screen	Se pregăteşte ecranul de pornire
+Apply will select High gain	Apply will select High gain	Aplică va selecta câştigul mare
+Retry preset settings	Retry preset settings	Reîncearcă presetarea
+Keep current	Keep current	Păstrează
+Output gain	Output gain	Câştig de ieşire
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Actualizare
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ aplicat. Crossfeed nu a putut fi salvat
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ aplicat. Câştig blocat. Crossfeed nesalvat
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ aplicat. Câştigul este blocat pe Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ aplicat. Câştig şi crossfeed neschimbate
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Câştigul este încă mare. S-a aplicat doar EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicat. Câştigul nu a putut fi salvat
+EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicat. Câştigul este încă mare

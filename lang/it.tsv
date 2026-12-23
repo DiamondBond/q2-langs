@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Ordina: Anno
 Also Appears On…	Also Appears On…	Compare anche in…
 Favourites	Favourites	Preferiti
 All albums	All albums	Tutti gli album
+All Albums	All Albums	Tutti gli album
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Preparazione copertine… %d/%d
 Update Library first	Update Library first	Prima aggiorna la libreria
 File not found	File not found	File non trovato
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	L'immagine supera i 2,5 
 Pick a JPEG or PNG	Pick a JPEG or PNG	Scegli un JPEG o un PNG
 This picture is over 720x540	This picture is over 720x540	L'immagine supera i 720x540 pixel
 Preparing startup screen	Preparing startup screen	Preparazione della schermata di avvio
+Apply will select High gain	Apply will select High gain	Applica selezionerà il guadagno alto
+Retry preset settings	Retry preset settings	Riprova il preset
+Keep current	Keep current	Mantieni attuale
+Output gain	Output gain	Guadagno uscita
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Aggiorna
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ applicato. Impossibile salvare il crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ applicato. Guadagno bloccato. Crossfeed non salvato
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ applicato. Guadagno bloccato su Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ applicato. Guadagno e crossfeed invariati
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Guadagno ancora alto. Applicato solo l'EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ applicato. Impossibile salvare il guadagno
+EQ applied. Gain still High	EQ applied. Gain still High	EQ applicato. Guadagno ancora alto

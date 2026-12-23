@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sortiranje: Godina
 Also Appears On…	Also Appears On…	Pojavljuje se i na…
 Favourites	Favourites	Omiljeno
 All albums	All albums	Svi albumi
+All Albums	All Albums	Svi albumi
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Priprema omota… %d/%d
 Update Library first	Update Library first	Prvo ažurirajte biblioteku
 File not found	File not found	Datoteka nije pronađena
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Slika je veća od 2,5 MB
 Pick a JPEG or PNG	Pick a JPEG or PNG	Odaberite JPEG ili PNG
 This picture is over 720x540	This picture is over 720x540	Slika je veća od 720x540
 Preparing startup screen	Preparing startup screen	Priprema ekrana pokretanja
+Apply will select High gain	Apply will select High gain	Primijeni će odabrati visoko pojačanje
+Retry preset settings	Retry preset settings	Ponovi postavke preseta
+Keep current	Keep current	Zadrži trenutno
+Output gain	Output gain	Izlazno pojačanje
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Ažuriraj
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ primijenjen. Crossfeed nije spremljen
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ primijenjen. Pojačanje zaključano. Crossfeed nije spremljen
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ primijenjen. Pojačanje je zaključano na Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ primijenjen. Pojačanje i crossfeed nepromijenjeni
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Pojačanje je i dalje visoko. Primijenjen samo EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ primijenjen. Pojačanje nije spremljeno
+EQ applied. Gain still High	EQ applied. Gain still High	EQ primijenjen. Pojačanje je i dalje visoko

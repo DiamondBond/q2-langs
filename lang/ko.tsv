@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	정렬: 연도
 Also Appears On…	Also Appears On…	다른 참여 앨범…
 Favourites	Favourites	즐겨찾기
 All albums	All albums	모든 앨범
+All Albums	All Albums	모든 앨범
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	아트워크 준비 중… %d/%d
 Update Library first	Update Library first	먼저 라이브러리를 업데이트하세요
 File not found	File not found	파일을 찾을 수 없음
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	이미지 크기가 2.5 
 Pick a JPEG or PNG	Pick a JPEG or PNG	JPEG 또는 PNG를 선택하세요
 This picture is over 720x540	This picture is over 720x540	이미지 해상도가 720x540을 초과합니다
 Preparing startup screen	Preparing startup screen	부팅 화면 준비 중
+Apply will select High gain	Apply will select High gain	적용하면 높은 게인이 선택됩니다
+Retry preset settings	Retry preset settings	프리셋 설정 다시 시도
+Keep current	Keep current	현재 값 유지
+Output gain	Output gain	출력 게인
+Crossfeed	Crossfeed	크로스피드
+Update	Update	업데이트
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ 적용됨. 크로스피드를 저장하지 못했습니다
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ 적용됨. 게인 잠김. 크로스피드 저장 안 됨
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ 적용됨. 라인 출력에서는 게인이 잠깁니다
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ 적용됨. 게인과 크로스피드는 그대로
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	게인은 여전히 높음. EQ만 적용됨
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ 적용됨. 게인을 저장하지 못했습니다
+EQ applied. Gain still High	EQ applied. Gain still High	EQ 적용됨. 게인은 여전히 높음

@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sıralama: Yıl
 Also Appears On…	Also Appears On…	Yer aldığı diğer albümler…
 Favourites	Favourites	Favoriler
 All albums	All albums	Tüm albümler
+All Albums	All Albums	Tüm albümler
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Kapaklar hazırlanıyor… %d/%d
 Update Library first	Update Library first	Önce kitaplığı güncelleyin
 File not found	File not found	Dosya bulunamadı
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Resim boyutu 2,5 MB sın
 Pick a JPEG or PNG	Pick a JPEG or PNG	JPEG veya PNG seçin
 This picture is over 720x540	This picture is over 720x540	Resmin çözünürlüğü 720x540'ı aşıyor
 Preparing startup screen	Preparing startup screen	Açılış ekranı hazırlanıyor
+Apply will select High gain	Apply will select High gain	Uygula, yüksek kazancı seçecek
+Retry preset settings	Retry preset settings	Hazır ayarı yeniden dene
+Keep current	Keep current	Aynı kalsın
+Output gain	Output gain	Çıkış kazancı
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Güncelle
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ uygulandı. Crossfeed kaydedilemedi
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ uygulandı. Kazanç kilitli. Crossfeed kaydedilmedi
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ uygulandı. Line Out'ta kazanç kilitli
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ uygulandı. Kazanç ve crossfeed değişmedi
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Kazanç hâlâ yüksek. Yalnızca EQ uygulandı
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ uygulandı. Kazanç kaydedilemedi
+EQ applied. Gain still High	EQ applied. Gain still High	EQ uygulandı. Kazanç hâlâ yüksek

@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Sortering: År
 Also Appears On…	Also Appears On…	Optræder også på…
 Favourites	Favourites	Favoritter
 All albums	All albums	Alle albummer
+All Albums	All Albums	Alle albummer
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Klargør cover… %d/%d
 Update Library first	Update Library first	Opdatér først biblioteket
 File not found	File not found	Filen blev ikke fundet
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	Billedet er større end 
 Pick a JPEG or PNG	Pick a JPEG or PNG	Vælg JPEG eller PNG
 This picture is over 720x540	This picture is over 720x540	Billedet er større end 720x540
 Preparing startup screen	Preparing startup screen	Klargør opstartsskærm
+Apply will select High gain	Apply will select High gain	Anvend vælger høj forstærkning
+Retry preset settings	Retry preset settings	Prøv forudindstillingen igen
+Keep current	Keep current	Behold
+Output gain	Output gain	Udgangsforstærkning
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Opdatér
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ anvendt. Crossfeed kunne ikke gemmes
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ anvendt. Forstærkningen er låst. Crossfeed ikke gemt
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ anvendt. Forstærkningen er låst på Line Out
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ anvendt. Forstærkning og crossfeed uændret
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	Forstærkningen er stadig høj. Kun EQ anvendt
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ anvendt. Forstærkningen kunne ikke gemmes
+EQ applied. Gain still High	EQ applied. Gain still High	EQ anvendt. Forstærkningen er stadig høj

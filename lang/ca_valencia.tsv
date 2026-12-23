@@ -61,8 +61,8 @@ filter_delayslow	Low Delay Slow Roll-off	Roll-off lent, baixa latència
 filter_fast	Fast Roll-off	Roll-off ràpid
 filter_slow	Slow Roll-off	Roll-off lent
 frequentplay	Frequent	Freqüents
-gain_high	High	Alta
-gain_low	Low	Baixa
+gain_high	High	Alt
+gain_low	Low	Baix
 genre	Genre	Gènere
 genre_statistics	Total %d songs	Total: %d cançons
 hr	Hi-Res	Hi-Res
@@ -499,6 +499,7 @@ Sort: Year	Sort: Year	Ordre: Any
 Also Appears On…	Also Appears On…	També apareix en…
 Favourites	Favourites	Favorits
 All albums	All albums	Tots els àlbums
+All Albums	All Albums	Tots els àlbums
 Preparing artwork… %d/%d	Preparing artwork… %d/%d	Preparant portades… %d/%d
 Update Library first	Update Library first	Actualitza primer la biblioteca
 File not found	File not found	Arxiu no trobat
@@ -1539,3 +1540,16 @@ This picture is over 2.5 MB	This picture is over 2.5 MB	La imatge supera els 2,5
 Pick a JPEG or PNG	Pick a JPEG or PNG	Tria un JPEG o un PNG
 This picture is over 720x540	This picture is over 720x540	La imatge supera els 720x540 píxels
 Preparing startup screen	Preparing startup screen	Preparant la pantalla d'arrancada
+Apply will select High gain	Apply will select High gain	Aplica seleccionarà el guany alt
+Retry preset settings	Retry preset settings	Reintenta el predefinit
+Keep current	Keep current	Mantín l'actual
+Output gain	Output gain	Guany d'eixida
+Crossfeed	Crossfeed	Crossfeed
+Update	Update	Actualitza
+EQ applied. Could not save crossfeed	EQ applied. Could not save crossfeed	EQ aplicat. No s'ha pogut guardar el crossfeed
+EQ applied. Gain locked. Crossfeed not saved	EQ applied. Gain locked. Crossfeed not saved	EQ aplicat. Guany bloquejat. Crossfeed no guardat
+EQ applied. Gain locked on Line Out	EQ applied. Gain locked on Line Out	EQ aplicat. Guany bloquejat en l'eixida de línia
+EQ applied. Gain and crossfeed unchanged	EQ applied. Gain and crossfeed unchanged	EQ aplicat. Guany i crossfeed sense canvis
+Gain still High. Only EQ applied	Gain still High. Only EQ applied	El guany continua alt. Només s'ha aplicat l'EQ
+EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicat. No s'ha pogut guardar el guany
+EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicat. El guany continua alt
