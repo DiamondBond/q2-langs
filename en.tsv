@@ -1522,3 +1522,19 @@ Extra Layout	Extra Layout	settings.c
 Keyboard	Keyboard	settings.c
 Keyboard Fonts	Keyboard Fonts	settings.c
 DAC Boost (+1 dB)	DAC Boost (+1 dB)	settings.c
+Choose a complete H.264 MP4	Choose a complete H.264 MP4	startup_pick.c
+This video is over 5 seconds	This video is over 5 seconds	startup_pick.c
+Use H.264 video	Use H.264 video	startup_pick.c
+Use a 376x320 video	Use a 376x320 video	startup_pick.c
+Use 8-bit H.264 video	Use 8-bit H.264 video	startup_pick.c
+This video is over 25 fps	This video is over 25 fps	startup_pick.c
+Remove the audio track	Remove the audio track	startup_pick.c
+Startup screen saved	Startup screen saved	startup_pick.c
+Could not save startup screen	Could not save startup screen	startup_pick.c
+Not enough room for the startup screen	Not enough room for the startup screen	startup_pick.c
+This video is over 1 MB	This video is over 1 MB	startup_pick.c
+Could not read this file	Could not read this file	startup_pick.c
+This picture is over 2.5 MB	This picture is over 2.5 MB	startup_pick.c
+Pick a JPEG or PNG	Pick a JPEG or PNG	startup_pick.c
+This picture is over 720x540	This picture is over 720x540	startup_pick.c
+Preparing startup screen	Preparing startup screen	startup_pick.c

@@ -1523,3 +1523,19 @@ Extra Layout	Extra Layout	追加の配列
 Keyboard	Keyboard	キーボード
 Keyboard Fonts	Keyboard Fonts	キーボードのフォント
 DAC Boost (+1 dB)	DAC Boost (+1 dB)	DACゲイン（+1 dB）
+Choose a complete H.264 MP4	Choose a complete H.264 MP4	完全なH.264形式のMP4ファイルを選んでください
+This video is over 5 seconds	This video is over 5 seconds	動画が5秒を超えています
+Use H.264 video	Use H.264 video	H.264形式の動画を使用してください
+Use a 376x320 video	Use a 376x320 video	376x320の動画を使用してください
+Use 8-bit H.264 video	Use 8-bit H.264 video	8ビットのH.264動画を使用してください
+This video is over 25 fps	This video is over 25 fps	動画が25 fpsを超えています
+Remove the audio track	Remove the audio track	音声トラックを削除してください
+Startup screen saved	Startup screen saved	起動画面を保存しました
+Could not save startup screen	Could not save startup screen	起動画面を保存できませんでした
+Not enough room for the startup screen	Not enough room for the startup screen	起動画面用の空き容量が足りません
+This video is over 1 MB	This video is over 1 MB	動画が1 MBを超えています
+Could not read this file	Could not read this file	このファイルを読み込めませんでした
+This picture is over 2.5 MB	This picture is over 2.5 MB	画像が2.5 MBを超えています
+Pick a JPEG or PNG	Pick a JPEG or PNG	JPEGまたはPNGを選んでください
+This picture is over 720x540	This picture is over 720x540	画像が720x540を超えています
+Preparing startup screen	Preparing startup screen	起動画面を準備中
