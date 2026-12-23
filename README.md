@@ -16,7 +16,7 @@ With Q2 Pod 2.0.0 or later, it also carries every Chinese, Japanese and Korean c
 
 On Q2 Pod firmware that lists `cjkcustom` in `/tmp/q2-addon.caps`, font tools can use `/mnt/data/q2-cjk-custom.ttf`. The player tries that font first. Updates to Languages and removal of the app leave it in place. Remove the custom font and restart to use the pack’s font again.
 
-If your tool still writes `/mnt/data/q2-cjk.ttf`, move `.langs/lang/cjk.ttf` off the card, then apply your custom font again and restart. Keep the rest of `.langs` for translations and the other scripts. Repeat after a Languages update, which puts `cjk.ttf` back on the card.
+If your tool still writes `/mnt/data/q2-cjk.ttf`, move `.q2/apps/langs/lang/cjk.ttf` off the card, then apply your custom font again and restart. Before Q2 Pod moves Languages, the file is at `.langs/lang/cjk.ttf`. Keep the other files for translations and the other scripts. Repeat after a Languages update, which puts `cjk.ttf` back on the card.
 
 ## Languages
 
