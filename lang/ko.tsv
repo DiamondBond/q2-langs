@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	오디오 수신
 Log Failed Artwork	Log Failed Artwork	실패한 아트워크 기록
 Hide Duplicate Albums	Hide Duplicate Albums	중복 앨범 숨기기
 Hide Duplicate Songs	Hide Duplicate Songs	중복 노래 숨기기
+Show Action Covers	Show Action Covers	동작 커버 표시
 Layout: Default	Layout: Default	레이아웃: 표준
 Layout: At a Glance	Layout: At a Glance	레이아웃: 한눈에 보기
 Background: Cover Colour	Background: Cover Colour	배경: 커버 색상
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	스마트 폭: 켬
 Dynamics: Off	Dynamics: Off	다이내믹스: 끔
 Dynamics: Low	Dynamics: Low	다이내믹스: 낮음
 Dynamics: High	Dynamics: High	다이내믹스: 높음
+Blur	Blur	흐림 효과
+Blurred Background	Blurred Background	흐린 배경
+Popup Blur	Popup Blur	팝업 흐림 효과
+Full Cover	Full Cover	전체 커버
 Set Stereo Width above 100%	Set Stereo Width above 100%	스테레오 폭을 높이세요. 최소 105%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	백업을 바꿀까요?\n이전 버전에서는 가져올 수 없습니다.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	컨트롤 → 버튼 바로가기

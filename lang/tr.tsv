@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Ses al
 Log Failed Artwork	Log Failed Artwork	Başarısız kapakları kaydet
 Hide Duplicate Albums	Hide Duplicate Albums	Yinelenen albümleri gizle
 Hide Duplicate Songs	Hide Duplicate Songs	Yinelenen şarkıları gizle
+Show Action Covers	Show Action Covers	İşlem kapakları
 Layout: Default	Layout: Default	Düzen: Varsayılan
 Layout: At a Glance	Layout: At a Glance	Düzen: Genel bakış
 Background: Cover Colour	Background: Cover Colour	Arka plan: Kapak rengi
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Akıllı genişlik: Açık
 Dynamics: Off	Dynamics: Off	Dinamikler: Kapalı
 Dynamics: Low	Dynamics: Low	Dinamikler: Düşük
 Dynamics: High	Dynamics: High	Dinamikler: Yüksek
+Blur	Blur	Bulanıklık
+Blurred Background	Blurred Background	Bulanık arka plan
+Popup Blur	Popup Blur	Pencere bulanıklığı
+Full Cover	Full Cover	Tam kapak
 Set Stereo Width above 100%	Set Stereo Width above 100%	Stereo genişliği > 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Yedek değiştirilsin mi?\nEski sürümler bu yedeği içe aktaramaz.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Denetimler → Tuş kısayolu

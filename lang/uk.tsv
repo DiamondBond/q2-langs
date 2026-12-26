@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Приймати звук
 Log Failed Artwork	Log Failed Artwork	Журнал збоїв обкладинок
 Hide Duplicate Albums	Hide Duplicate Albums	Сховати дублікати альбомів
 Hide Duplicate Songs	Hide Duplicate Songs	Сховати дублікати пісень
+Show Action Covers	Show Action Covers	Обкладинки дій
 Layout: Default	Layout: Default	Макет: Стандартний
 Layout: At a Glance	Layout: At a Glance	Макет: Огляд
 Background: Cover Colour	Background: Cover Colour	Фон: Колір обкладинки
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Розумна ширина: Увімкнено
 Dynamics: Off	Dynamics: Off	Динаміка: Вимкнено
 Dynamics: Low	Dynamics: Low	Динаміка: Низька
 Dynamics: High	Dynamics: High	Динаміка: Висока
+Blur	Blur	Розмиття
+Blurred Background	Blurred Background	Розмитий фон
+Popup Blur	Popup Blur	Розмиття вікон
+Full Cover	Full Cover	Повна обкладинка
 Set Stereo Width above 100%	Set Stereo Width above 100%	Установіть ширину стерео понад 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Замінити копію?\nСтарі версії не зможуть її імпортувати.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Керування → Комбінація кнопок

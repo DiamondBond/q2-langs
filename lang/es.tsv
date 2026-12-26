@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Recibir audio
 Log Failed Artwork	Log Failed Artwork	Registrar portadas fallidas
 Hide Duplicate Albums	Hide Duplicate Albums	Ocultar álbumes duplicados
 Hide Duplicate Songs	Hide Duplicate Songs	Ocultar canciones duplicadas
+Show Action Covers	Show Action Covers	Portadas de acción
 Layout: Default	Layout: Default	Disposición: Estándar
 Layout: At a Glance	Layout: At a Glance	Disposición: Vista general
 Background: Cover Colour	Background: Cover Colour	Fondo: Color de portada
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Ancho inteligente: Activado
 Dynamics: Off	Dynamics: Off	Dinámica: Desactivada
 Dynamics: Low	Dynamics: Low	Dinámica: Baja
 Dynamics: High	Dynamics: High	Dinámica: Alta
+Blur	Blur	Desenfoque
+Blurred Background	Blurred Background	Fondo desenfocado
+Popup Blur	Popup Blur	Desenfocar ventanas
+Full Cover	Full Cover	Portada completa
 Set Stereo Width above 100%	Set Stereo Width above 100%	Ajusta el ancho estéreo a más del 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	¿Reemplazar copia?\nLas versiones anteriores no podrán importarla.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Controles → Atajo de botones

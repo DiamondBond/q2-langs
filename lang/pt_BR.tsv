@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Receber áudio
 Log Failed Artwork	Log Failed Artwork	Registrar capas com falha
 Hide Duplicate Albums	Hide Duplicate Albums	Ocultar álbuns duplicados
 Hide Duplicate Songs	Hide Duplicate Songs	Ocultar músicas duplicadas
+Show Action Covers	Show Action Covers	Mostrar capas de ação
 Layout: Default	Layout: Default	Layout: Padrão
 Layout: At a Glance	Layout: At a Glance	Layout: Num relance
 Background: Cover Colour	Background: Cover Colour	Fundo: Cor da capa
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Largura inteligente: Ativada
 Dynamics: Off	Dynamics: Off	Dinâmica: Desativada
 Dynamics: Low	Dynamics: Low	Dinâmica: Baixa
 Dynamics: High	Dynamics: High	Dinâmica: Alta
+Blur	Blur	Desfoque
+Blurred Background	Blurred Background	Fundo desfocado
+Popup Blur	Popup Blur	Desfocar pop-ups
+Full Cover	Full Cover	Capa inteira
 Set Stereo Width above 100%	Set Stereo Width above 100%	Ajuste a largura estéreo acima de 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Substituir backup?\nVersões antigas não poderão importá-lo.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Controles → Atalho por botões

@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Ricevi audio
 Log Failed Artwork	Log Failed Artwork	Registra errori copertine
 Hide Duplicate Albums	Hide Duplicate Albums	Nascondi album duplicati
 Hide Duplicate Songs	Hide Duplicate Songs	Nascondi brani duplicati
+Show Action Covers	Show Action Covers	Copertine azione
 Layout: Default	Layout: Default	Disposizione: Standard
 Layout: At a Glance	Layout: At a Glance	Disposizione: Panoramica
 Background: Cover Colour	Background: Cover Colour	Sfondo: Colore copertina
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Smart Width: On
 Dynamics: Off	Dynamics: Off	Dinamica: Off
 Dynamics: Low	Dynamics: Low	Dinamica: Bassa
 Dynamics: High	Dynamics: High	Dinamica: Alta
+Blur	Blur	Sfocatura
+Blurred Background	Blurred Background	Sfondo sfocato
+Popup Blur	Popup Blur	Sfocatura popup
+Full Cover	Full Cover	Copertina intera
 Set Stereo Width above 100%	Set Stereo Width above 100%	Imposta l'ampiezza stereo oltre il 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Sostituire il backup?\nLe versioni precedenti non possono importarlo.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Controlli → Scorciatoia con i tasti

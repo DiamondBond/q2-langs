@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Primeşte audio
 Log Failed Artwork	Log Failed Artwork	Jurnal copertelor eşuate
 Hide Duplicate Albums	Hide Duplicate Albums	Ascunde albumele duplicate
 Hide Duplicate Songs	Hide Duplicate Songs	Ascunde melodiile duplicate
+Show Action Covers	Show Action Covers	Coperţi de acţiuni
 Layout: Default	Layout: Default	Aspect: Standard
 Layout: At a Glance	Layout: At a Glance	Aspect: Panoramă
 Background: Cover Colour	Background: Cover Colour	Fundal: Culoare copertă
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Lăţime inteligentă: Pornită
 Dynamics: Off	Dynamics: Off	Dinamică: Oprită
 Dynamics: Low	Dynamics: Low	Dinamică: Mică
 Dynamics: High	Dynamics: High	Dinamică: Mare
+Blur	Blur	Estompare
+Blurred Background	Blurred Background	Fundal estompat
+Popup Blur	Popup Blur	Estompare pop-up
+Full Cover	Full Cover	Copertă completă
 Set Stereo Width above 100%	Set Stereo Width above 100%	Setaţi lăţimea stereo peste 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Înlocuiţi copia?\nVersiunile vechi nu o pot importa.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Comenzi → Combinaţie de taste

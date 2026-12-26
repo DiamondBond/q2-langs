@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Prijem zvuka
 Log Failed Artwork	Log Failed Artwork	Zapisuj neuspjele omote
 Hide Duplicate Albums	Hide Duplicate Albums	Sakrij duplirane albume
 Hide Duplicate Songs	Hide Duplicate Songs	Sakrij duplirane pjesme
+Show Action Covers	Show Action Covers	Prikaži omote radnji
 Layout: Default	Layout: Default	Raspored: Standardni
 Layout: At a Glance	Layout: At a Glance	Raspored: Pregled
 Background: Cover Colour	Background: Cover Colour	Pozadina: Boja omota
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Pametna širina: Uklj.
 Dynamics: Off	Dynamics: Off	Dinamika: Isklj.
 Dynamics: Low	Dynamics: Low	Dinamika: Niska
 Dynamics: High	Dynamics: High	Dinamika: Visoka
+Blur	Blur	Zamućenje
+Blurred Background	Blurred Background	Zamućena pozadina
+Popup Blur	Popup Blur	Zamućenje prozora
+Full Cover	Full Cover	Puni omot
 Set Stereo Width above 100%	Set Stereo Width above 100%	Postavite širinu stereozvuka iznad 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Zamijeniti rezervnu kopiju?\nStarije verzije je ne mogu uvesti.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Kontrole → Prečica tipkama

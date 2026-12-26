@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Priimti garsą
 Log Failed Artwork	Log Failed Artwork	Registruoti viršelių klaidas
 Hide Duplicate Albums	Hide Duplicate Albums	Slėpti pasikartojančius albumus
 Hide Duplicate Songs	Hide Duplicate Songs	Slėpti pasikartojančias dainas
+Show Action Covers	Show Action Covers	Veiksmų viršeliai
 Layout: Default	Layout: Default	Išdėstymas: numatytasis
 Layout: At a Glance	Layout: At a Glance	Išdėstymas: apžvalga
 Background: Cover Colour	Background: Cover Colour	Fonas: viršelio spalva
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Išmanusis plotis: Įjungta
 Dynamics: Off	Dynamics: Off	Dinamika: Išjungta
 Dynamics: Low	Dynamics: Low	Dinamika: Žema
 Dynamics: High	Dynamics: High	Dinamika: Aukšta
+Blur	Blur	Neryškumas
+Blurred Background	Blurred Background	Neryškus fonas
+Popup Blur	Popup Blur	Langų neryškumas
+Full Cover	Full Cover	Visas viršelis
 Set Stereo Width above 100%	Set Stereo Width above 100%	Nustatykite stereo plotį virš 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Pakeisti atsarginę kopiją?\nSenesnės versijos negalės jos importuoti.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Valdymas → Mygtukų derinys

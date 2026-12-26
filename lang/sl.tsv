@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Sprejemaj zvok
 Log Failed Artwork	Log Failed Artwork	Beleži napake ovitkov
 Hide Duplicate Albums	Hide Duplicate Albums	Skrij podvojene albume
 Hide Duplicate Songs	Hide Duplicate Songs	Skrij podvojene skladbe
+Show Action Covers	Show Action Covers	Pokaži ovitke dejanj
 Layout: Default	Layout: Default	Postavitev: Standardna
 Layout: At a Glance	Layout: At a Glance	Postavitev: Pregled
 Background: Cover Colour	Background: Cover Colour	Ozadje: Barva ovitka
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Pametna širina: Vklj.
 Dynamics: Off	Dynamics: Off	Dinamika: Izklj.
 Dynamics: Low	Dynamics: Low	Dinamika: Nizka
 Dynamics: High	Dynamics: High	Dinamika: Visoka
+Blur	Blur	Zameglitev
+Blurred Background	Blurred Background	Zamegljeno ozadje
+Popup Blur	Popup Blur	Zameglitev oken
+Full Cover	Full Cover	Celoten ovitek
 Set Stereo Width above 100%	Set Stereo Width above 100%	Nastavite širino sterea nad 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Zamenjam varnostno kopijo?\nStarejše različice je ne morejo uvoziti.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Upravljanje → Bližnjica s tipkami

@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	รับเสียง
 Log Failed Artwork	Log Failed Artwork	เก็บบันทึกภาพปกที่ล้มเหลว
 Hide Duplicate Albums	Hide Duplicate Albums	ซ่อนอัลบั้มที่ซ้ำ
 Hide Duplicate Songs	Hide Duplicate Songs	ซ่อนเพลงที่ซ้ำ
+Show Action Covers	Show Action Covers	แสดงปกคำสั่ง
 Layout: Default	Layout: Default	การจัดวาง: มาตรฐาน
 Layout: At a Glance	Layout: At a Glance	การจัดวาง: ภาพรวม
 Background: Cover Colour	Background: Cover Colour	พื้นหลัง: สีจากปก
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	ความกว้างอัจฉริย
 Dynamics: Off	Dynamics: Off	ไดนามิก: ปิด
 Dynamics: Low	Dynamics: Low	ไดนามิก: ต่ำ
 Dynamics: High	Dynamics: High	ไดนามิก: สูง
+Blur	Blur	เบลอ
+Blurred Background	Blurred Background	พื้นหลังเบลอ
+Popup Blur	Popup Blur	เบลอป๊อปอัป
+Full Cover	Full Cover	ปกเต็มพื้นที่
 Set Stereo Width above 100%	Set Stereo Width above 100%	ตั้งความกว้างสเตอริโอให้เกิน 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	แทนที่ข้อมูลสำรองหรือไม่\nเวอร์ชันเก่าจะนำเข้าข้อมูลนี้ไม่ได้
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	การควบคุม → ปุ่มลัด

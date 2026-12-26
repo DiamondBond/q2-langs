@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Audio ontvangen
 Log Failed Artwork	Log Failed Artwork	Mislukte hoezen loggen
 Hide Duplicate Albums	Hide Duplicate Albums	Dubbele albums verbergen
 Hide Duplicate Songs	Hide Duplicate Songs	Dubbele nummers verbergen
+Show Action Covers	Show Action Covers	Actiehoezen tonen
 Layout: Default	Layout: Default	Indeling: Standaard
 Layout: At a Glance	Layout: At a Glance	Indeling: Overzicht
 Background: Cover Colour	Background: Cover Colour	Achtergrond: Hoeskleur
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Slimme breedte: Aan
 Dynamics: Off	Dynamics: Off	Dynamiek: Uit
 Dynamics: Low	Dynamics: Low	Dynamiek: Laag
 Dynamics: High	Dynamics: High	Dynamiek: Hoog
+Blur	Blur	Vervaging
+Blurred Background	Blurred Background	Vage achtergrond
+Popup Blur	Popup Blur	Pop-ups vervagen
+Full Cover	Full Cover	Volledige hoes
 Set Stereo Width above 100%	Set Stereo Width above 100%	Stel de stereobreedte in op meer dan 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Back-up vervangen?\nOudere versies kunnen deze niet importeren.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Bediening → Toetscombinatie

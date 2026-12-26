@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Terima audio
 Log Failed Artwork	Log Failed Artwork	Catat sampul gagal
 Hide Duplicate Albums	Hide Duplicate Albums	Sembunyikan album duplikat
 Hide Duplicate Songs	Hide Duplicate Songs	Sembunyikan lagu duplikat
+Show Action Covers	Show Action Covers	Tampilkan sampul aksi
 Layout: Default	Layout: Default	Tata letak: Standar
 Layout: At a Glance	Layout: At a Glance	Tata letak: Sekilas
 Background: Cover Colour	Background: Cover Colour	Latar: Warna sampul
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Lebar cerdas: Nyala
 Dynamics: Off	Dynamics: Off	Dinamika: Mati
 Dynamics: Low	Dynamics: Low	Dinamika: Rendah
 Dynamics: High	Dynamics: High	Dinamika: Tinggi
+Blur	Blur	Buram
+Blurred Background	Blurred Background	Latar buram
+Popup Blur	Popup Blur	Buramkan pop-up
+Full Cover	Full Cover	Sampul penuh
 Set Stereo Width above 100%	Set Stereo Width above 100%	Atur lebar stereo di atas 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Ganti cadangan?\nVersi lama tidak bisa mengimpornya.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Kontrol → Pintasan tombol

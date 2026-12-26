@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Recevoir l'audio
 Log Failed Artwork	Log Failed Artwork	Journal des pochettes en échec
 Hide Duplicate Albums	Hide Duplicate Albums	Masquer les albums en double
 Hide Duplicate Songs	Hide Duplicate Songs	Masquer les morceaux en double
+Show Action Covers	Show Action Covers	Pochettes d'action
 Layout: Default	Layout: Default	Disposition: Standard
 Layout: At a Glance	Layout: At a Glance	Disposition: Aperçu
 Background: Cover Colour	Background: Cover Colour	Fond: Couleur pochette
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Largeur auto: Activée
 Dynamics: Off	Dynamics: Off	Dynamique: Désactivée
 Dynamics: Low	Dynamics: Low	Dynamique: Faible
 Dynamics: High	Dynamics: High	Dynamique: Élevée
+Blur	Blur	Flou
+Blurred Background	Blurred Background	Fond flou
+Popup Blur	Popup Blur	Flou des pop-ups
+Full Cover	Full Cover	Pochette entière
 Set Stereo Width above 100%	Set Stereo Width above 100%	Réglez la largeur stéréo au-delà de 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Remplacer la sauvegarde ?\nLes anciennes versions ne pourront pas la lire.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Commandes → Raccourci

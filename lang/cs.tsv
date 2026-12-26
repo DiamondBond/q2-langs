@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Přijímat zvuk
 Log Failed Artwork	Log Failed Artwork	Protokolovat chyby obalů
 Hide Duplicate Albums	Hide Duplicate Albums	Skrýt duplicitní alba
 Hide Duplicate Songs	Hide Duplicate Songs	Skrýt duplicitní skladby
+Show Action Covers	Show Action Covers	Zobrazit obaly akcí
 Layout: Default	Layout: Default	Rozvržení: Standardní
 Layout: At a Glance	Layout: At a Glance	Rozvržení: Přehled
 Background: Cover Colour	Background: Cover Colour	Pozadí: Barva obalu
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Chytrá šířka: Zap.
 Dynamics: Off	Dynamics: Off	Dynamika: Vyp.
 Dynamics: Low	Dynamics: Low	Dynamika: Nízká
 Dynamics: High	Dynamics: High	Dynamika: Vysoká
+Blur	Blur	Rozmazání
+Blurred Background	Blurred Background	Rozmazané pozadí
+Popup Blur	Popup Blur	Rozmazání oken
+Full Cover	Full Cover	Celý obal
 Set Stereo Width above 100%	Set Stereo Width above 100%	Nastavte šířku sterea nad 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Nahradit zálohu?\nStarší verze ji nedokážou importovat.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Ovládání → Tlačítková zkratka

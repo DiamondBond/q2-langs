@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Rep àudio
 Log Failed Artwork	Log Failed Artwork	Registra les portades fallides
 Hide Duplicate Albums	Hide Duplicate Albums	Amaga els àlbums duplicats
 Hide Duplicate Songs	Hide Duplicate Songs	Amaga les cançons duplicades
+Show Action Covers	Show Action Covers	Portades d'acció
 Layout: Default	Layout: Default	Disposició: Estàndard
 Layout: At a Glance	Layout: At a Glance	Disposició: D'un cop d'ull
 Background: Cover Colour	Background: Cover Colour	Fons: Color de portada
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Amplària intel·ligent: Activada
 Dynamics: Off	Dynamics: Off	Dinàmica: Desactivada
 Dynamics: Low	Dynamics: Low	Dinàmica: Baixa
 Dynamics: High	Dynamics: High	Dinàmica: Alta
+Blur	Blur	Desenfocament
+Blurred Background	Blurred Background	Fons desenfocat
+Popup Blur	Popup Blur	Desenfoca emergents
+Full Cover	Full Cover	Portada completa
 Set Stereo Width above 100%	Set Stereo Width above 100%	Posa l'amplària estèreo per damunt del 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Substituïxes la còpia?\nLes versions antigues no la podran importar.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Controls → Gest de drecera

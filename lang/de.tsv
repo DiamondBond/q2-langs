@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Audio empfangen
 Log Failed Artwork	Log Failed Artwork	Cover-Fehler protokollieren
 Hide Duplicate Albums	Hide Duplicate Albums	Doppelte Alben ausblenden
 Hide Duplicate Songs	Hide Duplicate Songs	Doppelte Titel ausblenden
+Show Action Covers	Show Action Covers	Aktions-Cover zeigen
 Layout: Default	Layout: Default	Anordnung: Standard
 Layout: At a Glance	Layout: At a Glance	Anordnung: Übersicht
 Background: Cover Colour	Background: Cover Colour	Hintergrund: Coverfarbe
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Smart Width: Ein
 Dynamics: Off	Dynamics: Off	Dynamik: Aus
 Dynamics: Low	Dynamics: Low	Dynamik: Niedrig
 Dynamics: High	Dynamics: High	Dynamik: Hoch
+Blur	Blur	Unschärfe
+Blurred Background	Blurred Background	Hintergrundunschärfe
+Popup Blur	Popup Blur	Pop-up-Unschärfe
+Full Cover	Full Cover	Volles Cover
 Set Stereo Width above 100%	Set Stereo Width above 100%	Stereobreite auf über 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Sicherung ersetzen?\nÄltere Versionen können sie nicht importieren.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Bedienung → Tastenkürzel

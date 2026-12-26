@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Odbieraj dźwięk
 Log Failed Artwork	Log Failed Artwork	Rejestruj błędy okładek
 Hide Duplicate Albums	Hide Duplicate Albums	Ukryj zduplikowane albumy
 Hide Duplicate Songs	Hide Duplicate Songs	Ukryj zduplikowane utwory
+Show Action Covers	Show Action Covers	Pokaż okładki akcji
 Layout: Default	Layout: Default	Układ: Standardowy
 Layout: At a Glance	Layout: At a Glance	Układ: Przegląd
 Background: Cover Colour	Background: Cover Colour	Tło: Kolor okładki
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Smart Width: Wł.
 Dynamics: Off	Dynamics: Off	Dynamika: Wył.
 Dynamics: Low	Dynamics: Low	Dynamika: Niska
 Dynamics: High	Dynamics: High	Dynamika: Wysoka
+Blur	Blur	Rozmycie
+Blurred Background	Blurred Background	Rozmyte tło
+Popup Blur	Popup Blur	Rozmycie okienek
+Full Cover	Full Cover	Pełna okładka
 Set Stereo Width above 100%	Set Stereo Width above 100%	Ustaw szerokość stereo powyżej 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Zastąpić kopię zapasową?\nStarsze wersje nie będą mogły jej zaimportować.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Sterowanie → Skrót przycisków

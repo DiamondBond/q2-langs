@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Приём звука
 Log Failed Artwork	Log Failed Artwork	Журнал сбоев обложек
 Hide Duplicate Albums	Hide Duplicate Albums	Скрыть дубликаты альбомов
 Hide Duplicate Songs	Hide Duplicate Songs	Скрыть дубликаты песен
+Show Action Covers	Show Action Covers	Обложки действий
 Layout: Default	Layout: Default	Макет: Обычный
 Layout: At a Glance	Layout: At a Glance	Макет: Обзор
 Background: Cover Colour	Background: Cover Colour	Фон: Тон обложки
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Умная ширина: Вкл.
 Dynamics: Off	Dynamics: Off	Динамика: Выкл.
 Dynamics: Low	Dynamics: Low	Динамика: Низкая
 Dynamics: High	Dynamics: High	Динамика: Высокая
+Blur	Blur	Размытие
+Blurred Background	Blurred Background	Размытый фон
+Popup Blur	Popup Blur	Размытие окон
+Full Cover	Full Cover	Полная обложка
 Set Stereo Width above 100%	Set Stereo Width above 100%	Задайте ширину стерео больше 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Заменить копию?\nСтарые версии не смогут её импортировать.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Управление→Сочетание кнопок

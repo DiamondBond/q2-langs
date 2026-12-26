@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	استقبال الصوت
 Log Failed Artwork	Log Failed Artwork	تسجيل الأغلفة الفاشلة
 Hide Duplicate Albums	Hide Duplicate Albums	إخفاء الألبومات المكررة
 Hide Duplicate Songs	Hide Duplicate Songs	إخفاء الأغاني المكررة
+Show Action Covers	Show Action Covers	إظهار أغلفة الإجراءات
 Layout: Default	Layout: Default	التخطيط: عادي
 Layout: At a Glance	Layout: At a Glance	التخطيط: نظرة عامة
 Background: Cover Colour	Background: Cover Colour	الخلفية: لون الغلاف
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	العرض الذكي: تشغيل
 Dynamics: Off	Dynamics: Off	الديناميكيات: إيقاف
 Dynamics: Low	Dynamics: Low	الديناميكيات: منخفضة
 Dynamics: High	Dynamics: High	الديناميكيات: مرتفعة
+Blur	Blur	تمويه
+Blurred Background	Blurred Background	خلفية مموهة
+Popup Blur	Popup Blur	تمويه النوافذ
+Full Cover	Full Cover	غلاف كامل
 Set Stereo Width above 100%	Set Stereo Width above 100%	اضبط عرض الستيريو على أكثر من 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	استبدال النسخة الاحتياطية؟\nلا يمكن للإصدارات الأقدم استيرادها.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	عناصر التحكم → اختصار الأزرار

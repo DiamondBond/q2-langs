@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	接收音频
 Log Failed Artwork	Log Failed Artwork	记录生成失败的封面
 Hide Duplicate Albums	Hide Duplicate Albums	隐藏重复专辑
 Hide Duplicate Songs	Hide Duplicate Songs	隐藏重复歌曲
+Show Action Covers	Show Action Covers	显示操作封面
 Layout: Default	Layout: Default	布局: 标准
 Layout: At a Glance	Layout: At a Glance	布局: 概览
 Background: Cover Colour	Background: Cover Colour	背景: 封面颜色
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	智能宽度: 开
 Dynamics: Off	Dynamics: Off	动态增强: 关
 Dynamics: Low	Dynamics: Low	动态增强: 低
 Dynamics: High	Dynamics: High	动态增强: 高
+Blur	Blur	模糊
+Blurred Background	Blurred Background	模糊背景
+Popup Blur	Popup Blur	弹窗模糊
+Full Cover	Full Cover	全幅封面
 Set Stereo Width above 100%	Set Stereo Width above 100%	请将立体声宽度设为高于 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	替换备份？\n旧版本无法导入此备份。
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	控制 → 快捷组合键

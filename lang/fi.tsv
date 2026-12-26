@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Vastaanota ääntä
 Log Failed Artwork	Log Failed Artwork	Kirjaa kansikuvavirheet
 Hide Duplicate Albums	Hide Duplicate Albums	Piilota päällekkäiset albumit
 Hide Duplicate Songs	Hide Duplicate Songs	Piilota päällekkäiset kappaleet
+Show Action Covers	Show Action Covers	Näytä toimintokannet
 Layout: Default	Layout: Default	Asettelu: Oletus
 Layout: At a Glance	Layout: At a Glance	Asettelu: Yleisnäkymä
 Background: Cover Colour	Background: Cover Colour	Tausta: Kannen väri
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Älyleveys: Päällä
 Dynamics: Off	Dynamics: Off	Dynamiikka: Pois
 Dynamics: Low	Dynamics: Low	Dynamiikka: Pieni
 Dynamics: High	Dynamics: High	Dynamiikka: Suuri
+Blur	Blur	Sumennus
+Blurred Background	Blurred Background	Sumea tausta
+Popup Blur	Popup Blur	Ikkunoiden sumennus
+Full Cover	Full Cover	Koko kansi
 Set Stereo Width above 100%	Set Stereo Width above 100%	Aseta stereoleveydeksi yli 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Korvataanko varmuuskopio?\nVanhemmat versiot eivät voi tuoda sitä.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Ohjaus → Painikeyhdistelmä

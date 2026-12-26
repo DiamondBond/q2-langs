@@ -960,6 +960,7 @@ Receive Audio	Receive Audio	settings.c
 Log Failed Artwork	Log Failed Artwork	settings.c
 Hide Duplicate Albums	Hide Duplicate Albums	settings.c
 Hide Duplicate Songs	Hide Duplicate Songs	settings.c
+Show Action Covers	Show Action Covers	settings.c
 Layout: Default	Layout: Default	settings.c
 Layout: At a Glance	Layout: At a Glance	settings.c
 Background: Cover Colour	Background: Cover Colour	settings.c
@@ -1580,6 +1581,10 @@ Smart Width: On	Smart Width: On	settings.c
 Dynamics: Off	Dynamics: Off	settings.c
 Dynamics: Low	Dynamics: Low	settings.c
 Dynamics: High	Dynamics: High	settings.c
+Blur	Blur	settings.c
+Blurred Background	Blurred Background	settings.c
+Popup Blur	Popup Blur	settings.c
+Full Cover	Full Cover	settings.c
 Set Stereo Width above 100%	Set Stereo Width above 100%	settings.c
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	settings_backup.c
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	setup.c

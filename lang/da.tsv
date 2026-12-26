@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Modtag lyd
 Log Failed Artwork	Log Failed Artwork	Log mislykkede covers
 Hide Duplicate Albums	Hide Duplicate Albums	Skjul dobbelte albummer
 Hide Duplicate Songs	Hide Duplicate Songs	Skjul dobbelte sange
+Show Action Covers	Show Action Covers	Vis handlingscovers
 Layout: Default	Layout: Default	Opstilling: Standard
 Layout: At a Glance	Layout: At a Glance	Opstilling: Overblik
 Background: Cover Colour	Background: Cover Colour	Baggrund: Coverfarve
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Smart bredde: Til
 Dynamics: Off	Dynamics: Off	Dynamik: Fra
 Dynamics: Low	Dynamics: Low	Dynamik: Lav
 Dynamics: High	Dynamics: High	Dynamik: Høj
+Blur	Blur	Sløring
+Blurred Background	Blurred Background	Sløret baggrund
+Popup Blur	Popup Blur	Sløring af pop op
+Full Cover	Full Cover	Fuldt cover
 Set Stereo Width above 100%	Set Stereo Width above 100%	Indstil stereobredden til over 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Erstat sikkerhedskopien?\nÆldre versioner kan ikke importere den.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Betjening → Knapgenvej

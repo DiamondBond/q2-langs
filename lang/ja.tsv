@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	音声を受信
 Log Failed Artwork	Log Failed Artwork	失敗したアートワークを記録
 Hide Duplicate Albums	Hide Duplicate Albums	重複したアルバムを非表示
 Hide Duplicate Songs	Hide Duplicate Songs	重複した曲を非表示
+Show Action Covers	Show Action Covers	操作カバーを表示
 Layout: Default	Layout: Default	レイアウト: 標準
 Layout: At a Glance	Layout: At a Glance	レイアウト: 概要
 Background: Cover Colour	Background: Cover Colour	背景: カバーの色
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	スマート幅: オン
 Dynamics: Off	Dynamics: Off	ダイナミクス: オフ
 Dynamics: Low	Dynamics: Low	ダイナミクス: 弱
 Dynamics: High	Dynamics: High	ダイナミクス: 強
+Blur	Blur	ぼかし
+Blurred Background	Blurred Background	背景をぼかす
+Popup Blur	Popup Blur	ポップアップぼかし
+Full Cover	Full Cover	全面カバー
 Set Stereo Width above 100%	Set Stereo Width above 100%	ステレオ幅を上げてください。最低 105%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	バックアップを上書きしますか？\n旧バージョンでは読み込めません。
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	操作 → ボタンショートカット

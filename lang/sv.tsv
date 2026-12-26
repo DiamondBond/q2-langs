@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Ta emot ljud
 Log Failed Artwork	Log Failed Artwork	Logga misslyckade omslag
 Hide Duplicate Albums	Hide Duplicate Albums	Dölj dubbletter av album
 Hide Duplicate Songs	Hide Duplicate Songs	Dölj dubbletter av låtar
+Show Action Covers	Show Action Covers	Visa åtgärdsomslag
 Layout: Default	Layout: Default	Upplägg: Standard
 Layout: At a Glance	Layout: At a Glance	Upplägg: Översikt
 Background: Cover Colour	Background: Cover Colour	Bakgrund: Omslagsfärg
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Smart bredd: På
 Dynamics: Off	Dynamics: Off	Dynamik: Av
 Dynamics: Low	Dynamics: Low	Dynamik: Låg
 Dynamics: High	Dynamics: High	Dynamik: Hög
+Blur	Blur	Oskärpa
+Blurred Background	Blurred Background	Suddig bakgrund
+Popup Blur	Popup Blur	Popup-oskärpa
+Full Cover	Full Cover	Helt omslag
 Set Stereo Width above 100%	Set Stereo Width above 100%	Ställ in stereobredden över 100 %
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Ersätt säkerhetskopian?\nÄldre versioner kan inte importera den.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Kontroller → Knappgenväg

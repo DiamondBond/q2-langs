@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Nhận âm thanh
 Log Failed Artwork	Log Failed Artwork	Ghi nhật ký ảnh bìa lỗi
 Hide Duplicate Albums	Hide Duplicate Albums	Ẩn album trùng
 Hide Duplicate Songs	Hide Duplicate Songs	Ẩn bài hát trùng
+Show Action Covers	Show Action Covers	Hiện ảnh bìa thao tác
 Layout: Default	Layout: Default	Bố cục: Tiêu chuẩn
 Layout: At a Glance	Layout: At a Glance	Bố cục: Tổng quan
 Background: Cover Colour	Background: Cover Colour	Nền: Màu từ bìa
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Độ rộng thông minh: Bật
 Dynamics: Off	Dynamics: Off	Độ động: Tắt
 Dynamics: Low	Dynamics: Low	Độ động: Thấp
 Dynamics: High	Dynamics: High	Độ động: Cao
+Blur	Blur	Làm mờ
+Blurred Background	Blurred Background	Nền mờ
+Popup Blur	Popup Blur	Làm mờ cửa sổ bật lên
+Full Cover	Full Cover	Ảnh bìa đầy khung
 Set Stereo Width above 100%	Set Stereo Width above 100%	Đặt độ rộng stereo trên 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Thay bản sao lưu?\nPhiên bản cũ không thể nhập bản này.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Điều khiển → Tổ hợp phím tắt

@@ -961,6 +961,7 @@ Receive Audio	Receive Audio	Hang fogadása
 Log Failed Artwork	Log Failed Artwork	Borítóhibák naplózása
 Hide Duplicate Albums	Hide Duplicate Albums	Ismétlődő albumok elrejtése
 Hide Duplicate Songs	Hide Duplicate Songs	Ismétlődő dalok elrejtése
+Show Action Covers	Show Action Covers	Műveletborítók
 Layout: Default	Layout: Default	Elrendezés: Alap
 Layout: At a Glance	Layout: At a Glance	Elrendezés: Áttekintés
 Background: Cover Colour	Background: Cover Colour	Háttér: Borítószín
@@ -1581,6 +1582,10 @@ Smart Width: On	Smart Width: On	Okos szélesség: Be
 Dynamics: Off	Dynamics: Off	Dinamika: Ki
 Dynamics: Low	Dynamics: Low	Dinamika: Alacsony
 Dynamics: High	Dynamics: High	Dinamika: Magas
+Blur	Blur	Elmosás
+Blurred Background	Blurred Background	Elmosódott háttér
+Popup Blur	Popup Blur	Felugrók elmosása
+Full Cover	Full Cover	Teljes borító
 Set Stereo Width above 100%	Set Stereo Width above 100%	A sztereó szélesség legyen több mint 100%
 Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Felülírja a mentést?\nA régebbi verziók nem tudják importálni.
 Controls → Shortcut Gesture	Controls → Shortcut Gesture	Vezérlés → Gombkombináció
