@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Valósághű térhangzás: Ki
 Realistic Surround: On	Realistic Surround: On	Valósághű térhangzás: Be
 Realistic Surround: Paused	Realistic Surround: Paused	Valósághű térhangzás: Szünet
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Szünet
+EQ Presets	EQ Presets	EQ-profilok
+Cycle Crossfeed	Cycle Crossfeed	Crossfeed váltása
+Toggle Surround	Toggle Surround	Térhangzás be/ki
+Toggle Smart Width	Toggle Smart Width	Okos szélesség be/ki
+Cycle Dynamics	Cycle Dynamics	Dinamika váltása
+DSP Panel	DSP Panel	DSP-panel
+Reading folders…	Reading folders…	Mappák olvasása…
+Not enough memory	Not enough memory	Nincs elég memória
+Smart Width	Smart Width	Okos szélesség
+Dynamics	Dynamics	Dinamika
+Finish editing EQ first	Finish editing EQ first	Előbb fejezze be az EQ szerkesztését
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Legfeljebb 500 szám. A várólista nem változott.
+Could not restore previous queue	Could not restore previous queue	Nem sikerült visszaállítani az előző várólistát
+Random Album	Random Album	Véletlen album
+Restore Previous Queue	Restore Previous Queue	Előző várólista visszaállítása
+Smart Width: Off	Smart Width: Off	Okos szélesség: Ki
+Smart Width: On	Smart Width: On	Okos szélesség: Be
+Dynamics: Off	Dynamics: Off	Dinamika: Ki
+Dynamics: Low	Dynamics: Low	Dinamika: Alacsony
+Dynamics: High	Dynamics: High	Dinamika: Magas
+Set Stereo Width above 100%	Set Stereo Width above 100%	A sztereó szélesség legyen több mint 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Felülírja a mentést?\nA régebbi verziók nem tudják importálni.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Vezérlés → Gombkombináció
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Állítsa be a Közép+Vissza funkcióját.
+Press and release Centre + Return	Press and release Centre + Return	Közép+Vissza röviden
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	A gyorsgombot indítja. Alapból kikapcsolva.
+Highlight Library on Home	Highlight Library on Home	Főképernyőn jelölje ki a Könyvtárat
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Frissítéshez Lejátszás/Szünet hosszan.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Gyorsgomb vagy kitűzött app
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Kijelölés után Lejátszás/Szünet hosszan.
+Library → Search	Library → Search	Könyvtár → Keresés
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Nyissa meg a Közép gombbal, írjon a tárcsával.
+Timer started. Could not save duration	Timer started. Could not save duration	Az időzítő elindult. Az időtartam mentése sikertelen
+Choose at least one minute	Choose at least one minute	Válasszon legalább egy percet
+Start	Start	Indítás
+%d min	%d min	%d perc
+Play music on the Q2	Play music on the Q2	Játsszon le zenét a Q2-n
+DSD bypasses sound effects	DSD bypasses sound effects	A DSD megkerüli a hangeffekteket
+Turn off Mono Audio	Turn off Mono Audio	Kapcsolja ki a mono hangot
+Connect headphones	Connect headphones	Csatlakoztasson fejhallgatót
+Bypassed	Bypassed	Kihagyva
+Hold · %d%%	Hold · %d%%	Hosszan · %d%%
+Close the open slider first	Close the open slider first	Előbb zárja be a nyitott csúszkát
+Crossfeed resumed	Crossfeed resumed	A Crossfeed újra működik
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ kikapcsolva. A szint még alacsonyabb lehet
+Surround	Surround	Térhangzás
+Hold for presets	Hold for presets	Hosszan: profilok
+All Apps	All Apps	Minden alkalmazás

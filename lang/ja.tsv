@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	リアルサラウンド: オフ
 Realistic Surround: On	Realistic Surround: On	リアルサラウンド: オン
 Realistic Surround: Paused	Realistic Surround: Paused	リアルサラウンド: 一時停止中
 Crossfeed: Paused	Crossfeed: Paused	クロスフィード: 一時停止中
+EQ Presets	EQ Presets	EQプリセット
+Cycle Crossfeed	Cycle Crossfeed	クロスフィード切替
+Toggle Surround	Toggle Surround	サラウンド切替
+Toggle Smart Width	Toggle Smart Width	スマート幅の切替
+Cycle Dynamics	Cycle Dynamics	ダイナミクス切替
+DSP Panel	DSP Panel	DSPパネル
+Reading folders…	Reading folders…	フォルダを読込中…
+Not enough memory	Not enough memory	メモリ不足
+Smart Width	Smart Width	スマート幅
+Dynamics	Dynamics	ダイナミクス
+Finish editing EQ first	Finish editing EQ first	先にEQの編集を終えてください
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	保存は500曲までです。キューは変更されていません。
+Could not restore previous queue	Could not restore previous queue	前のキューを復元できませんでした
+Random Album	Random Album	ランダムアルバム
+Restore Previous Queue	Restore Previous Queue	前のキューを復元
+Smart Width: Off	Smart Width: Off	スマート幅: オフ
+Smart Width: On	Smart Width: On	スマート幅: オン
+Dynamics: Off	Dynamics: Off	ダイナミクス: オフ
+Dynamics: Low	Dynamics: Low	ダイナミクス: 弱
+Dynamics: High	Dynamics: High	ダイナミクス: 強
+Set Stereo Width above 100%	Set Stereo Width above 100%	ステレオ幅を上げてください。最低 105%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	バックアップを上書きしますか？\n旧バージョンでは読み込めません。
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	操作 → ボタンショートカット
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	センター+戻るに操作を割り当てます。
+Press and release Centre + Return	Press and release Centre + Return	センター+戻るを押して離す
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	ショートカットを実行。初期値はオフ。
+Highlight Library on Home	Highlight Library on Home	ホームでライブラリを選択
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	再生/一時停止を長押しで更新画面を開きます。
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	ショートカットまたは固定アプリ
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	選択して再生/一時停止を長押しで変更。
+Library → Search	Library → Search	ライブラリ → 検索
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	センターで開き、ホイールで入力。
+Timer started. Could not save duration	Timer started. Could not save duration	タイマー開始。時間を保存できませんでした
+Choose at least one minute	Choose at least one minute	1分以上に設定してください
+Start	Start	開始
+%d min	%d min	%d分
+Play music on the Q2	Play music on the Q2	Q2で音楽を再生してください
+DSD bypasses sound effects	DSD bypasses sound effects	DSDでは音響効果を使えません
+Turn off Mono Audio	Turn off Mono Audio	モノラル音声をオフにしてください
+Connect headphones	Connect headphones	ヘッドホンを接続してください
+Bypassed	Bypassed	バイパス中
+Hold · %d%%	Hold · %d%%	長押し · %d%%
+Close the open slider first	Close the open slider first	先にスライダーを閉じてください
+Crossfeed resumed	Crossfeed resumed	クロスフィードを再開しました
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQはオフです。音量が下がったままの場合があります
+Surround	Surround	サラウンド
+Hold for presets	Hold for presets	長押しでプリセット
+All Apps	All Apps	すべてのアプリ

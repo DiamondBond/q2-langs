@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Реалістичний об'є
 Realistic Surround: On	Realistic Surround: On	Реалістичний об'ємний звук: Увімкнено
 Realistic Surround: Paused	Realistic Surround: Paused	Реалістичний об'ємний звук: Пауза
 Crossfeed: Paused	Crossfeed: Paused	Кросфід: Пауза
+EQ Presets	EQ Presets	Пресети EQ
+Cycle Crossfeed	Cycle Crossfeed	Змінити рівень кросфіду
+Toggle Surround	Toggle Surround	Перемкнути об'ємний звук
+Toggle Smart Width	Toggle Smart Width	Перемкнути розумну ширину
+Cycle Dynamics	Cycle Dynamics	Змінити рівень динаміки
+DSP Panel	DSP Panel	Панель DSP
+Reading folders…	Reading folders…	Читання тек…
+Not enough memory	Not enough memory	Бракує пам'яті
+Smart Width	Smart Width	Розумна ширина
+Dynamics	Dynamics	Динаміка
+Finish editing EQ first	Finish editing EQ first	Спершу завершіть налаштування EQ
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	До 500 пісень. Черга не змінилася.
+Could not restore previous queue	Could not restore previous queue	Не вдалося відновити попередню чергу
+Random Album	Random Album	Випадковий альбом
+Restore Previous Queue	Restore Previous Queue	Відновити попередню чергу
+Smart Width: Off	Smart Width: Off	Розумна ширина: Вимкнено
+Smart Width: On	Smart Width: On	Розумна ширина: Увімкнено
+Dynamics: Off	Dynamics: Off	Динаміка: Вимкнено
+Dynamics: Low	Dynamics: Low	Динаміка: Низька
+Dynamics: High	Dynamics: High	Динаміка: Висока
+Set Stereo Width above 100%	Set Stereo Width above 100%	Установіть ширину стерео понад 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Замінити копію?\nСтарі версії не зможуть її імпортувати.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Керування → Комбінація кнопок
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Призначте дію для Центр+Назад.
+Press and release Centre + Return	Press and release Centre + Return	Коротко натисніть Центр+Назад
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Запускає ярлик. Типово вимкнено.
+Highlight Library on Home	Highlight Library on Home	На головній виділіть медіатеку
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Для оновлення утримуйте Грати/Пауза.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Ярлик чи закріплена програма
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Для зміни виділіть і утримуйте Грати/Пауза.
+Library → Search	Library → Search	Медіатека → Пошук
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Натисніть «Центр» для вводу колесом.
+Timer started. Could not save duration	Timer started. Could not save duration	Таймер запущено. Час не збережено
+Choose at least one minute	Choose at least one minute	Виберіть принаймні одну хвилину
+Start	Start	Пуск
+%d min	%d min	%d хв
+Play music on the Q2	Play music on the Q2	Увімкніть музику на Q2
+DSD bypasses sound effects	DSD bypasses sound effects	Для DSD звукові ефекти недоступні
+Turn off Mono Audio	Turn off Mono Audio	Вимкніть моно звук
+Connect headphones	Connect headphones	Під'єднайте навушники
+Bypassed	Bypassed	В обхід
+Hold · %d%%	Hold · %d%%	Утрим. · %d%%
+Close the open slider first	Close the open slider first	Спочатку закрийте повзунок
+Crossfeed resumed	Crossfeed resumed	Кросфід знову ввімкнено
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ вимкнено. Рівень може лишитися нижчим
+Surround	Surround	Об'ємний звук
+Hold for presets	Hold for presets	Утрим. для пресетів
+All Apps	All Apps	Усі застосунки

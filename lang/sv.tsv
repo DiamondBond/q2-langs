@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Realistiskt surroundljud: Av
 Realistic Surround: On	Realistic Surround: On	Realistiskt surroundljud: På
 Realistic Surround: Paused	Realistic Surround: Paused	Realistiskt surroundljud: Pausad
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pausad
+EQ Presets	EQ Presets	EQ-förinställningar
+Cycle Crossfeed	Cycle Crossfeed	Växla Crossfeed-nivå
+Toggle Surround	Toggle Surround	Växla surroundljud
+Toggle Smart Width	Toggle Smart Width	Växla smart bredd
+Cycle Dynamics	Cycle Dynamics	Växla dynamik
+DSP Panel	DSP Panel	DSP-panel
+Reading folders…	Reading folders…	Läser mappar…
+Not enough memory	Not enough memory	För lite minne
+Smart Width	Smart Width	Smart bredd
+Dynamics	Dynamics	Dynamik
+Finish editing EQ first	Finish editing EQ first	Avsluta först redigeringen av EQ
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Högst 500 låtar kan sparas. Kön är oförändrad.
+Could not restore previous queue	Could not restore previous queue	Kunde inte återställa föregående kö
+Random Album	Random Album	Slumpmässigt album
+Restore Previous Queue	Restore Previous Queue	Återställ föregående kö
+Smart Width: Off	Smart Width: Off	Smart bredd: Av
+Smart Width: On	Smart Width: On	Smart bredd: På
+Dynamics: Off	Dynamics: Off	Dynamik: Av
+Dynamics: Low	Dynamics: Low	Dynamik: Låg
+Dynamics: High	Dynamics: High	Dynamik: Hög
+Set Stereo Width above 100%	Set Stereo Width above 100%	Ställ in stereobredden över 100 %
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Ersätt säkerhetskopian?\nÄldre versioner kan inte importera den.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Kontroller → Knappgenväg
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Välj en genväg för Mitten+Tillbaka.
+Press and release Centre + Return	Press and release Centre + Return	Tryck kort på Mitten+Tillbaka
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Kör genvägen. Av som standard.
+Highlight Library on Home	Highlight Library on Home	Markera Bibliotek på hemskärmen
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Håll Spela/Paus för att uppdatera biblioteket.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Genväg eller fäst app på Hem
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Markera och håll Spela/Paus för att ändra.
+Library → Search	Library → Search	Bibliotek → Sök
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Öppna med Mitten och skriv med hjulet.
+Timer started. Could not save duration	Timer started. Could not save duration	Timern startade. Tiden kunde inte sparas
+Choose at least one minute	Choose at least one minute	Välj minst en minut
+Start	Start	Starta
+%d min	%d min	%d min
+Play music on the Q2	Play music on the Q2	Spela musik på Q2
+DSD bypasses sound effects	DSD bypasses sound effects	DSD hoppar över ljudeffekterna
+Turn off Mono Audio	Turn off Mono Audio	Stäng av monoljud
+Connect headphones	Connect headphones	Anslut hörlurar
+Bypassed	Bypassed	Förbikopplad
+Hold · %d%%	Hold · %d%%	Håll · %d%%
+Close the open slider first	Close the open slider first	Stäng det öppna reglaget först
+Crossfeed resumed	Crossfeed resumed	Crossfeed är aktivt igen
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ av. Nivån kan fortfarande vara sänkt
+Surround	Surround	Surroundljud
+Hold for presets	Hold for presets	Håll för förval
+All Apps	All Apps	Alla appar

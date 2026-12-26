@@ -1560,3 +1560,51 @@ Realistic Surround: Off	Realistic Surround: Off	settings.c
 Realistic Surround: On	Realistic Surround: On	settings.c
 Realistic Surround: Paused	Realistic Surround: Paused	settings.c
 Crossfeed: Paused	Crossfeed: Paused	settings.c
+EQ Presets	EQ Presets	centre_return.c
+Cycle Crossfeed	Cycle Crossfeed	centre_return.c
+Toggle Surround	Toggle Surround	centre_return.c
+Toggle Smart Width	Toggle Smart Width	centre_return.c
+Cycle Dynamics	Cycle Dynamics	centre_return.c
+DSP Panel	DSP Panel	centre_return.c
+Reading folders…	Reading folders…	classic_pages.c
+Not enough memory	Not enough memory	library_lists.c
+Smart Width	Smart Width	peq_ui.c
+Dynamics	Dynamics	peq_ui.c
+Finish editing EQ first	Finish editing EQ first	peq_ui.c
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	playlists.c
+Could not restore previous queue	Could not restore previous queue	queue_menu.c
+Random Album	Random Album	queue_menu.c
+Restore Previous Queue	Restore Previous Queue	queue_menu.c
+Smart Width: Off	Smart Width: Off	settings.c
+Smart Width: On	Smart Width: On	settings.c
+Dynamics: Off	Dynamics: Off	settings.c
+Dynamics: Low	Dynamics: Low	settings.c
+Dynamics: High	Dynamics: High	settings.c
+Set Stereo Width above 100%	Set Stereo Width above 100%	settings.c
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	settings_backup.c
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	setup.c
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	setup.c
+Press and release Centre + Return	Press and release Centre + Return	setup.c
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	setup.c
+Highlight Library on Home	Highlight Library on Home	setup.c
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	setup.c
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	setup.c
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	setup.c
+Library → Search	Library → Search	setup.c
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	setup.c
+Timer started. Could not save duration	Timer started. Could not save duration	sleep_row.c
+Choose at least one minute	Choose at least one minute	sleep_row.c
+Start	Start	sleep_row.c
+%d min	%d min	sleep_row.c
+Play music on the Q2	Play music on the Q2	sound_panel.c
+DSD bypasses sound effects	DSD bypasses sound effects	sound_panel.c
+Turn off Mono Audio	Turn off Mono Audio	sound_panel.c
+Connect headphones	Connect headphones	sound_panel.c
+Bypassed	Bypassed	sound_panel.c
+Hold · %d%%	Hold · %d%%	sound_panel.c
+Close the open slider first	Close the open slider first	sound_panel.c
+Crossfeed resumed	Crossfeed resumed	sound_panel.c
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	sound_panel.c
+Surround	Surround	sound_panel.c
+Hold for presets	Hold for presets	sound_panel.c
+All Apps	All Apps	theme_engine.c

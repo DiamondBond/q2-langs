@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Luonnollinen tilaääni: Pois
 Realistic Surround: On	Realistic Surround: On	Luonnollinen tilaääni: Päällä
 Realistic Surround: Paused	Realistic Surround: Paused	Luonnollinen tilaääni: Tauolla
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Tauolla
+EQ Presets	EQ Presets	EQ-esiasetukset
+Cycle Crossfeed	Cycle Crossfeed	Vaihda Crossfeed-tasoa
+Toggle Surround	Toggle Surround	Tilaääni päälle/pois
+Toggle Smart Width	Toggle Smart Width	Älyleveys päälle/pois
+Cycle Dynamics	Cycle Dynamics	Vaihda dynamiikkaa
+DSP Panel	DSP Panel	DSP-paneeli
+Reading folders…	Reading folders…	Luetaan kansioita…
+Not enough memory	Not enough memory	Muisti ei riitä
+Smart Width	Smart Width	Älyleveys
+Dynamics	Dynamics	Dynamiikka
+Finish editing EQ first	Finish editing EQ first	Viimeistele ensin EQ:n muokkaus
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Enintään 500 kappaletta. Jono ei muuttunut.
+Could not restore previous queue	Could not restore previous queue	Edellisen jonon palautus epäonnistui
+Random Album	Random Album	Satunnainen albumi
+Restore Previous Queue	Restore Previous Queue	Palauta edellinen jono
+Smart Width: Off	Smart Width: Off	Älyleveys: Pois
+Smart Width: On	Smart Width: On	Älyleveys: Päällä
+Dynamics: Off	Dynamics: Off	Dynamiikka: Pois
+Dynamics: Low	Dynamics: Low	Dynamiikka: Pieni
+Dynamics: High	Dynamics: High	Dynamiikka: Suuri
+Set Stereo Width above 100%	Set Stereo Width above 100%	Aseta stereoleveydeksi yli 100 %
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Korvataanko varmuuskopio?\nVanhemmat versiot eivät voi tuoda sitä.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Ohjaus → Painikeyhdistelmä
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Aseta pikavalinta painikkeille Keski+Paluu.
+Press and release Centre + Return	Press and release Centre + Return	Paina lyhyesti Keski+Paluu
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Suorittaa pikavalinnan. Oletuksena pois.
+Highlight Library on Home	Highlight Library on Home	Korosta Kirjasto kotinäytössä
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Päivitä kirjasto pitämällä Toisto/Tauko pohjassa.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Pikavalinta tai kiinnitetty sovellus
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Korosta ja pidä Toisto/Tauko pohjassa.
+Library → Search	Library → Search	Kirjasto → Haku
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Avaa keskipainikkeella ja kirjoita rullalla.
+Timer started. Could not save duration	Timer started. Could not save duration	Ajastin käynnistyi. Kestoa ei voitu tallentaa
+Choose at least one minute	Choose at least one minute	Valitse vähintään minuutti
+Start	Start	Käynnistä
+%d min	%d min	%d min
+Play music on the Q2	Play music on the Q2	Toista musiikkia Q2:lla
+DSD bypasses sound effects	DSD bypasses sound effects	DSD ohittaa äänitehosteet
+Turn off Mono Audio	Turn off Mono Audio	Poista monoääni käytöstä
+Connect headphones	Connect headphones	Liitä kuulokkeet
+Bypassed	Bypassed	Ohitettu
+Hold · %d%%	Hold · %d%%	Pidä · %d%%
+Close the open slider first	Close the open slider first	Sulje avoin liukusäädin ensin
+Crossfeed resumed	Crossfeed resumed	Crossfeed taas käytössä
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ pois. Äänenvoimakkuus voi yhä olla alempi
+Surround	Surround	Tilaääni
+Hold for presets	Hold for presets	Pidä: esiasetukset
+All Apps	All Apps	Kaikki sovellukset

@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Gerçekçi çevresel ses: Kapal�
 Realistic Surround: On	Realistic Surround: On	Gerçekçi çevresel ses: Açık
 Realistic Surround: Paused	Realistic Surround: Paused	Gerçekçi çevresel ses: Duraklatıldı
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Duraklatıldı
+EQ Presets	EQ Presets	EQ ön ayarları
+Cycle Crossfeed	Cycle Crossfeed	Crossfeed düzeyini değiştir
+Toggle Surround	Toggle Surround	Çevresel sesi aç/kapat
+Toggle Smart Width	Toggle Smart Width	Akıllı genişliği aç/kapat
+Cycle Dynamics	Cycle Dynamics	Dinamikleri değiştir
+DSP Panel	DSP Panel	DSP paneli
+Reading folders…	Reading folders…	Klasörler okunuyor…
+Not enough memory	Not enough memory	Yeterli bellek yok
+Smart Width	Smart Width	Akıllı genişlik
+Dynamics	Dynamics	Dinamikler
+Finish editing EQ first	Finish editing EQ first	Önce EQ düzenlemesini bitirin
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	En fazla 500 şarkı. Sıra değişmedi.
+Could not restore previous queue	Could not restore previous queue	Önceki sıra geri yüklenemedi
+Random Album	Random Album	Rastgele albüm
+Restore Previous Queue	Restore Previous Queue	Önceki sırayı geri yükle
+Smart Width: Off	Smart Width: Off	Akıllı genişlik: Kapalı
+Smart Width: On	Smart Width: On	Akıllı genişlik: Açık
+Dynamics: Off	Dynamics: Off	Dinamikler: Kapalı
+Dynamics: Low	Dynamics: Low	Dinamikler: Düşük
+Dynamics: High	Dynamics: High	Dinamikler: Yüksek
+Set Stereo Width above 100%	Set Stereo Width above 100%	Stereo genişliği > 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Yedek değiştirilsin mi?\nEski sürümler bu yedeği içe aktaramaz.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Denetimler → Tuş kısayolu
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Orta+Geri için kısayol belirleyin.
+Press and release Centre + Return	Press and release Centre + Return	Orta+Geri tuşlarına basıp bırakın
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Kısayolu çalıştırır. Varsayılan olarak kapalı.
+Highlight Library on Home	Highlight Library on Home	Ana ekranda Kitaplık'ı vurgulayın
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Güncellemek için Çal/Duraklat'ı basılı tutun.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Kısayol veya sabitlenen uygulama
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Seçip Çal/Duraklat'ı basılı tutarak değiştirin.
+Library → Search	Library → Search	Kitaplık → Ara
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Orta tuşuyla açıp tekerlekle yazın.
+Timer started. Could not save duration	Timer started. Could not save duration	Sayaç başladı. Süre kaydedilemedi
+Choose at least one minute	Choose at least one minute	En az bir dakika seçin
+Start	Start	Başlat
+%d min	%d min	%d dk
+Play music on the Q2	Play music on the Q2	Q2'de müzik çalın
+DSD bypasses sound effects	DSD bypasses sound effects	DSD ses efektlerini atlar
+Turn off Mono Audio	Turn off Mono Audio	Mono sesi kapatın
+Connect headphones	Connect headphones	Kulaklık bağlayın
+Bypassed	Bypassed	Atlandı
+Hold · %d%%	Hold · %d%%	Basılı tut · %d%%
+Close the open slider first	Close the open slider first	Önce açık kaydırıcıyı kapatın
+Crossfeed resumed	Crossfeed resumed	Crossfeed yeniden etkin
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ kapalı. Düzey hâlâ düşük olabilir
+Surround	Surround	Çevresel ses
+Hold for presets	Hold for presets	Ön ayarlar için tut
+All Apps	All Apps	Tüm uygulamalar

@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Sonido envolvente realista: Desa
 Realistic Surround: On	Realistic Surround: On	Sonido envolvente realista: Activado
 Realistic Surround: Paused	Realistic Surround: Paused	Sonido envolvente realista: En pausa
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: En pausa
+EQ Presets	EQ Presets	Preajustes de EQ
+Cycle Crossfeed	Cycle Crossfeed	Cambiar Crossfeed
+Toggle Surround	Toggle Surround	Alternar sonido envolvente
+Toggle Smart Width	Toggle Smart Width	Alternar ancho inteligente
+Cycle Dynamics	Cycle Dynamics	Cambiar dinámica
+DSP Panel	DSP Panel	Panel DSP
+Reading folders…	Reading folders…	Leyendo carpetas…
+Not enough memory	Not enough memory	Memoria insuficiente
+Smart Width	Smart Width	Ancho inteligente
+Dynamics	Dynamics	Dinámica
+Finish editing EQ first	Finish editing EQ first	Termina de editar el EQ primero
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Máximo 500 canciones. Cola sin cambios.
+Could not restore previous queue	Could not restore previous queue	No se pudo restaurar la cola anterior
+Random Album	Random Album	Álbum aleatorio
+Restore Previous Queue	Restore Previous Queue	Restaurar cola anterior
+Smart Width: Off	Smart Width: Off	Ancho inteligente: Desactivado
+Smart Width: On	Smart Width: On	Ancho inteligente: Activado
+Dynamics: Off	Dynamics: Off	Dinámica: Desactivada
+Dynamics: Low	Dynamics: Low	Dinámica: Baja
+Dynamics: High	Dynamics: High	Dinámica: Alta
+Set Stereo Width above 100%	Set Stereo Width above 100%	Ajusta el ancho estéreo a más del 100 %
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	¿Reemplazar copia?\nLas versiones anteriores no podrán importarla.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Controles → Atajo de botones
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Asigna un atajo a Centro+Atrás.
+Press and release Centre + Return	Press and release Centre + Return	Pulsa y suelta Centro+Atrás
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Ejecuta el atajo. Desactivado de fábrica.
+Highlight Library on Home	Highlight Library on Home	Marca Biblioteca en Inicio
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Mantén Reproducir/Pausa para actualizar.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Atajo o app fijada en Inicio
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Para cambiar, marca y mantén Play/Pausa.
+Library → Search	Library → Search	Biblioteca → Buscar
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Abre con Centro para escribir con la rueda.
+Timer started. Could not save duration	Timer started. Could not save duration	Temporizador iniciado. Duración no guardada
+Choose at least one minute	Choose at least one minute	Elige al menos un minuto
+Start	Start	Iniciar
+%d min	%d min	%d min
+Play music on the Q2	Play music on the Q2	Reproduce música en el Q2
+DSD bypasses sound effects	DSD bypasses sound effects	El formato DSD omite los efectos de sonido
+Turn off Mono Audio	Turn off Mono Audio	Desactiva el audio mono
+Connect headphones	Connect headphones	Conecta auriculares
+Bypassed	Bypassed	Omitido
+Hold · %d%%	Hold · %d%%	Mantén · %d%%
+Close the open slider first	Close the open slider first	Cierra primero el control deslizante
+Crossfeed resumed	Crossfeed resumed	Crossfeed reactivado
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ desactivado. El nivel puede seguir bajo
+Surround	Surround	Envolvente
+Hold for presets	Hold for presets	Mantén para ajustes
+All Apps	All Apps	Todas las apps

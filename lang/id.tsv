@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Surround realistis: Mati
 Realistic Surround: On	Realistic Surround: On	Surround realistis: Nyala
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realistis: Dijeda
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Dijeda
+EQ Presets	EQ Presets	Preset EQ
+Cycle Crossfeed	Cycle Crossfeed	Ganti tingkat Crossfeed
+Toggle Surround	Toggle Surround	Alihkan Surround
+Toggle Smart Width	Toggle Smart Width	Alihkan lebar cerdas
+Cycle Dynamics	Cycle Dynamics	Ganti tingkat dinamika
+DSP Panel	DSP Panel	Panel DSP
+Reading folders…	Reading folders…	Membaca folder…
+Not enough memory	Not enough memory	Memori tidak cukup
+Smart Width	Smart Width	Lebar cerdas
+Dynamics	Dynamics	Dinamika
+Finish editing EQ first	Finish editing EQ first	Selesaikan pengeditan EQ dahulu
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Maksimal 500 lagu. Antrean tidak berubah.
+Could not restore previous queue	Could not restore previous queue	Tidak dapat memulihkan antrean sebelumnya
+Random Album	Random Album	Album acak
+Restore Previous Queue	Restore Previous Queue	Pulihkan antrean sebelumnya
+Smart Width: Off	Smart Width: Off	Lebar cerdas: Mati
+Smart Width: On	Smart Width: On	Lebar cerdas: Nyala
+Dynamics: Off	Dynamics: Off	Dinamika: Mati
+Dynamics: Low	Dynamics: Low	Dinamika: Rendah
+Dynamics: High	Dynamics: High	Dinamika: Tinggi
+Set Stereo Width above 100%	Set Stereo Width above 100%	Atur lebar stereo di atas 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Ganti cadangan?\nVersi lama tidak bisa mengimpornya.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Kontrol → Pintasan tombol
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Atur pintasan untuk Tengah+Balik.
+Press and release Centre + Return	Press and release Centre + Return	Tekan dan lepas Tengah+Balik
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Jalankan pintasan. Awalnya nonaktif.
+Highlight Library on Home	Highlight Library on Home	Sorot Pustaka di Beranda
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Tahan Putar/Jeda untuk memperbarui pustaka.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Pintasan atau aplikasi tersemat
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Sorot lalu tahan Putar/Jeda untuk mengubah.
+Library → Search	Library → Search	Pustaka → Cari
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Buka dengan Tengah lalu ketik dengan roda.
+Timer started. Could not save duration	Timer started. Could not save duration	Timer dimulai. Durasi gagal disimpan
+Choose at least one minute	Choose at least one minute	Pilih setidaknya satu menit
+Start	Start	Mulai
+%d min	%d min	%d mnt
+Play music on the Q2	Play music on the Q2	Putar musik di Q2
+DSD bypasses sound effects	DSD bypasses sound effects	DSD melewati efek suara
+Turn off Mono Audio	Turn off Mono Audio	Matikan audio mono
+Connect headphones	Connect headphones	Hubungkan headphone
+Bypassed	Bypassed	Dilewati
+Hold · %d%%	Hold · %d%%	Tahan · %d%%
+Close the open slider first	Close the open slider first	Tutup penggeser yang terbuka dahulu
+Crossfeed resumed	Crossfeed resumed	Crossfeed aktif kembali
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ mati. Volume mungkin masih berkurang
+Surround	Surround	Surround
+Hold for presets	Hold for presets	Tahan untuk preset
+All Apps	All Apps	Semua aplikasi

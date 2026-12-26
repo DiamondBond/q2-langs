@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	실감형 서라운드: 끔
 Realistic Surround: On	Realistic Surround: On	실감형 서라운드: 켬
 Realistic Surround: Paused	Realistic Surround: Paused	실감형 서라운드: 일시정지
 Crossfeed: Paused	Crossfeed: Paused	크로스피드: 일시정지
+EQ Presets	EQ Presets	EQ 프리셋
+Cycle Crossfeed	Cycle Crossfeed	크로스피드 단계 변경
+Toggle Surround	Toggle Surround	서라운드 켜기/끄기
+Toggle Smart Width	Toggle Smart Width	스마트 폭 켜기/끄기
+Cycle Dynamics	Cycle Dynamics	다이내믹스 단계 변경
+DSP Panel	DSP Panel	DSP 패널
+Reading folders…	Reading folders…	폴더 읽는 중…
+Not enough memory	Not enough memory	메모리 부족
+Smart Width	Smart Width	스마트 폭
+Dynamics	Dynamics	다이내믹스
+Finish editing EQ first	Finish editing EQ first	먼저 EQ 편집을 마치세요
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	최대 500곡까지 저장할 수 있습니다. 대기열은 그대로입니다.
+Could not restore previous queue	Could not restore previous queue	이전 대기열을 복원할 수 없습니다
+Random Album	Random Album	무작위 앨범
+Restore Previous Queue	Restore Previous Queue	이전 대기열 복원
+Smart Width: Off	Smart Width: Off	스마트 폭: 끔
+Smart Width: On	Smart Width: On	스마트 폭: 켬
+Dynamics: Off	Dynamics: Off	다이내믹스: 끔
+Dynamics: Low	Dynamics: Low	다이내믹스: 낮음
+Dynamics: High	Dynamics: High	다이내믹스: 높음
+Set Stereo Width above 100%	Set Stereo Width above 100%	스테레오 폭을 높이세요. 최소 105%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	백업을 바꿀까요?\n이전 버전에서는 가져올 수 없습니다.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	컨트롤 → 버튼 바로가기
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	가운데+뒤로에 바로가기를 지정합니다.
+Press and release Centre + Return	Press and release Centre + Return	가운데+뒤로를 눌렀다 떼기
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	바로가기를 실행합니다. 기본값은 꺼짐입니다.
+Highlight Library on Home	Highlight Library on Home	홈에서 라이브러리 선택
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	재생/일시정지를 길게 눌러 업데이트를 엽니다.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	홈의 바로가기 또는 고정 앱
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	선택 후 재생/일시정지를 길게 눌러 변경합니다.
+Library → Search	Library → Search	라이브러리 → 검색
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	가운데 버튼으로 열고 휠로 입력하세요.
+Timer started. Could not save duration	Timer started. Could not save duration	타이머 시작. 시간을 저장하지 못했습니다
+Choose at least one minute	Choose at least one minute	1분 이상 선택하세요
+Start	Start	시작
+%d min	%d min	%d분
+Play music on the Q2	Play music on the Q2	Q2에서 음악을 재생하세요
+DSD bypasses sound effects	DSD bypasses sound effects	DSD 재생 시 음향 효과가 적용되지 않습니다
+Turn off Mono Audio	Turn off Mono Audio	모노 오디오를 끄세요
+Connect headphones	Connect headphones	헤드폰을 연결하세요
+Bypassed	Bypassed	우회 중
+Hold · %d%%	Hold · %d%%	길게 누르기 · %d%%
+Close the open slider first	Close the open slider first	열려 있는 슬라이더를 먼저 닫으세요
+Crossfeed resumed	Crossfeed resumed	크로스피드 다시 시작
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ 꺼짐. 음량이 여전히 낮을 수 있습니다
+Surround	Surround	서라운드
+Hold for presets	Hold for presets	길게 눌러 프리셋 열기
+All Apps	All Apps	모든 앱

@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	逼真環繞聲: 關閉
 Realistic Surround: On	Realistic Surround: On	逼真環繞聲: 開啟
 Realistic Surround: Paused	Realistic Surround: Paused	逼真環繞聲: 已暫停
 Crossfeed: Paused	Crossfeed: Paused	交叉饋送: 已暫停
+EQ Presets	EQ Presets	EQ 預設
+Cycle Crossfeed	Cycle Crossfeed	切換交叉饋送等級
+Toggle Surround	Toggle Surround	開關環繞聲
+Toggle Smart Width	Toggle Smart Width	開關智能寬度
+Cycle Dynamics	Cycle Dynamics	切換動態等級
+DSP Panel	DSP Panel	DSP 面板
+Reading folders…	Reading folders…	正在讀取資料夾…
+Not enough memory	Not enough memory	記憶體不足
+Smart Width	Smart Width	智能寬度
+Dynamics	Dynamics	動態增強
+Finish editing EQ first	Finish editing EQ first	請先完成 EQ 編輯
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	最多可儲存 500 首歌曲。播放佇列未更改。
+Could not restore previous queue	Could not restore previous queue	無法還原上一個播放佇列
+Random Album	Random Album	隨機專輯
+Restore Previous Queue	Restore Previous Queue	還原上一個播放佇列
+Smart Width: Off	Smart Width: Off	智能寬度: 關閉
+Smart Width: On	Smart Width: On	智能寬度: 開啟
+Dynamics: Off	Dynamics: Off	動態增強: 關閉
+Dynamics: Low	Dynamics: Low	動態增強: 低
+Dynamics: High	Dynamics: High	動態增強: 高
+Set Stereo Width above 100%	Set Stereo Width above 100%	請將立體聲寬度設為高於 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	取代備份？\n舊版本無法匯入此備份。
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	操作 → 快捷組合鍵
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	為中鍵+返回設定快捷操作。
+Press and release Centre + Return	Press and release Centre + Return	按下並放開中鍵+返回
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	執行快捷操作，預設為關閉。
+Highlight Library on Home	Highlight Library on Home	在主畫面選取曲庫
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	長按播放/暫停開啟更新曲庫。
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	主畫面上的快捷鍵或固定應用
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	選取後長按播放/暫停即可更改。
+Library → Search	Library → Search	曲庫 → 搜索
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	按中鍵開啟，以轉輪輸入。
+Timer started. Could not save duration	Timer started. Could not save duration	計時器已啟動。無法儲存時長
+Choose at least one minute	Choose at least one minute	請設定至少一分鐘
+Start	Start	開始
+%d min	%d min	%d 分鐘
+Play music on the Q2	Play music on the Q2	請在 Q2 上播放音樂
+DSD bypasses sound effects	DSD bypasses sound effects	播放 DSD 時不套用音效
+Turn off Mono Audio	Turn off Mono Audio	請關閉單聲道音訊
+Connect headphones	Connect headphones	請連接耳機
+Bypassed	Bypassed	已略過
+Hold · %d%%	Hold · %d%%	長按 · %d%%
+Close the open slider first	Close the open slider first	請先關閉目前的滑桿
+Crossfeed resumed	Crossfeed resumed	已恢復交叉饋送
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ 已關閉，音量可能仍然偏低
+Surround	Surround	環繞聲
+Hold for presets	Hold for presets	長按選擇預設
+All Apps	All Apps	所有應用

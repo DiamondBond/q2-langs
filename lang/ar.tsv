@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	صوت محيطي واقعي: إ
 Realistic Surround: On	Realistic Surround: On	صوت محيطي واقعي: تشغيل
 Realistic Surround: Paused	Realistic Surround: Paused	صوت محيطي واقعي: متوقف مؤقتا
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: متوقف مؤقتا
+EQ Presets	EQ Presets	إعدادات EQ المسبقة
+Cycle Crossfeed	Cycle Crossfeed	تبديل مستوى Crossfeed
+Toggle Surround	Toggle Surround	تبديل الصوت المحيطي
+Toggle Smart Width	Toggle Smart Width	تبديل العرض الذكي
+Cycle Dynamics	Cycle Dynamics	تبديل الديناميكيات
+DSP Panel	DSP Panel	لوحة DSP
+Reading folders…	Reading folders…	قراءة المجلدات…
+Not enough memory	Not enough memory	الذاكرة غير كافية
+Smart Width	Smart Width	العرض الذكي
+Dynamics	Dynamics	الديناميكيات
+Finish editing EQ first	Finish editing EQ first	أكمل تعديل EQ أولا
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	الحد 500 أغنية. لم تتغير قائمة الانتظار.
+Could not restore previous queue	Could not restore previous queue	تعذر استعادة قائمة الانتظار السابقة
+Random Album	Random Album	ألبوم عشوائي
+Restore Previous Queue	Restore Previous Queue	استعادة قائمة الانتظار السابقة
+Smart Width: Off	Smart Width: Off	العرض الذكي: إيقاف
+Smart Width: On	Smart Width: On	العرض الذكي: تشغيل
+Dynamics: Off	Dynamics: Off	الديناميكيات: إيقاف
+Dynamics: Low	Dynamics: Low	الديناميكيات: منخفضة
+Dynamics: High	Dynamics: High	الديناميكيات: مرتفعة
+Set Stereo Width above 100%	Set Stereo Width above 100%	اضبط عرض الستيريو على أكثر من 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	استبدال النسخة الاحتياطية؟\nلا يمكن للإصدارات الأقدم استيرادها.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	عناصر التحكم → اختصار الأزرار
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	حدد اختصارا للأزرار المركز+رجوع.
+Press and release Centre + Return	Press and release Centre + Return	اضغط المركز+رجوع ثم اتركهما
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	يشغل الاختصار. معطل افتراضيا.
+Highlight Library on Home	Highlight Library on Home	حدد المكتبة في الرئيسية
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	للتحديث اضغط مطولا على تشغيل/إيقاف
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	الاختصار أو التطبيق المثبت
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	للتغيير اضغط مطولا على تشغيل/إيقاف
+Library → Search	Library → Search	المكتبة → بحث
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	افتح بزر المركز واكتب بالعجلة.
+Timer started. Could not save duration	Timer started. Could not save duration	بدأ المؤقت. تعذر حفظ المدة
+Choose at least one minute	Choose at least one minute	اختر دقيقة واحدة على الأقل
+Start	Start	بدء
+%d min	%d min	%d د
+Play music on the Q2	Play music on the Q2	شغل الموسيقى على Q2
+DSD bypasses sound effects	DSD bypasses sound effects	يتجاوز DSD المؤثرات الصوتية
+Turn off Mono Audio	Turn off Mono Audio	أوقف الصوت الأحادي
+Connect headphones	Connect headphones	وصل سماعات الرأس
+Bypassed	Bypassed	تجاوز
+Hold · %d%%	Hold · %d%%	اضغط مطولا · %d%%
+Close the open slider first	Close the open slider first	أغلق شريط التمرير المفتوح أولا
+Crossfeed resumed	Crossfeed resumed	استؤنف Crossfeed
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	توقف EQ. قد يظل مستوى الصوت منخفضا
+Surround	Surround	صوت محيطي
+Hold for presets	Hold for presets	مطولا للإعدادات
+All Apps	All Apps	كل التطبيقات

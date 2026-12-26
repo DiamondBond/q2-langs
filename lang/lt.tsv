@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Tikroviškas erdvinis garsas: I�
 Realistic Surround: On	Realistic Surround: On	Tikroviškas erdvinis garsas: Įjungta
 Realistic Surround: Paused	Realistic Surround: Paused	Tikroviškas erdvinis garsas: Pristabdyta
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pristabdyta
+EQ Presets	EQ Presets	EQ profiliai
+Cycle Crossfeed	Cycle Crossfeed	Keisti „Crossfeed“ lygį
+Toggle Surround	Toggle Surround	Perjungti erdvinį garsą
+Toggle Smart Width	Toggle Smart Width	Perjungti išmanųjį plotį
+Cycle Dynamics	Cycle Dynamics	Keisti dinamiką
+DSP Panel	DSP Panel	DSP skydelis
+Reading folders…	Reading folders…	Skaitomi aplankai…
+Not enough memory	Not enough memory	Nepakanka atminties
+Smart Width	Smart Width	Išmanusis plotis
+Dynamics	Dynamics	Dinamika
+Finish editing EQ first	Finish editing EQ first	Pirma baikite redaguoti EQ
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Iki 500 dainų. Eilė nepakeista.
+Could not restore previous queue	Could not restore previous queue	Nepavyko atkurti ankstesnės eilės
+Random Album	Random Album	Atsitiktinis albumas
+Restore Previous Queue	Restore Previous Queue	Atkurti ankstesnę eilę
+Smart Width: Off	Smart Width: Off	Išmanusis plotis: Išjungta
+Smart Width: On	Smart Width: On	Išmanusis plotis: Įjungta
+Dynamics: Off	Dynamics: Off	Dinamika: Išjungta
+Dynamics: Low	Dynamics: Low	Dinamika: Žema
+Dynamics: High	Dynamics: High	Dinamika: Aukšta
+Set Stereo Width above 100%	Set Stereo Width above 100%	Nustatykite stereo plotį virš 100 %
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Pakeisti atsarginę kopiją?\nSenesnės versijos negalės jos importuoti.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Valdymas → Mygtukų derinys
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Priskirkite nuorodą Centras+Atgal.
+Press and release Centre + Return	Press and release Centre + Return	Trumpai spauskite Centras+Atgal
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Paleidžia nuorodą. Iš pradžių išjungta.
+Highlight Library on Home	Highlight Library on Home	Pradžioje pažymėkite biblioteką
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Laikykite „Groti/Pauzė“, kad atnaujintumėte.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Nuoroda arba prisegta programa
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Pažymėkite ir palaikykite „Groti/Pauzė“.
+Library → Search	Library → Search	Biblioteka → Paieška
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Atverkite mygtuku „Centras“, rašykite ratuku.
+Timer started. Could not save duration	Timer started. Could not save duration	Laikmatis paleistas. Trukmė neišsaugota
+Choose at least one minute	Choose at least one minute	Pasirinkite bent vieną minutę
+Start	Start	Pradėti
+%d min	%d min	%d min
+Play music on the Q2	Play music on the Q2	Paleiskite muziką per Q2
+DSD bypasses sound effects	DSD bypasses sound effects	DSD apeina garso efektus
+Turn off Mono Audio	Turn off Mono Audio	Išjunkite mono garsą
+Connect headphones	Connect headphones	Prijunkite ausines
+Bypassed	Bypassed	Apeita
+Hold · %d%%	Hold · %d%%	Laikyti · %d%%
+Close the open slider first	Close the open slider first	Pirma užverkite atvertą slankiklį
+Crossfeed resumed	Crossfeed resumed	„Crossfeed“ vėl veikia
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ išjungtas. Lygis gali likti sumažintas
+Surround	Surround	Erdvinis garsas
+Hold for presets	Hold for presets	Laikyti: profiliai
+All Apps	All Apps	Visos programos

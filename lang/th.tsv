@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	เสียงรอบทิ�
 Realistic Surround: On	Realistic Surround: On	เสียงรอบทิศทางสมจริง: เปิด
 Realistic Surround: Paused	Realistic Surround: Paused	เสียงรอบทิศทางสมจริง: หยุดชั่วคราว
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: หยุดชั่วคราว
+EQ Presets	EQ Presets	ค่า EQ ที่ตั้งไว้
+Cycle Crossfeed	Cycle Crossfeed	วนเปลี่ยน Crossfeed
+Toggle Surround	Toggle Surround	เปิด/ปิดเสียงรอบทิศทาง
+Toggle Smart Width	Toggle Smart Width	เปิด/ปิดความกว้างอัจฉริยะ
+Cycle Dynamics	Cycle Dynamics	วนเปลี่ยนไดนามิก
+DSP Panel	DSP Panel	แผง DSP
+Reading folders…	Reading folders…	กำลังอ่านโฟลเดอร์…
+Not enough memory	Not enough memory	หน่วยความจำไม่พอ
+Smart Width	Smart Width	ความกว้างอัจฉริยะ
+Dynamics	Dynamics	ไดนามิก
+Finish editing EQ first	Finish editing EQ first	แก้ไข EQ ให้เสร็จก่อน
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	บันทึกได้สูงสุด 500 เพลง คิวไม่เปลี่ยนแปลง
+Could not restore previous queue	Could not restore previous queue	กู้คืนคิวก่อนหน้าไม่ได้
+Random Album	Random Album	สุ่มอัลบั้ม
+Restore Previous Queue	Restore Previous Queue	กู้คืนคิวก่อนหน้า
+Smart Width: Off	Smart Width: Off	ความกว้างอัจฉริยะ: ปิด
+Smart Width: On	Smart Width: On	ความกว้างอัจฉริยะ: เปิด
+Dynamics: Off	Dynamics: Off	ไดนามิก: ปิด
+Dynamics: Low	Dynamics: Low	ไดนามิก: ต่ำ
+Dynamics: High	Dynamics: High	ไดนามิก: สูง
+Set Stereo Width above 100%	Set Stereo Width above 100%	ตั้งความกว้างสเตอริโอให้เกิน 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	แทนที่ข้อมูลสำรองหรือไม่\nเวอร์ชันเก่าจะนำเข้าข้อมูลนี้ไม่ได้
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	การควบคุม → ปุ่มลัด
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	ตั้งทางลัดสำหรับปุ่ม กลาง+กลับ
+Press and release Centre + Return	Press and release Centre + Return	กดแล้วปล่อยปุ่ม กลาง+กลับ
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	เรียกใช้ทางลัด ปิดไว้ตามค่าเริ่มต้น
+Highlight Library on Home	Highlight Library on Home	เลือกคลังเพลงในหน้าหลัก
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	กดเล่น/หยุดค้างเพื่อเปิดอัปเดตคลังเพลง
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	ทางลัดหรือแอปที่ปักหมุดในหน้าหลัก
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	เลือกแล้วกดเล่น/หยุดค้างเพื่อเปลี่ยน
+Library → Search	Library → Search	คลังเพลง → ค้นหา
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	เปิดด้วยปุ่มกลางแล้วใช้วงล้อพิมพ์
+Timer started. Could not save duration	Timer started. Could not save duration	เริ่มตัวตั้งเวลาแล้ว แต่บันทึกระยะเวลาไม่ได้
+Choose at least one minute	Choose at least one minute	เลือกเวลาอย่างน้อยหนึ่งนาที
+Start	Start	เริ่ม
+%d min	%d min	%d นาที
+Play music on the Q2	Play music on the Q2	เล่นเพลงบน Q2
+DSD bypasses sound effects	DSD bypasses sound effects	DSD ไม่ผ่านเอฟเฟกต์เสียง
+Turn off Mono Audio	Turn off Mono Audio	ปิดเสียงโมโน
+Connect headphones	Connect headphones	เชื่อมต่อหูฟัง
+Bypassed	Bypassed	ข้าม
+Hold · %d%%	Hold · %d%%	กดค้าง · %d%%
+Close the open slider first	Close the open slider first	ปิดแถบเลื่อนที่เปิดอยู่ก่อน
+Crossfeed resumed	Crossfeed resumed	Crossfeed กลับมาทำงานแล้ว
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	ปิด EQ แล้ว ระดับเสียงอาจยังลดลงอยู่
+Surround	Surround	รอบทิศทาง
+Hold for presets	Hold for presets	กดค้างดูค่าที่ตั้งไว้
+All Apps	All Apps	แอปทั้งหมด

@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Рэалістычны аб'ём
 Realistic Surround: On	Realistic Surround: On	Рэалістычны аб'ёмны гук: Укл.
 Realistic Surround: Paused	Realistic Surround: Paused	Рэалістычны аб'ёмны гук: Паўза
 Crossfeed: Paused	Crossfeed: Paused	Кросфід: Паўза
+EQ Presets	EQ Presets	Прэсеты EQ
+Cycle Crossfeed	Cycle Crossfeed	Змяніць узровень кросфіду
+Toggle Surround	Toggle Surround	Пераключыць аб'ёмны гук
+Toggle Smart Width	Toggle Smart Width	Укл./выкл. разумную шырыню
+Cycle Dynamics	Cycle Dynamics	Змяніць узровень дынамікі
+DSP Panel	DSP Panel	Панэль DSP
+Reading folders…	Reading folders…	Чытанне папак…
+Not enough memory	Not enough memory	Не хапае памяці
+Smart Width	Smart Width	Разумная шырыня
+Dynamics	Dynamics	Дынаміка
+Finish editing EQ first	Finish editing EQ first	Спачатку скончыце наладжваць EQ
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Да 500 песень. Чарга не змянілася.
+Could not restore previous queue	Could not restore previous queue	Не ўдалося аднавіць папярэднюю чаргу
+Random Album	Random Album	Выпадковы альбом
+Restore Previous Queue	Restore Previous Queue	Аднавіць папярэднюю чаргу
+Smart Width: Off	Smart Width: Off	Разумная шырыня: Выкл.
+Smart Width: On	Smart Width: On	Разумная шырыня: Укл.
+Dynamics: Off	Dynamics: Off	Дынаміка: Выкл.
+Dynamics: Low	Dynamics: Low	Дынаміка: Нізкая
+Dynamics: High	Dynamics: High	Дынаміка: Высокая
+Set Stereo Width above 100%	Set Stereo Width above 100%	Задайце шырыню стэрэа больш за 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Замяніць копію?\nСтарыя версіі не змогуць яе імпартаваць.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Кіраванне → Спалучэнне кнопак
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Прызначце дзеянне для Цэнтр+Назад.
+Press and release Centre + Return	Press and release Centre + Return	Коратка націсніце Цэнтр+Назад
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Запускае ярлык. Звычайна выключана.
+Highlight Library on Home	Highlight Library on Home	Вылучыце «Медыятэка» ў меню
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Каб абнавіць, утрымлівайце Play/Pause.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Ярлык ці праграма на галоўнай
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Каб змяніць, утрымлівайце Play/Pause.
+Library → Search	Library → Search	Медыятэка → Пошук
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Націсніце «Цэнтр» для ўводу колам.
+Timer started. Could not save duration	Timer started. Could not save duration	Таймер запушчаны. Час не захаваны
+Choose at least one minute	Choose at least one minute	Выберыце хаця б адну хвіліну
+Start	Start	Пуск
+%d min	%d min	%d хв
+Play music on the Q2	Play music on the Q2	Уключыце музыку на Q2
+DSD bypasses sound effects	DSD bypasses sound effects	Для DSD гукавыя эфекты недаступныя
+Turn off Mono Audio	Turn off Mono Audio	Выключыце монагук
+Connect headphones	Connect headphones	Падлучыце навушнікі
+Bypassed	Bypassed	У абход
+Hold · %d%%	Hold · %d%%	Утрым. · %d%%
+Close the open slider first	Close the open slider first	Спачатку закрыйце паўзунок
+Crossfeed resumed	Crossfeed resumed	Кросфід зноў уключаны
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ выключаны. Узровень можа застацца ніжэйшым
+Surround	Surround	Аб'ёмны гук
+Hold for presets	Hold for presets	Утрым. для прэсетаў
+All Apps	All Apps	Усе праграмы

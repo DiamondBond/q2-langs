@@ -1561,3 +1561,51 @@ Realistic Surround: Off	Realistic Surround: Off	Реалистичный объ�
 Realistic Surround: On	Realistic Surround: On	Реалистичный объёмный звук: Вкл.
 Realistic Surround: Paused	Realistic Surround: Paused	Реалистичный объёмный звук: Пауза
 Crossfeed: Paused	Crossfeed: Paused	Кроссфид: Пауза
+EQ Presets	EQ Presets	Пресеты EQ
+Cycle Crossfeed	Cycle Crossfeed	Сменить уровень кроссфида
+Toggle Surround	Toggle Surround	Вкл./выкл. объёмный звук
+Toggle Smart Width	Toggle Smart Width	Вкл./выкл. умную ширину
+Cycle Dynamics	Cycle Dynamics	Сменить уровень динамики
+DSP Panel	DSP Panel	Панель DSP
+Reading folders…	Reading folders…	Чтение папок…
+Not enough memory	Not enough memory	Недостаточно памяти
+Smart Width	Smart Width	Умная ширина
+Dynamics	Dynamics	Динамика
+Finish editing EQ first	Finish editing EQ first	Сначала завершите настройку EQ
+Save up to 500 songs. Queue unchanged.	Save up to 500 songs. Queue unchanged.	Лимит 500 треков. Очередь не изменилась.
+Could not restore previous queue	Could not restore previous queue	Не удалось восстановить прошлую очередь
+Random Album	Random Album	Случайный альбом
+Restore Previous Queue	Restore Previous Queue	Восстановить прошлую очередь
+Smart Width: Off	Smart Width: Off	Умная ширина: Выкл.
+Smart Width: On	Smart Width: On	Умная ширина: Вкл.
+Dynamics: Off	Dynamics: Off	Динамика: Выкл.
+Dynamics: Low	Dynamics: Low	Динамика: Низкая
+Dynamics: High	Dynamics: High	Динамика: Высокая
+Set Stereo Width above 100%	Set Stereo Width above 100%	Задайте ширину стерео больше 100%
+Replace backup?\nOlder versions can't import it.	Replace backup?\nOlder versions can't import it.	Заменить копию?\nСтарые версии не смогут её импортировать.
+Controls → Shortcut Gesture	Controls → Shortcut Gesture	Управление→Сочетание кнопок
+Set a shortcut for Centre + Return.	Set a shortcut for Centre + Return.	Назначьте действие для Центр+Назад.
+Press and release Centre + Return	Press and release Centre + Return	Кратко нажмите Центр+Назад
+Runs your shortcut. Off by default.	Runs your shortcut. Off by default.	Запуск ярлыка. По умолчанию отключён.
+Highlight Library on Home	Highlight Library on Home	Выделите «Библиотека» в меню
+Hold Play/Pause to open Update Library.	Hold Play/Pause to open Update Library.	Для обновления удерживайте Play/Pause.
+Shortcut or Pinned App on Home	Shortcut or Pinned App on Home	Ярлык или приложение в меню
+Highlight it and hold Play/Pause to change it.	Highlight it and hold Play/Pause to change it.	Для смены удерживайте Play/Pause.
+Library → Search	Library → Search	Библиотека → Поиск
+Open with Centre to type with the wheel.	Open with Centre to type with the wheel.	Нажмите «Центр» для ввода колесом.
+Timer started. Could not save duration	Timer started. Could not save duration	Таймер запущен. Не удалось сохранить время
+Choose at least one minute	Choose at least one minute	Выберите хотя бы одну минуту
+Start	Start	Пуск
+%d min	%d min	%d мин
+Play music on the Q2	Play music on the Q2	Включите музыку на Q2
+DSD bypasses sound effects	DSD bypasses sound effects	При воспроизведении DSD эффекты недоступны
+Turn off Mono Audio	Turn off Mono Audio	Отключите моно
+Connect headphones	Connect headphones	Подключите наушники
+Bypassed	Bypassed	В обход
+Hold · %d%%	Hold · %d%%	Удерж. · %d%%
+Close the open slider first	Close the open slider first	Сначала закройте ползунок
+Crossfeed resumed	Crossfeed resumed	Кроссфид снова включён
+EQ off. Level may still be reduced	EQ off. Level may still be reduced	EQ выключен. Уровень может остаться ниже
+Surround	Surround	Объёмный звук
+Hold for presets	Hold for presets	Удерж. для пресетов
+All Apps	All Apps	Все приложения
