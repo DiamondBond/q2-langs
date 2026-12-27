@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Kappaleiden jatko
 Wheel Sensitivity	Wheel Sensitivity	Kiekon herkkyys
 Crossfade	Crossfade	Ristiinhäivytys
+Smooth Crossfade	Smooth Crossfade	Pehmeä ristiinhäivytys
 Disc %d	Disc %d	Levy %d
 Measuring song lengths…	Measuring song lengths…	Mitataan kappaleiden kestoa…
 Games	Games	Pelit
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereoleveys: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Luonnollinen tilaääni: Pois
 Realistic Surround: On	Realistic Surround: On	Luonnollinen tilaääni: Päällä
 Realistic Surround: Paused	Realistic Surround: Paused	Luonnollinen tilaääni: Tauolla
+Listening Room	Listening Room	Kuunteluhuone
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Tauolla
 EQ Presets	EQ Presets	EQ-esiasetukset
 Cycle Crossfeed	Cycle Crossfeed	Vaihda Crossfeed-tasoa

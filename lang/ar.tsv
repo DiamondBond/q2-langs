@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	استئناف الأغاني
 Wheel Sensitivity	Wheel Sensitivity	حساسية العجلة
 Crossfade	Crossfade	المزج التدريجي
+Smooth Crossfade	Smooth Crossfade	مزج تدريجي سلس
 Disc %d	Disc %d	قرص %d
 Measuring song lengths…	Measuring song lengths…	جار قياس مدد الأغاني…
 Games	Games	الألعاب
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	عرض الستيريو: %d%%
 Realistic Surround: Off	Realistic Surround: Off	صوت محيطي واقعي: إيقاف
 Realistic Surround: On	Realistic Surround: On	صوت محيطي واقعي: تشغيل
 Realistic Surround: Paused	Realistic Surround: Paused	صوت محيطي واقعي: متوقف مؤقتا
+Listening Room	Listening Room	غرفة الاستماع
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: متوقف مؤقتا
 EQ Presets	EQ Presets	إعدادات EQ المسبقة
 Cycle Crossfeed	Cycle Crossfeed	تبديل مستوى Crossfeed

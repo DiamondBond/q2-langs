@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Genoptag sange
 Wheel Sensitivity	Wheel Sensitivity	Hjulfølsomhed
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Blød crossfade
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Måler sangenes længde…
 Games	Games	Spil
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereobredde: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Realistisk surround: Fra
 Realistic Surround: On	Realistic Surround: On	Realistisk surround: Til
 Realistic Surround: Paused	Realistic Surround: Paused	Realistisk surround: Sat på pause
+Listening Room	Listening Room	Lytterum
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Sat på pause
 EQ Presets	EQ Presets	EQ-forvalg
 Cycle Crossfeed	Cycle Crossfeed	Skift Crossfeed-niveau

@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Phát tiếp bài hát
 Wheel Sensitivity	Wheel Sensitivity	Độ nhạy vòng xoay
 Crossfade	Crossfade	Chuyển bài mượt
+Smooth Crossfade	Smooth Crossfade	Chuyển bài êm dịu
 Disc %d	Disc %d	Đĩa %d
 Measuring song lengths…	Measuring song lengths…	Đang đo thời lượng bài hát…
 Games	Games	Trò chơi
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Độ rộng stereo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Âm thanh vòm chân thực: Tắt
 Realistic Surround: On	Realistic Surround: On	Âm thanh vòm chân thực: Bật
 Realistic Surround: Paused	Realistic Surround: Paused	Âm thanh vòm chân thực: Đã tạm dừng
+Listening Room	Listening Room	Phòng nghe
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Đã tạm dừng
 EQ Presets	EQ Presets	Cài đặt sẵn EQ
 Cycle Crossfeed	Cycle Crossfeed	Đổi mức Crossfeed

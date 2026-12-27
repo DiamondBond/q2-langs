@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Lanjutkan lagu
 Wheel Sensitivity	Wheel Sensitivity	Sensitivitas roda
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Crossfade halus
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Mengukur durasi lagu…
 Games	Games	Game
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Lebar stereo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Surround realistis: Mati
 Realistic Surround: On	Realistic Surround: On	Surround realistis: Nyala
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realistis: Dijeda
+Listening Room	Listening Room	Ruang dengar
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Dijeda
 EQ Presets	EQ Presets	Preset EQ
 Cycle Crossfeed	Cycle Crossfeed	Ganti tingkat Crossfeed

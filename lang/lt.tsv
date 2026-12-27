@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Dainų tęsimas
 Wheel Sensitivity	Wheel Sensitivity	Ratuko jautrumas
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Švelnus crossfade
 Disc %d	Disc %d	Diskas %d
 Measuring song lengths…	Measuring song lengths…	Matuojamas dainų ilgis…
 Games	Games	Žaidimai
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereo plotis: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Tikroviškas erdvinis garsas: Išjungta
 Realistic Surround: On	Realistic Surround: On	Tikroviškas erdvinis garsas: Įjungta
 Realistic Surround: Paused	Realistic Surround: Paused	Tikroviškas erdvinis garsas: Pristabdyta
+Listening Room	Listening Room	Patalpos modelis
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pristabdyta
 EQ Presets	EQ Presets	EQ profiliai
 Cycle Crossfeed	Cycle Crossfeed	Keisti „Crossfeed“ lygį

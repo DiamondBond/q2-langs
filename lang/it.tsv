@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Riprendi brani
 Wheel Sensitivity	Wheel Sensitivity	Sensibilità ghiera
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Crossfade morbido
 Disc %d	Disc %d	Disco %d
 Measuring song lengths…	Measuring song lengths…	Misurazione durata brani…
 Games	Games	Giochi
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Ampiezza stereo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Surround realistico: Off
 Realistic Surround: On	Realistic Surround: On	Surround realistico: On
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realistico: In pausa
+Listening Room	Listening Room	Sala d'ascolto
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: In pausa
 EQ Presets	EQ Presets	Preset EQ
 Cycle Crossfeed	Cycle Crossfeed	Cambia Crossfeed

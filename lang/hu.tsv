@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Dalok folytatása
 Wheel Sensitivity	Wheel Sensitivity	Tárcsa érzékenysége
 Crossfade	Crossfade	Átúsztatás
+Smooth Crossfade	Smooth Crossfade	Lágy átúsztatás
 Disc %d	Disc %d	%d. lemez
 Measuring song lengths…	Measuring song lengths…	Dalok hosszának mérése…
 Games	Games	Játékok
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Sztereó szélesség: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Valósághű térhangzás: Ki
 Realistic Surround: On	Realistic Surround: On	Valósághű térhangzás: Be
 Realistic Surround: Paused	Realistic Surround: Paused	Valósághű térhangzás: Szünet
+Listening Room	Listening Room	Lehallgatószoba
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Szünet
 EQ Presets	EQ Presets	EQ-profilok
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed váltása

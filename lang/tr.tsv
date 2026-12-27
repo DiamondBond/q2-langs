@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Şarkılara devam et
 Wheel Sensitivity	Wheel Sensitivity	Tekerlek duyarlılığı
 Crossfade	Crossfade	Çapraz geçiş
+Smooth Crossfade	Smooth Crossfade	Yumuşak çapraz geçiş
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Şarkı süreleri ölçülüyor…
 Games	Games	Oyunlar
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereo genişliği: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Gerçekçi çevresel ses: Kapalı
 Realistic Surround: On	Realistic Surround: On	Gerçekçi çevresel ses: Açık
 Realistic Surround: Paused	Realistic Surround: Paused	Gerçekçi çevresel ses: Duraklatıldı
+Listening Room	Listening Room	Dinleme odası
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Duraklatıldı
 EQ Presets	EQ Presets	EQ ön ayarları
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed düzeyini değiştir

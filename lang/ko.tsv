@@ -533,6 +533,7 @@ Night Shift	Night Shift	야간 모드
 Resume Songs	Resume Songs	이어 재생
 Wheel Sensitivity	Wheel Sensitivity	휠 감도
 Crossfade	Crossfade	크로스페이드
+Smooth Crossfade	Smooth Crossfade	소프트 크로스페이드
 Disc %d	Disc %d	디스크 %d
 Measuring song lengths…	Measuring song lengths…	노래 길이 측정 중…
 Games	Games	게임
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	스테레오 폭: %d%%
 Realistic Surround: Off	Realistic Surround: Off	실감형 서라운드: 끔
 Realistic Surround: On	Realistic Surround: On	실감형 서라운드: 켬
 Realistic Surround: Paused	Realistic Surround: Paused	실감형 서라운드: 일시정지
+Listening Room	Listening Room	청음실
 Crossfeed: Paused	Crossfeed: Paused	크로스피드: 일시정지
 EQ Presets	EQ Presets	EQ 프리셋
 Cycle Crossfeed	Cycle Crossfeed	크로스피드 단계 변경

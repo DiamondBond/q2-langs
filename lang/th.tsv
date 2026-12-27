@@ -533,6 +533,7 @@ Night Shift	Night Shift	ไนต์ชิฟต์
 Resume Songs	Resume Songs	เล่นเพลงต่อ
 Wheel Sensitivity	Wheel Sensitivity	ความไววงล้อ
 Crossfade	Crossfade	ครอสเฟด
+Smooth Crossfade	Smooth Crossfade	ครอสเฟดนุ่มนวล
 Disc %d	Disc %d	แผ่นที่ %d
 Measuring song lengths…	Measuring song lengths…	กำลังวัดความยาวเพลง…
 Games	Games	เกม
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	ความกว้างสเตอร
 Realistic Surround: Off	Realistic Surround: Off	เสียงรอบทิศทางสมจริง: ปิด
 Realistic Surround: On	Realistic Surround: On	เสียงรอบทิศทางสมจริง: เปิด
 Realistic Surround: Paused	Realistic Surround: Paused	เสียงรอบทิศทางสมจริง: หยุดชั่วคราว
+Listening Room	Listening Room	ห้องฟังเพลง
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: หยุดชั่วคราว
 EQ Presets	EQ Presets	ค่า EQ ที่ตั้งไว้
 Cycle Crossfeed	Cycle Crossfeed	วนเปลี่ยน Crossfeed

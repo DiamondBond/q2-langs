@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Reluare melodii
 Wheel Sensitivity	Wheel Sensitivity	Sensibilitate rotiţă
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Crossfade lin
 Disc %d	Disc %d	Disc %d
 Measuring song lengths…	Measuring song lengths…	Se măsoară durata melodiilor…
 Games	Games	Jocuri
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Lăţime stereo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Surround realist: Oprit
 Realistic Surround: On	Realistic Surround: On	Surround realist: Pornit
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realist: Pauză
+Listening Room	Listening Room	Cameră de audiţie
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pauză
 EQ Presets	EQ Presets	Presetări EQ
 Cycle Crossfeed	Cycle Crossfeed	Schimbaţi Crossfeed

@@ -533,6 +533,7 @@ Night Shift	Night Shift	ナイトシフト
 Resume Songs	Resume Songs	続きから再生
 Wheel Sensitivity	Wheel Sensitivity	ホイール感度
 Crossfade	Crossfade	クロスフェード
+Smooth Crossfade	Smooth Crossfade	フェードを滑らかに
 Disc %d	Disc %d	ディスク %d
 Measuring song lengths…	Measuring song lengths…	曲の長さを測定中…
 Games	Games	ゲーム
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	ステレオ幅: %d%%
 Realistic Surround: Off	Realistic Surround: Off	リアルサラウンド: オフ
 Realistic Surround: On	Realistic Surround: On	リアルサラウンド: オン
 Realistic Surround: Paused	Realistic Surround: Paused	リアルサラウンド: 一時停止中
+Listening Room	Listening Room	リスニング室
 Crossfeed: Paused	Crossfeed: Paused	クロスフィード: 一時停止中
 EQ Presets	EQ Presets	EQプリセット
 Cycle Crossfeed	Cycle Crossfeed	クロスフィード切替

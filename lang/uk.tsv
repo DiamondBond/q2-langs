@@ -533,6 +533,7 @@ Night Shift	Night Shift	Нічний режим
 Resume Songs	Resume Songs	Відновлення позиції
 Wheel Sensitivity	Wheel Sensitivity	Чутливість колеса
 Crossfade	Crossfade	Кросфейд
+Smooth Crossfade	Smooth Crossfade	Плавний кросфейд
 Disc %d	Disc %d	Диск %d
 Measuring song lengths…	Measuring song lengths…	Вимірювання тривалості пісень…
 Games	Games	Ігри
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Ширина стерео: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Реалістичний об'ємний звук: Вимкнено
 Realistic Surround: On	Realistic Surround: On	Реалістичний об'ємний звук: Увімкнено
 Realistic Surround: Paused	Realistic Surround: Paused	Реалістичний об'ємний звук: Пауза
+Listening Room	Listening Room	Модель кімнати
 Crossfeed: Paused	Crossfeed: Paused	Кросфід: Пауза
 EQ Presets	EQ Presets	Пресети EQ
 Cycle Crossfeed	Cycle Crossfeed	Змінити рівень кросфіду

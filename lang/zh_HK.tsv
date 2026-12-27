@@ -533,6 +533,7 @@ Night Shift	Night Shift	夜覽
 Resume Songs	Resume Songs	續播歌曲
 Wheel Sensitivity	Wheel Sensitivity	轉盤靈敏度
 Crossfade	Crossfade	淡入淡出
+Smooth Crossfade	Smooth Crossfade	平滑淡入淡出
 Disc %d	Disc %d	光碟 %d
 Measuring song lengths…	Measuring song lengths…	正在測量歌曲長度…
 Games	Games	遊戲
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	立體聲寬度: %d%%
 Realistic Surround: Off	Realistic Surround: Off	逼真環繞聲: 關閉
 Realistic Surround: On	Realistic Surround: On	逼真環繞聲: 開啟
 Realistic Surround: Paused	Realistic Surround: Paused	逼真環繞聲: 已暫停
+Listening Room	Listening Room	聽音室
 Crossfeed: Paused	Crossfeed: Paused	交叉饋送: 已暫停
 EQ Presets	EQ Presets	EQ 預設
 Cycle Crossfeed	Cycle Crossfeed	切換交叉饋送等級

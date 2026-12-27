@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Nummers hervatten
 Wheel Sensitivity	Wheel Sensitivity	Wielgevoeligheid
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Vloeiende crossfade
 Disc %d	Disc %d	Schijf %d
 Measuring song lengths…	Measuring song lengths…	Duur van nummers meten…
 Games	Games	Games
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereobreedte: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Realistische surround: Uit
 Realistic Surround: On	Realistic Surround: On	Realistische surround: Aan
 Realistic Surround: Paused	Realistic Surround: Paused	Realistische surround: Gepauzeerd
+Listening Room	Listening Room	Luisterruimte
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Gepauzeerd
 EQ Presets	EQ Presets	EQ-presets
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed-niveau wijzigen

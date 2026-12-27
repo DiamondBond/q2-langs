@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Pokračování skladeb
 Wheel Sensitivity	Wheel Sensitivity	Citlivost kolečka
 Crossfade	Crossfade	Prolínání
+Smooth Crossfade	Smooth Crossfade	Plynulé prolínání
 Disc %d	Disc %d	Disk %d
 Measuring song lengths…	Measuring song lengths…	Měření délky skladeb…
 Games	Games	Hry
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Šířka sterea: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Realistický prostorový zvuk: Vyp.
 Realistic Surround: On	Realistic Surround: On	Realistický prostorový zvuk: Zap.
 Realistic Surround: Paused	Realistic Surround: Paused	Realistický prostorový zvuk: Pozastaveno
+Listening Room	Listening Room	Model místnosti
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pozastaveno
 EQ Presets	EQ Presets	Předvolby EQ
 Cycle Crossfeed	Cycle Crossfeed	Změnit úroveň Crossfeed

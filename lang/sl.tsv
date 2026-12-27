@@ -533,6 +533,7 @@ Night Shift	Night Shift	Night Shift
 Resume Songs	Resume Songs	Nadaljevanje skladb
 Wheel Sensitivity	Wheel Sensitivity	Občutljivost kolesca
 Crossfade	Crossfade	Crossfade
+Smooth Crossfade	Smooth Crossfade	Mehak crossfade
 Disc %d	Disc %d	Plošča %d
 Measuring song lengths…	Measuring song lengths…	Merjenje dolžin skladb…
 Games	Games	Igre
@@ -1561,6 +1562,7 @@ Stereo Width: %d%%	Stereo Width: %d%%	Širina sterea: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Realističen prostorski zvok: Izklj.
 Realistic Surround: On	Realistic Surround: On	Realističen prostorski zvok: Vklj.
 Realistic Surround: Paused	Realistic Surround: Paused	Realističen prostorski zvok: Zaustavljeno
+Listening Room	Listening Room	Poslušalnica
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Zaustavljeno
 EQ Presets	EQ Presets	Prednastavitve EQ
 Cycle Crossfeed	Cycle Crossfeed	Zamenjaj Crossfeed
