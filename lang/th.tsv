@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	เสียงรอบทิ�
 Realistic Surround: On	Realistic Surround: On	เสียงรอบทิศทางสมจริง: เปิด
 Realistic Surround: Paused	Realistic Surround: Paused	เสียงรอบทิศทางสมจริง: หยุดชั่วคราว
 Listening Room	Listening Room	ห้องฟังเพลง
+Room	Room	ห้อง
+Spectral Contrast	Spectral Contrast	คอนทราสต์สเปกตรัม
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: หยุดชั่วคราว
+DSE	DSE	DSE
+Full range	Full range	เต็มย่าน
+Presence only	Presence only	เฉพาะเพรสเซนซ์
 EQ Presets	EQ Presets	ค่า EQ ที่ตั้งไว้
 Cycle Crossfeed	Cycle Crossfeed	วนเปลี่ยน Crossfeed
 Toggle Surround	Toggle Surround	เปิด/ปิดเสียงรอบทิศทาง

@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	صوت محيطي واقعي: إ
 Realistic Surround: On	Realistic Surround: On	صوت محيطي واقعي: تشغيل
 Realistic Surround: Paused	Realistic Surround: Paused	صوت محيطي واقعي: متوقف مؤقتا
 Listening Room	Listening Room	غرفة الاستماع
+Room	Room	الغرفة
+Spectral Contrast	Spectral Contrast	تباين طيفي
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: متوقف مؤقتا
+DSE	DSE	DSE
+Full range	Full range	كامل النطاق
+Presence only	Presence only	الحضور فقط
 EQ Presets	EQ Presets	إعدادات EQ المسبقة
 Cycle Crossfeed	Cycle Crossfeed	تبديل مستوى Crossfeed
 Toggle Surround	Toggle Surround	تبديل الصوت المحيطي

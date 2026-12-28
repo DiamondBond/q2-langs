@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Tikroviškas erdvinis garsas: I�
 Realistic Surround: On	Realistic Surround: On	Tikroviškas erdvinis garsas: Įjungta
 Realistic Surround: Paused	Realistic Surround: Paused	Tikroviškas erdvinis garsas: Pristabdyta
 Listening Room	Listening Room	Patalpos modelis
+Room	Room	Patalpa
+Spectral Contrast	Spectral Contrast	Spektro kontrastas
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pristabdyta
+DSE	DSE	DSE
+Full range	Full range	Visas spektras
+Presence only	Presence only	Tik „Presence“
 EQ Presets	EQ Presets	EQ profiliai
 Cycle Crossfeed	Cycle Crossfeed	Keisti „Crossfeed“ lygį
 Toggle Surround	Toggle Surround	Perjungti erdvinį garsą

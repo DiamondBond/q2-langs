@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Valósághű térhangzás: Ki
 Realistic Surround: On	Realistic Surround: On	Valósághű térhangzás: Be
 Realistic Surround: Paused	Realistic Surround: Paused	Valósághű térhangzás: Szünet
 Listening Room	Listening Room	Lehallgatószoba
+Room	Room	Szoba
+Spectral Contrast	Spectral Contrast	Spektrális kontraszt
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Szünet
+DSE	DSE	DSE
+Full range	Full range	Teljes sáv
+Presence only	Presence only	Csak jelenlét
 EQ Presets	EQ Presets	EQ-profilok
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed váltása
 Toggle Surround	Toggle Surround	Térhangzás be/ki

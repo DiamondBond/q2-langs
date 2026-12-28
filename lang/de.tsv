@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Realistischer Raumklang: Aus
 Realistic Surround: On	Realistic Surround: On	Realistischer Raumklang: Ein
 Realistic Surround: Paused	Realistic Surround: Paused	Realistischer Raumklang: Pausiert
 Listening Room	Listening Room	Hörraum
+Room	Room	Raum
+Spectral Contrast	Spectral Contrast	Spektralkontrast
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pausiert
+DSE	DSE	DSE
+Full range	Full range	Gesamtbereich
+Presence only	Presence only	Nur Präsenz
 EQ Presets	EQ Presets	EQ-Presets
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed wechseln
 Toggle Surround	Toggle Surround	Raumklang umschalten

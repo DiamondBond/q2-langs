@@ -1562,7 +1562,12 @@ Realistic Surround: Off	Realistic Surround: Off	settings.c
 Realistic Surround: On	Realistic Surround: On	settings.c
 Realistic Surround: Paused	Realistic Surround: Paused	settings.c
 Listening Room	Listening Room	settings.c
+Room	Room	settings.c
+Spectral Contrast	Spectral Contrast	settings.c
 Crossfeed: Paused	Crossfeed: Paused	settings.c
+DSE	DSE	settings.c
+Full range	Full range	settings.c
+Presence only	Presence only	settings.c
 EQ Presets	EQ Presets	centre_return.c
 Cycle Crossfeed	Cycle Crossfeed	centre_return.c
 Toggle Surround	Toggle Surround	centre_return.c

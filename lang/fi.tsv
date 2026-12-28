@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Luonnollinen tilaääni: Pois
 Realistic Surround: On	Realistic Surround: On	Luonnollinen tilaääni: Päällä
 Realistic Surround: Paused	Realistic Surround: Paused	Luonnollinen tilaääni: Tauolla
 Listening Room	Listening Room	Kuunteluhuone
+Room	Room	Huone
+Spectral Contrast	Spectral Contrast	Spektrikontrasti
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Tauolla
+DSE	DSE	DSE
+Full range	Full range	Koko alue
+Presence only	Presence only	Vain preesens
 EQ Presets	EQ Presets	EQ-esiasetukset
 Cycle Crossfeed	Cycle Crossfeed	Vaihda Crossfeed-tasoa
 Toggle Surround	Toggle Surround	Tilaääni päälle/pois

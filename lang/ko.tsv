@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	실감형 서라운드: 끔
 Realistic Surround: On	Realistic Surround: On	실감형 서라운드: 켬
 Realistic Surround: Paused	Realistic Surround: Paused	실감형 서라운드: 일시정지
 Listening Room	Listening Room	청음실
+Room	Room	청음실
+Spectral Contrast	Spectral Contrast	스펙트럼 대비
 Crossfeed: Paused	Crossfeed: Paused	크로스피드: 일시정지
+DSE	DSE	DSE
+Full range	Full range	전체 대역
+Presence only	Presence only	프레즌스만
 EQ Presets	EQ Presets	EQ 프리셋
 Cycle Crossfeed	Cycle Crossfeed	크로스피드 단계 변경
 Toggle Surround	Toggle Surround	서라운드 켜기/끄기

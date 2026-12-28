@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Surround realistis: Mati
 Realistic Surround: On	Realistic Surround: On	Surround realistis: Nyala
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realistis: Dijeda
 Listening Room	Listening Room	Ruang dengar
+Room	Room	Ruangan
+Spectral Contrast	Spectral Contrast	Kontras spektral
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Dijeda
+DSE	DSE	DSE
+Full range	Full range	Rentang penuh
+Presence only	Presence only	Presence saja
 EQ Presets	EQ Presets	Preset EQ
 Cycle Crossfeed	Cycle Crossfeed	Ganti tingkat Crossfeed
 Toggle Surround	Toggle Surround	Alihkan Surround

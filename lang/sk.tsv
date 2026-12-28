@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Realistický priestorový zvuk: 
 Realistic Surround: On	Realistic Surround: On	Realistický priestorový zvuk: Zap.
 Realistic Surround: Paused	Realistic Surround: Paused	Realistický priestorový zvuk: Pozastavené
 Listening Room	Listening Room	Model miestnosti
+Room	Room	Miestnosť
+Spectral Contrast	Spectral Contrast	Spektrálny kontrast
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pozastavené
+DSE	DSE	DSE
+Full range	Full range	Celé pásmo
+Presence only	Presence only	Len prezencia
 EQ Presets	EQ Presets	Predvoľby EQ
 Cycle Crossfeed	Cycle Crossfeed	Zmeniť úroveň Crossfeed
 Toggle Surround	Toggle Surround	Prepnúť priestorový zvuk

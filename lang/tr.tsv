@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Gerçekçi çevresel ses: Kapal�
 Realistic Surround: On	Realistic Surround: On	Gerçekçi çevresel ses: Açık
 Realistic Surround: Paused	Realistic Surround: Paused	Gerçekçi çevresel ses: Duraklatıldı
 Listening Room	Listening Room	Dinleme odası
+Room	Room	Oda
+Spectral Contrast	Spectral Contrast	Spektral kontrast
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Duraklatıldı
+DSE	DSE	DSE
+Full range	Full range	Tüm aralık
+Presence only	Presence only	Presence bandı
 EQ Presets	EQ Presets	EQ ön ayarları
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed düzeyini değiştir
 Toggle Surround	Toggle Surround	Çevresel sesi aç/kapat

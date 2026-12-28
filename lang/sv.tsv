@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Realistiskt surroundljud: Av
 Realistic Surround: On	Realistic Surround: On	Realistiskt surroundljud: På
 Realistic Surround: Paused	Realistic Surround: Paused	Realistiskt surroundljud: Pausad
 Listening Room	Listening Room	Lyssningsrum
+Room	Room	Rum
+Spectral Contrast	Spectral Contrast	Spektral kontrast
 Crossfeed: Paused	Crossfeed: Paused	Crossfeed: Pausad
+DSE	DSE	DSE
+Full range	Full range	Hela registret
+Presence only	Presence only	Bara presens
 EQ Presets	EQ Presets	EQ-förinställningar
 Cycle Crossfeed	Cycle Crossfeed	Växla Crossfeed-nivå
 Toggle Surround	Toggle Surround	Växla surroundljud

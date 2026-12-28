@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	逼真环绕声: 关
 Realistic Surround: On	Realistic Surround: On	逼真环绕声: 开
 Realistic Surround: Paused	Realistic Surround: Paused	逼真环绕声: 已暂停
 Listening Room	Listening Room	听音室
+Room	Room	房间
+Spectral Contrast	Spectral Contrast	频谱对比度
 Crossfeed: Paused	Crossfeed: Paused	交叉馈送: 已暂停
+DSE	DSE	DSE
+Full range	Full range	全频段
+Presence only	Presence only	仅临场感频段
 EQ Presets	EQ Presets	EQ 预设
 Cycle Crossfeed	Cycle Crossfeed	切换交叉馈送等级
 Toggle Surround	Toggle Surround	开关环绕声

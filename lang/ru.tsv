@@ -1563,7 +1563,12 @@ Realistic Surround: Off	Realistic Surround: Off	Реалистичный объ�
 Realistic Surround: On	Realistic Surround: On	Реалистичный объёмный звук: Вкл.
 Realistic Surround: Paused	Realistic Surround: Paused	Реалистичный объёмный звук: Пауза
 Listening Room	Listening Room	Тип комнаты
+Room	Room	Комната
+Spectral Contrast	Spectral Contrast	Контраст спектра
 Crossfeed: Paused	Crossfeed: Paused	Кроссфид: Пауза
+DSE	DSE	DSE
+Full range	Full range	Весь спектр
+Presence only	Presence only	Присутствие
 EQ Presets	EQ Presets	Пресеты EQ
 Cycle Crossfeed	Cycle Crossfeed	Сменить уровень кроссфида
 Toggle Surround	Toggle Surround	Вкл./выкл. объёмный звук
