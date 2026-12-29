@@ -1589,6 +1589,7 @@ Smart Width: On	Smart Width: On	Умная ширина: Вкл.
 Dynamics: Off	Dynamics: Off	Динамика: Выкл.
 Dynamics: Low	Dynamics: Low	Динамика: Низкая
 Dynamics: High	Dynamics: High	Динамика: Высокая
+Dynamics: Auto	Dynamics: Auto	Динамика: Авто
 Blur	Blur	Размытие
 Blurred Background	Blurred Background	Размытый фон
 Popup Blur	Popup Blur	Размытие окон

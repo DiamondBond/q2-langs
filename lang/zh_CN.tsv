@@ -1589,6 +1589,7 @@ Smart Width: On	Smart Width: On	智能宽度: 开
 Dynamics: Off	Dynamics: Off	动态增强: 关
 Dynamics: Low	Dynamics: Low	动态增强: 低
 Dynamics: High	Dynamics: High	动态增强: 高
+Dynamics: Auto	Dynamics: Auto	动态增强: 自动
 Blur	Blur	模糊
 Blurred Background	Blurred Background	模糊背景
 Popup Blur	Popup Blur	弹窗模糊

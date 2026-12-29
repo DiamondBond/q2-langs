@@ -1589,6 +1589,7 @@ Smart Width: On	Smart Width: On	العرض الذكي: تشغيل
 Dynamics: Off	Dynamics: Off	الديناميكيات: إيقاف
 Dynamics: Low	Dynamics: Low	الديناميكيات: منخفضة
 Dynamics: High	Dynamics: High	الديناميكيات: مرتفعة
+Dynamics: Auto	Dynamics: Auto	الديناميكيات: تلقائي
 Blur	Blur	تمويه
 Blurred Background	Blurred Background	خلفية مموهة
 Popup Blur	Popup Blur	تمويه النوافذ

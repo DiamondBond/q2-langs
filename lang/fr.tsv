@@ -1589,6 +1589,7 @@ Smart Width: On	Smart Width: On	Largeur auto: Activée
 Dynamics: Off	Dynamics: Off	Dynamique: Désactivée
 Dynamics: Low	Dynamics: Low	Dynamique: Faible
 Dynamics: High	Dynamics: High	Dynamique: Élevée
+Dynamics: Auto	Dynamics: Auto	Dynamique: Auto
 Blur	Blur	Flou
 Blurred Background	Blurred Background	Fond flou
 Popup Blur	Popup Blur	Flou des pop-ups

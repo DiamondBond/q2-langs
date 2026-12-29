@@ -1589,6 +1589,7 @@ Smart Width: On	Smart Width: On	Älyleveys: Päällä
 Dynamics: Off	Dynamics: Off	Dynamiikka: Pois
 Dynamics: Low	Dynamics: Low	Dynamiikka: Pieni
 Dynamics: High	Dynamics: High	Dynamiikka: Suuri
+Dynamics: Auto	Dynamics: Auto	Dynamiikka: Auto
 Blur	Blur	Sumennus
 Blurred Background	Blurred Background	Sumea tausta
 Popup Blur	Popup Blur	Ikkunoiden sumennus

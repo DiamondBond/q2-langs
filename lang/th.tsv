@@ -1589,6 +1589,7 @@ Smart Width: On	Smart Width: On	ความกว้างอัจฉริย
 Dynamics: Off	Dynamics: Off	ไดนามิก: ปิด
 Dynamics: Low	Dynamics: Low	ไดนามิก: ต่ำ
 Dynamics: High	Dynamics: High	ไดนามิก: สูง
+Dynamics: Auto	Dynamics: Auto	ไดนามิก: อัตโนมัติ
 Blur	Blur	เบลอ
 Blurred Background	Blurred Background	พื้นหลังเบลอ
 Popup Blur	Popup Blur	เบลอป๊อปอัป

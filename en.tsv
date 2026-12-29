@@ -1588,6 +1588,7 @@ Smart Width: On	Smart Width: On	settings.c
 Dynamics: Off	Dynamics: Off	settings.c
 Dynamics: Low	Dynamics: Low	settings.c
 Dynamics: High	Dynamics: High	settings.c
+Dynamics: Auto	Dynamics: Auto	settings.c
 Blur	Blur	settings.c
 Blurred Background	Blurred Background	settings.c
 Popup Blur	Popup Blur	settings.c
