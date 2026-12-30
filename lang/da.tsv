@@ -747,7 +747,7 @@ EQ per Output	EQ per Output	EQ pr. udgang
 Centre	Centre	Midten
 Balance	Balance	Balance
 Preamp	Preamp	Preamp
-Presets	Presets	Forudindstillinger
+Presets	Presets	Forvalg
 Band	Band	Bånd
 Channels	Channels	Kanaler
 Both	Both	Begge
@@ -778,7 +778,7 @@ Previous page	Previous page	Forrige side
 Next page	Next page	Næste side
 Band %d	Band %d	Bånd %d
 Band %d Gain	Band %d Gain	Bånd %d forstærkning
-Presets %d/%d	Presets %d/%d	Forudindstillinger %d/%d
+Presets %d/%d	Presets %d/%d	Forvalg %d/%d
 Save failed; EQ unchanged	Save failed; EQ unchanged	Kunne ikke gemme; EQ uændret
 Advanced	Advanced	Avanceret
 Enabled: On	Enabled: On	Aktiveret: Til

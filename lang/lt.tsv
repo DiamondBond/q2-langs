@@ -747,7 +747,7 @@ EQ per Output	EQ per Output	EQ pagal išvestį
 Centre	Centre	Centras
 Balance	Balance	Balansas
 Preamp	Preamp	Preamp
-Presets	Presets	Išankstiniai nustatymai
+Presets	Presets	Profiliai
 Band	Band	Juosta
 Channels	Channels	Kanalai
 Both	Both	Abu
@@ -778,7 +778,7 @@ Previous page	Previous page	Ankstesnis puslapis
 Next page	Next page	Kitas puslapis
 Band %d	Band %d	Juosta %d
 Band %d Gain	Band %d Gain	%d juostos stiprinimas
-Presets %d/%d	Presets %d/%d	Išankstiniai %d/%d
+Presets %d/%d	Presets %d/%d	Profiliai %d/%d
 Save failed; EQ unchanged	Save failed; EQ unchanged	Nepavyko išsaugoti; EQ tas pats
 Advanced	Advanced	Papildomai
 Enabled: On	Enabled: On	Aktyvus: įjungta
