@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Arka plan: Bulanık kapak
 Slider: Flat	Slider: Flat	Kaydırıcı: Düz
 Slider: Classic	Slider: Classic	Kaydırıcı: Klasik
 Slider: Off	Slider: Off	Kaydırıcı: Kapalı
+Style: Flat	Style: Flat	Stil: Düz
+Style: Classic	Style: Classic	Stil: Klasik
+Style: No Slider	Style: No Slider	Stil: Kaydırıcı yok
+Style: Glass	Style: Glass	Stil: Cam
 Return Unlocks	Return Unlocks	Geri tuşu kilidi açar
 Wheel Unlocks	Wheel Unlocks	Tekerlek kilidi açar
 Show Sample Rate	Show Sample Rate	Örnekleme hızı

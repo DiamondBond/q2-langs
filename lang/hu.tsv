@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Háttér: Elmosódott
 Slider: Flat	Slider: Flat	Csúszka: Lapos
 Slider: Classic	Slider: Classic	Csúszka: Klasszikus
 Slider: Off	Slider: Off	Csúszka: Ki
+Style: Flat	Style: Flat	Stílus: Lapos
+Style: Classic	Style: Classic	Stílus: Klasszikus
+Style: No Slider	Style: No Slider	Stílus: Csúszka nélkül
+Style: Glass	Style: Glass	Stílus: Üveg
 Return Unlocks	Return Unlocks	Vissza feloldja a zárat
 Wheel Unlocks	Wheel Unlocks	Tárcsa feloldja a zárat
 Show Sample Rate	Show Sample Rate	Mintavételi frekvencia

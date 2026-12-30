@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Fonas: neryškus
 Slider: Flat	Slider: Flat	Slankiklis: plokščias
 Slider: Classic	Slider: Classic	Slankiklis: klasikinis
 Slider: Off	Slider: Off	Slankiklis: išjungtas
+Style: Flat	Style: Flat	Stilius: plokščias
+Style: Classic	Style: Classic	Stilius: klasikinis
+Style: No Slider	Style: No Slider	Stilius: be slankiklio
+Style: Glass	Style: Glass	Stilius: stiklinis
 Return Unlocks	Return Unlocks	„Atgal“ atrakina
 Wheel Unlocks	Wheel Unlocks	Ratukas atrakina
 Show Sample Rate	Show Sample Rate	Diskretizavimo dažnis

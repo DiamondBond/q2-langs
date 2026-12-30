@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Bakgrund: Suddig
 Slider: Flat	Slider: Flat	Reglage: Platt
 Slider: Classic	Slider: Classic	Reglage: Classic
 Slider: Off	Slider: Off	Reglage: Av
+Style: Flat	Style: Flat	Stil: Platt
+Style: Classic	Style: Classic	Stil: Classic
+Style: No Slider	Style: No Slider	Stil: Utan reglage
+Style: Glass	Style: Glass	Stil: Glas
 Return Unlocks	Return Unlocks	Tillbaka låser upp
 Wheel Unlocks	Wheel Unlocks	Hjul låser upp
 Show Sample Rate	Show Sample Rate	Samplingsfrekvens

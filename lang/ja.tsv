@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	背景: ぼかしカバー
 Slider: Flat	Slider: Flat	スライダー: フラット
 Slider: Classic	Slider: Classic	スライダー: クラシック
 Slider: Off	Slider: Off	スライダー: オフ
+Style: Flat	Style: Flat	スタイル: フラット
+Style: Classic	Style: Classic	スタイル: クラシック
+Style: No Slider	Style: No Slider	スタイル: スライダーなし
+Style: Glass	Style: Glass	スタイル: ガラス
 Return Unlocks	Return Unlocks	戻るボタンでロック解除
 Wheel Unlocks	Wheel Unlocks	ホイールでロック解除
 Show Sample Rate	Show Sample Rate	サンプリングレート

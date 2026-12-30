@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Nền: Ảnh bìa mờ
 Slider: Flat	Slider: Flat	Thanh trượt: Phẳng
 Slider: Classic	Slider: Classic	Thanh trượt: Classic
 Slider: Off	Slider: Off	Thanh trượt: Tắt
+Style: Flat	Style: Flat	Kiểu: Phẳng
+Style: Classic	Style: Classic	Kiểu: Classic
+Style: No Slider	Style: No Slider	Kiểu: Không thanh trượt
+Style: Glass	Style: Glass	Kiểu: Kính
 Return Unlocks	Return Unlocks	Nút Quay lại mở khóa
 Wheel Unlocks	Wheel Unlocks	Vòng xoay mở khóa
 Show Sample Rate	Show Sample Rate	Hiện tần số lấy mẫu

@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Fundal: Estompat
 Slider: Flat	Slider: Flat	Glisor: Plat
 Slider: Classic	Slider: Classic	Glisor: Clasic
 Slider: Off	Slider: Off	Glisor: Oprit
+Style: Flat	Style: Flat	Stil: Plat
+Style: Classic	Style: Classic	Stil: Clasic
+Style: No Slider	Style: No Slider	Stil: Fără glisor
+Style: Glass	Style: Glass	Stil: Sticlă
 Return Unlocks	Return Unlocks	Deblochează cu Înapoi
 Wheel Unlocks	Wheel Unlocks	Deblochează cu rotiţa
 Show Sample Rate	Show Sample Rate	Rată de eşantionare

@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Фон: Размытый
 Slider: Flat	Slider: Flat	Ползунок: Плоский
 Slider: Classic	Slider: Classic	Ползунок: Классика
 Slider: Off	Slider: Off	Ползунок: Выкл.
+Style: Flat	Style: Flat	Стиль: Плоский
+Style: Classic	Style: Classic	Стиль: Классика
+Style: No Slider	Style: No Slider	Стиль: Без ползунка
+Style: Glass	Style: Glass	Стиль: Стекло
 Return Unlocks	Return Unlocks	«Назад» разблокирует
 Wheel Unlocks	Wheel Unlocks	Колесо разблокирует
 Show Sample Rate	Show Sample Rate	Частота дискретизации

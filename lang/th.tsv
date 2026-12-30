@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	พื้นหลัง: �
 Slider: Flat	Slider: Flat	ตัวเลื่อน: เรียบ
 Slider: Classic	Slider: Classic	ตัวเลื่อน: คลาสสิก
 Slider: Off	Slider: Off	ตัวเลื่อน: ปิด
+Style: Flat	Style: Flat	รูปแบบ: เรียบ
+Style: Classic	Style: Classic	รูปแบบ: คลาสสิก
+Style: No Slider	Style: No Slider	รูปแบบ: ไม่มีตัวเลื่อน
+Style: Glass	Style: Glass	รูปแบบ: กระจก
 Return Unlocks	Return Unlocks	ปุ่มกลับปลดล็อก
 Wheel Unlocks	Wheel Unlocks	วงล้อปลดล็อก
 Show Sample Rate	Show Sample Rate	แสดงแซมเปิลเรต

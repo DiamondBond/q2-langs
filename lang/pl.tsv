@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Tło: Rozmyte
 Slider: Flat	Slider: Flat	Suwak: Płaski
 Slider: Classic	Slider: Classic	Suwak: Klasyczny
 Slider: Off	Slider: Off	Suwak: Wył.
+Style: Flat	Style: Flat	Styl: Płaski
+Style: Classic	Style: Classic	Styl: Klasyczny
+Style: No Slider	Style: No Slider	Styl: Bez suwaka
+Style: Glass	Style: Glass	Styl: Szklany
 Return Unlocks	Return Unlocks	Wstecz odblokowuje
 Wheel Unlocks	Wheel Unlocks	Pokrętło odblokowuje
 Show Sample Rate	Show Sample Rate	Częstotliwość próbkowania

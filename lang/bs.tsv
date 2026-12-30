@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Pozadina: Zamućena
 Slider: Flat	Slider: Flat	Klizač: Ravni
 Slider: Classic	Slider: Classic	Klizač: Klasični
 Slider: Off	Slider: Off	Klizač: Isklj.
+Style: Flat	Style: Flat	Stil: Ravni
+Style: Classic	Style: Classic	Stil: Klasični
+Style: No Slider	Style: No Slider	Stil: Bez klizača
+Style: Glass	Style: Glass	Stil: Stakleni
 Return Unlocks	Return Unlocks	Nazad otključava
 Wheel Unlocks	Wheel Unlocks	Točkić otključava
 Show Sample Rate	Show Sample Rate	Frekvencija uzorkovanja

@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Pozadie: Rozmazané
 Slider: Flat	Slider: Flat	Posúvač: Plochý
 Slider: Classic	Slider: Classic	Posúvač: Klasický
 Slider: Off	Slider: Off	Posúvač: Vyp.
+Style: Flat	Style: Flat	Štýl: Plochý
+Style: Classic	Style: Classic	Štýl: Klasický
+Style: No Slider	Style: No Slider	Štýl: Bez posúvača
+Style: Glass	Style: Glass	Štýl: Sklenený
 Return Unlocks	Return Unlocks	Späť odomyká
 Wheel Unlocks	Wheel Unlocks	Koliesko odomyká
 Show Sample Rate	Show Sample Rate	Vzorkovacia frekvencia

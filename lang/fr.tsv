@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Fond: Pochette floue
 Slider: Flat	Slider: Flat	Curseur: Plat
 Slider: Classic	Slider: Classic	Curseur: Classique
 Slider: Off	Slider: Off	Curseur: Désactivé
+Style: Flat	Style: Flat	Style: Plat
+Style: Classic	Style: Classic	Style: Classique
+Style: No Slider	Style: No Slider	Style: Sans curseur
+Style: Glass	Style: Glass	Style: Verre
 Return Unlocks	Return Unlocks	Déverrouiller avec Retour
 Wheel Unlocks	Wheel Unlocks	Déverrouiller avec la molette
 Show Sample Rate	Show Sample Rate	Taux d'échantillonnage

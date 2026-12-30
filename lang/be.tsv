@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Фон: Размыты
 Slider: Flat	Slider: Flat	Паўзунок: Плоскі
 Slider: Classic	Slider: Classic	Паўзунок: Класічны
 Slider: Off	Slider: Off	Паўзунок: Выкл.
+Style: Flat	Style: Flat	Стыль: Плоскі
+Style: Classic	Style: Classic	Стыль: Класічны
+Style: No Slider	Style: No Slider	Стыль: Без паўзунка
+Style: Glass	Style: Glass	Стыль: Шкляны
 Return Unlocks	Return Unlocks	«Назад» разблакуе
 Wheel Unlocks	Wheel Unlocks	Колца разблакуе
 Show Sample Rate	Show Sample Rate	Частата дыскрэтызацыі

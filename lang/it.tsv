@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Sfondo: Sfocato
 Slider: Flat	Slider: Flat	Cursore: Piatto
 Slider: Classic	Slider: Classic	Cursore: Classico
 Slider: Off	Slider: Off	Cursore: Off
+Style: Flat	Style: Flat	Stile: Piatto
+Style: Classic	Style: Classic	Stile: Classico
+Style: No Slider	Style: No Slider	Stile: Senza cursore
+Style: Glass	Style: Glass	Stile: Vetro
 Return Unlocks	Return Unlocks	Sblocca con Indietro
 Wheel Unlocks	Wheel Unlocks	Sblocca con la ghiera
 Show Sample Rate	Show Sample Rate	Campionamento

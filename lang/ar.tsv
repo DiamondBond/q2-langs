@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	الخلفية: غلاف م�
 Slider: Flat	Slider: Flat	المنزلق: مسطح
 Slider: Classic	Slider: Classic	المنزلق: كلاسيكي
 Slider: Off	Slider: Off	المنزلق: إيقاف
+Style: Flat	Style: Flat	النمط: مسطح
+Style: Classic	Style: Classic	النمط: كلاسيكي
+Style: No Slider	Style: No Slider	النمط: بلا منزلق
+Style: Glass	Style: Glass	النمط: زجاجي
 Return Unlocks	Return Unlocks	فتح القفل بزر الرجوع
 Wheel Unlocks	Wheel Unlocks	فتح القفل بالعجلة
 Show Sample Rate	Show Sample Rate	إظهار معدل العينة

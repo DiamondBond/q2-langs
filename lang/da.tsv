@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Baggrund: Sløret cover
 Slider: Flat	Slider: Flat	Skyder: Flad
 Slider: Classic	Slider: Classic	Skyder: Klassisk
 Slider: Off	Slider: Off	Skyder: Fra
+Style: Flat	Style: Flat	Stil: Flad
+Style: Classic	Style: Classic	Stil: Klassisk
+Style: No Slider	Style: No Slider	Stil: Uden skyder
+Style: Glass	Style: Glass	Stil: Glas
 Return Unlocks	Return Unlocks	Tilbage låser op
 Wheel Unlocks	Wheel Unlocks	Hjul låser op
 Show Sample Rate	Show Sample Rate	Vis samplingfrekvens

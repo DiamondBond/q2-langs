@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Pozadí: Rozmazané
 Slider: Flat	Slider: Flat	Posuvník: Plochý
 Slider: Classic	Slider: Classic	Posuvník: Klasický
 Slider: Off	Slider: Off	Posuvník: Vyp.
+Style: Flat	Style: Flat	Styl: Plochý
+Style: Classic	Style: Classic	Styl: Klasický
+Style: No Slider	Style: No Slider	Styl: Bez posuvníku
+Style: Glass	Style: Glass	Styl: Skleněný
 Return Unlocks	Return Unlocks	Zpět odemyká
 Wheel Unlocks	Wheel Unlocks	Kolečko odemyká
 Show Sample Rate	Show Sample Rate	Vzorkovací frekvence

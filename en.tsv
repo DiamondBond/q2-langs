@@ -970,6 +970,10 @@ Background: Blurred Cover	Background: Blurred Cover	settings.c
 Slider: Flat	Slider: Flat	settings.c
 Slider: Classic	Slider: Classic	settings.c
 Slider: Off	Slider: Off	settings.c
+Style: Flat	Style: Flat	settings.c
+Style: Classic	Style: Classic	settings.c
+Style: No Slider	Style: No Slider	settings.c
+Style: Glass	Style: Glass	settings.c
 Return Unlocks	Return Unlocks	settings.c
 Wheel Unlocks	Wheel Unlocks	settings.c
 Show Sample Rate	Show Sample Rate	settings.c

@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Tausta: Sumea kansi
 Slider: Flat	Slider: Flat	Liukusäädin: Litteä
 Slider: Classic	Slider: Classic	Liukusäädin: Klassinen
 Slider: Off	Slider: Off	Liukusäädin: Pois
+Style: Flat	Style: Flat	Tyyli: Litteä
+Style: Classic	Style: Classic	Tyyli: Klassinen
+Style: No Slider	Style: No Slider	Tyyli: Ei liukusäädintä
+Style: Glass	Style: Glass	Tyyli: Lasi
 Return Unlocks	Return Unlocks	Paluu avaa lukituksen
 Wheel Unlocks	Wheel Unlocks	Kiekko avaa lukituksen
 Show Sample Rate	Show Sample Rate	Näytteenottotaajuus

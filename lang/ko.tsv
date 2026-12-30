@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	배경: 흐린 커버
 Slider: Flat	Slider: Flat	슬라이더: 플랫
 Slider: Classic	Slider: Classic	슬라이더: 클래식
 Slider: Off	Slider: Off	슬라이더: 끔
+Style: Flat	Style: Flat	스타일: 플랫
+Style: Classic	Style: Classic	스타일: 클래식
+Style: No Slider	Style: No Slider	스타일: 슬라이더 없음
+Style: Glass	Style: Glass	스타일: 유리
 Return Unlocks	Return Unlocks	뒤로 버튼으로 잠금 해제
 Wheel Unlocks	Wheel Unlocks	휠로 잠금 해제
 Show Sample Rate	Show Sample Rate	샘플 레이트 표시

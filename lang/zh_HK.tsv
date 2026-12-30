@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	背景: 模糊封面
 Slider: Flat	Slider: Flat	滑桿: 扁平
 Slider: Classic	Slider: Classic	滑桿: 經典
 Slider: Off	Slider: Off	滑桿: 關閉
+Style: Flat	Style: Flat	樣式: 扁平
+Style: Classic	Style: Classic	樣式: 經典
+Style: No Slider	Style: No Slider	樣式: 無滑桿
+Style: Glass	Style: Glass	樣式: 玻璃
 Return Unlocks	Return Unlocks	返回鍵解鎖
 Wheel Unlocks	Wheel Unlocks	轉盤解鎖
 Show Sample Rate	Show Sample Rate	顯示採樣率

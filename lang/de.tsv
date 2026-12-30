@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Hintergrund: Unscharf
 Slider: Flat	Slider: Flat	Schieberegler: Flach
 Slider: Classic	Slider: Classic	Schieberegler: Classic
 Slider: Off	Slider: Off	Schieberegler: Aus
+Style: Flat	Style: Flat	Stil: Flach
+Style: Classic	Style: Classic	Stil: Classic
+Style: No Slider	Style: No Slider	Stil: Ohne Schieberegler
+Style: Glass	Style: Glass	Stil: Glas
 Return Unlocks	Return Unlocks	Entsperren mit Zurück
 Wheel Unlocks	Wheel Unlocks	Entsperren mit Rad
 Show Sample Rate	Show Sample Rate	Abtastrate anzeigen

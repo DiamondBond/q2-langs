@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Latar: Sampul buram
 Slider: Flat	Slider: Flat	Penggeser: Datar
 Slider: Classic	Slider: Classic	Penggeser: Classic
 Slider: Off	Slider: Off	Penggeser: Mati
+Style: Flat	Style: Flat	Gaya: Datar
+Style: Classic	Style: Classic	Gaya: Classic
+Style: No Slider	Style: No Slider	Gaya: Tanpa penggeser
+Style: Glass	Style: Glass	Gaya: Kaca
 Return Unlocks	Return Unlocks	Tombol Kembali buka kunci
 Wheel Unlocks	Wheel Unlocks	Roda buka kunci
 Show Sample Rate	Show Sample Rate	Tampilkan sample rate

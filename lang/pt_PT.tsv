@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Fundo: Desfocado
 Slider: Flat	Slider: Flat	Deslizador: Plano
 Slider: Classic	Slider: Classic	Deslizador: Clássico
 Slider: Off	Slider: Off	Deslizador: Desativado
+Style: Flat	Style: Flat	Estilo: Plano
+Style: Classic	Style: Classic	Estilo: Clássico
+Style: No Slider	Style: No Slider	Estilo: Sem deslizador
+Style: Glass	Style: Glass	Estilo: Vidro
 Return Unlocks	Return Unlocks	Voltar desbloqueia
 Wheel Unlocks	Wheel Unlocks	Roda desbloqueia
 Show Sample Rate	Show Sample Rate	Taxa de amostragem

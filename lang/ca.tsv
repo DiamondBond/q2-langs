@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Fons: Desenfocat
 Slider: Flat	Slider: Flat	Lliscador: Pla
 Slider: Classic	Slider: Classic	Lliscador: Clàssic
 Slider: Off	Slider: Off	Lliscador: Desactivat
+Style: Flat	Style: Flat	Estil: Pla
+Style: Classic	Style: Classic	Estil: Clàssic
+Style: No Slider	Style: No Slider	Estil: Sense lliscador
+Style: Glass	Style: Glass	Estil: Vidre
 Return Unlocks	Return Unlocks	Enrere desbloqueja
 Wheel Unlocks	Wheel Unlocks	Roda desbloqueja
 Show Sample Rate	Show Sample Rate	Taxa de mostreig

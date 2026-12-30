@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Ozadje: Zamegljeno
 Slider: Flat	Slider: Flat	Drsnik: Plosk
 Slider: Classic	Slider: Classic	Drsnik: Klasičen
 Slider: Off	Slider: Off	Drsnik: Izklj.
+Style: Flat	Style: Flat	Slog: Plosk
+Style: Classic	Style: Classic	Slog: Klasičen
+Style: No Slider	Style: No Slider	Slog: Brez drsnika
+Style: Glass	Style: Glass	Slog: Steklen
 Return Unlocks	Return Unlocks	Nazaj odklepa
 Wheel Unlocks	Wheel Unlocks	Kolesce odklepa
 Show Sample Rate	Show Sample Rate	Vzorčna frekvenca

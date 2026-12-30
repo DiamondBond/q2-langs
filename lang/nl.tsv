@@ -971,6 +971,10 @@ Background: Blurred Cover	Background: Blurred Cover	Achtergrond: Vervaagd
 Slider: Flat	Slider: Flat	Schuifregelaar: Vlak
 Slider: Classic	Slider: Classic	Schuifregelaar: Classic
 Slider: Off	Slider: Off	Schuifregelaar: Uit
+Style: Flat	Style: Flat	Stijl: Vlak
+Style: Classic	Style: Classic	Stijl: Classic
+Style: No Slider	Style: No Slider	Stijl: Zonder schuifregelaar
+Style: Glass	Style: Glass	Stijl: Glas
 Return Unlocks	Return Unlocks	Terug ontgrendelt
 Wheel Unlocks	Wheel Unlocks	Wiel ontgrendelt
 Show Sample Rate	Show Sample Rate	Samplefrequentie
