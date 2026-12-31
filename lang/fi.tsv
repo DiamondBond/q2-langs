@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Poistetaan…
 Press again to erase login and cache	Press again to erase login and cache	Paina uudelleen poistaaksesi kirjautumisen ja välimuistin
 Erase Spotify Data	Erase Spotify Data	Poista Spotify-tiedot
 Could not save setting	Could not save setting	Asetuksen tallennus epäonnistui
+Size active. Press to retry save	Size active. Press to retry save	Koko käytössä. Tallenna painamalla uudelleen
+Saved	Saved	Tallennettu
 Streaming stopped	Streaming stopped	Suoratoisto pysäytetty
 Stop Streaming Services	Stop Streaming Services	Pysäytä suoratoistopalvelut
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Kiitos Shanlingille, Shanlingin ohjelmistotiimille ja Frankielle Q2:sta sekä laiteohjelmistosta ja perustasta, jonka päälle Q2 Pod on rakennettu.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereoleveys: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Luonnollinen tilaääni: Pois
 Realistic Surround: On	Realistic Surround: On	Luonnollinen tilaääni: Päällä
 Realistic Surround: Paused	Realistic Surround: Paused	Luonnollinen tilaääni: Tauolla
+DSE: Off	DSE: Off	DSE: Pois
+DSE: On	DSE: On	DSE: Päällä
+DSE: Paused	DSE: Paused	DSE: Tauolla
 Listening Room	Listening Room	Kuunteluhuone
 Room	Room	Huone
 Spectral Contrast	Spectral Contrast	Spektrikontrasti
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Vain preesens
 EQ Presets	EQ Presets	EQ-esiasetukset
 Cycle Crossfeed	Cycle Crossfeed	Vaihda Crossfeed-tasoa
 Toggle Surround	Toggle Surround	Tilaääni päälle/pois
+Toggle DSE	Toggle DSE	DSE päälle/pois
 Toggle Smart Width	Toggle Smart Width	Älyleveys päälle/pois
 Cycle Dynamics	Cycle Dynamics	Vaihda dynamiikkaa
 DSP Panel	DSP Panel	DSP-paneeli

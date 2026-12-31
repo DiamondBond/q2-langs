@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Sletter…
 Press again to erase login and cache	Press again to erase login and cache	Tryk igen for at slette login og cache
 Erase Spotify Data	Erase Spotify Data	Slet Spotify-data
 Could not save setting	Could not save setting	Indstillingen kunne ikke gemmes
+Size active. Press to retry save	Size active. Press to retry save	Størrelsen er i brug. Tryk igen for at gemme
+Saved	Saved	Gemt
 Streaming stopped	Streaming stopped	Streaming stoppet
 Stop Streaming Services	Stop Streaming Services	Stop streamingtjenester
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Tak til Shanling, Shanlings softwareteam og Frankie for Q2 og firmwaren og fundamentet, som Q2 Pod er bygget på.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereobredde: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Realistisk surround: Fra
 Realistic Surround: On	Realistic Surround: On	Realistisk surround: Til
 Realistic Surround: Paused	Realistic Surround: Paused	Realistisk surround: Sat på pause
+DSE: Off	DSE: Off	DSE: Fra
+DSE: On	DSE: On	DSE: Til
+DSE: Paused	DSE: Paused	DSE: Sat på pause
 Listening Room	Listening Room	Lytterum
 Room	Room	Rum
 Spectral Contrast	Spectral Contrast	Spektral kontrast
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Kun presence
 EQ Presets	EQ Presets	EQ-forvalg
 Cycle Crossfeed	Cycle Crossfeed	Skift Crossfeed-niveau
 Toggle Surround	Toggle Surround	Slå surround til/fra
+Toggle DSE	Toggle DSE	Slå DSE til/fra
 Toggle Smart Width	Toggle Smart Width	Slå smart bredde til/fra
 Cycle Dynamics	Cycle Dynamics	Skift dynamikniveau
 DSP Panel	DSP Panel	DSP-panel

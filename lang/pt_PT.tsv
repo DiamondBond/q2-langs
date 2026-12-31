@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	A apagar…
 Press again to erase login and cache	Press again to erase login and cache	Prima novamente para apagar o início de sessão e a cache
 Erase Spotify Data	Erase Spotify Data	Apagar dados do Spotify
 Could not save setting	Could not save setting	Não foi possível guardar a definição
+Size active. Press to retry save	Size active. Press to retry save	Tamanho aplicado. Prima de novo para guardar
+Saved	Saved	Guardado
 Streaming stopped	Streaming stopped	Streaming parado
 Stop Streaming Services	Stop Streaming Services	Parar serviços de streaming
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Shanling, a equipa de software da Shanling e Frankie: obrigado pelo Q2 e pelo firmware e pela base sobre a qual o Q2 Pod é construído.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Largura estéreo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Surround realista: Desativado
 Realistic Surround: On	Realistic Surround: On	Surround realista: Ativado
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realista: Em pausa
+DSE: Off	DSE: Off	DSE: Desativado
+DSE: On	DSE: On	DSE: Ativado
+DSE: Paused	DSE: Paused	DSE: Em pausa
 Listening Room	Listening Room	Sala de audição
 Room	Room	Sala
 Spectral Contrast	Spectral Contrast	Contraste espectral
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Só presença
 EQ Presets	EQ Presets	Predefinições de EQ
 Cycle Crossfeed	Cycle Crossfeed	Alternar Crossfeed
 Toggle Surround	Toggle Surround	Ligar/desligar surround
+Toggle DSE	Toggle DSE	Ligar/desligar DSE
 Toggle Smart Width	Toggle Smart Width	Alternar largura inteligente
 Cycle Dynamics	Cycle Dynamics	Alternar dinâmica
 DSP Panel	DSP Panel	Painel DSP

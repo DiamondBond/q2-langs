@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	消去中…
 Press again to erase login and cache	Press again to erase login and cache	もう一度押すとログインとキャッシュを消去
 Erase Spotify Data	Erase Spotify Data	Spotifyデータを消去
 Could not save setting	Could not save setting	設定を保存できませんでした
+Size active. Press to retry save	Size active. Press to retry save	サイズを適用しました。もう一度押すと保存を再試行します
+Saved	Saved	保存しました
 Streaming stopped	Streaming stopped	ストリーミングを停止しました
 Stop Streaming Services	Stop Streaming Services	ストリーミングサービスを停止
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Shanling、Shanlingのソフトウェアチーム、そしてFrankieさんへ。Q2と、Q2 Podの土台となるファームウェアと基盤に、心から感謝します。
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	ステレオ幅: %d%%
 Realistic Surround: Off	Realistic Surround: Off	リアルサラウンド: オフ
 Realistic Surround: On	Realistic Surround: On	リアルサラウンド: オン
 Realistic Surround: Paused	Realistic Surround: Paused	リアルサラウンド: 一時停止中
+DSE: Off	DSE: Off	DSE: オフ
+DSE: On	DSE: On	DSE: オン
+DSE: Paused	DSE: Paused	DSE: 一時停止中
 Listening Room	Listening Room	リスニング室
 Room	Room	ルーム
 Spectral Contrast	Spectral Contrast	スペクトル強調
@@ -1576,6 +1581,7 @@ Presence only	Presence only	プレゼンスのみ
 EQ Presets	EQ Presets	EQプリセット
 Cycle Crossfeed	Cycle Crossfeed	クロスフィード切替
 Toggle Surround	Toggle Surround	サラウンド切替
+Toggle DSE	Toggle DSE	DSEの切替
 Toggle Smart Width	Toggle Smart Width	スマート幅の切替
 Cycle Dynamics	Cycle Dynamics	ダイナミクス切替
 DSP Panel	DSP Panel	DSPパネル

@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Menghapus…
 Press again to erase login and cache	Press again to erase login and cache	Tekan lagi untuk menghapus login dan cache
 Erase Spotify Data	Erase Spotify Data	Hapus data Spotify
 Could not save setting	Could not save setting	Tidak dapat menyimpan pengaturan
+Size active. Press to retry save	Size active. Press to retry save	Ukuran diterapkan. Tekan lagi untuk menyimpan
+Saved	Saved	Disimpan
 Streaming stopped	Streaming stopped	Streaming dihentikan
 Stop Streaming Services	Stop Streaming Services	Hentikan layanan streaming
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Terima kasih kepada Shanling, tim perangkat lunak Shanling, dan Frankie, atas Q2 serta firmware dan fondasi tempat Q2 Pod dibangun.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Lebar stereo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Surround realistis: Mati
 Realistic Surround: On	Realistic Surround: On	Surround realistis: Nyala
 Realistic Surround: Paused	Realistic Surround: Paused	Surround realistis: Dijeda
+DSE: Off	DSE: Off	DSE: Mati
+DSE: On	DSE: On	DSE: Nyala
+DSE: Paused	DSE: Paused	DSE: Dijeda
 Listening Room	Listening Room	Ruang dengar
 Room	Room	Ruangan
 Spectral Contrast	Spectral Contrast	Kontras spektral
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Presence saja
 EQ Presets	EQ Presets	Preset EQ
 Cycle Crossfeed	Cycle Crossfeed	Ganti tingkat Crossfeed
 Toggle Surround	Toggle Surround	Alihkan Surround
+Toggle DSE	Toggle DSE	Alihkan DSE
 Toggle Smart Width	Toggle Smart Width	Alihkan lebar cerdas
 Cycle Dynamics	Cycle Dynamics	Ganti tingkat dinamika
 DSP Panel	DSP Panel	Panel DSP

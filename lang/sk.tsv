@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Odstraňuje sa…
 Press again to erase login and cache	Press again to erase login and cache	Stlačte znova a odstránite prihlásenie a vyrovnávaciu pamäť
 Erase Spotify Data	Erase Spotify Data	Odstrániť údaje Spotify
 Could not save setting	Could not save setting	Nastavenie sa nepodarilo uložiť
+Size active. Press to retry save	Size active. Press to retry save	Veľkosť nastavená. Opätovným stlačením ju uložíte
+Saved	Saved	Uložené
 Streaming stopped	Streaming stopped	Streamovanie zastavené
 Stop Streaming Services	Stop Streaming Services	Zastaviť služby streamovania
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Ďakujeme spoločnosti Shanling, jej softvérovému tímu a Frankie za Q2 a za firmvér a základ, na ktorých stojí Q2 Pod.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Šírka sterea: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Realistický priestorový zvuk: Vyp.
 Realistic Surround: On	Realistic Surround: On	Realistický priestorový zvuk: Zap.
 Realistic Surround: Paused	Realistic Surround: Paused	Realistický priestorový zvuk: Pozastavené
+DSE: Off	DSE: Off	DSE: Vyp.
+DSE: On	DSE: On	DSE: Zap.
+DSE: Paused	DSE: Paused	DSE: Pozastavené
 Listening Room	Listening Room	Model miestnosti
 Room	Room	Miestnosť
 Spectral Contrast	Spectral Contrast	Spektrálny kontrast
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Len prezencia
 EQ Presets	EQ Presets	Predvoľby EQ
 Cycle Crossfeed	Cycle Crossfeed	Zmeniť úroveň Crossfeed
 Toggle Surround	Toggle Surround	Prepnúť priestorový zvuk
+Toggle DSE	Toggle DSE	Prepnúť DSE
 Toggle Smart Width	Toggle Smart Width	Prepnúť inteligentnú šírku
 Cycle Dynamics	Cycle Dynamics	Zmeniť úroveň dynamiky
 DSP Panel	DSP Panel	Panel DSP

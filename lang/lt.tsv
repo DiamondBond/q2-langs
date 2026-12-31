@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Trinama…
 Press again to erase login and cache	Press again to erase login and cache	Spauskite dar kartą, kad ištrintumėte prisijungimą ir talpyklą
 Erase Spotify Data	Erase Spotify Data	Ištrinti Spotify duomenis
 Could not save setting	Could not save setting	Nepavyko išsaugoti nustatymo
+Size active. Press to retry save	Size active. Press to retry save	Dydis pritaikytas. Spauskite dar kartą, kad išsaugotumėte
+Saved	Saved	Išsaugota
 Streaming stopped	Streaming stopped	Srautinis perdavimas sustabdytas
 Stop Streaming Services	Stop Streaming Services	Sustabdyti srautinio perdavimo paslaugas
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Dėkojame Shanling kompanijai, Shanling programinės įrangos komandai ir Frankie už Q2, programinę įrangą ir pagrindą, ant kurio pastatytas Q2 Pod.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereo plotis: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Tikroviškas erdvinis garsas: Išjungta
 Realistic Surround: On	Realistic Surround: On	Tikroviškas erdvinis garsas: Įjungta
 Realistic Surround: Paused	Realistic Surround: Paused	Tikroviškas erdvinis garsas: Pristabdyta
+DSE: Off	DSE: Off	DSE: Išjungta
+DSE: On	DSE: On	DSE: Įjungta
+DSE: Paused	DSE: Paused	DSE: Pristabdyta
 Listening Room	Listening Room	Patalpos modelis
 Room	Room	Patalpa
 Spectral Contrast	Spectral Contrast	Spektro kontrastas
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Tik „Presence“
 EQ Presets	EQ Presets	EQ profiliai
 Cycle Crossfeed	Cycle Crossfeed	Keisti „Crossfeed“ lygį
 Toggle Surround	Toggle Surround	Perjungti erdvinį garsą
+Toggle DSE	Toggle DSE	Perjungti DSE
 Toggle Smart Width	Toggle Smart Width	Perjungti išmanųjį plotį
 Cycle Dynamics	Cycle Dynamics	Keisti dinamiką
 DSP Panel	DSP Panel	DSP skydelis

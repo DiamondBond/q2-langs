@@ -1075,6 +1075,8 @@ Erasing…	Erasing…	settings.c
 Press again to erase login and cache	Press again to erase login and cache	settings.c
 Erase Spotify Data	Erase Spotify Data	settings.c
 Could not save setting	Could not save setting	settings.c
+Size active. Press to retry save	Size active. Press to retry save	settings.c
+Saved	Saved	settings.c
 Streaming stopped	Streaming stopped	settings.c
 Stop Streaming Services	Stop Streaming Services	settings.c
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	settings.c
@@ -1565,6 +1567,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	settings.c
 Realistic Surround: Off	Realistic Surround: Off	settings.c
 Realistic Surround: On	Realistic Surround: On	settings.c
 Realistic Surround: Paused	Realistic Surround: Paused	settings.c
+DSE: Off	DSE: Off	settings.c
+DSE: On	DSE: On	settings.c
+DSE: Paused	DSE: Paused	settings.c
 Listening Room	Listening Room	settings.c
 Room	Room	settings.c
 Spectral Contrast	Spectral Contrast	settings.c
@@ -1575,6 +1580,7 @@ Presence only	Presence only	settings.c
 EQ Presets	EQ Presets	centre_return.c
 Cycle Crossfeed	Cycle Crossfeed	centre_return.c
 Toggle Surround	Toggle Surround	centre_return.c
+Toggle DSE	Toggle DSE	centre_return.c
 Toggle Smart Width	Toggle Smart Width	centre_return.c
 Cycle Dynamics	Cycle Dynamics	centre_return.c
 DSP Panel	DSP Panel	centre_return.c

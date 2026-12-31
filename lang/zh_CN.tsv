@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	正在清除…
 Press again to erase login and cache	Press again to erase login and cache	再按一次清除登录和缓存
 Erase Spotify Data	Erase Spotify Data	清除 Spotify 数据
 Could not save setting	Could not save setting	无法保存设置
+Size active. Press to retry save	Size active. Press to retry save	大小已生效，按下重试保存
+Saved	Saved	已保存
 Streaming stopped	Streaming stopped	流媒体已停止
 Stop Streaming Services	Stop Streaming Services	停止流媒体服务
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	感谢 Shanling、Shanling 的开发团队和 Frankie 制作了 Q2，还有 Q2 Pod 所运行的固件和系统。
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	立体声宽度: %d%%
 Realistic Surround: Off	Realistic Surround: Off	逼真环绕声: 关
 Realistic Surround: On	Realistic Surround: On	逼真环绕声: 开
 Realistic Surround: Paused	Realistic Surround: Paused	逼真环绕声: 已暂停
+DSE: Off	DSE: Off	DSE: 关
+DSE: On	DSE: On	DSE: 开
+DSE: Paused	DSE: Paused	DSE: 已暂停
 Listening Room	Listening Room	听音室
 Room	Room	房间
 Spectral Contrast	Spectral Contrast	频谱对比度
@@ -1576,6 +1581,7 @@ Presence only	Presence only	仅临场感频段
 EQ Presets	EQ Presets	EQ 预设
 Cycle Crossfeed	Cycle Crossfeed	切换交叉馈送等级
 Toggle Surround	Toggle Surround	开关环绕声
+Toggle DSE	Toggle DSE	开关 DSE
 Toggle Smart Width	Toggle Smart Width	开关智能宽度
 Cycle Dynamics	Cycle Dynamics	切换动态等级
 DSP Panel	DSP Panel	DSP 面板

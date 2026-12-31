@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Стирання…
 Press again to erase login and cache	Press again to erase login and cache	Натисніть ще раз, щоб стерти вхід і кеш
 Erase Spotify Data	Erase Spotify Data	Стерти дані Spotify
 Could not save setting	Could not save setting	Не вдалося зберегти налаштування
+Size active. Press to retry save	Size active. Press to retry save	Розмір застосовано. Натисніть ще раз, щоб зберегти
+Saved	Saved	Збережено
 Streaming stopped	Streaming stopped	Стримінг зупинено
 Stop Streaming Services	Stop Streaming Services	Зупинити стримінгові сервіси
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Дякуємо компанії Shanling, її команді розробників та Frankie за Q2 і за прошивку та основу, на яких побудовано Q2 Pod.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Ширина стерео: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Реалістичний об'ємний звук: Вимкнено
 Realistic Surround: On	Realistic Surround: On	Реалістичний об'ємний звук: Увімкнено
 Realistic Surround: Paused	Realistic Surround: Paused	Реалістичний об'ємний звук: Пауза
+DSE: Off	DSE: Off	DSE: Вимкнено
+DSE: On	DSE: On	DSE: Увімкнено
+DSE: Paused	DSE: Paused	DSE: Пауза
 Listening Room	Listening Room	Модель кімнати
 Room	Room	Кімната
 Spectral Contrast	Spectral Contrast	Контраст спектра
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Присутність
 EQ Presets	EQ Presets	Пресети EQ
 Cycle Crossfeed	Cycle Crossfeed	Змінити рівень кросфіду
 Toggle Surround	Toggle Surround	Перемкнути об'ємний звук
+Toggle DSE	Toggle DSE	Перемкнути DSE
 Toggle Smart Width	Toggle Smart Width	Перемкнути розумну ширину
 Cycle Dynamics	Cycle Dynamics	Змінити рівень динаміки
 DSP Panel	DSP Panel	Панель DSP

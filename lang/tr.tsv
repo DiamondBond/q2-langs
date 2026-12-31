@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Siliniyor…
 Press again to erase login and cache	Press again to erase login and cache	Girişi ve önbelleği silmek için yeniden basın
 Erase Spotify Data	Erase Spotify Data	Spotify verilerini sil
 Could not save setting	Could not save setting	Ayar kaydedilemedi
+Size active. Press to retry save	Size active. Press to retry save	Boyut uygulandı. Kaydetmek için tekrar basın
+Saved	Saved	Kaydedildi
 Streaming stopped	Streaming stopped	Akış durduruldu
 Stop Streaming Services	Stop Streaming Services	Akış hizmetlerini durdur
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Shanling'e, Shanling'in yazılım ekibine ve Frankie'ye, Q2 için ve Q2 Pod'un üzerine kurulduğu firmware ve temel yapı için teşekkür ederiz.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Stereo genişliği: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Gerçekçi çevresel ses: Kapalı
 Realistic Surround: On	Realistic Surround: On	Gerçekçi çevresel ses: Açık
 Realistic Surround: Paused	Realistic Surround: Paused	Gerçekçi çevresel ses: Duraklatıldı
+DSE: Off	DSE: Off	DSE: Kapalı
+DSE: On	DSE: On	DSE: Açık
+DSE: Paused	DSE: Paused	DSE: Duraklatıldı
 Listening Room	Listening Room	Dinleme odası
 Room	Room	Oda
 Spectral Contrast	Spectral Contrast	Spektral kontrast
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Presence bandı
 EQ Presets	EQ Presets	EQ ön ayarları
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed düzeyini değiştir
 Toggle Surround	Toggle Surround	Çevresel sesi aç/kapat
+Toggle DSE	Toggle DSE	DSE'yi aç/kapat
 Toggle Smart Width	Toggle Smart Width	Akıllı genişliği aç/kapat
 Cycle Dynamics	Cycle Dynamics	Dinamikleri değiştir
 DSP Panel	DSP Panel	DSP paneli

@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Сціранне…
 Press again to erase login and cache	Press again to erase login and cache	Націсніце яшчэ раз, каб сцерці ўваход і кэш
 Erase Spotify Data	Erase Spotify Data	Сцерці даныя Spotify
 Could not save setting	Could not save setting	Не ўдалося захаваць наладу
+Size active. Press to retry save	Size active. Press to retry save	Памер ужыты. Націсніце яшчэ раз, каб захаваць
+Saved	Saved	Захавана
 Streaming stopped	Streaming stopped	Стрымінг спынены
 Stop Streaming Services	Stop Streaming Services	Спыніць стрымінгавыя сэрвісы
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Дзякуй кампаніі Shanling, яе праграмнай камандзе і Frankie за Q2, а таксама за прашыўку і аснову, на якой створаны Q2 Pod.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Шырыня стэрэа: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Рэалістычны аб'ёмны гук: Выкл.
 Realistic Surround: On	Realistic Surround: On	Рэалістычны аб'ёмны гук: Укл.
 Realistic Surround: Paused	Realistic Surround: Paused	Рэалістычны аб'ёмны гук: Паўза
+DSE: Off	DSE: Off	DSE: Выкл.
+DSE: On	DSE: On	DSE: Укл.
+DSE: Paused	DSE: Paused	DSE: Паўза
 Listening Room	Listening Room	Мадэль пакоя
 Room	Room	Пакой
 Spectral Contrast	Spectral Contrast	Кантраст спектра
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Прысутнасць
 EQ Presets	EQ Presets	Прэсеты EQ
 Cycle Crossfeed	Cycle Crossfeed	Змяніць узровень кросфіду
 Toggle Surround	Toggle Surround	Пераключыць аб'ёмны гук
+Toggle DSE	Toggle DSE	Укл./выкл. DSE
 Toggle Smart Width	Toggle Smart Width	Укл./выкл. разумную шырыню
 Cycle Dynamics	Cycle Dynamics	Змяніць узровень дынамікі
 DSP Panel	DSP Panel	Панэль DSP

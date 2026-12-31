@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Đang xóa…
 Press again to erase login and cache	Press again to erase login and cache	Nhấn lại để xóa đăng nhập và bộ nhớ đệm
 Erase Spotify Data	Erase Spotify Data	Xóa dữ liệu Spotify
 Could not save setting	Could not save setting	Không lưu được cài đặt
+Size active. Press to retry save	Size active. Press to retry save	Đã áp dụng kích thước. Nhấn để thử lưu lại
+Saved	Saved	Đã lưu
 Streaming stopped	Streaming stopped	Đã dừng streaming
 Stop Streaming Services	Stop Streaming Services	Dừng các dịch vụ streaming
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Cảm ơn Shanling, đội phần mềm của Shanling và Frankie đã làm nên Q2 cùng firmware và nền tảng mà Q2 Pod được xây dựng trên đó.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Độ rộng stereo: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Âm thanh vòm chân thực: Tắt
 Realistic Surround: On	Realistic Surround: On	Âm thanh vòm chân thực: Bật
 Realistic Surround: Paused	Realistic Surround: Paused	Âm thanh vòm chân thực: Đã tạm dừng
+DSE: Off	DSE: Off	DSE: Tắt
+DSE: On	DSE: On	DSE: Bật
+DSE: Paused	DSE: Paused	DSE: Đã tạm dừng
 Listening Room	Listening Room	Phòng nghe
 Room	Room	Phòng
 Spectral Contrast	Spectral Contrast	Tương phản phổ
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Dải hiện diện
 EQ Presets	EQ Presets	Cài đặt sẵn EQ
 Cycle Crossfeed	Cycle Crossfeed	Đổi mức Crossfeed
 Toggle Surround	Toggle Surround	Bật/tắt âm thanh vòm
+Toggle DSE	Toggle DSE	Bật/tắt DSE
 Toggle Smart Width	Toggle Smart Width	Bật/tắt độ rộng thông minh
 Cycle Dynamics	Cycle Dynamics	Đổi mức động
 DSP Panel	DSP Panel	Bảng DSP

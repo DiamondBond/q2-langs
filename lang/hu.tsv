@@ -1076,6 +1076,8 @@ Erasing…	Erasing…	Törlés…
 Press again to erase login and cache	Press again to erase login and cache	Nyomja meg újra a bejelentkezés és a gyorsítótár törléséhez
 Erase Spotify Data	Erase Spotify Data	Spotify-adatok törlése
 Could not save setting	Could not save setting	A beállítás nem menthető
+Size active. Press to retry save	Size active. Press to retry save	Méret beállítva. Mentéshez nyomja meg újra
+Saved	Saved	Mentve
 Streaming stopped	Streaming stopped	Streaming leállítva
 Stop Streaming Services	Stop Streaming Services	Streaming-szolgáltatások leállítása
 Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Thank you to Shanling, Shanling's software team and Frankie, for the Q2 and the firmware & foundation Q2 Pod is built on.	Köszönet a Shanling cégnek, a Shanling szoftvercsapatának és Frankie-nek a Q2-ért, valamint a firmware-ért és az alapért, amelyre a Q2 Pod épül.
@@ -1566,6 +1568,9 @@ Stereo Width: %d%%	Stereo Width: %d%%	Sztereó szélesség: %d%%
 Realistic Surround: Off	Realistic Surround: Off	Valósághű térhangzás: Ki
 Realistic Surround: On	Realistic Surround: On	Valósághű térhangzás: Be
 Realistic Surround: Paused	Realistic Surround: Paused	Valósághű térhangzás: Szünet
+DSE: Off	DSE: Off	DSE: Ki
+DSE: On	DSE: On	DSE: Be
+DSE: Paused	DSE: Paused	DSE: Szünet
 Listening Room	Listening Room	Lehallgatószoba
 Room	Room	Szoba
 Spectral Contrast	Spectral Contrast	Spektrális kontraszt
@@ -1576,6 +1581,7 @@ Presence only	Presence only	Csak jelenlét
 EQ Presets	EQ Presets	EQ-profilok
 Cycle Crossfeed	Cycle Crossfeed	Crossfeed váltása
 Toggle Surround	Toggle Surround	Térhangzás be/ki
+Toggle DSE	Toggle DSE	DSE be/ki
 Toggle Smart Width	Toggle Smart Width	Okos szélesség be/ki
 Cycle Dynamics	Cycle Dynamics	Dinamika váltása
 DSP Panel	DSP Panel	DSP-panel
