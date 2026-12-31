@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	El guany conti
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ aplicat. No s'ha pogut guardar el guany
 EQ applied. Gain still High	EQ applied. Gain still High	EQ aplicat. El guany continua alt
 Stereo Width	Stereo Width	Amplària estèreo
+Auto Width Bias	Auto Width Bias	Ajust d’amplària auto
 Realistic Surround	Realistic Surround	So envoltant realista
 EQ applied. Check output settings	EQ applied. Check output settings	EQ aplicat. Comprova els ajustos d'eixida
 Stereo Width: %d%%	Stereo Width: %d%%	Amplària estèreo: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	El DSD omet els efectes de
 Turn off Mono Audio	Turn off Mono Audio	Desactiva l'àudio mono
 Connect headphones	Connect headphones	Connecta els auriculars
 Bypassed	Bypassed	Omés
+Hold · Bias %s	Hold · Bias %s	Mantín · Ajust %s
 Hold · %d%%	Hold · %d%%	Mantín · %d%%
 Close the open slider first	Close the open slider first	Tanca primer el control lliscant
 Crossfeed resumed	Crossfeed resumed	Crossfeed reactivat

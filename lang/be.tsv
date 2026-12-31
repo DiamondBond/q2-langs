@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Узмацне
 EQ applied. Could not save gain	EQ applied. Could not save gain	Эквалайзер ужыты. Не ўдалося захаваць узмацненне
 EQ applied. Gain still High	EQ applied. Gain still High	Эквалайзер ужыты. Узмацненне ўсё яшчэ высокае
 Stereo Width	Stereo Width	Шырыня стэрэа
+Auto Width Bias	Auto Width Bias	Карэкцыя аўташырыні
 Realistic Surround	Realistic Surround	Рэалістычны аб'ёмны гук
 EQ applied. Check output settings	EQ applied. Check output settings	Эквалайзер ужыты. Праверце налады выхаду
 Stereo Width: %d%%	Stereo Width: %d%%	Шырыня стэрэа: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	Для DSD гукавыя 
 Turn off Mono Audio	Turn off Mono Audio	Выключыце монагук
 Connect headphones	Connect headphones	Падлучыце навушнікі
 Bypassed	Bypassed	У абход
+Hold · Bias %s	Hold · Bias %s	Утрым. · Зрух %s
 Hold · %d%%	Hold · %d%%	Утрым. · %d%%
 Close the open slider first	Close the open slider first	Спачатку закрыйце паўзунок
 Crossfeed resumed	Crossfeed resumed	Кросфід зноў уключаны

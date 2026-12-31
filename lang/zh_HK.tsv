@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	增益仍為�
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ 已套用；無法儲存增益
 EQ applied. Gain still High	EQ applied. Gain still High	EQ 已套用；增益仍為高
 Stereo Width	Stereo Width	立體聲寬度
+Auto Width Bias	Auto Width Bias	自動寬度微調
 Realistic Surround	Realistic Surround	逼真環繞聲
 EQ applied. Check output settings	EQ applied. Check output settings	EQ 已套用，請檢查輸出設定
 Stereo Width: %d%%	Stereo Width: %d%%	立體聲寬度: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	播放 DSD 時不套用音
 Turn off Mono Audio	Turn off Mono Audio	請關閉單聲道音訊
 Connect headphones	Connect headphones	請連接耳機
 Bypassed	Bypassed	已略過
+Hold · Bias %s	Hold · Bias %s	長按 · 微調 %s
 Hold · %d%%	Hold · %d%%	長按 · %d%%
 Close the open slider first	Close the open slider first	請先關閉目前的滑桿
 Crossfeed resumed	Crossfeed resumed	已恢復交叉饋送

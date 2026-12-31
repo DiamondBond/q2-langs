@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Vahvistus on y
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ otettu käyttöön. Vahvistuksen tallennus epäonnistui
 EQ applied. Gain still High	EQ applied. Gain still High	EQ otettu käyttöön. Vahvistus on yhä suuri
 Stereo Width	Stereo Width	Stereoleveys
+Auto Width Bias	Auto Width Bias	Autom. leveyden säätö
 Realistic Surround	Realistic Surround	Luonnollinen tilaääni
 EQ applied. Check output settings	EQ applied. Check output settings	EQ otettu käyttöön. Tarkista lähtöasetukset
 Stereo Width: %d%%	Stereo Width: %d%%	Stereoleveys: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSD ohittaa äänitehostee
 Turn off Mono Audio	Turn off Mono Audio	Poista monoääni käytöstä
 Connect headphones	Connect headphones	Liitä kuulokkeet
 Bypassed	Bypassed	Ohitettu
+Hold · Bias %s	Hold · Bias %s	Pidä · Säätö %s
 Hold · %d%%	Hold · %d%%	Pidä · %d%%
 Close the open slider first	Close the open slider first	Sulje avoin liukusäädin ensin
 Crossfeed resumed	Crossfeed resumed	Crossfeed taas käytössä

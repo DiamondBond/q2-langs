@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Gain toujours 
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ appliqué. Gain non enregistré
 EQ applied. Gain still High	EQ applied. Gain still High	EQ appliqué. Gain toujours élevé
 Stereo Width	Stereo Width	Largeur stéréo
+Auto Width Bias	Auto Width Bias	Réglage largeur auto
 Realistic Surround	Realistic Surround	Son surround réaliste
 EQ applied. Check output settings	EQ applied. Check output settings	EQ appliqué. Vérifiez les réglages de sortie
 Stereo Width: %d%%	Stereo Width: %d%%	Largeur stéréo: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	Le DSD ignore les effets s
 Turn off Mono Audio	Turn off Mono Audio	Désactivez l'audio mono
 Connect headphones	Connect headphones	Branchez un casque
 Bypassed	Bypassed	Inactif
+Hold · Bias %s	Hold · Bias %s	Tenir · Écart %s
 Hold · %d%%	Hold · %d%%	Maintenir · %d%%
 Close the open slider first	Close the open slider first	Fermez d'abord le curseur ouvert
 Crossfeed resumed	Crossfeed resumed	Crossfeed réactivé

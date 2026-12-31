@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	ゲインは�
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQを適用しました。ゲインを保存できませんでした
 EQ applied. Gain still High	EQ applied. Gain still High	EQを適用しました。ゲインは高のままです
 Stereo Width	Stereo Width	ステレオ幅
+Auto Width Bias	Auto Width Bias	自動幅の補正
 Realistic Surround	Realistic Surround	リアルサラウンド
 EQ applied. Check output settings	EQ applied. Check output settings	EQを適用しました。出力設定を確認してください
 Stereo Width: %d%%	Stereo Width: %d%%	ステレオ幅: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSDでは音響効果を�
 Turn off Mono Audio	Turn off Mono Audio	モノラル音声をオフにしてください
 Connect headphones	Connect headphones	ヘッドホンを接続してください
 Bypassed	Bypassed	バイパス中
+Hold · Bias %s	Hold · Bias %s	長押し · 補正 %s
 Hold · %d%%	Hold · %d%%	長押し · %d%%
 Close the open slider first	Close the open slider first	先にスライダーを閉じてください
 Crossfeed resumed	Crossfeed resumed	クロスフィードを再開しました

@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Förstärkning
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ tillämpad. Det gick inte att spara förstärkningen
 EQ applied. Gain still High	EQ applied. Gain still High	EQ tillämpad. Förstärkningen är fortfarande hög
 Stereo Width	Stereo Width	Stereobredd
+Auto Width Bias	Auto Width Bias	Justera autobredd
 Realistic Surround	Realistic Surround	Realistiskt surroundljud
 EQ applied. Check output settings	EQ applied. Check output settings	EQ tillämpad. Kontrollera utgångsinställningarna
 Stereo Width: %d%%	Stereo Width: %d%%	Stereobredd: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSD hoppar över ljudeffek
 Turn off Mono Audio	Turn off Mono Audio	Stäng av monoljud
 Connect headphones	Connect headphones	Anslut hörlurar
 Bypassed	Bypassed	Förbikopplad
+Hold · Bias %s	Hold · Bias %s	Håll · Justera %s
 Hold · %d%%	Hold · %d%%	Håll · %d%%
 Close the open slider first	Close the open slider first	Stäng det öppna reglaget först
 Crossfeed resumed	Crossfeed resumed	Crossfeed är aktivt igen

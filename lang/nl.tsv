@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Versterking no
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ toegepast. Versterking kon niet worden opgeslagen
 EQ applied. Gain still High	EQ applied. Gain still High	EQ toegepast. Versterking nog steeds hoog
 Stereo Width	Stereo Width	Stereobreedte
+Auto Width Bias	Auto Width Bias	Autobreedte bijstellen
 Realistic Surround	Realistic Surround	Realistische surround
 EQ applied. Check output settings	EQ applied. Check output settings	EQ toegepast. Controleer de uitvoerinstellingen
 Stereo Width: %d%%	Stereo Width: %d%%	Stereobreedte: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSD slaat geluidseffecten 
 Turn off Mono Audio	Turn off Mono Audio	Schakel mono-audio uit
 Connect headphones	Connect headphones	Sluit een hoofdtelefoon aan
 Bypassed	Bypassed	Omzeild
+Hold · Bias %s	Hold · Bias %s	Houd in · Br. %s
 Hold · %d%%	Hold · %d%%	Vasthouden · %d%%
 Close the open slider first	Close the open slider first	Sluit eerst de open schuifregelaar
 Crossfeed resumed	Crossfeed resumed	Crossfeed hervat

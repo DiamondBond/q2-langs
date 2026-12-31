@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Zesílení je 
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ použit. Zesílení se nepodařilo uložit
 EQ applied. Gain still High	EQ applied. Gain still High	EQ použit. Zesílení je stále vysoké
 Stereo Width	Stereo Width	Šířka sterea
+Auto Width Bias	Auto Width Bias	Posun auto šířky
 Realistic Surround	Realistic Surround	Realistický prostorový zvuk
 EQ applied. Check output settings	EQ applied. Check output settings	EQ použit. Zkontrolujte nastavení výstupu
 Stereo Width: %d%%	Stereo Width: %d%%	Šířka sterea: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSD obchází zvukové efe
 Turn off Mono Audio	Turn off Mono Audio	Vypněte mono zvuk
 Connect headphones	Connect headphones	Připojte sluchátka
 Bypassed	Bypassed	Vynecháno
+Hold · Bias %s	Hold · Bias %s	Držet · Posun %s
 Hold · %d%%	Hold · %d%%	Podržet · %d%%
 Close the open slider first	Close the open slider first	Nejprve zavřete otevřený posuvník
 Crossfeed resumed	Crossfeed resumed	Crossfeed opět aktivní

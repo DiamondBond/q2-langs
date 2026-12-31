@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	ما زال ا
 EQ applied. Could not save gain	EQ applied. Could not save gain	تم تطبيق المعادل. تعذر حفظ الكسب
 EQ applied. Gain still High	EQ applied. Gain still High	تم تطبيق المعادل. ما زال الكسب مرتفعا
 Stereo Width	Stereo Width	عرض الستيريو
+Auto Width Bias	Auto Width Bias	ضبط العرض التلقائي
 Realistic Surround	Realistic Surround	صوت محيطي واقعي
 EQ applied. Check output settings	EQ applied. Check output settings	تم تطبيق المعادل. تحقق من إعدادات الخرج
 Stereo Width: %d%%	Stereo Width: %d%%	عرض الستيريو: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	يتجاوز DSD المؤ�
 Turn off Mono Audio	Turn off Mono Audio	أوقف الصوت الأحادي
 Connect headphones	Connect headphones	وصل سماعات الرأس
 Bypassed	Bypassed	تجاوز
+Hold · Bias %s	Hold · Bias %s	مطولا · ضبط %s
 Hold · %d%%	Hold · %d%%	اضغط مطولا · %d%%
 Close the open slider first	Close the open slider first	أغلق شريط التمرير المفتوح أولا
 Crossfeed resumed	Crossfeed resumed	استؤنف Crossfeed

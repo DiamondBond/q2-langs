@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Stiprinimas vi
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ pritaikytas. Nepavyko išsaugoti stiprinimo
 EQ applied. Gain still High	EQ applied. Gain still High	EQ pritaikytas. Stiprinimas vis dar didelis
 Stereo Width	Stereo Width	Stereo plotis
+Auto Width Bias	Auto Width Bias	Auto pločio pataisa
 Realistic Surround	Realistic Surround	Tikroviškas erdvinis garsas
 EQ applied. Check output settings	EQ applied. Check output settings	EQ pritaikytas. Patikrinkite išvesties nustatymus
 Stereo Width: %d%%	Stereo Width: %d%%	Stereo plotis: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSD apeina garso efektus
 Turn off Mono Audio	Turn off Mono Audio	Išjunkite mono garsą
 Connect headphones	Connect headphones	Prijunkite ausines
 Bypassed	Bypassed	Apeita
+Hold · Bias %s	Hold · Bias %s	Laikyti · Plotis %s
 Hold · %d%%	Hold · %d%%	Laikyti · %d%%
 Close the open slider first	Close the open slider first	Pirma užverkite atvertą slankiklį
 Crossfeed resumed	Crossfeed resumed	„Crossfeed“ vėl veikia

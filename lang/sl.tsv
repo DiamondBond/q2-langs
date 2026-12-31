@@ -1562,6 +1562,7 @@ Gain still High. Only EQ applied	Gain still High. Only EQ applied	Ojačenje je �
 EQ applied. Could not save gain	EQ applied. Could not save gain	EQ uveljavljen. Ojačenja ni bilo mogoče shraniti
 EQ applied. Gain still High	EQ applied. Gain still High	EQ uveljavljen. Ojačenje je še vedno visoko
 Stereo Width	Stereo Width	Širina sterea
+Auto Width Bias	Auto Width Bias	Popravek samod. širine
 Realistic Surround	Realistic Surround	Realističen prostorski zvok
 EQ applied. Check output settings	EQ applied. Check output settings	EQ uveljavljen. Preverite nastavitve izhoda
 Stereo Width: %d%%	Stereo Width: %d%%	Širina sterea: %d%%
@@ -1625,6 +1626,7 @@ DSD bypasses sound effects	DSD bypasses sound effects	DSD obide zvočne učinke
 Turn off Mono Audio	Turn off Mono Audio	Izklopite mono zvok
 Connect headphones	Connect headphones	Priključite slušalke
 Bypassed	Bypassed	Obideno
+Hold · Bias %s	Hold · Bias %s	Držite · Odmik %s
 Hold · %d%%	Hold · %d%%	Držite · %d%%
 Close the open slider first	Close the open slider first	Najprej zaprite odprti drsnik
 Crossfeed resumed	Crossfeed resumed	Crossfeed spet deluje
